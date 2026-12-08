@@ -1,0 +1,1248 @@
+{
+  "id": "39ec9cd2ea945bdee40e76f41dc8be6a",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-1",
+  "mode": "chapter",
+  "updatedAt": 1796701251,
+  "submittedAt": 1796701251,
+  "total": 35,
+  "answered": 0,
+  "score": 0,
+  "gradable": 35,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-001",
+      "chapterId": "chuong-1",
+      "prompt": "Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Áp dụng các quy trình một cách có hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Áp dụng các phương pháp luận và các kỹ thuật"
+        },
+        {
+          "id": "C",
+          "text": "Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Quiz 0102",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-002",
+      "chapterId": "chuong-1",
+      "prompt": "Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "quy trình, các phương pháp, các công cụ"
+        },
+        {
+          "id": "B",
+          "text": "các kỹ thuật, phương pháp luận công nghệ học"
+        },
+        {
+          "id": "C",
+          "text": "các nguyên tắc công nghệ"
+        },
+        {
+          "id": "D",
+          "text": "các phương pháp tiếp cận có hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Quiz 0102",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-003",
+      "chapterId": "chuong-1",
+      "prompt": "Đâu không phải là định nghĩa của công nghệ phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn"
+        },
+        {
+          "id": "C",
+          "text": "Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz 0102",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-004",
+      "chapterId": "chuong-1",
+      "prompt": "Các giai đoạn (các pha) trong công nghệ phần mềm bao gồm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pha thực hiện, pha đánh giá và pha nâng cấp"
+        },
+        {
+          "id": "B",
+          "text": "Pha định nghĩa, pha phát triển và pha hỗ trợ"
+        },
+        {
+          "id": "C",
+          "text": "Pha tìm hiểu, pha phân tích và pha thực thi"
+        },
+        {
+          "id": "D",
+          "text": "Pha bắt đầu, pha thực hiện và pha kết thúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz 0102",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-005",
+      "chapterId": "chuong-1",
+      "prompt": "Các công việc được thực hiện trong pha hỗ trợ...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các yêu cầu chính của hệ thống và phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các công việc"
+        },
+        {
+          "id": "C",
+          "text": "Tương ứng với các thay đổi theo yêu cầu của bối cảnh và khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các chức năng, dữ liệu, giao diện... được xây dựng như thế nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz 0102",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-006",
+      "chapterId": "chuong-1",
+      "prompt": "Giá thành của phần mềm ngày càng giảm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz 0103",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-007",
+      "chapterId": "chuong-1",
+      "prompt": "Vì sao giá thành phần mềm ngày càng cao?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm có thể giúp khách hàng tiết kiệm tiền"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "C",
+          "text": "Một số phần mềm là không thể thay thế"
+        },
+        {
+          "id": "D",
+          "text": "Sản xuất phần mềm rất đắt đỏ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz 0103",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-008",
+      "chapterId": "chuong-1",
+      "prompt": "Chi phí nào là tốn kém nhất trong phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí phần cứng cho nhóm phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Các công cụ phát triển phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Hỗ trợ, bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Quảng cáo, marketing"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz 0103",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-009",
+      "chapterId": "chuong-1",
+      "prompt": "Một kỹ sự phần mềm (software engineer) phải làm được...?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có khả năng viết mã nguồn."
+        },
+        {
+          "id": "B",
+          "text": "Có khả năng cài đặt các giải thuật để giải quyết vấn đề."
+        },
+        {
+          "id": "C",
+          "text": "tạo ra các ứng dụng có thể sử dụng được, thu được lợi nhuận từ việc bán phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế giải pháp, xây dựng các hệ thống và viết mã nguồn để xây dựng các ứng dụng có khả năng mở rộng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz 0103",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-010",
+      "chapterId": "chuong-1",
+      "prompt": "Việc không áp dụng các kỹ thuật công nghệ phần mềm có thể khiến",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình không tái sử dụng và khó quản lý"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các yếu tố này"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm khó bảo trì và đáp ứng với các thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thiếu chắc chắn, ổn định"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz 0103",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-011",
+      "chapterId": "chuong-1",
+      "prompt": "Người mua sản phẩm trên chợ ứng dụng (vd. Google Play) là ....... của nhóm phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người mua (Customer)"
+        },
+        {
+          "id": "B",
+          "text": "Cả người mua và người sử dụng (Customer và User)"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng (Client)"
+        },
+        {
+          "id": "D",
+          "text": "Người sử dụng (User)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz 0104",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-012",
+      "chapterId": "chuong-1",
+      "prompt": "Có rất ít dự án phần mềm thất bại vì người phát triển phần mềm xây dựng sai phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz 0104",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-013",
+      "chapterId": "chuong-1",
+      "prompt": "Để giảm thiểu rủi ro, nhóm phát triển phần mềm phải...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiểu những gì tổ chức của khách hàng mong đợi ở khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu những gì khách hàng và người dùng mong đợi ở phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Hiểu những gì khách hàng mong đợi ở phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Quiz 0104",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-014",
+      "chapterId": "chuong-1",
+      "prompt": "Trong các yếu tố sau, yếu tố nào không góp phần giảm thiểu rủi ro trong quá trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Báo cáo tiến độ"
+        },
+        {
+          "id": "C",
+          "text": "Nghiên cứu tiền khả thi"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển ứng dụng nhanh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Quiz 0104",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-015",
+      "chapterId": "chuong-1",
+      "prompt": "Việc phát triển phần mềm hướng đến...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngân sách tối thiểu"
+        },
+        {
+          "id": "B",
+          "text": "Bảo đảm sản phẩm hoạt động như mong đợi"
+        },
+        {
+          "id": "C",
+          "text": "Sớm nhất có thể"
+        },
+        {
+          "id": "D",
+          "text": "Cân bằng giữa tính năng, chi phí và thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Quiz 0104",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-016",
+      "chapterId": "chuong-1",
+      "prompt": "Trong các yếu tố sau, yếu tố nào không góp phần giảm thiểu rủi ro trong quá trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển ứng dụng nhanh"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Báo cáo tiến độ"
+        },
+        {
+          "id": "D",
+          "text": "Nghiên cứu tiền khả thi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-017",
+      "chapterId": "chuong-1",
+      "prompt": "Việc phát triển phần mềm hướng đến...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cân bằng giữa tính năng, chi phí và thời gian"
+        },
+        {
+          "id": "B",
+          "text": "Ngân sách tối thiểu"
+        },
+        {
+          "id": "C",
+          "text": "Sớm nhất có thể"
+        },
+        {
+          "id": "D",
+          "text": "Bảo đảm sản phẩm hoạt động như mong đợi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-018",
+      "chapterId": "chuong-1",
+      "prompt": "Người mua sản phẩm trên chợ ứng dụng (vd. Google Play) là ....... của nhóm phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng (Client)"
+        },
+        {
+          "id": "B",
+          "text": "Người sử dụng (User)"
+        },
+        {
+          "id": "C",
+          "text": "Người mua (Customer)"
+        },
+        {
+          "id": "D",
+          "text": "Cả người mua và người sử dụng (Customer và User)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-019",
+      "chapterId": "chuong-1",
+      "prompt": "Đâu không là đặc trưng của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm có quy mô càng lớn thì khả năng chứa lỗi càng cao"
+        },
+        {
+          "id": "B",
+          "text": "Chức năng của phần mềm thường biến hóa thay đổi theo thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Chất lượng phần mềm có xu hướng kém dần vì các lỗi được phát hiện bởi người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Là hàng hóa vô hình, không nhìn thấy được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-020",
+      "chapterId": "chuong-1",
+      "prompt": "Lựa chọn nào sau đây không phải là một trong những yếu tố của công nghệ phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương pháp (methods)"
+        },
+        {
+          "id": "B",
+          "text": "Công cụ (tools)"
+        },
+        {
+          "id": "C",
+          "text": "Chế tạo (manufactoring)"
+        },
+        {
+          "id": "D",
+          "text": "Quy trình (process)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-021",
+      "chapterId": "chuong-1",
+      "prompt": "Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "các phương pháp tiếp cận có hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "quy trình, các phương pháp, các công cụ"
+        },
+        {
+          "id": "C",
+          "text": "các nguyên tắc công nghệ"
+        },
+        {
+          "id": "D",
+          "text": "các kỹ thuật, phương pháp luận công nghệ học"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-022",
+      "chapterId": "chuong-1",
+      "prompt": "Phát biểu nào sau đây không phải là đặc trưng cho một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm không bị hao mòn"
+        },
+        {
+          "id": "B",
+          "text": "Các yếu tố về thay đổi yêu cầu của phần mềm không được xem xét một khi phát hành sản phẩm phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm được hỗ trợ trong suốt toàn bộ vòng đời của nó"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển sản phầm phần mềm vô cùng tốn kém"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-023",
+      "chapterId": "chuong-1",
+      "prompt": "Các công việc được thực hiện trong pha hỗ trợ...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các công việc"
+        },
+        {
+          "id": "B",
+          "text": "Xác định các yêu cầu chính của hệ thống và phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tương ứng với các thay đổi theo yêu cầu của bối cảnh và khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các chức năng, dữ liệu, giao diện... được xây dựng như thế nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-024",
+      "chapterId": "chuong-1",
+      "prompt": "Chi phí nào là tốn kém nhất trong phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hỗ trợ, bảo trì"
+        },
+        {
+          "id": "B",
+          "text": "Quảng cáo, marketing"
+        },
+        {
+          "id": "C",
+          "text": "Các công cụ phát triển phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Chi phí phần cứng cho nhóm phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-025",
+      "chapterId": "chuong-1",
+      "prompt": "Giá thành của phần mềm ngày càng giảm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-026",
+      "chapterId": "chuong-1",
+      "prompt": "Vì sao giá thành phần mềm ngày càng cao?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một số phần mềm là không thể thay thế"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm có thể giúp khách hàng tiết kiệm tiền"
+        },
+        {
+          "id": "D",
+          "text": "Sản xuất phần mềm rất đắt đỏ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-027",
+      "chapterId": "chuong-1",
+      "prompt": "Việc không áp dụng các kỹ thuật công nghệ phần mềm có thể khiến",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm khó bảo trì và đáp ứng với các thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Quy trình không tái sử dụng và khó quản lý"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các yếu tố này"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thiếu chắc chắn, ổn định"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-028",
+      "chapterId": "chuong-1",
+      "prompt": "Có rất ít dự án phần mềm thất bại vì người phát triển phần mềm xây dựng sai phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-029",
+      "chapterId": "chuong-1",
+      "prompt": "Các giai đoạn (các pha) trong công nghệ phần mềm bao gồm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pha định nghĩa, pha phát triển và pha hỗ trợ"
+        },
+        {
+          "id": "B",
+          "text": "Pha tìm hiểu, pha phân tích và pha thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Pha bắt đầu, pha thực hiện và pha kết thúc"
+        },
+        {
+          "id": "D",
+          "text": "Pha thực hiện, pha đánh giá và pha nâng cấp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-030",
+      "chapterId": "chuong-1",
+      "prompt": "Một kỹ sự phần mềm (software engineer) phải làm được...?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có khả năng cài đặt các giải thuật để giải quyết vấn đề."
+        },
+        {
+          "id": "B",
+          "text": "Có khả năng viết mã nguồn."
+        },
+        {
+          "id": "C",
+          "text": "tạo ra các ứng dụng có thể sử dụng được, thu được lợi nhuận từ việc bán phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế giải pháp, xây dựng các hệ thống và viết mã nguồn để xây dựng các ứng dụng có khả năng mở rộng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-031",
+      "chapterId": "chuong-1",
+      "prompt": "Phần mềm bao gồm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các tài liệu mô tả thao tác và cách sử dụng chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Các lệnh (chương trình máy tính) cung cấp những chức năng và kết quả mong muốn khi được thực hiện."
+        },
+        {
+          "id": "C",
+          "text": "Các cấu trúc dữ liệu làm cho chương trình thao tác với các thông tin tương ứng."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các thành phần trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-032",
+      "chapterId": "chuong-1",
+      "prompt": "Đâu không phải là định nghĩa của công nghệ phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn"
+        },
+        {
+          "id": "B",
+          "text": "Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-033",
+      "chapterId": "chuong-1",
+      "prompt": "Để giảm thiểu rủi ro, nhóm phát triển phần mềm phải...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiểu những gì tổ chức của khách hàng mong đợi ở khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Hiểu những gì khách hàng và người dùng mong đợi ở phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Hiểu những gì khách hàng mong đợi ở phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-034",
+      "chapterId": "chuong-1",
+      "prompt": "Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Áp dụng các phương pháp luận và các kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Áp dụng các quy trình một cách có hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-035",
+      "chapterId": "chuong-1",
+      "prompt": "Phần mềm nào dưới đây là phần mềm hệ thống",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ứng dụng nhắc lịch công việc"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm kế toán"
+        },
+        {
+          "id": "C",
+          "text": "Hệ điều hành"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống quản lý nhà hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Quiz Kết thúc chương 1",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-001": [
+      "D"
+    ],
+    "tn-09-002": [
+      "A"
+    ],
+    "tn-09-003": [
+      "A"
+    ],
+    "tn-09-004": [
+      "B"
+    ],
+    "tn-09-005": [
+      "C"
+    ],
+    "tn-09-006": [
+      "A"
+    ],
+    "tn-09-007": [
+      "B"
+    ],
+    "tn-09-008": [
+      "C"
+    ],
+    "tn-09-009": [
+      "D"
+    ],
+    "tn-09-010": [
+      "B"
+    ],
+    "tn-09-011": [
+      "B"
+    ],
+    "tn-09-012": [
+      "A"
+    ],
+    "tn-09-013": [
+      "C"
+    ],
+    "tn-09-014": [
+      "D"
+    ],
+    "tn-09-015": [
+      "D"
+    ],
+    "tn-09-016": [
+      "A"
+    ],
+    "tn-09-017": [
+      "A"
+    ],
+    "tn-09-018": [
+      "D"
+    ],
+    "tn-09-019": [
+      "C"
+    ],
+    "tn-09-020": [
+      "C"
+    ],
+    "tn-09-021": [
+      "B"
+    ],
+    "tn-09-022": [
+      "B"
+    ],
+    "tn-09-023": [
+      "C"
+    ],
+    "tn-09-024": [
+      "A"
+    ],
+    "tn-09-025": [
+      "B"
+    ],
+    "tn-09-026": [
+      "B"
+    ],
+    "tn-09-027": [
+      "C"
+    ],
+    "tn-09-028": [
+      "A"
+    ],
+    "tn-09-029": [
+      "A"
+    ],
+    "tn-09-030": [
+      "D"
+    ],
+    "tn-09-031": [
+      "D"
+    ],
+    "tn-09-032": [
+      "B"
+    ],
+    "tn-09-033": [
+      "B"
+    ],
+    "tn-09-034": [
+      "D"
+    ],
+    "tn-09-035": [
+      "C"
+    ]
+  }
+}

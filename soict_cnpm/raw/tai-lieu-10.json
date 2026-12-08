@@ -1,0 +1,2253 @@
+{
+  "id": "32d4786e3cb54bdaf4cb15415698eb78",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-10",
+  "mode": "chapter",
+  "updatedAt": 1796701455,
+  "submittedAt": 1796701455,
+  "total": 60,
+  "answered": 0,
+  "score": 0,
+  "gradable": 60,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-10-001",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM))",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý các phiên bản của hệ thống (versions)"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý tất cả các yếu tố trên"
+        },
+        {
+          "id": "D",
+          "text": "Là quản lý con người"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Bản scan 1",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-002",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "B",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "C",
+          "text": "Tam giác"
+        },
+        {
+          "id": "D",
+          "text": "Khoanh tròn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Bản scan 1",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-003",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Git Pull là sự kết hợp của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "commit và merge"
+        },
+        {
+          "id": "B",
+          "text": "branch và checkout"
+        },
+        {
+          "id": "C",
+          "text": "add và commit"
+        },
+        {
+          "id": "D",
+          "text": "fetch và merge"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Bản scan 1",
+        "number": "3"
+      },
+      "note": "Một phần của câu bị che trong bản chụp.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/02728b06bf58c054c0ed9eeb4e02e754f77edebec8f47e5a7164c0773d6950b7.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 1
+        },
+        {
+          "src": "/api/subjects/CNPM/media/348a5e2ebc5dadab27ed1d84ecf819c93109c7060c7a08e99cdae5c948e1d571.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "tn-10-004",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows, Office, Unikey"
+        },
+        {
+          "id": "B",
+          "text": "MySQL, Access, Python"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Windows, Partition Magic, Antivirus, File Management"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Bản scan 1",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-005",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Tái cấu trúc mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Gỡ lỗi mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Rà soát mã nguồn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Bản scan 1",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-006",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc lấy dữ liệu làm trung tâm"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc gọi và trả về"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc phân lớp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Bản scan 1",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e06fcd91d034bc3158795d20cdafecfc719fda3198ac4ac6e69d7b21bfbfe56f.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-10-007",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "B",
+          "text": "Là QA Leader"
+        },
+        {
+          "id": "C",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Là đại diện từ phía khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Bản scan 1",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-008",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall"
+        },
+        {
+          "id": "B",
+          "text": "RAD"
+        },
+        {
+          "id": "C",
+          "text": "Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Bản scan 1",
+        "number": "8"
+      },
+      "note": "Một phần của câu bị che trong bản chụp.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/d1bd0acb92817f19b74292607f385948657c9ad3e5151028242ebff6a78e2d07.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/f25714c894326d4b45083308e58bdb80c6e17f288e067c416c9a02242fefc105.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "tn-10-009",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z"
+        },
+        {
+          "id": "C",
+          "text": "A và B có thể thực hiện Z một cách riêng biệt"
+        },
+        {
+          "id": "D",
+          "text": "A và B thực hiện Z đồng thời"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Bản scan 1",
+        "number": "9"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/9cc7c46bf2fbf469a0bef1bce29d40f319debbb01d70efa5a451bb8b64ae71e8.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-10-010",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Rủi ro của quá trình phát triển phần mềm đến từ việc …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu"
+        },
+        {
+          "id": "B",
+          "text": "Giao diện của phần mềm gây khó hiểu cho người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Bản scan 1",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-011",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm có chi phí phát triển rất cao"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Bản scan 1",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-012",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hai mô hình phần mềm nào cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall & RAD"
+        },
+        {
+          "id": "B",
+          "text": "Waterfall & Spiral"
+        },
+        {
+          "id": "C",
+          "text": "Incremental & Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Spiral & Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Bản scan 1",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-013",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình là chạy đúng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Bản scan 1",
+        "number": "13"
+      },
+      "note": "Một phần của câu bị che trong bản chụp.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/860e651c110461e30be87036740e7c1e8eb710cc1d87e1d8c17f47dd497f109b.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 5
+        },
+        {
+          "src": "/api/subjects/CNPM/media/aa72918399626cfc032be64e511de411bdaa1c6a70357cce7d28d97ad0b6139d.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "tn-10-014",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một thành phần gia tăng của phần mềm đang phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại"
+        },
+        {
+          "id": "C",
+          "text": "Một tài liệu kiến trúc giải pháp"
+        },
+        {
+          "id": "D",
+          "text": "Các wireframes thiết kế giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Bản scan 1",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-015",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ cần ước lượng về thời gian hoàn thành các công việc"
+        },
+        {
+          "id": "C",
+          "text": "Đồ thị mạng và ma trận trách nhiệm của các thành viên"
+        },
+        {
+          "id": "D",
+          "text": "Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Bản scan 1",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-016",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả"
+        },
+        {
+          "id": "B",
+          "text": "Chú thích cho từng dòng lệnh trong mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Bản scan 1",
+        "number": "16"
+      },
+      "note": "Một phần của câu bị che trong bản chụp.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/bce4d2336463587fd6faf0ba8a3faf14712778f5021f0f7ec936cee92c558f56.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 6
+        },
+        {
+          "src": "/api/subjects/CNPM/media/fe0562d005959fa1b5977ad562e122151b5e386ba40919c768225ae17997c3b3.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "tn-10-017",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "-b"
+        },
+        {
+          "id": "B",
+          "text": "-new"
+        },
+        {
+          "id": "C",
+          "text": "-n"
+        },
+        {
+          "id": "D",
+          "text": "-new-branch"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Bản scan 1",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-018",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Validation - Kiểm chứng"
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo chất lượng"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Verification - Xác minh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Bản scan 1",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-019",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn đáp án không phải là ràng buộc của một dự án.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đội nhóm phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Phạm vi dự án"
+        },
+        {
+          "id": "C",
+          "text": "Ngân sách dự án"
+        },
+        {
+          "id": "D",
+          "text": "Tài nguyên dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Bản scan 1",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-020",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "EFT"
+        },
+        {
+          "id": "B",
+          "text": "LST"
+        },
+        {
+          "id": "C",
+          "text": "EST"
+        },
+        {
+          "id": "D",
+          "text": "LFT"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Bản scan 1",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-021",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra độ chính xác của chương trình so với yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì"
+        },
+        {
+          "id": "D",
+          "text": "Trực quan hóa các module chương trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Bản scan 2",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-022",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hai mô hình phần mềm nào cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall & RAD"
+        },
+        {
+          "id": "B",
+          "text": "Spiral & Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Waterfall & Spiral"
+        },
+        {
+          "id": "D",
+          "text": "Incremental & Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Bản scan 2",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-023",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình là chạy đúng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "section": "Bản scan 2",
+        "number": "3"
+      },
+      "note": "Một phần của câu bị che trong bản chụp.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/1646747d2b794c7ea2ba645e62318af44e7100aa017d698286ffc12a362550e3.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 9
+        },
+        {
+          "src": "/api/subjects/CNPM/media/7c4b623b18988c6be7be6a28d74c86edb665139fc189e8ac91c03111b73b70f0.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "tn-10-024",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Validation - Kiểm chứng"
+        },
+        {
+          "id": "B",
+          "text": "Verification - Xác minh"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo chất lượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Bản scan 2",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-025",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B có thể thực hiện Z một cách riêng biệt"
+        },
+        {
+          "id": "B",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "C",
+          "text": "A và B thực hiện Z đồng thời"
+        },
+        {
+          "id": "D",
+          "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Bản scan 2",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/c3d01db12d17000cbf644d74bc27bdcc1d59f5d7f0ef4bca7333f617f57a69ca.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 10
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-10-026",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "EFT"
+        },
+        {
+          "id": "B",
+          "text": "EST"
+        },
+        {
+          "id": "C",
+          "text": "LST"
+        },
+        {
+          "id": "D",
+          "text": "LFT"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Bản scan 2",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-027",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM))",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý tất cả các yếu tố trên"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý các phiên bản của hệ thống (versions)"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Là quản lý con người"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Bản scan 2",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-028",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc lấy dữ liệu làm trung tâm"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc phân lớp"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc gọi và trả về"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          11,
+          12
+        ],
+        "section": "Bản scan 2",
+        "number": "8"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/a9f22f74d51776d24d01b3cc6df54ded6b033b0aa15ad05753091efdfd1e8354.webp",
+          "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+          "page": 11
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-10-029",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm có chi phí phát triển rất cao"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Bản scan 2",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-030",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Git Pull là sự kết hợp của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "fetch và merge"
+        },
+        {
+          "id": "B",
+          "text": "branch và checkout"
+        },
+        {
+          "id": "C",
+          "text": "commit và merge"
+        },
+        {
+          "id": "D",
+          "text": "add và commit"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Bản scan 2",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-031",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử beta"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hộp xám"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hồi quy"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử hộp trắng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Bản scan 2",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-032",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Bản scan 2",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-033",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rà soát mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Tái cấu trúc mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Gỡ lỗi mã nguồn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Bản scan 2",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-034",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "-new-branch"
+        },
+        {
+          "id": "B",
+          "text": "-n"
+        },
+        {
+          "id": "C",
+          "text": "-new"
+        },
+        {
+          "id": "D",
+          "text": "-b"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Bản scan 2",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-035",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chú thích cho từng dòng lệnh trong mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng"
+        },
+        {
+          "id": "C",
+          "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả"
+        },
+        {
+          "id": "D",
+          "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Bản scan 2",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-036",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Đâu là mô tả đúng về quy trình đánh giá giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuần tự và lặp kiểu tăng trưởng"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá bởi các kỹ thuật khác nhau tuỳ theo giai đoạn xây dựng giao diện người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện người dùng được đánh giá lặp qua nhiều vòng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Bản scan 2",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-037",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "D",
+          "text": "Tam giác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Bản scan 2",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-038",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mô hình Agile dựa trên các mô hình nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng dần - Incremental"
+        },
+        {
+          "id": "B",
+          "text": "Tuyến tính - Linear"
+        },
+        {
+          "id": "C",
+          "text": "Incremental & Iterative"
+        },
+        {
+          "id": "D",
+          "text": "Lặp - Iterative"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Bản scan 2",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-039",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tài liệu kiến trúc giải pháp"
+        },
+        {
+          "id": "B",
+          "text": "Các wireframes thiết kế giao diện người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Một thành phần gia tăng của phần mềm đang phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Bản scan 2",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-040",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là đại diện từ phía khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "C",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Là QA Leader"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Bản scan 2",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-041",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Tam giác"
+        },
+        {
+          "id": "C",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "D",
+          "text": "Hình chữ nhật"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Bản in MOOC",
+        "number": "6c09ca"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-042",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm có chi phí phát triển rất cao"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Bản in MOOC",
+        "number": "9c4e09"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-043",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc"
+        },
+        {
+          "id": "B",
+          "text": "Giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Bản in MOOC",
+        "number": "83a090"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-044",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "LFT"
+        },
+        {
+          "id": "B",
+          "text": "EST"
+        },
+        {
+          "id": "C",
+          "text": "EFT"
+        },
+        {
+          "id": "D",
+          "text": "LST"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Bản in MOOC",
+        "number": "c6b23a"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-045",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại"
+        },
+        {
+          "id": "B",
+          "text": "Một thành phần gia tăng của phần mềm đang phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Các wireframes thiết kế giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Một tài liệu kiến trúc giải pháp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Bản in MOOC",
+        "number": "6804ed"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-046",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thu thập các yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "C",
+          "text": "Liệt kê các yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các bên liên quan trong hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Bản in MOOC",
+        "number": "8c2fc4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-047",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Git Pull là sự kết hợp của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "branch và checkout"
+        },
+        {
+          "id": "B",
+          "text": "fetch và merge"
+        },
+        {
+          "id": "C",
+          "text": "add và commit"
+        },
+        {
+          "id": "D",
+          "text": "commit và merge"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Bản in MOOC",
+        "number": "0a4b92"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-048",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc"
+        },
+        {
+          "id": "B",
+          "text": "Đồ thị mạng và ma trận trách nhiệm của các thành viên"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ cần ước lượng về thời gian hoàn thành các công việc"
+        },
+        {
+          "id": "D",
+          "text": "Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Bản in MOOC",
+        "number": "de66cb"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-049",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Lựa chọn đáp án không phải là ràng buộc của một dự án.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi dự án"
+        },
+        {
+          "id": "B",
+          "text": "Tài nguyên dự án"
+        },
+        {
+          "id": "C",
+          "text": "Ngân sách dự án"
+        },
+        {
+          "id": "D",
+          "text": "Đội nhóm phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Bản in MOOC",
+        "number": "6f5d68"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-050",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Rủi ro của quá trình phát triển phần mềm đến từ việc .......",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện của phần mềm gây khó hiểu cho người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Bản in MOOC",
+        "number": "b14ed4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-051",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mô hình Agile dựa trên các mô hình nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng dần - Incremental"
+        },
+        {
+          "id": "B",
+          "text": "Lặp - Iterative"
+        },
+        {
+          "id": "C",
+          "text": "Incremental & Iterative"
+        },
+        {
+          "id": "D",
+          "text": "Tuyến tính - Linear"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Bản in MOOC",
+        "number": "5280ec"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-052",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Bản in MOOC",
+        "number": "875e14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-053",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM))",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là quản lý con ngừoi"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý tất cả các yếu tố trên"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý các phiển bản của hệ thống (versions)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Bản in MOOC",
+        "number": "12e544"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-054",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đánh giá tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "Tuần tự và lặp kiểu tăng trưởng"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện người dùng được đánh giá lặp qua nhiều vòng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Bản in MOOC",
+        "number": "8c4c04"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-055",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "MySQL, Access, Python"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "C",
+          "text": "Windows, Partition Magic, Antivirus, File Management"
+        },
+        {
+          "id": "D",
+          "text": "Windows, Office, Unikey"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          20,
+          21
+        ],
+        "section": "Bản in MOOC",
+        "number": "bc4cd5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-056",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spiral & Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Waterfall & RAD"
+        },
+        {
+          "id": "C",
+          "text": "Incremental & Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Waterfall & Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Bản in MOOC",
+        "number": "13c3b2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-057",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo chất lượng"
+        },
+        {
+          "id": "B",
+          "text": "Verification - Xác minh"
+        },
+        {
+          "id": "C",
+          "text": "Validation - Kiểm chứng"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý chất lượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Bản in MOOC",
+        "number": "51a095"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-058",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spiral"
+        },
+        {
+          "id": "B",
+          "text": "Prototype"
+        },
+        {
+          "id": "C",
+          "text": "RAD"
+        },
+        {
+          "id": "D",
+          "text": "Waterfall"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          21,
+          22
+        ],
+        "section": "Bản in MOOC",
+        "number": "762843"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-059",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là QA Leader"
+        },
+        {
+          "id": "B",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "D",
+          "text": "Là đại diện từ phía khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Bản in MOOC",
+        "number": "12a98f"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-060",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "-b"
+        },
+        {
+          "id": "B",
+          "text": "-new"
+        },
+        {
+          "id": "C",
+          "text": "-n"
+        },
+        {
+          "id": "D",
+          "text": "-new-branch"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - thi thử kì 20221.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Bản in MOOC",
+        "number": "1c042f"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-10-001": [
+      "B"
+    ],
+    "tn-10-002": [
+      "D"
+    ],
+    "tn-10-003": [
+      "D"
+    ],
+    "tn-10-004": [
+      "D"
+    ],
+    "tn-10-005": [
+      "D"
+    ],
+    "tn-10-006": [
+      "B"
+    ],
+    "tn-10-007": [
+      "C"
+    ],
+    "tn-10-008": [
+      "D"
+    ],
+    "tn-10-009": [
+      "C"
+    ],
+    "tn-10-010": [
+      "A"
+    ],
+    "tn-10-011": [
+      "A"
+    ],
+    "tn-10-012": [
+      "D"
+    ],
+    "tn-10-013": [
+      "B"
+    ],
+    "tn-10-014": [
+      "A"
+    ],
+    "tn-10-015": [
+      "D"
+    ],
+    "tn-10-016": [
+      "B"
+    ],
+    "tn-10-017": [
+      "A"
+    ],
+    "tn-10-018": [
+      "A"
+    ],
+    "tn-10-019": [
+      "A"
+    ],
+    "tn-10-020": [
+      "D"
+    ],
+    "tn-10-021": [
+      "C"
+    ],
+    "tn-10-022": [
+      "B"
+    ],
+    "tn-10-023": [
+      "B"
+    ],
+    "tn-10-024": [
+      "A"
+    ],
+    "tn-10-025": [
+      "A"
+    ],
+    "tn-10-026": [
+      "D"
+    ],
+    "tn-10-027": [
+      "C"
+    ],
+    "tn-10-028": [
+      "C"
+    ],
+    "tn-10-029": [
+      "A"
+    ],
+    "tn-10-030": [
+      "A"
+    ],
+    "tn-10-031": [
+      "A"
+    ],
+    "tn-10-032": [
+      "C"
+    ],
+    "tn-10-033": [
+      "A"
+    ],
+    "tn-10-034": [
+      "D"
+    ],
+    "tn-10-035": [
+      "A"
+    ],
+    "tn-10-036": [
+      "D"
+    ],
+    "tn-10-037": [
+      "C"
+    ],
+    "tn-10-038": [
+      "C"
+    ],
+    "tn-10-039": [
+      "C"
+    ],
+    "tn-10-040": [
+      "C"
+    ],
+    "tn-10-041": [
+      "A"
+    ],
+    "tn-10-042": [
+      "A"
+    ],
+    "tn-10-043": [
+      "C"
+    ],
+    "tn-10-044": [
+      "A"
+    ],
+    "tn-10-045": [
+      "B"
+    ],
+    "tn-10-046": [
+      "D"
+    ],
+    "tn-10-047": [
+      "B"
+    ],
+    "tn-10-048": [
+      "D"
+    ],
+    "tn-10-049": [
+      "D"
+    ],
+    "tn-10-050": [
+      "D"
+    ],
+    "tn-10-051": [
+      "C"
+    ],
+    "tn-10-052": [
+      "B"
+    ],
+    "tn-10-053": [
+      "B"
+    ],
+    "tn-10-054": [
+      "D"
+    ],
+    "tn-10-055": [
+      "C"
+    ],
+    "tn-10-056": [
+      "A"
+    ],
+    "tn-10-057": [
+      "C"
+    ],
+    "tn-10-058": [
+      "A"
+    ],
+    "tn-10-059": [
+      "B"
+    ],
+    "tn-10-060": [
+      "A"
+    ]
+  }
+}

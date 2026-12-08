@@ -1,0 +1,2543 @@
+{
+  "id": "bf65bee6392be74b4552672b65187145",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-09",
+  "mode": "chapter",
+  "updatedAt": 1796702213,
+  "submittedAt": 1796702213,
+  "total": 60,
+  "answered": 0,
+  "score": 0,
+  "gradable": 60,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-kip-3-1",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Biểu diễn nào của tác nhân tương thích quy chuẩn UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/818af7ae40bddd059d805c67c992ab5d432a8b0ec06f24e7d7e407da79c9841a.webp",
+              "alt": "Trích đề gốc, trang 1"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/53fdaba68c23a8b2497735a13ffb80a9ba21e8c07230485a487d466f0e88fa14.webp",
+              "alt": "Trích đề gốc, trang 1"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/7b5c027b2aea3327b7065018085230a69481bb700dea723c2c91f8ffaa80e7ce.webp",
+              "alt": "Trích đề gốc, trang 1"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/5352b4bcbd5305b96aff353577c6cf6d0b08575105d4fc41fade27626ff5ce8f.webp",
+              "alt": "Trích đề gốc, trang 1"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Kíp 3",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-2",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn biểu diễn lớp tương thích quy chuẩn UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/a801455af4079216a1637ff376feb29517807c4a91ccea1f72c0632b11c53062.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/0f53d2c61a647f7f42b00e51c85aa86eaa3411321d93da898bf48308bb5f1dcb.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/5b6711142662a82ca1e71a93501ab8f7587596a4facef5eace6038f2a92a8b39.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/926fe6488ce23b1bc68064744d9e187994f5e45c21407a6c04b76023d9584bd9.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Kíp 3",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-3",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn đặc điểm đúng với sơ đồ giao tiếp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng phải được sắp xếp thẳng hàng theo hàng ngang"
+        },
+        {
+          "id": "B",
+          "text": "Các thông điệp được sắp xếp theo thời gian gửi, thông điệp được gửi trước được vẽ ở vị trí cao hơn."
+        },
+        {
+          "id": "C",
+          "text": "Bắt buộc phải có tác nhân"
+        },
+        {
+          "id": "D",
+          "text": "Thứ tự gửi thông điệp được xác định bằng biểu thức thứ tự"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Kíp 3",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-4",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn biểu diễn tương thích với quy chuẩn UML của một đối tượng o thuộc lớp Order tham gia tương tác trên sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/a38b9b35df96b115de413535d03fe891fea081a4afa11357b0389b8407a60444.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/8aa4e007ce6f9c19ba2ec692ea011236602b7bd903e2126adf37a2508a7f411e.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/13ce5ae9d647bbe4e925ae2b5c14df9005687e176695a85f324eba8f313e2613.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/20fcdcaf23e4db3674976d64e02093b7d58aed53abea608cb154ccf72cf0df8b.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kíp 3",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-5",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các yêu cầu phi chức năng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinh viên tương tác với hệ thống bằng thiết bị di động."
+        },
+        {
+          "id": "B",
+          "text": "Sinh viên tra cứu lịch học."
+        },
+        {
+          "id": "C",
+          "text": "Sinh viên đăng ký học tập."
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng cỡ chữ tối thiểu là 12 pt."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kíp 3",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-6",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn tên tương thích với quy tắc đặt tên cho ca sử dụng mà trong đó khách hàng lựa chọn sản phẩm với sự trợ giúp của hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản Phẩm"
+        },
+        {
+          "id": "B",
+          "text": "Chọn Sản Phẩm"
+        },
+        {
+          "id": "C",
+          "text": "Lựa chọn"
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng chọn Sản Phẩm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kíp 3",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-7",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong các hoạt động quan sát được trong bối cảnh 1 nhà hàng như sau, hoạt động nào được thực hiện với sự trợ giúp của Hệ thống thông tin?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng đến nhà hàng."
+        },
+        {
+          "id": "B",
+          "text": "Nhân viên tiếp đón mời khách vào nhà hàng."
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng ngồi vào bàn."
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng gọi món và nhân viên phục vụ bàn sử dụng máy tính bảng ghi nhận thông tin và chuyển đến bếp để chuẩn bị."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kíp 3",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-8",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống quản lý thư viện hãy chọn các tên lớp lĩnh vực?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sách"
+        },
+        {
+          "id": "B",
+          "text": "Phiếu mượn sách"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện thông tin chi tiết về sách"
+        },
+        {
+          "id": "D",
+          "text": "Cơ sở dữ liệu của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kíp 3",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-9",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống quản lý thư viện hãy chọn quan hệ có ý nghĩa giữa các lớp Sinh Viên và Sách?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/5edb223365ee1154281c98874c215e65cd76dadb9503f6e321197c74d6d6d809.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/17a1b0d8bcb021fa81b4c37269ff505c4ca82cc3dcc2a7e37580f021460a3c1c.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/8287f257c1dd27a33c794e5d82cb1f884efb81692a91a931ebaabbb3ef142610.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/7072caf67ffce5df33b30d41adf078d1bde03a78f83cd23757c40ce96d6b19e1.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kíp 3",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-10",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Các đặc điểm nào đúng với sơ đồ tuần tự mức hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng tương tác chỉ bao gồm tác nhân và các đối tượng thuộc lĩnh vực ứng dụng."
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống đang được phát triển được coi như 1 hộp đen và được biểu diễn như 1 đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "Ghi nhận các hoạt động được thực hiện với sự trợ giúp của hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Thường có 3 nhóm đối tượng tương tác: Giao diện đồ họa, đối tượng nghiệp vụ, và cơ sở dữ liệu."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kíp 3",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-11",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Cho một khung sơ đồ tuần tự mức hệ thống như trong hình, hãy chọn mục thích hợp để điền vào Vị trí X?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": ":Hệ Thống"
+        },
+        {
+          "id": "B",
+          "text": ":Mô-đun xử lý đơn hàng"
+        },
+        {
+          "id": "C",
+          "text": "Nhân Viên"
+        },
+        {
+          "id": "D",
+          "text": ":Đơn Hàng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kíp 3",
+        "number": "11"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d333828dc10c6826be7ce01174c741580a0e5f65cb03b577a082c0160b59ae70.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-12",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong các mô hình kiến trúc Máy Khách-Máy Chủ, xử lý nào thường được thực hiện bởi máy khách?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiển thị giao diện đồ họa."
+        },
+        {
+          "id": "B",
+          "text": "Đọc dữ liệu từ cơ sở dữ liệu."
+        },
+        {
+          "id": "C",
+          "text": "Lưu dữ liệu vào cơ sở dữ liệu."
+        },
+        {
+          "id": "D",
+          "text": "Tiếp nhận dữ liệu nhập từ người dùng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kíp 3",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-13",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các đặc điểm của hệ thống Web?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng trình duyệt Web để truy cập hệ thống từ phía khách."
+        },
+        {
+          "id": "B",
+          "text": "Các cập nhật hệ thống được thực hiện tập trung ở phía máy chủ."
+        },
+        {
+          "id": "C",
+          "text": "Người dùng bắt buộc phải cài phần mềm riêng cho phía khách để sử dụng hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu nghiệp vụ được lưu cố định trên máy cá nhân của người dùng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kíp 3",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-14",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Mô hình dữ liệu nào có khác biệt biểu diễn nhỏ nhất so với mô hình đối tượng lĩnh vực ứng dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình dữ liệu hướng đối tượng."
+        },
+        {
+          "id": "B",
+          "text": "Mô hình dữ liệu quan hệ-đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "Mô hình dữ liệu quan hệ."
+        },
+        {
+          "id": "D",
+          "text": "Mô hình dữ liệu khóa-giá trị."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kíp 3",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-15",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Các lớp trong tầng truy cập và quản lý dữ liệu (tầng DAM) có ảnh hưởng như thế nào?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nới lỏng phụ thuộc giữa tầng lĩnh vực ứng dụng và cơ sở dữ liệu."
+        },
+        {
+          "id": "B",
+          "text": "Bắt buộc phải thay đổi các lớp lĩnh vực khi thay đổi cơ sở dữ liệu."
+        },
+        {
+          "id": "C",
+          "text": "Rút ngắn thời gian xử lý truy vấn của hệ quản trị cơ sở dữ liệu."
+        },
+        {
+          "id": "D",
+          "text": "Có thể thay đổi cơ sở dữ liệu mà không phải thay đổi các lớp lĩnh vực."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kíp 3",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-16",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các đặc điểm của giao diện đồ họa?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người dùng viết các câu lệnh, hệ thống thực hiện và phản hồi kết quả."
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống hiển thị các hộp thoại, người dùng sử dụng con trỏ chuột để lựa chọn, nhấn nút và tùy chỉnh."
+        },
+        {
+          "id": "C",
+          "text": "Tác nhân tương tác với hệ thống bằng cách gửi các gói tin theo các giao thức mạng như HTTP, TCP/IP"
+        },
+        {
+          "id": "D",
+          "text": "Trên màn hình cảm ứng, người dùng có thể chạm trực tiếp vào thành phần giao diện để thực hiện lựa chọn."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Kíp 3",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-17",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Những điều gì giúp cho giao diện dễ dùng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng những biểu tượng phổ biến ở mức tối đa cho nhiều mục đích, sử dụng 1 biểu tượng cho nhiều chức năng khác nhau."
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng màn hình ở mức tối đa để hiển thị càng nhiều thông tin càng tốt."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng hình tượng thực tế, mô phỏng theo thực tế, những cái phổ biến."
+        },
+        {
+          "id": "D",
+          "text": "Nhất quán trong việc sử dụng các biểu tượng và phản hồi."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Kíp 3",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-18",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Dựa trên các tương tác được biểu diễn trong sơ đồ tuần tự như trong hình vẽ có thể suy ra những quan hệ phụ thuộc nào trong số các quan hệ được liệt kê?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A phụ thuộc vào B."
+        },
+        {
+          "id": "B",
+          "text": "C phụ thuộc vào B"
+        },
+        {
+          "id": "C",
+          "text": "C phụ thuộc vào A"
+        },
+        {
+          "id": "D",
+          "text": "B phụ thuộc vào D"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Kíp 3",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ac5387cbdf8d8b98feb8631cd2d7682d87a94577929b07a6753f493254359aeb.webp",
+          "alt": "Trích đề gốc, trang 11"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-19",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Thay vì triển khai rất nhiều hàm tạo cho nhiều trường hợp với các bộ giá trị mặc định khác nhau, có thể sử dụng 1 hàm nhân bản đối tượng kết hợp với các khởi tạo đối tượng. Cách làm này tương tự mẫu thiết kế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu/Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Phương thức xưởng/Factory method"
+        },
+        {
+          "id": "C",
+          "text": "Thợ xây/Builder"
+        },
+        {
+          "id": "D",
+          "text": "Độc bản/Singleton"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Kíp 3",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-3-20",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy chọn các mục là tên các pha của vòng đời phát triển hệ thống (SDLC)?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Kíp 3",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-1",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các nhận xét đúng về các quan hệ <<include>> và quan hệ <<extend>> theo quy chuẩn UML?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có khác biệt."
+        },
+        {
+          "id": "B",
+          "text": "Đều là các cơ chế mở rộng phạm vi của 1 ca sử dụng."
+        },
+        {
+          "id": "C",
+          "text": "Đối với quan hệ bao gồm (include) phần thêm vào luôn được kích hoạt. Còn đối với quan hệ nới rộng (extend), phần thêm vào chỉ được kích hoạt nếu điều kiện bảo vệ đúng."
+        },
+        {
+          "id": "D",
+          "text": "Chiều mũi tên giống nhau, trong cả 2 trường hợp mũi tên đi từ ca sử dụng cơ sở đến ca sử dụng được thêm vào."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Kíp 4",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-2",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy cho biết 1 tên gọi khác của quan hệ “Kế thừa”:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mở rộng."
+        },
+        {
+          "id": "B",
+          "text": "Hợp thành."
+        },
+        {
+          "id": "C",
+          "text": "Kết tập."
+        },
+        {
+          "id": "D",
+          "text": "Khái quát hóa."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Kíp 4",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6a360f468c5adbcb7a6711d09d86b3c1aa56c3b58eec5c840b4a2de3ca0584ce.webp",
+          "alt": "Trích đề gốc, trang 19"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-3",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn sơ đồ giao tiếp biểu diễn Khách hàng gửi thông điệp tìm sản phẩm đến hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/201fd1788a6605f1e453be04a01b3c6382e9e73ef1206443f8f80d94fd02b9dc.webp",
+              "alt": "Trích đề gốc, trang 20"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/ea778e762da269ff47c208c3d20f07cde1f3e44c75e64ebd42261137469e4d6b.webp",
+              "alt": "Trích đề gốc, trang 20"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/618ef4bc12186d5b020fc65cc57cd5293e3708c5c649eb7f3ea3814955450275.webp",
+              "alt": "Trích đề gốc, trang 20"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/907c339098e035e5fd2f8a4384fad33c4e943b887a102fa57efd246213bf8c16.webp",
+              "alt": "Trích đề gốc, trang 20"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Kíp 4",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-4",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy cho biết ý nghĩa theo quy chuẩn của ký tự X trên trục thời gian của 1 đối tượng trong sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đánh dấu thời điểm hủy đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Phát sinh sự cố trong tiến trình xử lý của đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng chuyển sang trạng thái lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Đối tượng chuyển sang chế độ chỉ đọc, không thay đổi được trạng thái của đối tượng sau đó.."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Kíp 4",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/b2d329134e59a051da2cb074364483f6b4d37b055ec5fc54ab595e34bc7ee5c7.webp",
+          "alt": "Trích đề gốc, trang 21"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-5",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các yêu cầu chức năng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinh viên xem thời khóa biểu."
+        },
+        {
+          "id": "B",
+          "text": "Sinh viên sử dụng ứng dụng di động để truy cập hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Sinh viên đăng ký thực tập doanh nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ sinh viên đã được định danh mới được đăng ký học phần."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Kíp 4",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-6",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh mô hình hóa chức năng hãy chọn các mô tả công việc tương thích với quy tắc sử dụng biểu diễn hộp đen của hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng nhấn nút gửi trên biểu mẫu phản hồi về trải nghiệm dịch vụ."
+        },
+        {
+          "id": "B",
+          "text": "Khách hàng gửi phản hồi về trải nghiệm dịch vụ."
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống gửi truy vấn SQL lấy danh sách sản phẩm đến CSDL, định dạng kết quả rồi trả về cho khách hàng."
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống trả về cho khách hàng danh sách sản phẩm."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Kíp 4",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-7",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống quản lý bán hàng ở siêu thị, nếu ràng buộc phạm vi ca sử dụng phải đem lại giá trị cụ thể cho các bên liên quan, dữ liệu đầu ra phải hoàn thiện và được lưu trữ trong hệ thống thì hoạt động nào trong các hoạt động sau thỏa mãn ràng buộc là ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhập sản phẩm - ghi nhận đã đưa sản phẩm vào kho."
+        },
+        {
+          "id": "B",
+          "text": "Điền tên sản phẩm trong biểu mẫu thêm sản phẩm mới."
+        },
+        {
+          "id": "C",
+          "text": "Điền mô tả sản phẩm trong biểu mẫu thêm sản phẩm mới."
+        },
+        {
+          "id": "D",
+          "text": "Nhấn nút tạo trên biểu mẫu thêm sản phẩm mới."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Kíp 4",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-8",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Tình huống được đặt ra là trong quá trình mô hình hóa cấu trúc, người phân tích lĩnh vực ứng dụng đã đi đến 1 mô hình như sau cho Mặt Hàng. Em hãy chọn những nhận xét hợp lý về các thuộc tính?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể lược bỏ thuộc tính id, thông tin định danh đối tượng không quan trọng ở bước phân tích. Nếu đưa vào mô hình có thể làm phân tán sự tập trung."
+        },
+        {
+          "id": "B",
+          "text": "Quy chuẩn UML không cho phép sử dụng khoảng trắng trong tên lớp, vì vậy tên tớp phải được viết liền không dấu, tương tự đối với các thuộc tính."
+        },
+        {
+          "id": "C",
+          "text": "Có thể bỏ qua giới hạn truy cập của thuộc tính hạn sử dụng. Trong giai đoạn phân tích chưa quan tâm đến giới hạn truy cập."
+        },
+        {
+          "id": "D",
+          "text": "Cần bổ xung các giới hạn định kiểu cho các thuộc tính còn lại, tương tự như đối với hạn sử dụng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Kíp 4",
+        "number": "8"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6aba69df17f6843ae7b118d01a7e0519452c664eb8b55d0761849926669b6d63.webp",
+          "alt": "Trích đề gốc, trang 23"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-9",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống học trực tuyến, người phân tích phát hiện rằng 1 bài kiểm tra thường bao gồm nhiều câu hỏi kiểm tra, và đồng thời câu hỏi kiểm tra phải được gắn chặt với bài kiểm tra, không thay đổi để giữ nguyên kết quả. Em hãy chọn biểu diễn thích hợp cho Bài kiểm tra và Câu hỏi kiểm tra.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/ebe771d24906fb689970dd7768da4c273e843b80c43d14be15723d1d7be93014.webp",
+              "alt": "Trích đề gốc, trang 24"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/4ef6f4cdfdecd0f615430d05a10b02612c52b285379196c47ba413c5a9b617d0.webp",
+              "alt": "Trích đề gốc, trang 24"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/156f00f3ce190f2b6c85b28aba5e80f9f6f67dc197d840b4048c5c2dbe0056e2.webp",
+              "alt": "Trích đề gốc, trang 24"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/9dd59e42d97cab867ed9af8308c94527a8b500a1406c4cb32711c9f1e02f8015.webp",
+              "alt": "Trích đề gốc, trang 24"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Kíp 4",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-10",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các nhận xét đúng về thông điệp trong SSD?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông điệp tác nhân gửi đến hệ thống biểu diễn 1 hoạt động mà tác nhân thực hiện với sự trợ giúp của hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp tác nhân gửi đến hệ thống gói gọn trong 1 hành động của tác nhân trên giao diện đồ họa của hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Các tác nhân có thể gửi thông điệp cho nhau, biểu diễn sự phối hợp tương tác trong công việc."
+        },
+        {
+          "id": "D",
+          "text": "Các tác nhân không được gửi thông điệp cho nhau, tất cả các thông điệp đều phải được gửi đến hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Kíp 4",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-11",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh hệ thống quản lý bán hàng, bản thực của những lớp nào được sử dụng trên sơ đồ tuần tự mức hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện nhập sản phẩm"
+        },
+        {
+          "id": "B",
+          "text": "Tác Nhân"
+        },
+        {
+          "id": "C",
+          "text": "Đơn Hàng"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống giao dịch ngân hàng hợp tác để thanh toán tiền."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Kíp 4",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-12",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh kiến trúc Máy Khách-Máy Chủ, hãy chọn các phương tiện cho phép gửi thông điệp từ đối tượng giao diện trên máy khách đến đối tượng xử lý nghiệp vụ trên máy chủ qua đường truyền mạng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gọi phương thức trực tiếp bằng tham chiếu đối tượng."
+        },
+        {
+          "id": "B",
+          "text": "Gửi yêu cầu theo giao thức HTTP"
+        },
+        {
+          "id": "C",
+          "text": "Gửi yêu cầu theo giao thức HTTPS"
+        },
+        {
+          "id": "D",
+          "text": "Xâu chuỗi các đối tượng tiếp nhận thông điệp theo mẫu thiết kế chuỗi trách nhiệm rồi gửi thông điệp đến chuỗi trách nhiệm."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Kíp 4",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-13",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Tình huống được đặt ra trong kiến trúc 3 dãy máy khách - máy là chủ máy khách lãnh trách nhiệm giao diện, máy chủ ứng dụng - xử lý nghiệp vụ và máy chủ dữ liệu - lưu trữ dữ liệu. Hãy đánh dấu các chiều thông điệp có thể gửi?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Máy khách gửi thông điệp xác thực người dùng đến máy chủ dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Máy khách gửi thông điệp xác thực người dùng đến máy chủ ứng dụng."
+        },
+        {
+          "id": "C",
+          "text": "Máy chủ ứng dụng gửi thông điệp xác nhận tài khoản đăng nhập đến máy chủ dữ liệu."
+        },
+        {
+          "id": "D",
+          "text": "Máy chủ dữ liệu gửi thông điệp nhập dữ liệu đến máy khách."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Kíp 4",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-14",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy đánh dấu các lựa chọn lưu trữ cố định?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lưu trữ trong tệp trên ổ đĩa cứng"
+        },
+        {
+          "id": "B",
+          "text": "Lưu trữ trong cơ sở dữ liệu trên ổ đĩa cứng"
+        },
+        {
+          "id": "C",
+          "text": "Lưu trữ dữ liệu đệm trong RAM"
+        },
+        {
+          "id": "D",
+          "text": "Lưu trữ trong cơ sở dữ liệu trong RAM"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Kíp 4",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-15",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Tình huống được đặt ra khi thực hiện công việc thiết kế lưu trữ cố định. Để tương thích với mô hình dữ liệu được sử dụng, nhóm phát triển hệ thống phải tái cấu trúc mô hình lĩnh vực về biểu diễn đơn giản hơn, toàn bộ cây kế thừa được dồn lại thành 1 lớp (làm phẳng). Cấu trúc ban đầu và 1 phần lớp C thu được như trong hình vẽ, một phần thuộc tính đang bị ẩn đi. Em hãy cho biết số lượng thuộc tính tối thiểu của lớp C thu được sau tái cấu trúc (đếm cả type)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Kíp 4",
+        "number": "15"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/68509a9767966a409bfe80728c22f19a63a5e2bef00e6b54adeb9f784a5b42c0.webp",
+          "alt": "Trích đề gốc, trang 27"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-16",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy cho biết hình thức giao diện thường được triển khai để các tác nhân là các hệ thống ngoại tương tác với hệ thống đang được phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện đồ họa"
+        },
+        {
+          "id": "B",
+          "text": "Các cổng API"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện dòng lệnh"
+        },
+        {
+          "id": "D",
+          "text": "Điều khiển bằng giọng nói"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Kíp 4",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-17",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh thiết kế các giao diện đồ họa, hãy chọn các thành phần giao diện thường được sử dụng để chuyển sang giao diện khác?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nút bấm."
+        },
+        {
+          "id": "B",
+          "text": "Liên kết (Web)."
+        },
+        {
+          "id": "C",
+          "text": "Hộp nhập văn bản."
+        },
+        {
+          "id": "D",
+          "text": "Hộp nhập số."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Kíp 4",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-18",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Tình huống được đặt ra là 1 lớp Circle được thiết kế với các thuộc tính r - biểu diễn bán kính; x, y biểu diễn tọa độ tâm; phương thức draw vẽ hình tròn lên 1 khung nhìn view, phương thức area tính diện tích hình tròn. Các thành phần như trong sơ đồ. Em hãy chọn các nhận xét hợp lý về thiết kế của lớp Circle?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp Circle có các trách nhiệm thuộc nhiều lĩnh vực khác nhau: Tính toán toán học và vẽ trong môi trường đồ họa."
+        },
+        {
+          "id": "B",
+          "text": "Lớp Circle được thiết kế chặt chẽ, phương thức tính diện tích (area) cần sử dụng cả 3 thuộc tính."
+        },
+        {
+          "id": "C",
+          "text": "Để thay đổi độ chính xác số PI sử dụng trong tính toán hoặc thay đổi mầu sắc sử dụng để vẽ đều không cần thay đổi lớp Circle."
+        },
+        {
+          "id": "D",
+          "text": "Phương thức tính diện tích (area) chỉ sử dụng thuộc tính r, không sử dụng x và y."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          29
+        ],
+        "section": "Kíp 4",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2a182528dca37505268fea970fcf68cb65912f21d9d5ee3d2aa4e7b0b2e288a2.webp",
+          "alt": "Trích đề gốc, trang 29"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-19",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Để tái sử dụng 1 lớp có chứa nhiều thuật toán xử lý phức tạp theo 1 giao diện đang có trong dự án mà không thay đổi nó. Nhóm phát triển hệ thống đã tạo 1 lớp mới để đóng gói nó và cung cấp giao diện được yêu cầu, đồng thời thực hiện các xử lý đơn giản để chuyển tiếp các thông điệp. Cách làm này tương tự mẫu thiết kế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp Chuyển/Adapter"
+        },
+        {
+          "id": "B",
+          "text": "Thợ Xây/Builder"
+        },
+        {
+          "id": "C",
+          "text": "Độc Bản/Singleton"
+        },
+        {
+          "id": "D",
+          "text": "Lớp Đại Diện/Proxy"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          29
+        ],
+        "section": "Kíp 4",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-4-20",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các nhận xét đúng với mô hình thác nước?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoảng thời gian từ lúc bắt đầu dự án cho đến lúc thử nghiệm hệ thống thường dài hơn so với các mô hình linh hoạt."
+        },
+        {
+          "id": "B",
+          "text": "Có thể tự do quay lại điều chỉnh kế hoạch khi đang xây dựng hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Có tính tuần tự cao, kết quả đầu ra của 1 pha được sử dụng làm đầu vào cho pha tiếp theo."
+        },
+        {
+          "id": "D",
+          "text": "Rất thích hợp để tổ chức thực hiện dự án thường xuyên có thay đổi yêu cầu và những yếu tố không chắc chắn."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Kíp 4",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-1",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy chọn các biểu diễn ca sử dụng tương thích quy chuẩn UML (bao gồm cả trường hợp đặt tên sai quy cách ứng dụng)?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/2882d219eadf52288c9b816b2831ee5d025f9cbae452964b13bd6e6ae85056e6.webp",
+              "alt": "Trích đề gốc, trang 37"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/4022938a48273ed68bf90cb4490f61d95edfa4b760ba9fb193150e8e68bea5e6.webp",
+              "alt": "Trích đề gốc, trang 37"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/237e65bf1f869dd7fa40f37b481832279709b2d66039f1b5983ac13cd2d579b6.webp",
+              "alt": "Trích đề gốc, trang 37"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/e031049331282ea54f386cd7e929b97084aa6b66803ae928b3aeeefc1381f319.webp",
+              "alt": "Trích đề gốc, trang 37"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          37
+        ],
+        "section": "Kíp 5",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-2",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Ký hiệu x trên đầu liên kết theo quy chuẩn UML có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để ghi chú sẽ loại bỏ liên kết."
+        },
+        {
+          "id": "B",
+          "text": "Ghi chú sẽ thay đổi đối tượng ở đầu liên kết tương ứng."
+        },
+        {
+          "id": "C",
+          "text": "Quy chuẩn không quy ước ý nghĩa."
+        },
+        {
+          "id": "D",
+          "text": "Không truy cập được đối tượng ở đầu liên kết tương ứng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Kíp 5",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/71c234475f91976746fd57cf9a490e6e32f5d55663d42aef06d92e0b4ce57504.webp",
+          "alt": "Trích đề gốc, trang 38"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-3",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn nhận xét đúng về sơ đồ giao tiếp như trên hình vẽ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thông điệp m1 và m2 được gửi đồng thời."
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp m2 được gửi sau khi hoàn thành m1."
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp m1 được gửi sau khi hoàn thành m2."
+        },
+        {
+          "id": "D",
+          "text": "Các biểu thức thứ tự 1a, 1b sai quy chuẩn UML."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Kíp 5",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/65775e7b5172bfc67c106032353523b984b0454b024ffb23656d12fd91372892.webp",
+          "alt": "Trích đề gốc, trang 38"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-4",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn loại thông điệp được biểu diễn bằng đường mũi tên nét đứt trên sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông điệp không đồng bộ"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp tìm thấy"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp đồng bộ"
+        },
+        {
+          "id": "D",
+          "text": "Thông điệp trả về"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Kíp 5",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-5",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Chọn các yêu cầu chức năng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống phản hồi yêu cầu tìm kiếm trong giới hạn 1 giây."
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống có thể đáp ứng nhu cầu sử dụng đồng thời của 1000 khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng lưu các sản phẩm đã chọn trong giỏ hàng."
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng có thể lọc sản phẩm theo giá, nhãn hàng, mầu sắc."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Kíp 5",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-6",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống quản lý bán hàng siêu thị, người phân tích đã quyết định khái quát hóa các ca sử dụng Tính tiền cho hội viên và Tính tiền cho khách thành Tính tiền đơn hàng. Quan hệ giữa các ca sử dụng được biểu diễn 1 phần như trên hình vẽ, em hãy thực hiện các lựa chọn để tiếp tục hoàn thiện mô hình?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vị trí X - Tính tiền đơn hàng"
+        },
+        {
+          "id": "B",
+          "text": "Vị trí X - Tính tiền cho khách"
+        },
+        {
+          "id": "C",
+          "text": "Vị trí Y - Tính tiền đơn hàng"
+        },
+        {
+          "id": "D",
+          "text": "Vị trí Y - Tính tiền cho Khách"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          40
+        ],
+        "section": "Kíp 5",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/19e9fc7ea0b0dbbc69b7dfb8675380e24fa63c49e783fe219b7c633e575cd696.webp",
+          "alt": "Trích đề gốc, trang 40"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-7",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống quản lý bán hàng siêu thị, người phân tích nhận thấy khi Nhân viên Thu ngân thực hiện Thanh toán Giỏ hàng, sau khi lên đơn thì luôn kéo theo việc Tính tiền đơn hàng. Quan hệ giữa các thành phần được biểu diễn 1 phần như trên hình vẽ, em hãy thực hiện các lựa chọn để tiếp tục hoàn thiện mô hình?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vẽ đường liên kết nét liền nối tác nhân và Thanh toán giỏ hàng"
+        },
+        {
+          "id": "B",
+          "text": "Vẽ đường liên kết nét liền nối tác nhân và Tính tiền đơn hàng"
+        },
+        {
+          "id": "C",
+          "text": "Vị trí Y - <<include>>"
+        },
+        {
+          "id": "D",
+          "text": "Vị trí Y - <<extend>>"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          40
+        ],
+        "section": "Kíp 5",
+        "number": "7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/691062e774622792a5338246b33fbed8bb19aa9fb61596d500f9db3d8a341641.webp",
+          "alt": "Trích đề gốc, trang 40"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-8",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống giả lập thế giới thực, em hãy thực hiện các lựa chọn để hoàn thiện sơ đồ lớp biểu diễn quan hệ: Bánh xe hợp thành Xe máy với ràng buộc: Mỗi chiếc Xe máy có đúng 2 Bánh xe.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vị trí X - Bánh Xe, vị trí Y - Xe Máy."
+        },
+        {
+          "id": "B",
+          "text": "Vị trí X - Xe Máy, vị trí Y - Bánh Xe."
+        },
+        {
+          "id": "C",
+          "text": "Vị trí Z - 2."
+        },
+        {
+          "id": "D",
+          "text": "Vị trí Z - bỏ trống, điền 2 ở phía đầu kim cương."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Kíp 5",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-9",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh Trường Đại Học, như người phân tích đã ghi nhận Lớp Học bao gồm nhiều Sinh Viên, em hãy chọn trong các quan hệ được cung cấp để biểu diễn quan hệ giữa Sinh Viên và Lớp Học?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/fe944f45a77f1cb785c7f72296bdc4472e85bb1cef19bef040d5f98c8ae35993.webp",
+              "alt": "Trích đề gốc, trang 41"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/5fcd8d06f3d9d968d1778edc4e78462dcff4d84755cb16a3295588e9d606cf0d.webp",
+              "alt": "Trích đề gốc, trang 41"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/e9ec7c10ed0d49ac886029d31e6b07c9fb6fc14f29a61f5bfe8cdaa3b39d8d65.webp",
+              "alt": "Trích đề gốc, trang 41"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/f8b0930b78dd3d0a258248fc0fed57fdc9e5dc03e98f3af967d3a37a70b5f251.webp",
+              "alt": "Trích đề gốc, trang 41"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Kíp 5",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-10",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong bối cảnh hệ thống học trực tuyến, em hãy thực hiện các lựa chọn để hoàn thành biểu diễn tương tác trên SSD trong đó: Giảng Viên gửi thông điệp tạo khóa học và Hệ thống trả về khóa học cho Giảng Viên?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vị trí X - 1: khóa học"
+        },
+        {
+          "id": "B",
+          "text": "Vị trí X - 1: tạo khóa học ()"
+        },
+        {
+          "id": "C",
+          "text": "Vị trí Y - 1: tạo(khóa học)"
+        },
+        {
+          "id": "D",
+          "text": "Vị Trí Y - 2: khóa học"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Kíp 5",
+        "number": "10"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/dcc2f92311e5a64d9fdeb54fb1fa9385312e893e236ce9432ae6f90e7412004a.webp",
+          "alt": "Trích đề gốc, trang 42"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-11",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh hệ thống bán hàng, khi khách hàng chọn đặt hàng từ giỏ hàng, hệ thống bán hàng gửi thông điệp tính phí giao hàng đến hệ thống đối tác giao hàng. Nên biểu diễn hệ thống giao hàng như thế nào trên sơ đồ tương tác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/41774f779d4f0f2df0324166d9b3d7bbc7f42dfc3a196b65e026fdbcb4e75499.webp",
+              "alt": "Trích đề gốc, trang 43"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/f27a5f5d61fa6da5f28357245ce90996ad66579b28b81179e336152148a14ba3.webp",
+              "alt": "Trích đề gốc, trang 43"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/2a9abf753ce8bf41aa4d0b8ec71323667bc3d74be7ac8e15bf16d2af600c243f.webp",
+              "alt": "Trích đề gốc, trang 43"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/58882f4f2cb882ad1751c51e1f8b71191ea50acba1322f322eff953805858d33.webp",
+              "alt": "Trích đề gốc, trang 43"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          43
+        ],
+        "section": "Kíp 5",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-12",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong kiến trúc 5 tầng của hệ thống, các giao diện đồ họa của hệ thống được xếp vào tầng nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lĩnh vực nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Nền tảng"
+        },
+        {
+          "id": "D",
+          "text": "Tương tác người-máy"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          43
+        ],
+        "section": "Kíp 5",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-13",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Khi thiết kế 1 hệ thống theo kiến trúc máy khách - máy chủ sử dụng kết nối internet. Hãy chọn lý do vì sao nên sử dụng giao thức HTTPS thay vì HTTP?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo mật thông tin"
+        },
+        {
+          "id": "B",
+          "text": "Nhanh hơn"
+        },
+        {
+          "id": "C",
+          "text": "Chi phí thấp hơn"
+        },
+        {
+          "id": "D",
+          "text": "Dễ sử dụng hơn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Kíp 5",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-14",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong thiết kế lưu trữ cố định, hãy chọn lý do vì sao nên sử dụng hệ quản trị cơ sở dữ liệu thay vì tự phát triển mã nguồn đọc/ghi tệp riêng cho hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ sao lưu và khôi phục dữ liệu hơn."
+        },
+        {
+          "id": "B",
+          "text": "Có thể sử dụng bộ nhớ đệm trong RAM để tăng hiệu năng."
+        },
+        {
+          "id": "C",
+          "text": "Tiềm năng tái sử dụng thư viện và nền tảng đã có, giảm chi phí phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Có thể lưu dữ liệu lên 1 ổ cứng tách riêng với ổ cứng dùng cho hệ điều hành."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Kíp 5",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-15",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh hệ thống quản lý đào tạo. Tình huống đặt ra là tái cấu trúc quan hệ nhiều - nhiều thành các quan hệ 1 - nhiều để tương thích với mô hình dữ liệu quan hệ. Cấu trúc ban đầu và 1 phần kết quả tái cấu trúc được cho như trong hình vẽ, em hãy thực hiện các lựa chọn cho việc tái cấu trúc?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vị trí X - *"
+        },
+        {
+          "id": "B",
+          "text": "Vị trí X - 1"
+        },
+        {
+          "id": "C",
+          "text": "Vị trí Y - 1"
+        },
+        {
+          "id": "D",
+          "text": "Vị trí Y - *"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Kíp 5",
+        "number": "15"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2b30c033e3da9c639cc5f33007c07036401ab71542f7298065e135aaac7978fe.webp",
+          "alt": "Trích đề gốc, trang 45"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-16",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong thiết kế giao diện ngôn ngữ IFML được sử dụng cho công việc gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biên soạn kịch bản sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Biên soạn quy chuẩn giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Dựng bảng phân cảnh"
+        },
+        {
+          "id": "D",
+          "text": "Vẽ sơ đồ cấu trúc và điều hướng giao diện."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Kíp 5",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-17",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong thiết kế giao diện bảng phân cảnh hàm chứa những thông tin gì?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các nguyên mẫu giao diện."
+        },
+        {
+          "id": "B",
+          "text": "Câu chuyện sử dụng hệ thống theo kịch bản ca sử dụng."
+        },
+        {
+          "id": "C",
+          "text": "Cách các đối tượng điều khiển tương tác với các thực thể để đáp ứng sự kiện nghiệp vụ."
+        },
+        {
+          "id": "D",
+          "text": "Lược đồ dữ liệu của cơ sở dữ liệu."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          46
+        ],
+        "section": "Kíp 5",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-18",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Cho 1 cấu trúc lớp như trong hình vẽ. Em hãy thực hiện lựa chọn để đảo ngược các phụ thuộc (Dependency Inversion)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảo ngược chiều các mũi tên hợp thành"
+        },
+        {
+          "id": "B",
+          "text": "Thay mũi tên hợp thành bằng mũi tên khái quát hóa"
+        },
+        {
+          "id": "C",
+          "text": "Khái quát hóa Câu hỏi Lựa chọn và Câu hỏi Kéo thả thành Câu hỏi. Sau đó thiết lập quan hệ hợp thành từ Câu hỏi đến Bài Kiểm Tra."
+        },
+        {
+          "id": "D",
+          "text": "Thay mũi tên hợp thành bằng mũi tên phụ thuộc, sau đó đảo chiều các mũi tên phụ thuộc."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          46
+        ],
+        "section": "Kíp 5",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6a4dfbddb51c792101ae73a404605024b7f25928e4afc395ea5e85ba8f58028c.webp",
+          "alt": "Trích đề gốc, trang 46"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-19",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Trong ngữ cảnh quản lý quán cà phê, em được cung cấp một mô hình đối tượng được thiết kế theo mẫu Tô Điểm như trong hình vẽ. Em hãy chọn các cấu trúc đối tượng phù hợp để biểu diễn 1 ly cà phê Arabica thêm Sữa Đậu Nành và Bột Trà Xanh?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/9a1ebac5ff6decf44f3fecd37ad2623d013769acd28a893efc6879b63fe63ac9.webp",
+              "alt": "Trích đề gốc, trang 47"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/723b35a09fb0fed2e47c940ef53e453eab0fb5e00b9dd6b17b3c3c84f57c6482.webp",
+              "alt": "Trích đề gốc, trang 47"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/67dad4ee71b61fa043b69a486600d76f7c2990766e3da6059dd16ad9a0cab060.webp",
+              "alt": "Trích đề gốc, trang 47"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/ee98b35b151ac06cea5dc347965f4578fbb32916576e57ff41e09ac3a7a127ac.webp",
+              "alt": "Trích đề gốc, trang 47"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Kíp 5",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/780e79dac3aacbe22a5fe4a1a2760fef5da205995b01044d58028afb59594f29.webp",
+          "alt": "Trích đề gốc, trang 47"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-kip-5-20",
+      "chapterId": "tai-lieu-09",
+      "prompt": "Hãy chọn các luồng công việc thuộc nhóm phát triển trong quy trình thống nhất?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Môi trường"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý dự án"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Kíp 5",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-kip-3-1": [
+      "A"
+    ],
+    "tn-09-kip-3-2": [
+      "C"
+    ],
+    "tn-09-kip-3-3": [
+      "D"
+    ],
+    "tn-09-kip-3-4": [
+      "B"
+    ],
+    "tn-09-kip-3-5": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-3-6": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-3-7": [
+      "D"
+    ],
+    "tn-09-kip-3-8": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-3-9": [
+      "A"
+    ],
+    "tn-09-kip-3-10": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-3-11": [
+      "A"
+    ],
+    "tn-09-kip-3-12": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-3-13": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-3-14": [
+      "A"
+    ],
+    "tn-09-kip-3-15": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-3-16": [
+      "B",
+      "D"
+    ],
+    "tn-09-kip-3-17": [
+      "C",
+      "D"
+    ],
+    "tn-09-kip-3-18": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-3-19": [
+      "A"
+    ],
+    "tn-09-kip-3-20": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-4-1": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-4-2": [
+      "D"
+    ],
+    "tn-09-kip-4-3": [
+      "C"
+    ],
+    "tn-09-kip-4-4": [
+      "A"
+    ],
+    "tn-09-kip-4-5": [
+      "A",
+      "C"
+    ],
+    "tn-09-kip-4-6": [
+      "B",
+      "D"
+    ],
+    "tn-09-kip-4-7": [
+      "A"
+    ],
+    "tn-09-kip-4-8": [
+      "A",
+      "C"
+    ],
+    "tn-09-kip-4-9": [
+      "A"
+    ],
+    "tn-09-kip-4-10": [
+      "A",
+      "C"
+    ],
+    "tn-09-kip-4-11": [
+      "B",
+      "D"
+    ],
+    "tn-09-kip-4-12": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-4-13": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-4-14": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-4-15": [
+      "C"
+    ],
+    "tn-09-kip-4-16": [
+      "B"
+    ],
+    "tn-09-kip-4-17": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-4-18": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-4-19": [
+      "A"
+    ],
+    "tn-09-kip-4-20": [
+      "A",
+      "C"
+    ],
+    "tn-09-kip-5-1": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-5-2": [
+      "D"
+    ],
+    "tn-09-kip-5-3": [
+      "A"
+    ],
+    "tn-09-kip-5-4": [
+      "D"
+    ],
+    "tn-09-kip-5-5": [
+      "C",
+      "D"
+    ],
+    "tn-09-kip-5-6": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-5-7": [
+      "A",
+      "C"
+    ],
+    "tn-09-kip-5-8": [
+      "B",
+      "C"
+    ],
+    "tn-09-kip-5-9": [
+      "B"
+    ],
+    "tn-09-kip-5-10": [
+      "B",
+      "D"
+    ],
+    "tn-09-kip-5-11": [
+      "A"
+    ],
+    "tn-09-kip-5-12": [
+      "D"
+    ],
+    "tn-09-kip-5-13": [
+      "A"
+    ],
+    "tn-09-kip-5-14": [
+      "C"
+    ],
+    "tn-09-kip-5-15": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-5-16": [
+      "D"
+    ],
+    "tn-09-kip-5-17": [
+      "A",
+      "B"
+    ],
+    "tn-09-kip-5-18": [
+      "C"
+    ],
+    "tn-09-kip-5-19": [
+      "A",
+      "D"
+    ],
+    "tn-09-kip-5-20": [
+      "C",
+      "D"
+    ]
+  }
+}

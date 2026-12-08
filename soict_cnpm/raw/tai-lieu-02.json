@@ -1,0 +1,814 @@
+{
+  "id": "19f580daba004760a224803f2495029a",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-02",
+  "mode": "chapter",
+  "updatedAt": 1796701393,
+  "submittedAt": 1796701393,
+  "total": 20,
+  "answered": 0,
+  "score": 0,
+  "gradable": 15,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-02-001",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Phát biểu nào sau đây là đúng về biểu đồ lớp sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau"
+        },
+        {
+          "id": "B",
+          "text": "Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau"
+        },
+        {
+          "id": "C",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract"
+        },
+        {
+          "id": "D",
+          "text": "Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Trắc nghiệm",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/589513e56e8f88622e1d91ba203ffe978f62c1239657693267c83a35373d6aa5.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+          "page": 1
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Sơ đồ và các phương án cho phép cả A và B; đề nguồn yêu cầu chọn một đáp án."
+    },
+    {
+      "id": "tn-02-002",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Phát biểu nào sau đây về biểu đồ class sau là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A là một phần của B"
+        },
+        {
+          "id": "B",
+          "text": "Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây"
+        },
+        {
+          "id": "C",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo"
+        },
+        {
+          "id": "D",
+          "text": "Nếu một thể hiện của B bị xoá, thể hiện của A liên kết với B qua quan hệ này cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Trắc nghiệm",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/fe7909587ea868d7e2ef0daa42145c5eff6c7f375bcc563ff6a8860fc34e24c7.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-02-003",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Phát biểu nào sau đây là đúng về biểu đồ lớp trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi thuộc tính của lớp đều phải có kiểu giá trị"
+        },
+        {
+          "id": "B",
+          "text": "Mọi lớp đều cần phải có các thuộc tính và các phương thức"
+        },
+        {
+          "id": "C",
+          "text": "Các phương thức có thể có tham số và kiểu giá trị trả về"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp có thể là lớp trừu tượng nhưng không có một phương thức trừu tượng nào"
+        },
+        {
+          "id": "E",
+          "text": "Mỗi lớp trong biểu đồ lớp đều có một phần mô tả thông tin chung về class, vai trò và trách nhiệm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Trắc nghiệm",
+        "number": "3"
+      },
+      "gradable": false,
+      "gradingNote": "C và D đều đúng theo UML; đề nguồn chỉ cho chọn một đáp án."
+    },
+    {
+      "id": "tn-02-004",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Khái niệm Quản lý cấu hình phần mềm (SCM)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm sau quá trình kỹ thuật phần mềm."
+        },
+        {
+          "id": "B",
+          "text": "Giúp cho việc kiểm soát tác động của các thay đổi trong xây dựng PM."
+        },
+        {
+          "id": "C",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong quá trình kỹ thuật phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong và sau quá trình kỹ thuật phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Trắc nghiệm",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-005",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Nhóm phát triển phần mềm cần phải hiểu …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Mong đợi của người dùng về phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Mong đợi của khách hàng về phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Trắc nghiệm",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-006",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hộp trắng"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hồi quy"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp xám"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử beta"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Trắc nghiệm",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-007",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Phát biểu nào sau đây là đúng về quan hệ composition giữa hai lớp A và B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiều thể hiện của lớp B có thể liên kết với cùng một thể hiện của lớp C"
+        },
+        {
+          "id": "B",
+          "text": "Thể hiện của lớp B cũng là thể hiện của lớp A"
+        },
+        {
+          "id": "C",
+          "text": "Một thể hiện của lớp C có thể không liên kết với bất kỳ thể hiện nào của lớp B"
+        },
+        {
+          "id": "D",
+          "text": "Một thể hiện của lớp A liên kết với * thể hiện của lớp C"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Trắc nghiệm",
+        "number": "7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b676518df4a37bf5157b3791f54dbb2837068e37acb53f8ab2146e41ba15a279.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+          "page": 8
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Đề hỏi composition, nhưng sơ đồ chỉ cho thấy kế thừa và association. Nhiều phương án phù hợp với các quan hệ thực sự trong hình."
+    },
+    {
+      "id": "tn-02-008",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Tình huống sau đây có thể được biểu diễn như thế nào? Mỗi talk chỉ được phép thực hiện bởi 1 Professor hoặc 1 trợ giảng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/e3162e1f1108c01ee4fdc85fa36a8f8fb6a603994d0b1462702b8fa46219df0f.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/b092be38aaee4a9c26c03bb9ad4d07366b9aa5f0292e621ca7e982bdd56601df.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/a7791430fd85e1cb05fa1e1ca50d1564ab8383b60be6fc308c416559b5b8c5bd.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6ecc772283e7c55349aa4a339c21d7e1f80b58e33752aa3871bd55ff3d56cf1a.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "section": "Trắc nghiệm",
+        "number": "8"
+      },
+      "gradable": false,
+      "gradingNote": "Hai sơ đồ dùng {xor} hoặc một lớp cha Staff đều diễn đạt được ý loại trừ theo những giả định mô hình khác nhau."
+    },
+    {
+      "id": "tn-02-009",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Một yếu tố không biết trước mà khi nó xảy ra thì có thể ảnh hưởng đến việc hoàn thành các mục tiêu của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trạng thái dự án"
+        },
+        {
+          "id": "B",
+          "text": "Chất lượng phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Rủi ro dự án"
+        },
+        {
+          "id": "D",
+          "text": "Cấu hình hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Trắc nghiệm",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-010",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML use case. Một giáo viên phỏng vấn một học sinh. Trong quá trình đó, giáo viên luôn luôn phải cho điểm học sinh.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/fd9e51a0c92cab174717c8f68acf5c7824d48d99701f7cb94a3ce8f9d627086c.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/5646af2bc298b920faffb76591a9265456685596544d7ce79364001b2fae4137.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6309f61186926d8388d3b73dd98ef7d88fa9062fd329133c45818bbba434490b.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/68f621a0f287bf856cbc4cd26706d9eeb7817885b541a8bd4ec046e271c683c4.webp",
+              "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          12,
+          13
+        ],
+        "section": "Trắc nghiệm",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-011",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết lập mức độ nghiêm trọng của bug"
+        },
+        {
+          "id": "B",
+          "text": "Thiết lập mức độ ưu tiên của bug"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng có thể sửa chữa được của bug"
+        },
+        {
+          "id": "D",
+          "text": "Khả năng theo vết bug"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Trắc nghiệm",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-012",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Product Backlog là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biên bản của các cuộc họp đứng hằng ngày"
+        },
+        {
+          "id": "B",
+          "text": "Danh sách đầy đủ các yêu cầu, bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất, hiện không có trong bản phát hành sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ được cập nhật mỗi ngày, cho thấy công việc còn lại trong sprint."
+        },
+        {
+          "id": "D",
+          "text": "Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Trắc nghiệm",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-013",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Định nghĩa về mô hình chế thử nhanh (rapid/throwaway prototype).",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mẫu chế thử đầu tiên được tạo ra cho khách hàng xem xét càng sớm càng tốt, sau đó các quyết định sẽ được đưa ra dựa trên phản hồi của khách hàng để tạo ra một giải pháp cuối cùng."
+        },
+        {
+          "id": "B",
+          "text": "Mẫu chế thử đầu tiên được tạo ra, xem xét, cải tiến dựa trên phản hồi của khách hàng và quá trình cứ vậy tiếp diễn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Trắc nghiệm",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-014",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các đáp án đều đúng"
+        },
+        {
+          "id": "B",
+          "text": "Tính khả thi về mặt ngân sách"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả thi về mặt kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Khả năng triển khai được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Trắc nghiệm",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-015",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Yêu cầu phi chức năng nào phù hợp với quan điểm của đội phát triển về một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính kiểm thử được"
+        },
+        {
+          "id": "B",
+          "text": "Tính sử dụng được"
+        },
+        {
+          "id": "C",
+          "text": "Tính linh hoạt"
+        },
+        {
+          "id": "D",
+          "text": "Tính sẵn có"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Trắc nghiệm",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-016",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Trong sơ đồ use case của UML, mối quan hệ tổng quát hoá (generalization relationship) giữa use case A và use case B (được hiểu là B là một trường hợp đặc biệt của A) có nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A không được trừu tượng"
+        },
+        {
+          "id": "B",
+          "text": "B kế thừa tất cả các mối quan hệ từ A"
+        },
+        {
+          "id": "C",
+          "text": "A kế thừa tất cả các mối quan hệ từ B"
+        },
+        {
+          "id": "D",
+          "text": "B có thể được thực thi thay vì A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Trắc nghiệm",
+        "number": "16"
+      },
+      "gradable": false,
+      "gradingNote": "Cả kế thừa quan hệ và khả năng thay thế đều là hệ quả của quan hệ tổng quát hóa."
+    },
+    {
+      "id": "tn-02-017",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Thế nào là một mẫu thử?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các tác vụ cần được hoàn thành đúng hạn"
+        },
+        {
+          "id": "B",
+          "text": "Là một phần mềm mới được tạo ra cho một mục đích đặc biệt nào đó"
+        },
+        {
+          "id": "C",
+          "text": "Được coi là một phần giả lập của một phần mềm hoặc một giải pháp cho một vấn đề nào đó"
+        },
+        {
+          "id": "D",
+          "text": "Một tác vụ trong dự án phải được hoàn thành trước khi tác vụ khác được bắt đầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Trắc nghiệm",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-018",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "D",
+          "text": "Tam giác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Trắc nghiệm",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-019",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Lựa chọn đáp án không phải là ràng buộc của một dự án.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đội nhóm phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Phạm vi dự án"
+        },
+        {
+          "id": "C",
+          "text": "Ngân sách dự án"
+        },
+        {
+          "id": "D",
+          "text": "Tài nguyên dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Trắc nghiệm",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-02-020",
+      "chapterId": "tai-lieu-02",
+      "prompt": "Phần mềm được phát triển theo thời gian và liên tục có những thay đổi. Thay đổi đó là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi tổng kế hoạch phát triển PM"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi về yêu cầu người dùng dẫn tới thay đổi về chương trình, dữ liệu và tài liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thay đổi về yêu cầu nghiệp vụ, về công nghệ sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các thành phần trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Trắc nghiệm",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-02-002": [
+      "E"
+    ],
+    "tn-02-004": [
+      "D"
+    ],
+    "tn-02-005": [
+      "A"
+    ],
+    "tn-02-006": [
+      "D"
+    ],
+    "tn-02-009": [
+      "C"
+    ],
+    "tn-02-010": [
+      "D"
+    ],
+    "tn-02-011": [
+      "B"
+    ],
+    "tn-02-012": [
+      "B"
+    ],
+    "tn-02-013": [
+      "A"
+    ],
+    "tn-02-014": [
+      "A"
+    ],
+    "tn-02-015": [
+      "A"
+    ],
+    "tn-02-017": [
+      "C"
+    ],
+    "tn-02-018": [
+      "A"
+    ],
+    "tn-02-019": [
+      "A"
+    ],
+    "tn-02-020": [
+      "D"
+    ]
+  }
+}

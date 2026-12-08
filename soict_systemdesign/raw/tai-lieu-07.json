@@ -1,0 +1,844 @@
+{
+  "id": "e07fc5ab3a5ed9991956c70feef1d25c",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-07",
+  "mode": "chapter",
+  "updatedAt": 1796702193,
+  "submittedAt": 1796702193,
+  "total": 20,
+  "answered": 0,
+  "score": 0,
+  "gradable": 20,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-07-cu-i-k-20232-1",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong 1 hệ thống quản lý bán hàng sự kiện nào là sự kiện nội?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mặt hàng bán chạy đã hết"
+        },
+        {
+          "id": "B",
+          "text": "Khách hàng yêu cầu trả hàng"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng muốn làm thẻ hội viên"
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng yêu cầu thanh toán"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "1",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-2",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong 1 hệ thống chăm sóc khách hàng sự kiện nào thuộc nhóm sự kiện thời gian?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng yêu cầu bảo hành"
+        },
+        {
+          "id": "B",
+          "text": "Khách hàng hỏi cách sử dụng sản phẩm"
+        },
+        {
+          "id": "C",
+          "text": "Đến ngày sinh nhật của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng thông báo lỗi sản phẩm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "2",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-3",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong Phân tích và Thiết kế hệ thống các ca sử dụng được xác định và đặc tả trong hoạt động nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình hóa cấu trúc"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hóa hành vi"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình hóa chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế giao diện"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "3",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-4",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Những công việc hệ thống phải làm để hỗ trợ các hoạt động tác nghiệp của người dùng được ghi nhận trong nhóm yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu bảo mật"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu sao lưu dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu phong cách giao diện"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "4",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-5",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại liên kết nào không có trong sơ đồ ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế thừa"
+        },
+        {
+          "id": "B",
+          "text": "Bao gồm"
+        },
+        {
+          "id": "C",
+          "text": "Bộ phận-tổng thể"
+        },
+        {
+          "id": "D",
+          "text": "Mở rộng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "5",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-6",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại liên kết nào có trong sơ đồ ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mở rộng"
+        },
+        {
+          "id": "B",
+          "text": "Kết tập"
+        },
+        {
+          "id": "C",
+          "text": "Phụ thuộc"
+        },
+        {
+          "id": "D",
+          "text": "Hợp thành"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "6",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-7",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong sơ đồ máy trạng thái của UML khối nào được sử dụng để biểu diễn trạng thái?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "7",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8d026afe3ab61247db124626320dc8d4394460539cf1594a703304cc2fa73c45.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-8",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong sơ đồ máy trạng thái của UML khối nào được dùng để biểu diễn điều kiện rẽ nhánh?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "8",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/0a2a03f59db18d98b3d24c2e5daa3e70f8b41145466a856abbba67558f1021e4.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-9",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Chọn nhận xét đúng về thứ tự gửi thông điệp trong sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Từ trái sang phải, thông điệp bên trái được gửi trước"
+        },
+        {
+          "id": "B",
+          "text": "Từ trên xuống dưới, thông điệp ở trên được gửi trước"
+        },
+        {
+          "id": "C",
+          "text": "Từ trái sang phải, thông điệp bên phải được gửi trước"
+        },
+        {
+          "id": "D",
+          "text": "Từ trên xuống dưới, thông điệp bên dưới được gửi trước"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "9",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-10",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại thông điệp nào không yêu cầu đối tượng nhận thông điệp thực hiện 1 công việc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông điệp đồng bộ"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp không đồng bộ"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp tìm thấy"
+        },
+        {
+          "id": "D",
+          "text": "Thông điệp trả về"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "10",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-11",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Sơ đồ nào biểu diễn lớp A kế thừa lớp B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "11",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/e58883692b233ab198ab68ab75a775fdba384683baa6dc6747f0cd61b74e89f8.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-12",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Sơ đồ lớp nào biểu diễn A là 1 phần của B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "12",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c5794ea76ef6a03e0d3dcfd1630d3d985c931d43ebb210907d91e2cdf82f02c5.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-13",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mục nào không phải tên 1 pha của tiến trình hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khởi đầu"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả"
+        },
+        {
+          "id": "D",
+          "text": "Chuyển giao"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "13",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-14",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mục nào là tên 1 pha của tiến trình hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển giao"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "14",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-15",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong UP những công việc nào có thể được thực hiện trong 1 vòng lặp ở pha Đặc tả?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình hóa nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các công việc đã được liệt kê"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "15",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-16",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong UP những công việc nào có thể được thực hiện trong 1 vòng lặp ở pha Thực thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý dự án"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các công việc đã được liệt kê"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "16",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-17",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ triển khai của UML hình nào được sử dụng để biểu diễn thiết bị tính toán?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "17",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7b9c6b33e4f122cb67915aaf42deb383fc0a1b74ef9cc34af4a71970a79ee458.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-18",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ thành phần của UML hình nào được sử dụng để biểu diễn thành phần?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "18",
+        "answerPages": [
+          6
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/e820043d6e8bde40be46377ac5b31e1a0b0a71f0cc10e1625ad94d2fc92c4157.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-19",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các mô hình kiến trúc dựa trên máy khách, dựa trên máy chủ, và máy khách-máy chủ thành phần nào của hệ thống thường được triển khai trên máy chủ để tiện bảo vệ và quản lý?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành phần trình diễn"
+        },
+        {
+          "id": "B",
+          "text": "Thành phần lưu trữ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thành phần ứng dụng"
+        },
+        {
+          "id": "D",
+          "text": "Thành phần truy cập dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "19",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-cu-i-k-20232-20",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các mô hình kiến trúc máy khách-máy chủ như các mô hình 2-dãy, 3-dãy, 4-dãy thành phần nào của hệ thống thường hoạt động trên máy khách?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành phần trình diễn"
+        },
+        {
+          "id": "B",
+          "text": "Thành phần lưu trữ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thành phần ứng dụng"
+        },
+        {
+          "id": "D",
+          "text": "Thành phần truy cập dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "20",
+        "answerPages": [
+          6
+        ]
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-07-cu-i-k-20232-1": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-2": [
+      "C"
+    ],
+    "tn-07-cu-i-k-20232-3": [
+      "C"
+    ],
+    "tn-07-cu-i-k-20232-4": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-5": [
+      "C"
+    ],
+    "tn-07-cu-i-k-20232-6": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-7": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-8": [
+      "D"
+    ],
+    "tn-07-cu-i-k-20232-9": [
+      "B"
+    ],
+    "tn-07-cu-i-k-20232-10": [
+      "D"
+    ],
+    "tn-07-cu-i-k-20232-11": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-12": [
+      "B"
+    ],
+    "tn-07-cu-i-k-20232-13": [
+      "B"
+    ],
+    "tn-07-cu-i-k-20232-14": [
+      "C"
+    ],
+    "tn-07-cu-i-k-20232-15": [
+      "D"
+    ],
+    "tn-07-cu-i-k-20232-16": [
+      "D"
+    ],
+    "tn-07-cu-i-k-20232-17": [
+      "A"
+    ],
+    "tn-07-cu-i-k-20232-18": [
+      "C"
+    ],
+    "tn-07-cu-i-k-20232-19": [
+      "B"
+    ],
+    "tn-07-cu-i-k-20232-20": [
+      "A"
+    ]
+  }
+}

@@ -1,0 +1,2447 @@
+{
+  "id": "1b8a5d16b7d37a8cb68d13fe6b224d3d",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-9",
+  "mode": "chapter",
+  "updatedAt": 1796701363,
+  "submittedAt": 1796701363,
+  "total": 60,
+  "answered": 0,
+  "score": 0,
+  "gradable": 60,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-361",
+      "chapterId": "chuong-9",
+      "prompt": "Lỗi của một phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là không đáp ứng về mặt chức năng của sản phẩm."
+        },
+        {
+          "id": "B",
+          "text": "Là không thõa mãn yêu cầu của khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Là sự khác biệt giữa sản phẩm với các yêu cầu đặt ra."
+        },
+        {
+          "id": "D",
+          "text": "Được phát hiện trực tiếp bởi lập trình viên."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          202
+        ],
+        "section": "Quiz 0901",
+        "number": "1"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/b72c10d5cb6e094dc7e260386a5de0275400405ee6d14c6acbcab8406dd7ae7f.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 202
+        }
+      ]
+    },
+    {
+      "id": "tn-09-362",
+      "chapterId": "chuong-9",
+      "prompt": "Theo định nghĩa của IEEE thì chất lượng của sản phẩm phần mềm không bao gồm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đạt được các yêu cầu đặt ra."
+        },
+        {
+          "id": "B",
+          "text": "Đạt được mong đợi của khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Đạt được mong đợi của người dùng."
+        },
+        {
+          "id": "D",
+          "text": "Đáp ứng được các yêu cầu của người phát triển."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          202
+        ],
+        "section": "Quiz 0901",
+        "number": "2"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/5a3699d1d222e04caf201d83279476048dddcd7afbbcf19c220c0ad82263e78f.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 202
+        }
+      ]
+    },
+    {
+      "id": "tn-09-363",
+      "chapterId": "chuong-9",
+      "prompt": "Định nghĩa về chất lượng phần mềm được nhìn nhận dưới những góc độ nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người sử dụng, người phát triển, nhà kinh doanh, người phân tích chiến lược."
+        },
+        {
+          "id": "B",
+          "text": "Nhà sản xuất, lợi ích, người phân tích, tiềm năng."
+        },
+        {
+          "id": "C",
+          "text": "Người dùng, sản xuất, sản phẩm, kinh tế."
+        },
+        {
+          "id": "D",
+          "text": "Người dùng, nhà phát triển, kĩ năng, lợi nhuận."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          203
+        ],
+        "section": "Quiz 0901",
+        "number": "3"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/8ecc84db7d603b529dbc7833ab77bfddfbde9ed53a2404143d35ec022f4ff558.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 203
+        }
+      ]
+    },
+    {
+      "id": "tn-09-364",
+      "chapterId": "chuong-9",
+      "prompt": "Yếu tố nào sau đây không được xem là khó khăn trong kiểm thử phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phụ thuộc vào chất lượng của thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Dễ bị ảnh hưởng tâm lý của người kiểm thử."
+        },
+        {
+          "id": "C",
+          "text": "Khó đảm bảo được tính đầy đủ của kiểm thử."
+        },
+        {
+          "id": "D",
+          "text": "Việc lựa chọn kĩ thuật kiểm thử phù hợp."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          203
+        ],
+        "section": "Quiz 0901",
+        "number": "4"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/6b65a5a190732092cabba054fc350ac0e798a8afa8cd2d7e77af18666a67072e.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 203
+        }
+      ]
+    },
+    {
+      "id": "tn-09-365",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào sau đây không đúng đối với mô hình chữ V?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Validation là kiểm tra xem sản phần có thỏa mãn các yêu cầu người dùng hay không."
+        },
+        {
+          "id": "B",
+          "text": "Là mô hình cho hoạt động phát triển và đánh giá chất lượng phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Verification là xác minh xem hệ thống có được xây dựng đúng hay không."
+        },
+        {
+          "id": "D",
+          "text": "Là mô hình đánh giá chất lượng sản phẩm dựa trên góc nhìn của người dùng cuối. w"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          203
+        ],
+        "section": "Quiz 0901",
+        "number": "5"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/d6c4cffaa611887b3cd6bcb715b48aebf287d5d7ac213fead5fba0a5660154bf.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 203
+        }
+      ]
+    },
+    {
+      "id": "tn-09-366",
+      "chapterId": "chuong-9",
+      "prompt": "Đồ thị luồng điều khiển",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thể hiện việc tương tác về mặt dữ liệu của chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn các đường đi từ điểm bắt đầu đền điểm kết thúc của chương trình."
+        },
+        {
+          "id": "C",
+          "text": "Biéu diễn cầu trúc dữ liệu của một đơn vị chương trình."
+        },
+        {
+          "id": "D",
+          "text": "Là sự liên kết giữa các module trong chương trình được biểu diễn ở dạng đồ thị."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          205
+        ],
+        "section": "Quiz 0902",
+        "number": "1"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/d91267eede5560440a5a7082bda27c5b84b060a47ad02043117928b57978c0c9.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 205
+        }
+      ]
+    },
+    {
+      "id": "tn-09-367",
+      "chapterId": "chuong-9",
+      "prompt": "Chọn phát biểu sai đối với kiểm thử luồng điều khiển",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn kiểm thử được một đường di (path) từ điểm bắt đầu đến điểm kết thúc của chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Luồng điều khiển luôn có một điểm bắt đầu và một điểm kết thúc."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế các ca kiểm thử nhằm tìm ra các đường dẫn có lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Với mỗi dữ liệu đầu vào chương trình có thể thực hiện theo các đường dẫn khác nhau."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          205
+        ],
+        "section": "Quiz 0902",
+        "number": "2"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/84ed66eab5f0e42b87026bd718756a09bf88aff9c1e24544dffbb0239760afc8.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 205
+        }
+      ]
+    },
+    {
+      "id": "tn-09-368",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biều nào là sai đối với các ki thuật thiết kế ca kiểm thử theo kiểm thử hộp trắng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân vùng tương đương."
+        },
+        {
+          "id": "B",
+          "text": "Bao phủ điểm định nghĩa của biến"
+        },
+        {
+          "id": "C",
+          "text": "Bao phủ lệnh."
+        },
+        {
+          "id": "D",
+          "text": "Bao phủ điểm sử dụng của biến."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          206
+        ],
+        "section": "Quiz 0902",
+        "number": "3"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/ba7d0503f67669de308c2fe84db5db87195e06da4a639715c099c76e2b9d04ee.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 206
+        }
+      ]
+    },
+    {
+      "id": "tn-09-369",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào là sai đối với kiểm thử hộp trắng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người dùng hệ thống có thể tham gia thực hiện tùy từng giai đoạn cụ thể."
+        },
+        {
+          "id": "B",
+          "text": "Được thực hiện chủ yếu bởi lập trình viên hoặc kiểm thử viên"
+        },
+        {
+          "id": "C",
+          "text": "Có thể triển khai ở bước tích hợp các module."
+        },
+        {
+          "id": "D",
+          "text": "Có thể áp dụng ở giai đoạn kiểm thử đơn vị."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          206
+        ],
+        "section": "Quiz 0902",
+        "number": "4"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/0a8ce181ce53fd65d1d7a8cd9fa619d859f7158b6fb3b1ef7d75a2fe80b848d9.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 206
+        }
+      ]
+    },
+    {
+      "id": "tn-09-370",
+      "chapterId": "chuong-9",
+      "prompt": "Kiểm thử hộp trắng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hoạt động của chương trình dựa vào mô tả chức năng."
+        },
+        {
+          "id": "B",
+          "text": "Được thực hiện bởi kiểm thử viên."
+        },
+        {
+          "id": "C",
+          "text": "Tập trung vào kết quả đầu ra dựa trên dữ liệu đầu vào."
+        },
+        {
+          "id": "D",
+          "text": "Chiến lược kiểm thử dựa trên cầu trúc của chương trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          206
+        ],
+        "section": "Quiz 0902",
+        "number": "5"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/e13414a5a38149dd8e23ab07d457344cef19fdab44b65b45530d38f2c3a974ec.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 206
+        }
+      ]
+    },
+    {
+      "id": "tn-09-371",
+      "chapterId": "chuong-9",
+      "prompt": "Trong kiểm thử hộp trắng với luồng điều khiển",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiêu chí bao phủ nhánh còn được gọi là bao phủ điểm quyết định."
+        },
+        {
+          "id": "B",
+          "text": "Có thể xét bao phủ nhánh và bao phủ lệnh thay thế cho bao phủ đường dẫn"
+        },
+        {
+          "id": "C",
+          "text": "Tiêu chí mạnh nhất là bao phủ mọi đường dẫn."
+        },
+        {
+          "id": "D",
+          "text": "Bao phủ lệnh luôn được đảm bảo trong mọi trường hợp."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          208
+        ],
+        "section": "Quiz 0903",
+        "number": "1"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/e1901e8a2966a9951ac0f4af864dda4352374b04e9f435f6e70d824ae072796f.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 208
+        }
+      ]
+    },
+    {
+      "id": "tn-09-372",
+      "chapterId": "chuong-9",
+      "prompt": "Sử dụng ki thuật bao phủ nhánh trong kiểm thử luồng điều khiển nhằm mục đích",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra giá trị điều kiện của điểm quyết định phải là true."
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo các nhánh tại điểm quyết định ở trên đồ thị luồng điều khiển phải được xem xét."
+        },
+        {
+          "id": "C",
+          "text": "Xác định giá trị đầu ra khi chương trình thực hiện câu lệnh điều kiện tương ứng."
+        },
+        {
+          "id": "D",
+          "text": "Câu lệnh điều kiện bat kì luôn được thực hiện ít nhất một lần."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          208
+        ],
+        "section": "Quiz 0903",
+        "number": "2"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/fe386a9adbc9282235ba8cac055966c00d6171f7044c036b196a74a58d7a4856.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 208
+        }
+      ]
+    },
+    {
+      "id": "tn-09-373",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biều nào là sai đối với kĩ thuật bao phủ nhánh",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không đảm bảo tìm được giá trị của dữ liệu để tắt cả các nhánh rẽ đều được xét."
+        },
+        {
+          "id": "B",
+          "text": "Bao phủ nhánh đảm bảo bảo phủ lệnh."
+        },
+        {
+          "id": "C",
+          "text": "Luôn thiết kế được đường đi tương ứng với các nhánh rẽ."
+        },
+        {
+          "id": "D",
+          "text": "Các nhánh rẽ làm mọi câu lệnh đều được thực thi ít nhất một làn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          209
+        ],
+        "section": "Quiz 0903",
+        "number": "3"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/8aeba375e88385c91e415a9cae664b920181c42cae82d54a2e32a0618b0f3ac4.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 209
+        }
+      ]
+    },
+    {
+      "id": "tn-09-374",
+      "chapterId": "chuong-9",
+      "prompt": "Các tiêu chí nào không dùng để lựa chọn đường dẫn chương trình trong kiểm thử luồng điều khiển",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao phủ các đường dẫn."
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo mọi miền dữ liệu đầu vào của hệ thống đều được xem xét."
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo mọi câu lệnh trong chương trình đều được thực thi."
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo mọi giá trị điều kiện true/false ở câu lệnh điều kiện đều được kiểm tra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          209
+        ],
+        "section": "Quiz 0903",
+        "number": "4"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/af860b04a56f83c6ea7c500e10db69dc5b4f1716b7756d3e989a0a0625b1464b.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 209
+        }
+      ]
+    },
+    {
+      "id": "tn-09-375",
+      "chapterId": "chuong-9",
+      "prompt": "Kĩ thuật bao phủ lệnh không yêu cầu",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi câu lệnh đều được thực thi ít nhất một lần."
+        },
+        {
+          "id": "B",
+          "text": "Cần thực thi ít nhất một nhánh rẽ ở khói câu lệnh điều kiện."
+        },
+        {
+          "id": "C",
+          "text": "Các đỉnh trên đồ thị luồng điều khiển phải xuất hiện ít nhất 1 lằn trong đường thực thi của chương trình."
+        },
+        {
+          "id": "D",
+          "text": "Tìm ra đường di qua câu lệnh can xem xét."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          209
+        ],
+        "section": "Quiz 0903",
+        "number": "5"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/acfc30d65350174d87d7e4661e35111a9b278034b5f4f7e7df1f7da44390f419.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 209
+        }
+      ]
+    },
+    {
+      "id": "tn-09-376",
+      "chapterId": "chuong-9",
+      "prompt": "Các node nào trên đồ thị tương ứng với các điều kiện can kiểm tra",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Node 2"
+        },
+        {
+          "id": "B",
+          "text": "Node 3"
+        },
+        {
+          "id": "C",
+          "text": "Node 1"
+        },
+        {
+          "id": "D",
+          "text": "Node 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          211
+        ],
+        "section": "Quiz 0904",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/11f425bb246d6b7be3add1706563b8201d342de806c872cb0207cedb7e0769f5.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 211
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-377",
+      "chapterId": "chuong-9",
+      "prompt": "Test case tương ứng với câu lệnh trả về return true; của đoạn chương trình là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "<4,8,true> w"
+        },
+        {
+          "id": "B",
+          "text": "không có đáp án nào đúng"
+        },
+        {
+          "id": "C",
+          "text": "<1,5,false>"
+        },
+        {
+          "id": "D",
+          "text": "<2, 8, false>"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          212
+        ],
+        "section": "Quiz 0904",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/70dd2db73255aae026b5278f1ba4692ac30b9f5af7594af7c34e47436e8eee47.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 212
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-378",
+      "chapterId": "chuong-9",
+      "prompt": "Các node nào trên đồ thi tương ứng với các giá tri kết quả có thể trả về",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Node 3"
+        },
+        {
+          "id": "B",
+          "text": "Node 2"
+        },
+        {
+          "id": "C",
+          "text": "Node 5"
+        },
+        {
+          "id": "D",
+          "text": "Node 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          213
+        ],
+        "section": "Quiz 0904",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/4dfcb4e9c764aac498114e8884a85411a9eef3038d18ed3be882a4d9a1ff6efc.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 213
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-379",
+      "chapterId": "chuong-9",
+      "prompt": "Test case tương ứng với đường di qua các node 1-2-4-5 được thể hiện trên đồ thị là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "<1,5,false>"
+        },
+        {
+          "id": "B",
+          "text": "không tồn tại"
+        },
+        {
+          "id": "C",
+          "text": "<2,8,false>"
+        },
+        {
+          "id": "D",
+          "text": "<4, 8, true>"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          214
+        ],
+        "section": "Quiz 0904",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e58f5a139716730a4ff525bf803e7b637313372c6cd500a161272e4638716944.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 214
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-380",
+      "chapterId": "chuong-9",
+      "prompt": "Test case tương ứng với nhánh (qt * 0.3 + ck * 0.7) < 4 (đúng) trên đồ thị luồng điều khiển là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "<4,8,true>"
+        },
+        {
+          "id": "B",
+          "text": "<1,5,false>"
+        },
+        {
+          "id": "C",
+          "text": "không có đáp an nào đúng"
+        },
+        {
+          "id": "D",
+          "text": "<2, 8, false>"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          215
+        ],
+        "section": "Quiz 0904",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2fcad18b9b57221a5ed163a287cbefdfbfffe54cf5be16f8258f5431205eb858.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 215
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-381",
+      "chapterId": "chuong-9",
+      "prompt": "Kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen thực hiện những bước nào sau đây",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các giá trị nằm ở miền giao của mỗi lớp để đảm bảo tính chính xác của ca kiểm thử."
+        },
+        {
+          "id": "B",
+          "text": "Lấy giá trị bất kì miền giá trị để xây dựng ca kiểm thử."
+        },
+        {
+          "id": "C",
+          "text": "Cần xác định tính hợp lệ của dữ liệu đầu vào."
+        },
+        {
+          "id": "D",
+          "text": "Xác định các lớp tương đương từ giá trị đầu vào và đầu ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          216
+        ],
+        "section": "Quiz 0905",
+        "number": "1"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/56f8175c17ed3fe045ea8650dedbb3718cbb3f1a494ee05254111ee0cb9a3c24.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 216
+        }
+      ]
+    },
+    {
+      "id": "tn-09-382",
+      "chapterId": "chuong-9",
+      "prompt": "Kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn có thể xác định lớp dựa theo miền dữ liệu hợp lệ hoặc không hợp lệ."
+        },
+        {
+          "id": "B",
+          "text": "Hành vi của hệ thống là đối với mọi điểm thuộc lớp tương đương có thể khác nhau"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống sẽ hoạt động theo cách khác nhau tùy thuộc vào dữ liệu thuộc lớp nào."
+        },
+        {
+          "id": "D",
+          "text": "Dựa vào miền dữ liệu đầu vào và đầu ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          216
+        ],
+        "section": "Quiz 0905",
+        "number": "2"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/d6fe50355094c029b009837a8aecd35f9c2605b959e36083d4573b2cbbf18eac.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 216
+        }
+      ]
+    },
+    {
+      "id": "tn-09-383",
+      "chapterId": "chuong-9",
+      "prompt": "Đâu không được xem là nhược điểm của kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phụ thuộc vào kiến trúc của đơn vị chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Việc thiết kế các ca kiểm thử sẽ phức tạp nếu các dữ liệu không còn độc lập."
+        },
+        {
+          "id": "C",
+          "text": "Không quan tâm đến một số giá trị không hợp lệ."
+        },
+        {
+          "id": "D",
+          "text": "Phụ thuộc vào kinh nghiệm của người kiểm thử."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          217
+        ],
+        "section": "Quiz 0905",
+        "number": "3"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/2d4c4890e553fad0708e892774db6645196cbc7eb45f15b8f9631d214a640d38.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 217
+        }
+      ]
+    },
+    {
+      "id": "tn-09-384",
+      "chapterId": "chuong-9",
+      "prompt": "Các phương pháp thiết kế ca kiểm thử đối với phương pháp kiểm thử hộp đen",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân lớp tương đương, phân tích giá trị biên, sử dụng bảng quyết định, kiểm thử trang thái."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử trạng thái, phân miền giá trị, sử dụng bảng quyết định, xác định giá trị biên."
+        },
+        {
+          "id": "C",
+          "text": "Xác định giá trị biên, kiểm thử hoạt động, phân chia miền tương đương, sử dụng bảng quyết định."
+        },
+        {
+          "id": "D",
+          "text": "Phân tích giá trị của biến, sử dụng bảng quyết định, kiểm thử trạng thái hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          217
+        ],
+        "section": "Quiz 0905",
+        "number": "4"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/5e16ef1e051e3f3994ee6edbf72f4cedb981a62e634968577590080a8dc71e8d.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 217
+        }
+      ]
+    },
+    {
+      "id": "tn-09-385",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biéu nào là sai đối với phương pháp kiểm thử hộp đen",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Được thực hiện bởi kiểm thử viên."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hộp đen dựa trên yêu cầu và chức năng của chương trình."
+        },
+        {
+          "id": "C",
+          "text": "Không xác định được việc sẽ kiểm soát lỗi như thế nào."
+        },
+        {
+          "id": "D",
+          "text": "Cấu trúc của đơn vị chương trình quyết định đến việc thiết kế các test case."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          217
+        ],
+        "section": "Quiz 0905",
+        "number": "5"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/270646c634861796a8df4cc7a622837519f365d1b17e97e0b4b79512f68f02c6.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 217
+        }
+      ]
+    },
+    {
+      "id": "tn-09-386",
+      "chapterId": "chuong-9",
+      "prompt": "Thứ tự các bước để giải quyết bài toán kiểm thử hộp đen với lớp tương đương là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân các lớp cho miền giá trị của dữ liệu. Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Lay giá trị thích hợp cho các dữ liệu đầu ra. Thiết kế các test case."
+        },
+        {
+          "id": "B",
+          "text": "Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Thiết kế các test case. Lấy giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case."
+        },
+        {
+          "id": "C",
+          "text": "Xác định các dữ liệu đầu vào và miền giá trị tương ứng. Phân các lớp cho miền giá trị của dữ liệu. Lay giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case."
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế các test case. Phân các lớp cho miền giá trị của dữ liệu. Lay giá trị thích hợp cho các dữ liệu đầu ra. Xác định các test case."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          219
+        ],
+        "section": "Quiz 0906",
+        "number": "1"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/485638783a219a280fbfde810c43c8620f69f07c67b10807d8a9a6ab4c689054.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 219
+        }
+      ]
+    },
+    {
+      "id": "tn-09-387",
+      "chapterId": "chuong-9",
+      "prompt": "Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi nếu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương đương được xác định bởi giới hạn của các đường",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lý = 100; Lý = 70"
+        },
+        {
+          "id": "B",
+          "text": "Toán = 100; Toán = 70"
+        },
+        {
+          "id": "C",
+          "text": "Không có đáp án nào đúng"
+        },
+        {
+          "id": "D",
+          "text": "(Toán + Lý)/2 = 80"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          220
+        ],
+        "section": "Quiz 0906",
+        "number": "2"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/62f6cb9387b1364ed3da11b1fbc5db581e3bbe8bf8fede8dad444baf34304c93.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 220
+        }
+      ]
+    },
+    {
+      "id": "tn-09-388",
+      "chapterId": "chuong-9",
+      "prompt": "Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi néu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương ứng với trường hợp “Không dat” là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,2,4,5,6,7"
+        },
+        {
+          "id": "B",
+          "text": "1,5,6"
+        },
+        {
+          "id": "C",
+          "text": "1,4,56"
+        },
+        {
+          "id": "D",
+          "text": "1,2,4,5,6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          221
+        ],
+        "section": "Quiz 0906",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/89877784b632341c708b689a75a6068ee3c96def243a1837414854566394d18c.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 221
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-389",
+      "chapterId": "chuong-9",
+      "prompt": "Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi néu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các test case nào sau đây được thiết kế đúng:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "<80, 50, false> w#"
+        },
+        {
+          "id": "B",
+          "text": "<75, 75, false>"
+        },
+        {
+          "id": "C",
+          "text": "<96, 66, false>"
+        },
+        {
+          "id": "D",
+          "text": "<86, 86, true> #2"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          222
+        ],
+        "section": "Quiz 0906",
+        "number": "4"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/ffe8d00e6b59170380f2781eec09e8f6cb231e7f2cee78793c901c8b0714f6c7.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 222
+        }
+      ]
+    },
+    {
+      "id": "tn-09-390",
+      "chapterId": "chuong-9",
+      "prompt": "Với bài toán xét kết quả của sinh viên với hai điểm thi là toán và vật lý. Sinh viên chỉ vượt qua kì thi néu: Cả điểm toán và điểm vật lý >= 70 (xét theo thang điểm 100) và điểm trung bình của toán và vật lý >= 80. Các miền tương ứng với trường hợp “Đạt” là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "Không có đáp án nào đúng"
+        },
+        {
+          "id": "C",
+          "text": "2,37"
+        },
+        {
+          "id": "D",
+          "text": "3,4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          223
+        ],
+        "section": "Quiz 0906",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/89877784b632341c708b689a75a6068ee3c96def243a1837414854566394d18c.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 223
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-391",
+      "chapterId": "chuong-9",
+      "prompt": "Đâu được xem là các vấn đề mấu chốt trong đảm bảo chất lượng phần mềm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các tiêu chí để đảm bảo cho chương trình tái sử dụng và dễ bảo trì lại mâu thuẫn với tín."
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả phần mềm không đầy đủ và nhất quán."
+        },
+        {
+          "id": "C",
+          "text": "Việc phát triển phần mềm không tuân thủ theo một quy trình đầy đủ."
+        },
+        {
+          "id": "D",
+          "text": "Quan điểm về chất lượng của người dùng và đội phát triển là khác nhau."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          224
+        ],
+        "section": "Quiz 0907",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-392",
+      "chapterId": "chuong-9",
+      "prompt": "Hoạt động quản lý dự án trong quy trình đảm bảo chất lượng phần mềm cần xác định",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các mục tiêu và tiêu chí chất lượng."
+        },
+        {
+          "id": "B",
+          "text": "Các nguồn lực cần thiết cho đảm bảo chất lượng."
+        },
+        {
+          "id": "C",
+          "text": "Các thủ tục kiểm thử và đảm bảo chất lượng."
+        },
+        {
+          "id": "D",
+          "text": "Các kết quả cần đạt được của phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          224
+        ],
+        "section": "Quiz 0907",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-393",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào sau đây là đúng với quy trình đảm bảo chất lượng phần mềm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là việc phối hợp giữa đội ngũ phát triển và khách hàng."
+        },
+        {
+          "id": "B",
+          "text": "Quy trình đảm bảo chất lượng là một quy trình mang tính hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Phụ thuộc vào yêu cầu cụ thể của khách hàng."
+        },
+        {
+          "id": "D",
+          "text": "Xác định xem sản phẩm hoặc dịch vụ đang được phát triển có đạt được các yêu cầu theo đặc tả ban đầu hay không."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          225
+        ],
+        "section": "Quiz 0907",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-394",
+      "chapterId": "chuong-9",
+      "prompt": "Quy trình kiểm thử trong đảm bảo chất lượng phần mềm gồm các hoạt động nào sau đây",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực thi kiểm thử."
+        },
+        {
+          "id": "B",
+          "text": "Quản lý kiểm thử."
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá kết quả kiểm thử."
+        },
+        {
+          "id": "D",
+          "text": "Chuẩn bị, lên kế hoạch kiểm thử."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          225
+        ],
+        "section": "Quiz 0907",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-395",
+      "chapterId": "chuong-9",
+      "prompt": "Đảm bảo chất lượng phần mềm liên quan đến các quy trình nào trong vòng đời phát triển phần mềm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý dự án."
+        },
+        {
+          "id": "B",
+          "text": "Quản lý cấu hình."
+        },
+        {
+          "id": "C",
+          "text": "Quản lý yêu cầu."
+        },
+        {
+          "id": "D",
+          "text": "Quản lý mã nguồn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          225
+        ],
+        "section": "Quiz 0907",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-396",
+      "chapterId": "chuong-9",
+      "prompt": "Bảo trì để thích hợp nhằm mục đích tu chỉnh phần mềm theo các thay đổi đến từ các nguyên nhân",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi về cấu trúc hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi yêu cầu của khách hàng"
+        },
+        {
+          "id": "C",
+          "text": "Thay đổi phần mềm (môi trường, hệ thống)"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi phần cứng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          227
+        ],
+        "section": "Quiz 0908",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-397",
+      "chapterId": "chuong-9",
+      "prompt": "Các hình thức của bảo trì",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo trì để tu sửa."
+        },
+        {
+          "id": "B",
+          "text": "Bảo trì để thích hợp."
+        },
+        {
+          "id": "C",
+          "text": "Bảo trì để cải tiến."
+        },
+        {
+          "id": "D",
+          "text": "Bảo trì để phòng ngừa."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          227
+        ],
+        "section": "Quiz 0908",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-398",
+      "chapterId": "chuong-9",
+      "prompt": "Mục đích của bảo trì là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sửa đổi một phần mềm đã được phát triển ."
+        },
+        {
+          "id": "B",
+          "text": "Hiệu chỉnh lỗi của phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Thay đổi phần mềm theo yêu cầu mới của khách hàng ."
+        },
+        {
+          "id": "D",
+          "text": "Cải thiện hiệu quả của sản phẩm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          228
+        ],
+        "section": "Quiz 0908",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-399",
+      "chapterId": "chuong-9",
+      "prompt": "Bảo trì cải tiến nhằm mục đích thay đổi phần mềm ngày càng hoàn thiện, hợp lý và đầy đủ hơn theo các nguyên nhân",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nâng cao hiệu suất"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi môi trường"
+        },
+        {
+          "id": "C",
+          "text": "Cải tiến nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Mở rộng chức năng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          228
+        ],
+        "section": "Quiz 0908",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-400",
+      "chapterId": "chuong-9",
+      "prompt": "Bảo trì sửa lỗi là khắc phục các khiếm khuyết trong phần mềm đến từ các nguyên nhân",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ ý của người lập trình hoặc kiểm thử viên"
+        },
+        {
+          "id": "B",
+          "text": "Dự phòng các trường hợp có thể xảy ra"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế sai"
+        },
+        {
+          "id": "D",
+          "text": "Hiểu nhầm giữa khách hàng và kĩ sư phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          228
+        ],
+        "section": "Quiz 0908",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-401",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào là sai cho hoạt động kiểm thử",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện thao tác kiểm thử có thể khẳng định được phần mềm không có lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Hoạt động kiểm thử cần được tiến hành trực tiếp trên chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Có hai kĩ thuật kiểm thử cơ bản, đó là: kiểm thử hộp đen và kiểm thử hộp trắng"
+        },
+        {
+          "id": "D",
+          "text": "Cần thiết kế các ca kiểm thử để phát hiện nhiều lỗi có thể nhất có thể"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          230
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-402",
+      "chapterId": "chuong-9",
+      "prompt": "Hiểu về phần mềm đã có để bảo trì phần mềm có nghĩa là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cần nắm vững các chức năng của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu về đối tượng người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Nắm bắt đặc tả và điều kiện kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Hiểu về mã nguồn của chương trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          230
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-403",
+      "chapterId": "chuong-9",
+      "prompt": "Các mục đích chính của quản lý kiểm thử trong đảm bảo chất lượng phần mềm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lên kế hoạch kiểm thử và xác định rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Xác định các chiến lược kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá chất lượng và viết báo cáo"
+        },
+        {
+          "id": "D",
+          "text": "Phân công công việc và đào tạo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          231
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-404",
+      "chapterId": "chuong-9",
+      "prompt": "Mô hình chữ V cho phép đánh giá chất lượng phần mềm qua",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các pha phát triển bởi các hoạt động kiểm thử tương ứng"
+        },
+        {
+          "id": "B",
+          "text": "Các hoạt động trong tiến trình xây dựng phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Các hoạt động kiểm chứng và xác nhận"
+        },
+        {
+          "id": "D",
+          "text": "Các hoạt động phân tích và kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          231
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-405",
+      "chapterId": "chuong-9",
+      "prompt": "Quản lý mã nguồn làm tăng hiệu quả cho đảm bảo chất lượng phần mềm vì",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cải tiến được kĩ năng thành viên của đội dự án"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn thống nhất sẽ giúp cho việc bảo trì sản phẩm sẽ dễ dàng hơn"
+        },
+        {
+          "id": "C",
+          "text": "Các nhóm/thành viên có thể làm việc một cách độc lập"
+        },
+        {
+          "id": "D",
+          "text": "Cho phép phát hiện lỗi sớm và giảm thiểu tác động của lỗi lên các thành phần phụ thuộc khác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          231
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-406",
+      "chapterId": "chuong-9",
+      "prompt": "Chất lượng của sản phẩm phần mềm cần",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thõa mãn tất cả các yêu cầu của khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Đáp ứng được các yêu cầu kĩ thuật của nó"
+        },
+        {
+          "id": "C",
+          "text": "Mang lại lợi ích cho người phát triển ."
+        },
+        {
+          "id": "D",
+          "text": "Phù hợp với các mục đích đặt ra"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          232
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-407",
+      "chapterId": "chuong-9",
+      "prompt": "Quản lý cấu hình trong đảm bảo chất lượng phần mềm nhằm mục đích",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định lỗi xuất hiện ở mã nguồn nào"
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo cho các nhóm phát triển có thể làm việc trên cùng mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Các phiên bản không bị ảnh hưởng bởi lỗi cấu trúc"
+        },
+        {
+          "id": "D",
+          "text": "Tạo điều kiện cho việc kiểm thử tự động"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          232
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-408",
+      "chapterId": "chuong-9",
+      "prompt": "Đối với các loại hình bảo trì khác nhau",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để tu sửa phần mềm cần thực hiện thao tác lập trình và kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Các thành phần của hệ thống có thể bảo trì một cách độc lập"
+        },
+        {
+          "id": "C",
+          "text": "Khi thêm chức năng trong bảo trì cần phải tiến hành các bước thiết kế, lập trình, kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Cần sử dụng và cập nhật các tài liệu đặc tả trong quá trình bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          233
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-409",
+      "chapterId": "chuong-9",
+      "prompt": "Quá trình bảo trì phần mềm cần",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng môi trường cũ để thực hiện việc kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng các ca kiểm thử và dữ liệu kiểm thử trước để kiểm thử lại hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Cập nhật các tài liệu mô tả tương ứng với công tác bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử tính nhất quán của các thành phần bằng kiểm thử tích hợp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          233
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-410",
+      "chapterId": "chuong-9",
+      "prompt": "Thứ tự các bước để giải quyết bài toán kiểm thử hộp trắng với luồng điều khiển là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế các test case. Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh)."
+        },
+        {
+          "id": "B",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Thực hiện các test case."
+        },
+        {
+          "id": "C",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Thiết kế các test case. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh)."
+        },
+        {
+          "id": "D",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Xác định các test case."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          234
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-411",
+      "chapterId": "chuong-9",
+      "prompt": "Thực hiện kiểm thử bao gồm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực thi các ca kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế ca kiểm thử theo yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích các kết quả thực thi"
+        },
+        {
+          "id": "D",
+          "text": "Thu thập và ghi nhận lỗi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          234
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-412",
+      "chapterId": "chuong-9",
+      "prompt": "Bài toán kiểm thử hộp đen với kĩ thuật phân lớp tương đương có",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ luồng điều khiển"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu kết quả đầu ra"
+        },
+        {
+          "id": "C",
+          "text": "Miền dữ liệu đầu vào"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn của chương trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          235
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-413",
+      "chapterId": "chuong-9",
+      "prompt": "Quy trình bảo trì được tiến hành như thế nào",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chú ý đến thiết kế hệ thống và lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào bước kiểm thử và sửa lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Tuân theo các pha như quá trình phát triển phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Cần thiết kế lại trước khi lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          235
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-414",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào sau đây là đúng đối với bảo trì phòng ngừa",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cần hiểu về thiết kế và lập trình lại"
+        },
+        {
+          "id": "B",
+          "text": "Tính đến việc mở rộng hoặc thay đổi trong tương lai"
+        },
+        {
+          "id": "C",
+          "text": "Sửa dổi để thích hợp với các yêu cầu có thể có trong tương lai của người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Sửa lỗi của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          235
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-415",
+      "chapterId": "chuong-9",
+      "prompt": "Việc kiểm thử trong đảm bảo chất lượng phần mềm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể thực hiện trong các pha riêng biệt hoặc lồng nhau"
+        },
+        {
+          "id": "B",
+          "text": "Cho các khía cạnh như hiệu năng, độ ổn định, khả năng tương tác"
+        },
+        {
+          "id": "C",
+          "text": "Là nền tảng của quy trình đảm bảo chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Ở nhiều mức độ khác nhau của sản phẩm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          236
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-416",
+      "chapterId": "chuong-9",
+      "prompt": "Quản lý yêu cầu trong quy trình đảm bảo chất lượng phần mềm cần thực hiện các hoạt động",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các hạn chế và ngoại lệ từ yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Xác định chức năng của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Nắm bắt các vấn đề của dự án"
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp cơ sở cho các ước tính dự án, phát triển mã nguồn và các quy trình kiểm chứng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          236
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-417",
+      "chapterId": "chuong-9",
+      "prompt": "Hoạt động chính của chuẩn bị kiểm thử bao gồm",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích yêu cầu chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế các ca kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Thiết lập môi trường cần thiết"
+        },
+        {
+          "id": "D",
+          "text": "Ghi nhật kí kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          237
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-418",
+      "chapterId": "chuong-9",
+      "prompt": "Ưu điểm của kĩ thuật phân lớp tương đương trong phương pháp kiểm thử hộp đen là",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không cần phải xét toàn bộ miền dữ liệu đầu vào"
+        },
+        {
+          "id": "B",
+          "text": "Có thể lấy giá trị bất kỳ trong miền dữ liệu đã được xác định"
+        },
+        {
+          "id": "C",
+          "text": "Giảm số lượng ca kiểm thử cần thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo mỗi miền dữ liệu đều có thể được kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          237
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-419",
+      "chapterId": "chuong-9",
+      "prompt": "Thao tác kiểm thử cần chú ý đến",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế kết quả đầu ra"
+        },
+        {
+          "id": "B",
+          "text": "Yếu tố hồi quy"
+        },
+        {
+          "id": "C",
+          "text": "Cấu trúc của chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Môi trường phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          237
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-420",
+      "chapterId": "chuong-9",
+      "prompt": "Phát biểu nào là sai về kiểm thử",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập các ca kiểm thử cho một chức năng hoặc một nhóm chức năng của phần mềm được gọi là một test suite"
+        },
+        {
+          "id": "B",
+          "text": "Một ca kiểm thử được gọi là đạt nếu nó trả về đúng kết quả như trong thiết kế"
+        },
+        {
+          "id": "C",
+          "text": "Ca kiểm thử là một cặp giá trị đầu vào và giá trị đầu ra khi thực hiện kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Một kiểm thử có kết quả đạt không mang lại nhiều ý nghĩa trong việc phát hiện lỗi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          238
+        ],
+        "section": "Quiz Kết thúc chương 9",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-361": [
+      "C"
+    ],
+    "tn-09-362": [
+      "D"
+    ],
+    "tn-09-363": [
+      "C"
+    ],
+    "tn-09-364": [
+      "D"
+    ],
+    "tn-09-365": [
+      "D"
+    ],
+    "tn-09-366": [
+      "B"
+    ],
+    "tn-09-367": [
+      "A"
+    ],
+    "tn-09-368": [
+      "A"
+    ],
+    "tn-09-369": [
+      "A"
+    ],
+    "tn-09-370": [
+      "D"
+    ],
+    "tn-09-371": [
+      "C"
+    ],
+    "tn-09-372": [
+      "B"
+    ],
+    "tn-09-373": [
+      "C"
+    ],
+    "tn-09-374": [
+      "B"
+    ],
+    "tn-09-375": [
+      "B"
+    ],
+    "tn-09-376": [
+      "A",
+      "D"
+    ],
+    "tn-09-377": [
+      "A"
+    ],
+    "tn-09-378": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-379": [
+      "C"
+    ],
+    "tn-09-380": [
+      "B"
+    ],
+    "tn-09-381": [
+      "D"
+    ],
+    "tn-09-382": [
+      "D"
+    ],
+    "tn-09-383": [
+      "A"
+    ],
+    "tn-09-384": [
+      "A"
+    ],
+    "tn-09-385": [
+      "D"
+    ],
+    "tn-09-386": [
+      "C"
+    ],
+    "tn-09-387": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-09-388": [
+      "A"
+    ],
+    "tn-09-389": [
+      "B",
+      "C"
+    ],
+    "tn-09-390": [
+      "A"
+    ],
+    "tn-09-391": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-09-392": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-09-393": [
+      "B",
+      "D"
+    ],
+    "tn-09-394": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-09-395": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-396": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-397": [
+      "A",
+      "B"
+    ],
+    "tn-09-398": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-09-399": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-400": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-401": [
+      "A"
+    ],
+    "tn-09-402": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-403": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-404": [
+      "A"
+    ],
+    "tn-09-405": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-09-406": [
+      "B"
+    ],
+    "tn-09-407": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-408": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-409": [
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-410": [
+      "D"
+    ],
+    "tn-09-411": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-412": [
+      "B",
+      "C"
+    ],
+    "tn-09-413": [
+      "C"
+    ],
+    "tn-09-414": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-09-415": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-416": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-417": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-09-418": [
+      "A",
+      "C",
+      "D"
+    ],
+    "tn-09-419": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-09-420": [
+      "C"
+    ]
+  }
+}

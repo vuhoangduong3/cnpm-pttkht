@@ -1,0 +1,1813 @@
+{
+  "id": "a8273e39c1820da95981e963220dd40b",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-06",
+  "mode": "chapter",
+  "updatedAt": 1796702183,
+  "submittedAt": 1796702183,
+  "total": 48,
+  "answered": 0,
+  "score": 0,
+  "gradable": 39,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-06-kip-3-l-t-1-8cdfdb",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào sau đây về quy trình thác nước (waterfall) là đúng? (Chọn một đáp án đúng)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình thác nước phù hợp với những dự án có yêu cầu phức tạp, dễ thay đổi."
+        },
+        {
+          "id": "B",
+          "text": "Quy trình thác nước thực hiện tuần tự các giai đoạn của một quá trình phát triển hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Quy trình thác nước thực hiện lặp cho các giai đoạn của một quá trình phát triển hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Quy trình thác nước giúp phát hiện sớm những rủi ro trong quá trình phát triển hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "8cdfdb"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-01ef47",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong sơ đồ trình tự thì ký hiệu ”[ ]” biểu diễn ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "sự lặp trong việc gửi thông điệp."
+        },
+        {
+          "id": "B",
+          "text": "hành động hủy đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "điều kiện gửi thông điệp."
+        },
+        {
+          "id": "D",
+          "text": "nội dung thông điệp."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "01ef47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-9e7625",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đối với sơ đồ ca sử dụng sau, phát biểu nào là đúng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B sử dụng A, bắt buộc"
+        },
+        {
+          "id": "B",
+          "text": "B sử dụng A, không bắt buộc"
+        },
+        {
+          "id": "C",
+          "text": "A sử dụng B, bắt buộc"
+        },
+        {
+          "id": "D",
+          "text": "A sử dụng B, không bắt buộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "9e7625"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5f0facb8c3fbb1a240ccf5147f7c29415f64896c522777070dceffe0e48774a2.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-0e6557",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các thông điệp messageB và messageC được gửi ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "đồng thời"
+        },
+        {
+          "id": "C",
+          "text": "theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "đến đối tượng không xác định"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "0e6557"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-44905f",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Sự ứng xử (đầu ra của máy trạng thái) của một đối tượng được thể hiện ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "trên đường dịch chuyển trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "trong một trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "cả hai trường hợp trên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "44905f"
+      },
+      "note": "Phương án đầu được đối chiếu với câu cùng nội dung ở lượt 2, trang 20.",
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-ffb2e0",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Mục đích xây dựng nguyên mẫu giao diện người dùng để ...? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp một công cụ phần mềm có chức năng thu thập phản hồi từ người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Thăm dò, thu thập ý kiến người dùng về các yêu cầu chức năng của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp một phiên bản chạy thử của hệ thống với đầy đủ khả năng xử lý logic bên trong"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "ffb2e0"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-2e6068",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đâu là mục đích cho việc phát hiện các lớp lĩnh vực? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để thể hiện các khái niệm trong hệ thống nghiệp vụ và mối quan hệ giữa chúng."
+        },
+        {
+          "id": "B",
+          "text": "Để thể hiện các lớp thực thể trong hệ thống và mối quan hệ giữa chúng."
+        },
+        {
+          "id": "C",
+          "text": "Để thể hiện các thực thể trong cơ sở dữ liệu và mối quan hệ giữa chúng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "2e6068"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-e529db",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Sơ đồ nào sau đây phù hợp nhất để biểu diễn hành vi của nhiều đối tượng trong một ca sử dụng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ trạng thái (State Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ cộng tác (Collaboration Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "e529db"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-ca9c61",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào sau đây về quy trình nghiệp vụ là chính xác? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình nghiệp vụ là một chuỗi hoạt động nghiệp vụ có thứ tự nhằm đạt được một kết quả cụ thể nào đó."
+        },
+        {
+          "id": "B",
+          "text": "Quy trình nghiệp vụ là một chuỗi có thứ tự của những tương tác giữa người dùng và hệ thống phần mềm nhằm đạt được một kết quả cụ thể nào đó."
+        },
+        {
+          "id": "C",
+          "text": "Trong một quy trình nghiệp vụ, mỗi hoạt động tương ứng với một chức năng của hệ thống phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Quy trình nghiệp vụ là một tập hợp hoạt động nghiệp vụ có liên quan chặt chẽ với nhau."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "ca9c61"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-c58905",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Kiến trúc phân tầng thường được sử dụng để (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân chia các lớp trong hệ thống theo các khối chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Phân chia các lớp trong hệ thống theo mức độ tương tác giữa các đối tượng của chúng"
+        },
+        {
+          "id": "C",
+          "text": "Phân chia các lớp trong hệ thống theo các cây kế thừa"
+        },
+        {
+          "id": "D",
+          "text": "Phân chia các lớp trong hệ thống theo các xu thế phát triển"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "c58905"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-0c3bae",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong hình vẽ sau, lớp “Category” thuộc loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trừu tượng (Abstract)"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối (Link)"
+        },
+        {
+          "id": "C",
+          "text": "Liên kết (Assosiation)"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện (Interface)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "0c3bae"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/4e956cd63aa266116e2a5c7528b7df4eafbeee589c5f9da653589224f1c3ca33.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-4f5c46",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào phù hợp nhất cho biểu đồ sau? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A tham gia đóng vai trò khởi tạo ca sử dụng U"
+        },
+        {
+          "id": "B",
+          "text": "U cung cấp thông tin cho A"
+        },
+        {
+          "id": "C",
+          "text": "A tham gia một cách bị động trong ca sử dụng U"
+        },
+        {
+          "id": "D",
+          "text": "A cung cấp thông tin cho U"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "4f5c46"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/13427f0655ffe2faaf7098ff2a384296df8bcfbf2ec4b6e863c064fa35065c68.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-39034b",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đâu là thiết kế chi tiết phù hợp nhất cho lớp \"Lop\"? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 1."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 3."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "39034b"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9e622c435c3a4b46c7a2501b8da2901de4e10a10e4c221e848f41cc54cdf4c72.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-a407b1",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Thông điệp messageA được gửi ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 lần cùng lúc"
+        },
+        {
+          "id": "B",
+          "text": "10 lần liên tiếp"
+        },
+        {
+          "id": "C",
+          "text": "đến đối tượng không xác định"
+        },
+        {
+          "id": "D",
+          "text": "cùng với tham số i"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "a407b1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-86b467",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Biểu đồ triển khai (deployment diagram) trong UML có thể được dùng để ... (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn hạ tầng công nghệ thông tin của một tổ chức"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn sự phân nhóm cho các lớp thuộc mô hình thiết kế hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn các bộ phận trong một hệ thống hướng thành phần"
+        },
+        {
+          "id": "D",
+          "text": "Biểu diễn sự phân cấp chức năng của hệ thống"
+        },
+        {
+          "id": "E",
+          "text": "Biểu diễn việc bố trí các thành phần của hệ thống lên các nút tính toán của một hạ tầng CNTT"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "86b467"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-faa757",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Cái nào dưới đây không phải là biểu diễn hợp lệ của cơ số (multiplicity) của 1 liên kết giữa 2 lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "i..j"
+        },
+        {
+          "id": "B",
+          "text": "0..4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3..*"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "faa757"
+      },
+      "note": "Phương án đầu bị che ở bản in và được đối chiếu với đề 20211, câu 10.",
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-3ebee7",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong phân tích tương tác, đối tượng lớp A gửi một thông điệp gọi (call message) methodX tới đối tượng của lớp B (Hình 1). Phương án thiết kế nào là phù hợp nhất? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 3."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 4."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "3ebee7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/0fadeede32a9fb03e0bcf535ca267f85f44757c203acc8419dcd898f2034fc76.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-2d0b8c",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các yêu cầu nào sau đây là yêu cầu phi chức năng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống cần hỗ trợ người dùng thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống cần cho phép 50 người dùng có thể đồng thời thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống cần cho phép người dùng lưu lại bản nháp (để tiếp tục thực hiện sau đó) hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống cần cho phép người dùng sử dụng giao diện tiếng Việt hoặc tiếng Anh khi thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "2d0b8c"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-b7a399",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Việc thiết kế cơ sở dữ liệu được thực hiện dựa trên biểu đồ nào trong UML? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "b7a399"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-d1c7b1",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các sơ đồ nào thể hiện khía cạnh động của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trình tự, Cộng tác, Trạng thái, Hoạt động"
+        },
+        {
+          "id": "B",
+          "text": "Lớp, Đối tượng, Thành phần, Triển khai"
+        },
+        {
+          "id": "C",
+          "text": "Ca sử dụng, Lớp, Đối tượng, Thành phần, Triển khai"
+        },
+        {
+          "id": "D",
+          "text": "Trình tự, Ca sử dụng, Lớp, Trạng thái, Hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "d1c7b1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-508b47",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào dưới đây không chính xác về phân tich thiết kế hướng đối tượng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong phân tích thiết kế hướng đối tượng, hệ thống được nhìn nhận như một tập đối tượng có kết nối với nhau, cộng tác với nhau để tạo nên hành vi của hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Bản thiết kế của phương pháp phân tích thiết kế hướng đối tượng phải được thực hiện băng các ngôn ngữ lập trình hướng đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "Bản thiết kế của phương pháp phân tích thiết kế hướng đối tượng không nhất thiết được thực hiện băng các ngôn ngữ lập trình hướng đối tượng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "508b47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-b2911e",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Những trường hợp nào nên đưa các lớp vào cùng một gói (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các lớp trên cùng một cây kế thừa"
+        },
+        {
+          "id": "B",
+          "text": "Các lớp thiết kế cho cùng một khối chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Các lớp có cùng một xu thế phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Các lớp mà đối tượng của chúng ít tương tác với nhau"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          8,
+          9
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "b2911e"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-05938e",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong việc thiết kế chi tiết, những hình thức nào thường được sử dụng để tư liệu hóa phương thức? (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giả ngữ."
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp."
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ đối tượng."
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "05938e"
+      },
+      "note": "Bản in đánh dấu B và C. Đáp án tham khảo dùng để chấm là A và D, hai cách mô tả xử lý của phương thức.",
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-1-753b87",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong Hình 1, lớp X phụ thuộc vào lớp Y dẫn đến gói A phụ thuộc chặt vào gói B. Phương án điều chỉnh thiết kế nào là phù hợp nhất? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 3."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 4."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kíp 3 · Lượt 1",
+        "number": "753b87"
+      },
+      "note": "Các phương án bị cắt ở cuối lượt 1 và được đối chiếu với lượt 2, trang 17.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/06b69294b731fa7c3905c0261e1e840e3180fb890fd9bca2568fad3f00f3d32a.webp",
+          "alt": "Trích đề gốc, trang 9"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-b24174",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào sau đây về quy trình nghiệp vụ là chính xác? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình nghiệp vụ là một tập hợp hoạt động nghiệp vụ có liên quan chặt chẽ với nhau."
+        },
+        {
+          "id": "B",
+          "text": "Quy trình nghiệp vụ là một chuỗi có thứ tự của những tương tác giữa người dùng và hệ thống phần mềm nhằm đạt được một kết quả cụ thể nào đó."
+        },
+        {
+          "id": "C",
+          "text": "Trong một quy trình nghiệp vụ, mỗi hoạt động tương ứng với một chức năng của hệ thống phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Quy trình nghiệp vụ là một chuỗi hoạt động nghiệp vụ có thứ tự nhằm đạt được một kết quả cụ thể nào đó."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "b24174"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-5d038a",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Sơ đồ nào sau đây phù hợp nhất để biểu diễn hành vi của nhiều đối tượng trong một ca sử dụng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ cộng tác (Collaboration Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ trạng thái (State Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "5d038a"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-3ebee7",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong phân tích tương tác, đối tượng lớp A gửi một thông điệp gọi (call message) methodX tới đối tượng của lớp B (Hình 1). Phương án thiết kế nào là phù hợp nhất? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 3."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 4."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          12,
+          13
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "3ebee7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/0fadeede32a9fb03e0bcf535ca267f85f44757c203acc8419dcd898f2034fc76.webp",
+          "alt": "Trích đề gốc, trang 13"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-f14e28",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đâu là thiết kế chi tiết phù hợp nhất cho lớp \"Lop\"? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 1."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 3."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "f14e28"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9e622c435c3a4b46c7a2501b8da2901de4e10a10e4c221e848f41cc54cdf4c72.webp",
+          "alt": "Trích đề gốc, trang 13"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-73b2f3",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Thông điệp messageA được gửi ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "cùng với tham số i"
+        },
+        {
+          "id": "B",
+          "text": "đến đối tượng không xác định"
+        },
+        {
+          "id": "C",
+          "text": "10 lần liên tiếp"
+        },
+        {
+          "id": "D",
+          "text": "10 lần cùng lúc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          13,
+          14
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "73b2f3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+          "alt": "Trích đề gốc, trang 14"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-9508b4",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào dưới đây không chính xác về phân tich thiết kế hướng đối tượng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản thiết kế của phương pháp phân tích thiết kế hướng đối tượng phải được thực hiện băng các ngôn ngữ lập trình hướng đối tượng."
+        },
+        {
+          "id": "B",
+          "text": "Trong phân tích thiết kế hướng đối tượng, hệ thống được nhìn nhận như một tập đối tượng có kết nối với nhau, cộng tác với nhau để tạo nên hành vi của hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Bản thiết kế của phương pháp phân tích thiết kế hướng đối tượng không nhất thiết được thực hiện băng các ngôn ngữ lập trình hướng đối tượng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "9508b4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-260593",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong việc thiết kế chi tiết, những hình thức nào thường được sử dụng để tư liệu hóa phương thức? (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giả ngữ."
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp."
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ đối tượng."
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          14,
+          15
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "260593"
+      },
+      "note": "Bản in đánh dấu B và C. Đáp án tham khảo dùng để chấm là A và D, hai cách mô tả xử lý của phương thức.",
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-c7b102",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các sơ đồ nào thể hiện khía cạnh động của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp, Đối tượng, Thành phần, Triển khai"
+        },
+        {
+          "id": "B",
+          "text": "Ca sử dụng, Lớp, Đối tượng, Thành phần, Triển khai"
+        },
+        {
+          "id": "C",
+          "text": "Trình tự, Cộng tác, Trạng thái, Hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Trình tự, Ca sử dụng, Lớp, Trạng thái, Hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "c7b102"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-2e0459",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Mục đích xây dựng nguyên mẫu giao diện người dùng để ...? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp một công cụ phần mềm có chức năng thu thập phản hồi từ người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Thăm dò, thu thập ý kiến người dùng về các yêu cầu chức năng của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp một phiên bản chạy thử của hệ thống với đầy đủ khả năng xử lý logic bên trong"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "2e0459"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-92ff38",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Việc thiết kế cơ sở dữ liệu được thực hiện dựa trên biểu đồ nào trong UML? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "92ff38"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-11e60b",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Những trường hợp nào nên đưa các lớp vào cùng một gói (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các lớp trên cùng một cây kế thừa"
+        },
+        {
+          "id": "B",
+          "text": "Các lớp thiết kế cho cùng một khối chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Các lớp có cùng một xu thế phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Các lớp mà đối tượng của chúng ít tương tác với nhau"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          15,
+          16
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "11e60b"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-7e72bc",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đối với sơ đồ ca sử dụng sau, phát biểu nào là đúng? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A sử dụng B, bắt buộc"
+        },
+        {
+          "id": "B",
+          "text": "B sử dụng A, không bắt buộc"
+        },
+        {
+          "id": "C",
+          "text": "A sử dụng B, không bắt buộc"
+        },
+        {
+          "id": "D",
+          "text": "B sử dụng A, bắt buộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "7e72bc"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/3555185989cae7b5c1ad37ab92b452456fe18973ad8c6ec31f129c76011e752a.webp",
+          "alt": "Trích đề gốc, trang 16"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-19c88a",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các yêu cầu nào sau đây là yêu cầu phi chức năng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống cần hỗ trợ người dùng thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống cần cho phép 50 người dùng có thể đồng thời thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống cần cho phép người dùng lưu lại bản nháp (để tiếp tục thực hiện sau đó) hồ sơ đăng ký trực tuyến."
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống cần cho phép người dùng sử dụng giao diện tiếng Việt hoặc tiếng Anh khi thực hiện việc nộp hồ sơ đăng ký trực tuyến."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "19c88a"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-87191e",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong Hình 1, lớp X phụ thuộc vào lớp Y dẫn đến gói A phụ thuộc chặt vào gói B. Phương án điều chỉnh thiết kế nào là phù hợp nhất? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế như Hình 2."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế như Hình 3."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế như Hình 4."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          16,
+          17
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "87191e"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/36408b9159f1bef5f981641d36f31b0745495ef34a13b63f1de380bcac692ed0.webp",
+          "alt": "Trích đề gốc, trang 17"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-4d00b1",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Kiến trúc phân tầng thường được sử dụng để (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân chia các lớp trong hệ thống theo các cây kế thừa"
+        },
+        {
+          "id": "B",
+          "text": "Phân chia các lớp trong hệ thống theo mức độ tương tác giữa các đối tượng của chúng"
+        },
+        {
+          "id": "C",
+          "text": "Phân chia các lớp trong hệ thống theo các khối chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Phân chia các lớp trong hệ thống theo các xu thế phát triển"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "4d00b1"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-720e65",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Các thông điệp messageB và messageC được gửi ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "đồng thời"
+        },
+        {
+          "id": "C",
+          "text": "theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "đến đối tượng không xác định"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          17,
+          18
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "720e65"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+          "alt": "Trích đề gốc, trang 18"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-aa757d",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Cái nào dưới đây không phải là biểu diễn hợp lệ của cơ số (multiplicity) của 1 liên kết giữa 2 lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3..*"
+        },
+        {
+          "id": "B",
+          "text": "i..j"
+        },
+        {
+          "id": "C",
+          "text": "0..4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "aa757d"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-467fc8",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Biểu đồ triển khai (deployment diagram) trong UML có thể được dùng để ... (Chọn các đáp án phù hợp)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn hạ tầng công nghệ thông tin của một tổ chức"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn sự phân nhóm cho các lớp thuộc mô hình thiết kế hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn các bộ phận trong một hệ thống hướng thành phần"
+        },
+        {
+          "id": "D",
+          "text": "Biểu diễn sự phân cấp chức năng của hệ thống"
+        },
+        {
+          "id": "E",
+          "text": "Biểu diễn việc bố trí các thành phần của hệ thống lên các nút tính toán của một hạ tầng CNTT"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          18,
+          19
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "467fc8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-8680b3",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào phù hợp nhất cho biểu đồ sau? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A tham gia đóng vai trò khởi tạo ca sử dụng U"
+        },
+        {
+          "id": "B",
+          "text": "A cung cấp thông tin cho U"
+        },
+        {
+          "id": "C",
+          "text": "U cung cấp thông tin cho A"
+        },
+        {
+          "id": "D",
+          "text": "A tham gia một cách bị động trong ca sử dụng U"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "8680b3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/13427f0655ffe2faaf7098ff2a384296df8bcfbf2ec4b6e863c064fa35065c68.webp",
+          "alt": "Trích đề gốc, trang 19"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-d2e606",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Đâu là mục đích cho việc phát hiện các lớp lĩnh vực? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để thể hiện các thực thể trong cơ sở dữ liệu và mối quan hệ giữa chúng."
+        },
+        {
+          "id": "B",
+          "text": "Để thể hiện các khái niệm trong hệ thống nghiệp vụ và mối quan hệ giữa chúng."
+        },
+        {
+          "id": "C",
+          "text": "Để thể hiện các lớp thực thể trong hệ thống và mối quan hệ giữa chúng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "d2e606"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-4ecbc2",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Phát biểu nào sau đây về quy trình thác nước (waterfall) là đúng? (Chọn một đáp án đúng)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình thác nước thực hiện lặp cho các giai đoạn của một quá trình phát triển hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Quy trình thác nước giúp phát hiện sớm những rủi ro trong quá trình phát triển hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Quy trình thác nước phù hợp với những dự án có yêu cầu phức tạp, dễ thay đổi."
+        },
+        {
+          "id": "D",
+          "text": "Quy trình thác nước thực hiện tuần tự các giai đoạn của một quá trình phát triển hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          19,
+          20
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "4ecbc2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-05fc85",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Sự ứng xử (đầu ra của máy trạng thái) của một đối tượng được thể hiện ... (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "trên đường dịch chuyển trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "trong một trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "cả hai trường hợp trên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "05fc85"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-f20c3b",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong hình vẽ sau, lớp “Category” thuộc loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện (Interface)"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối (Link)"
+        },
+        {
+          "id": "C",
+          "text": "Liên kết (Assosiation)"
+        },
+        {
+          "id": "D",
+          "text": "Trừu tượng (Abstract)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "f20c3b"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2c90681cf0cb83b7ffa4d6a412b83bc3aab594b5bebb8a7e43551ca5fe2df87c.webp",
+          "alt": "Trích đề gốc, trang 20"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-06-kip-3-l-t-2-3bd63a",
+      "chapterId": "tai-lieu-06",
+      "prompt": "Trong sơ đồ trình tự thì ký hiệu ”[ ]” biểu diễn ...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "sự lặp trong việc gửi thông điệp."
+        },
+        {
+          "id": "B",
+          "text": "hành động hủy đối tượng."
+        },
+        {
+          "id": "C",
+          "text": "điều kiện gửi thông điệp."
+        },
+        {
+          "id": "D",
+          "text": "nội dung thông điệp."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Kíp 3 · Lượt 2",
+        "number": "3bd63a"
+      },
+      "note": "Các phương án bị cắt ở cuối lượt 2. Thứ tự ở đây theo câu tương ứng ở lượt 1, trang 1.",
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5297bcbcdce9497cd699b052c2369a8ee8226aa97d7f7d4a4e1c98037994e28a.webp",
+          "alt": "Trích đề gốc, trang 20"
+        }
+      ]
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-06-kip-3-l-t-1-8cdfdb": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-01ef47": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-9e7625": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-0e6557": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-44905f": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-ffb2e0": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-2e6068": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-1-e529db": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-ca9c61": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-1-0c3bae": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-a407b1": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-86b467": [
+      "A",
+      "E"
+    ],
+    "tn-06-kip-3-l-t-1-faa757": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-1-2d0b8c": [
+      "B",
+      "D"
+    ],
+    "tn-06-kip-3-l-t-1-b7a399": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-d1c7b1": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-1-508b47": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-1-b2911e": [
+      "B",
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-05938e": [
+      "A",
+      "D"
+    ],
+    "tn-06-kip-3-l-t-1-753b87": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-b24174": [
+      "D"
+    ],
+    "tn-06-kip-3-l-t-2-5d038a": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-73b2f3": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-9508b4": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-2-260593": [
+      "A",
+      "D"
+    ],
+    "tn-06-kip-3-l-t-2-c7b102": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-2e0459": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-92ff38": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-11e60b": [
+      "B",
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-19c88a": [
+      "B",
+      "D"
+    ],
+    "tn-06-kip-3-l-t-2-87191e": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-720e65": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-aa757d": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-467fc8": [
+      "A",
+      "E"
+    ],
+    "tn-06-kip-3-l-t-2-d2e606": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-4ecbc2": [
+      "D"
+    ],
+    "tn-06-kip-3-l-t-2-05fc85": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-f20c3b": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-3bd63a": [
+      "C"
+    ]
+  }
+}

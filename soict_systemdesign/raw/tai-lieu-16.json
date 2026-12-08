@@ -1,0 +1,206 @@
+{
+  "id": "693c98ccc348b93a206179665b21ffd2",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-16",
+  "mode": "chapter",
+  "updatedAt": 1796702262,
+  "submittedAt": 1796702262,
+  "total": 5,
+  "answered": 0,
+  "score": 0,
+  "gradable": 2,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-16-thi-th-20232-1",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Sản phẩm nào là đầu ra của pha Phân tích?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế hoạch dự án"
+        },
+        {
+          "id": "B",
+          "text": "Bản đề xuất hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu đặc tả hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống mới"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20232",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-thi-th-20232-2",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Khái niệm nào không phải là 1 loại yêu cầu trong phân loại FURPS?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Vận hành"
+        },
+        {
+          "id": "C",
+          "text": "Hiệu Năng"
+        },
+        {
+          "id": "D",
+          "text": "Thẩm mĩ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20232",
+        "number": "2"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-16-thi-th-20232-3",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Hãy chọn nhận xét đúng về sơ đồ sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không xác định được đối tượng tiếp nhận thông điệp"
+        },
+        {
+          "id": "B",
+          "text": "Không xác định được đối tượng gửi thông điệp"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ không tương thích với quy chuẩn UML"
+        },
+        {
+          "id": "D",
+          "text": "cả A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20232",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5ab77c2c6d4b8edc984c4cb6d2f9af84121d856eed18cc15e9d858544fa0470a.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-16-thi-th-20232-4",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Theo sơ đồ máy trạng thái: Ở thời điểm bắt đầu, đối tượng có trạng thái nào:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "Cả A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20232",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/f2a783f5fec22ad0d65db07396e05986bffb04d0fa2dab0dc7848f3715ed2026.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-16-thi-th-20232-5",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Hãy chọn mức thống nhất được đánh giá tốt nhất đối với phương thức trong các mức sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngẫu nhiên"
+        },
+        {
+          "id": "B",
+          "text": "Tuần Tự"
+        },
+        {
+          "id": "C",
+          "text": "Chức năng đơn"
+        },
+        {
+          "id": "D",
+          "text": "Lô-gic"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20232",
+        "number": "5"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-16-thi-th-20232-1": [
+      "C"
+    ],
+    "tn-16-thi-th-20232-5": [
+      "C"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+DỮ LIỆU MÔN NHẬP MÔN CÔNG NGHỆ PHẦN MỀM
+
+Nguồn: https://soict-revision-app.vercel.app
+Thời điểm tải (UTC): 2026-12-08T03:44:51.898893+00:00
+1312 câu trắc nghiệm, 1294 câu có đáp án tham khảo, 18 câu nguồn chưa có đáp án.
+23 câu tự luận, 544 tệp hình minh họa/bản gốc/đáp án.
+
+Mở CNPM_offline.html bằng trình duyệt để đọc offline (giữ thư mục assets bên cạnh).
+CNPM.json: dữ liệu có cấu trúc đầy đủ, giữ nguyên trường nội dung từ nguồn.
+CNPM_cau_hoi.txt: văn bản câu hỏi và đáp án, đường dẫn hình nằm trong assets.
+subject.json: danh mục chương/đề và số lượng do trang công bố.
+raw/: phản hồi API theo từng chương/đề và phần tự luận.
+media_manifest.json: URL gốc, tệp cục bộ, dung lượng và SHA-256 của hình.
+crawl_summary.json: thống kê và kết quả kiểm tra đủ dữ liệu.
+crawl.py: mã tải lại; chỉ dùng thư viện chuẩn Python, tái sử dụng dữ liệu đã lưu.
+
+Phạm vi: dữ liệu CNPM mà giao diện trang cung cấp; tên PDF trong trường source là thông tin trích dẫn, không có nghĩa tệp PDF gốc đã được tải.
+Đáp án là đáp án tham khảo của trang, chưa được kiểm chứng độc lập. Không tự suy luận đáp án cho câu mà nguồn không cung cấp.
+Tác vụ dùng username riêng, tạo/nộp bài rỗng theo từng chương để xem đáp án qua luồng bình thường của trang; không dùng lịch sử bài làm của người khác.

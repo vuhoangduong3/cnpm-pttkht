@@ -1,0 +1,846 @@
+{
+  "id": "9e7a95f45b894bb95cd203c1da21a763",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-19",
+  "mode": "chapter",
+  "updatedAt": 1796702291,
+  "submittedAt": 1796702291,
+  "total": 20,
+  "answered": 0,
+  "score": 0,
+  "gradable": 20,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-19-t-ng-n-1-1",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Trong thiết kế chi tiết lớp, các chi tiết nào được thêm vào cho thuộc tính?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiền điều kiện"
+        },
+        {
+          "id": "B",
+          "text": "Hậu điều kiện"
+        },
+        {
+          "id": "C",
+          "text": "Giới hạn truy cập"
+        },
+        {
+          "id": "D",
+          "text": "Kiểu dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Tổng ôn 1",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-2",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Cho biết đặc điểm nổi bật của mô hình thác nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhanh có sản phẩm"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Tính chất tuần tự khi chuyển giữa các pha"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi linh hoạt"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Tổng ôn 1",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-3",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Khi giản lược sơ đồ lớp trong mô hình hóa lĩnh vực (mô hình hóa cấu trúc) thành phần nào được ưu tiên giữ lại ở mức cao nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã định danh đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Tên thuộc tính có giá trị nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Kiểu dữ liệu thuộc tính"
+        },
+        {
+          "id": "D",
+          "text": "Phương thức tạo và hủy đối tượng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Tổng ôn 1",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-4",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Các chức năng hệ thống phải cung cấp được xác định trong giai đoạn nào trong SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Tổng ôn 1",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-5",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Chọn mô tả đúng về sơ đồ bố cục giao diện như trong hình vẽ:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người lập trình có thể tư lựa chọn triển khai View1 hoặc View2"
+        },
+        {
+          "id": "B",
+          "text": "Ở 1 thời điểm chỉ có 1 khung nhìn View1 hoặc View2 được hiển thị."
+        },
+        {
+          "id": "C",
+          "text": "Các khung nhìn View1 và View2 cùng được hiển thị hoặc cùng được ẩn đi"
+        },
+        {
+          "id": "D",
+          "text": "Các khung nhìn View1 và View2 được hiển thị đồng thời"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Tổng ôn 1",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1b4cad41a197becdf47b4a0b8ca6bdde37593041727f06e7403f3cd3b1deaa2e.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-6",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Khi đặc tả phương thức biểu thức tiền điều kiện phải đúng khi nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trước khi thực hiện phương thức"
+        },
+        {
+          "id": "B",
+          "text": "Luôn luôn đúng"
+        },
+        {
+          "id": "C",
+          "text": "Sau khi thực hiện phương thức"
+        },
+        {
+          "id": "D",
+          "text": "Trong khi thực hiện phương thức"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Tổng ôn 1",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-7",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Mô hình nào phù hợp với mô tả một đơn hàng có thể bao gồm nhiều mục hàng và mỗi mục hàng phải thuộc đúng 1 đơn hàng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/c6d428fe330c9e30e0646215d758aba8498d2900b622d4cd5d8081eccc61eedc.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/b7981a572002f00e44404a0165f7c43ee3885e6299d2d2e2d72bbec9fff91b2f.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/dd64749557111e989f67d699f594df422176f09e8729aedd2c57fe52ff9f77a2.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/ae48f44894d376cb895b9d02661bce05ba5df5ae4feaebbe48d637204d4fec84.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Tổng ôn 1",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-8",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Sơ đồ nào biểu diễn lớp A kế thừa lớp B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/f903e7e98a818f4b07be5e131734907c7fd66e4f0c3936dd4e9da12a91f838a9.webp",
+              "alt": "Trích đề gốc, trang 7"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/b540e74c9c7a664b9469eda4e008e52c7cced5d45d9d59c248194f17faee43d2.webp",
+              "alt": "Trích đề gốc, trang 7"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/28e9ac151f9802f5ead38e4378c610c56b65cf1e493ef9021073105bdd62ad62.webp",
+              "alt": "Trích đề gốc, trang 7"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/1897ce528f2b9d68f0ce9489ca7f93284287b1186f0c903d5bac82ae89a664e3.webp",
+              "alt": "Trích đề gốc, trang 7"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Tổng ôn 1",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-9",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Trong phạm vi UML, cho biết quan hệ chặt nhất trong các quan hệ sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/aca838f016a3ce59c0e50f7033d3851846defed05b300040a6edd97de6fb87dc.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/724e6702d9bef1ea552d9cc106e421634281ccbfe8e7dd55cd5e64c677d349b8.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/1019f2db4a8277d79177c52f53ce760b50fc2e817580eda74b47ca0b5509707e.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/4a7010374f8f137aa999952cfc9cb34cc4c2255123ddb0e149c969a29c86e609.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Tổng ôn 1",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-10",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Giai đoạn nào trong thiết kế giao diện đồ họa tập trung vào cơ sở đảm bảo tính nhất quán giữa các giao diện khác nhau trong hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vẽ nguyên mẫu giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Lựa chọn hình tượng giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Biên soạn quy chuẩn giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế cấu trúc và lô-gic điều hướng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Tổng ôn 1",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-11",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Loại liên kết nào có trong sơ đồ CSD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khái quát hóa"
+        },
+        {
+          "id": "B",
+          "text": "Kết tập"
+        },
+        {
+          "id": "C",
+          "text": "Hợp thành"
+        },
+        {
+          "id": "D",
+          "text": "Phụ thuộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Tổng ôn 1",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-12",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Trong SSD, những thông điệp nào được xử lý bởi hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thông điệp từ tác nhân đến hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp biểu diễn kết quả hệ thống trả về cho tác nhân"
+        },
+        {
+          "id": "C",
+          "text": "Các thông điệp giữa các tác nhân"
+        },
+        {
+          "id": "D",
+          "text": "Các thông điệp hệ thống tự gửi đến hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Tổng ôn 1",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-13",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Những câu hỏi như ai sẽ sử dụng hệ thống? Ở đâu? và trong điều kiện nào? Được tập trung làm rõ trong giai đoạn nào của SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "C",
+          "text": "Thực thi"
+        },
+        {
+          "id": "D",
+          "text": "Lập kế hoạch"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Tổng ôn 1",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-14",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Trong ngữ cảnh 1 hệ thống quản lý nhà hàng, yêu cầu Nhân viên chạy bàn có thể tương tác với hệ thống để gọi món thuộc danh mục yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu bảo mật"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu vận hành"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về độ tin cậy"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Tổng ôn 1",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-15",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Chọn các nhận xét đùng về mô tả hoạt động sau? Người dùng nhập các thông tin chi tiết về sản phẩm sau đó yêu cầu lưu dữ liệu.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn hộp đen của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn hộp trắng của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Phong cách thực tế"
+        },
+        {
+          "id": "D",
+          "text": "Phong cách thiết yếu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Tổng ôn 1",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-16",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Chọn hình biểu diễn phù hợp nhất với mô tả: Phạm vi của CSD Do A được nới rộng bởi CSD Do B, khi thực hiện CSD Do A chỉ kéo theo thực hiện CSD Do B nếu điều kiện được đáp ứng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/3b7f5a37ee898b1554d931b0d976f13cf0531b4ff56ad9a23a0662b289727370.webp",
+              "alt": "Trích đề gốc, trang 14"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/271ce037ec1012a3a1811757c1ee14f180d981909cc45666ce7e3374d3af3dc0.webp",
+              "alt": "Trích đề gốc, trang 14"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/360176272208d8d626f66e3415b6a1630d0a71411fcb7b43792b1b05407e020a.webp",
+              "alt": "Trích đề gốc, trang 14"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/e4ca70abd6590edee8fcddaa91630353ef74d7dc013c75de47a3de0434cb0a63.webp",
+              "alt": "Trích đề gốc, trang 14"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Tổng ôn 1",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-17",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Luồng sự kiện cùng với các phương tiện cụ thể được sử dụng để thực hiện các hoạt động và hành động được mô tả trong ca sử dụng thuộc loại nào?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết yếu, Chi tiết"
+        },
+        {
+          "id": "B",
+          "text": "Thiết yếu, Khái quát"
+        },
+        {
+          "id": "C",
+          "text": "Thực tế, Khái quát"
+        },
+        {
+          "id": "D",
+          "text": "Thực tế, Chi tiết"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Tổng ôn 1",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-18",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Khi ánh xạ từ mô hình hướng đối tượng sang mô hình dữ liệu quan hệ, với cách xử lý kế thừa nào thì mỗi lớp có thể tương ứng với 1 bảng trong CSDL?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp trên đầy đủ"
+        },
+        {
+          "id": "B",
+          "text": "Làm phẳng cây kế thừa"
+        },
+        {
+          "id": "C",
+          "text": "Lớp con đầy đủ"
+        },
+        {
+          "id": "D",
+          "text": "Giả lập kế thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Tổng ôn 1",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-19",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Mục nào là tên 1 pha của tiến trình hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển giao"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Tổng ôn 1",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-19-t-ng-n-1-20",
+      "chapterId": "tai-lieu-19",
+      "prompt": "Lựa chọn các hoạt động được thực hiện trong thiết kế lưu trữ cố định?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lựa chọn mô hình dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Ánh xạ lớp lĩnh vực sang mô hình dữ liệu được lựa chọn"
+        },
+        {
+          "id": "C",
+          "text": "Làm nguyên mẫu giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế sơ đồ điều hướng cửa sổ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Tổng ôn 1",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-19-t-ng-n-1-1": [
+      "C",
+      "D"
+    ],
+    "tn-19-t-ng-n-1-2": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-3": [
+      "B"
+    ],
+    "tn-19-t-ng-n-1-4": [
+      "D"
+    ],
+    "tn-19-t-ng-n-1-5": [
+      "B"
+    ],
+    "tn-19-t-ng-n-1-6": [
+      "A"
+    ],
+    "tn-19-t-ng-n-1-7": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-8": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-9": [
+      "B"
+    ],
+    "tn-19-t-ng-n-1-10": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-11": [
+      "A"
+    ],
+    "tn-19-t-ng-n-1-12": [
+      "A",
+      "D"
+    ],
+    "tn-19-t-ng-n-1-13": [
+      "A"
+    ],
+    "tn-19-t-ng-n-1-14": [
+      "B"
+    ],
+    "tn-19-t-ng-n-1-15": [
+      "A",
+      "D"
+    ],
+    "tn-19-t-ng-n-1-16": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-17": [
+      "D"
+    ],
+    "tn-19-t-ng-n-1-18": [
+      "D"
+    ],
+    "tn-19-t-ng-n-1-19": [
+      "C"
+    ],
+    "tn-19-t-ng-n-1-20": [
+      "A",
+      "B"
+    ]
+  }
+}

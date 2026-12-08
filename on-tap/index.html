@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1c2039">
+  <meta name="description" content="Không gian ôn tập local, lưu tiến độ học và lịch sử làm bài trên máy của bạn.">
+  <title>Góc ôn tập · Học một chút, nhớ lâu hơn</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c2039'/%3E%3Cpath d='M16 18h13q6 0 6 5v26q-3-6-9-6H16zm32 0H35v31q3-6 9-6h4z' fill='%23d8d2ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div id="app"><div class="boot"><span class="brand-mark">g.</span><h1>Góc ôn tập</h1><p>Đang mở không gian học của bạn…</p></div></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="save-error" role="alert" hidden></div>
+  <dialog id="confirm-dialog"><form method="dialog"><h2 id="confirm-title"></h2><p id="confirm-text"></p><div class="actions"><button value="cancel" class="btn secondary">Quay lại</button><button value="yes" class="btn">Đồng ý</button></div></form></dialog>
+  <dialog id="detail-dialog"><div id="detail-content"></div></dialog>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+</body>
+</html>

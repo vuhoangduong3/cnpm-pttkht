@@ -1,0 +1,1434 @@
+{
+  "id": "33357eeb1481338b7a7d34ad28a08e8f",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-8",
+  "mode": "chapter",
+  "updatedAt": 1796701353,
+  "submittedAt": 1796701353,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-321",
+      "chapterId": "chuong-8",
+      "prompt": "Việc này sau đây là KHÔNG được khuyến khích khi xây dựng một hệ thống lớn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuân thủ theo các thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Coi mỗi module như một chương trình độc lập không liên kết đến các module khác"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng các framework hay thư viện có sẵn"
+        },
+        {
+          "id": "D",
+          "text": "Nắm vững cấu trúc dữ liệu và giải thuật"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          182
+        ],
+        "section": "Quiz 0801",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-322",
+      "chapterId": "chuong-8",
+      "prompt": "Lựa chọn nào sau đây KHÔNG PHẢI là một mục tiêu của việc xây dựng phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện các tác vụ theo chỉ định của thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Biên soạn tài liệu đi kèm với mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Giảm chi phí của các giai đoạn kiểm thử và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Làm cho mã nguồn dễ đọc, dễ hiểu hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          182
+        ],
+        "section": "Quiz 0801",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-323",
+      "chapterId": "chuong-8",
+      "prompt": "Trong hai loại mô thức lập trình, Imperative Paradigm và Declarative Paradigm, định nghĩa về Declarative Paradigm là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình viên đưa ra các đặc điểm của kết quả muốn có"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình viên cung cấp cho máy tính từng bước để hướng dẫn máy tính làm một công việc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          183
+        ],
+        "section": "Quiz 0801",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-324",
+      "chapterId": "chuong-8",
+      "prompt": "Trong các loại mô thức lập trình, Procedural paradigm, Structured paradigm, Object-oriented paradigm, và Database oriented paradigm: định nghĩa về Structured paradigm là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các câu lệnh được đưa ra lần lượt"
+        },
+        {
+          "id": "B",
+          "text": "Các câu lệnh được tổ chức một cách có cấu trúc (vd. thành các hàm), tương tự như tư tưởng ”chia để trị”"
+        },
+        {
+          "id": "C",
+          "text": "Các thành phần của một chương trình được coi là các đối tượng, và có thể tương tác với nhau bằng cách ”truyền thông điệp”"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng các câu truy vấn, query, để yêu cầu máy tính thực hiện một công việc."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          183
+        ],
+        "section": "Quiz 0801",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/7f83022eca2310a24a7a794f945d86db5d18bb48b92458d21b34c519f8ad1931.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 183
+        },
+        {
+          "src": "/api/subjects/CNPM/media/128dbb34ed4c3dd8eb23ac95d263e5a9bff1b41e6f1d84fdc7a67880ecc8a9df.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 183
+        },
+        {
+          "src": "/api/subjects/CNPM/media/e9feed41cde8d5b0f3e79cb7188ec175dc2d9701e88daef63fc4d2d7c397591f.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 183
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-325",
+      "chapterId": "chuong-8",
+      "prompt": "Vai trò của bước xây dựng phần mềm trong quy trình thác nước (waterfall) là lớn hơn hay nhỏ hơn các quy trình khác như (Scrum hay Spiral)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhỏ hơn"
+        },
+        {
+          "id": "B",
+          "text": "Như nhau"
+        },
+        {
+          "id": "C",
+          "text": "Lớn hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          183
+        ],
+        "section": "Quiz 0801",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-326",
+      "chapterId": "chuong-8",
+      "prompt": "Việc mã nguồn có phong cách lập trình tốt có thể giúp giảm chi phí phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          185
+        ],
+        "section": "Quiz 0802",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-327",
+      "chapterId": "chuong-8",
+      "prompt": "Việc mã nguồn có phong cách lập trình tốt có thể giúp cải thiện hiệu năng của chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          185
+        ],
+        "section": "Quiz 0802",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-328",
+      "chapterId": "chuong-8",
+      "prompt": "Chú thích cho một hàm nên...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả hàm làm gì? (WHAT)"
+        },
+        {
+          "id": "B",
+          "text": "Mô tả tại sao phải có hàm này? (WHY)"
+        },
+        {
+          "id": "C",
+          "text": "Mô tả khi nào cần gọi hàm này? (WHEN)"
+        },
+        {
+          "id": "D",
+          "text": "Mô tả hàm làm như thế nào? (HOW)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          186
+        ],
+        "section": "Quiz 0802",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-329",
+      "chapterId": "chuong-8",
+      "prompt": "Vì sao lại ví “phong cách lập trình” tương tự như “thời trang” trong lập trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì các đoạn chú thích mã nguồn có thể được sử dụng để minh họa bằng các họa tiết, giúp mã nguồn đẹp mắt hơn."
+        },
+        {
+          "id": "B",
+          "text": "Chúng ta có thể áp dụng các khái niệm trong thiết kế thời trang vào trong phát triển phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Không bắt buộc phải theo phong cách lập trình hay ăn mặc hợp thời trang, tuy nhiên việc tuân theo các quy ước sẽ mang lại các hiệu quả nhất định."
+        },
+        {
+          "id": "D",
+          "text": "Việc lập trình theo “phong cách” sẽ giúp phát triển các phần mềm hỗ trợ thời trang."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          186
+        ],
+        "section": "Quiz 0802",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-330",
+      "chapterId": "chuong-8",
+      "prompt": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả"
+        },
+        {
+          "id": "B",
+          "text": "Chú thích cho từng dòng lệnh trong mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          186
+        ],
+        "section": "Quiz 0802",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-331",
+      "chapterId": "chuong-8",
+      "prompt": "Lợi ích của việc rà soát mã nguồn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm thiểu công sức phải làm lại"
+        },
+        {
+          "id": "B",
+          "text": "Phát hiện lỗi sớm"
+        },
+        {
+          "id": "C",
+          "text": "Chia sẻ tri thức"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          188
+        ],
+        "section": "Quiz 0803",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-332",
+      "chapterId": "chuong-8",
+      "prompt": "Tái cấu trúc mã nguồn được thực hiện khi mã nguồn chương trình có lỗi hoặc chưa hoàn thiện, cần phải bổ sung thêm các tính năng mới hoặc sửa lỗi cho chương trình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          188
+        ],
+        "section": "Quiz 0803",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-333",
+      "chapterId": "chuong-8",
+      "prompt": "Tái cấu trúc mã nguồn có thể tạo ra các lỗi mới cho chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          189
+        ],
+        "section": "Quiz 0803",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-334",
+      "chapterId": "chuong-8",
+      "prompt": "Check-list của tái cấu trúc mã nguồn KHÔNG bao gồm yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pass tất cả các kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Code đã dễ đọc, dễ hiểu hơn chưa?"
+        },
+        {
+          "id": "C",
+          "text": "Tuân thủ các quy tắc viết mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Không có chức năng mới nào được thêm vào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          189
+        ],
+        "section": "Quiz 0803",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-335",
+      "chapterId": "chuong-8",
+      "prompt": "Các khái niệm ”lớp lười”, ”mã trùng lặp”, ”phương thức dài”... là dấu hiệu của?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã nguồn có lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn cần tái cấu trúc"
+        },
+        {
+          "id": "C",
+          "text": "Mã nguồn cần rà soát"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn ”bốc mùi”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          189
+        ],
+        "section": "Quiz 0803",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-336",
+      "chapterId": "chuong-8",
+      "prompt": "Theo nguyên tắc tái cấu trúc mã nguồn của Java, dấu ngoặc nhọn mở một block mới nên được viết ở...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dòng tiếp theo sau khai báo, thẳng lề với các khối lệnh của block"
+        },
+        {
+          "id": "B",
+          "text": "Dòng tiếp theo sau khai báo, cùng dòng với các khối lệnh của block"
+        },
+        {
+          "id": "C",
+          "text": "Cùng dòng với khai báo"
+        },
+        {
+          "id": "D",
+          "text": "Dòng tiếp theo sau khai báo, thẳng lề với khai báo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          191
+        ],
+        "section": "Quiz 0804",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-337",
+      "chapterId": "chuong-8",
+      "prompt": "Đầu mỗi tệp mã nguồn, chú thích nên mô tả...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả ngắn gọn về những gì chương trình sẽ thực hiện"
+        },
+        {
+          "id": "B",
+          "text": "Tên lớp"
+        },
+        {
+          "id": "C",
+          "text": "Tên người lập trình"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những mô tả trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          191
+        ],
+        "section": "Quiz 0804",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-338",
+      "chapterId": "chuong-8",
+      "prompt": "Tên phương thức theo nguyên tắc tái cấu trúc mã nguồn của Java là động từ, và...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "viết hoa các chữ cái đầu của từ, riêng từ đầu tiên viết thường"
+        },
+        {
+          "id": "B",
+          "text": "được viết toàn bộ bằng chữ thường"
+        },
+        {
+          "id": "C",
+          "text": "viết hoa các chữ cái đầu của từ, thay khoảng trắng bằng dấu gạch dưới"
+        },
+        {
+          "id": "D",
+          "text": "viết hoa các chữ cái đầu của từ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          192
+        ],
+        "section": "Quiz 0804",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-339",
+      "chapterId": "chuong-8",
+      "prompt": "Kỹ thuật tái cấu trúc mã nguồn sử dụng Null Object được sử dụng khi nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong mã nguồn có rất nhiều đối tượng mang giá trị null"
+        },
+        {
+          "id": "B",
+          "text": "Trong mã nguồn có nhiều phương thức trả về null"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các trường hợp trên"
+        },
+        {
+          "id": "D",
+          "text": "Trong mã nguồn có rất nhiều kiểm tra đối tượng có phải null hay không"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          192
+        ],
+        "section": "Quiz 0804",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/432e6418c790a80a348636a0dcabb2bd613ca73d3ded61633f582a4ae4dab8f2.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 192
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-340",
+      "chapterId": "chuong-8",
+      "prompt": "Chúng ta sử dụng /// hoặc /** để bắt đầu chú thích trước các phương thức là để...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "vô hiệu hóa toàn bộ phương thức đó"
+        },
+        {
+          "id": "B",
+          "text": "các IDE tái cấu trúc mã nguồn cho phương thức"
+        },
+        {
+          "id": "C",
+          "text": "các IDE kiểm tra quy ước viết mã của phương thức"
+        },
+        {
+          "id": "D",
+          "text": "các IDE tự động sinh ra các gợi ý để viết chú thích cho phương thức"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          192
+        ],
+        "section": "Quiz 0804",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-341",
+      "chapterId": "chuong-8",
+      "prompt": "Lợi ích của việc rà soát mã nguồn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chia sẻ tri thức"
+        },
+        {
+          "id": "B",
+          "text": "Giảm thiểu công sức phải làm lại"
+        },
+        {
+          "id": "C",
+          "text": "Phát hiện lỗi sớm"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          194
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-342",
+      "chapterId": "chuong-8",
+      "prompt": "Đầu mỗi tệp mã nguồn, chú thích nên mô tả...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả những mô tả trên"
+        },
+        {
+          "id": "B",
+          "text": "Mô tả ngắn gọn về những gì chương trình sẽ thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "Tên lớp"
+        },
+        {
+          "id": "D",
+          "text": "Tên người lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          194
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0e5f777b9f863413e9c2833d2f211aee6831c6f4cbbb096bf24f918d6e40f1b0.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 194
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-343",
+      "chapterId": "chuong-8",
+      "prompt": "Chúng ta sử dụng /// hoặc /** để bắt đầu chú thích trước các phương thức là để...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "các IDE kiểm tra quy ước viết mã của phương thức"
+        },
+        {
+          "id": "B",
+          "text": "vô hiệu hóa toàn bộ phương thức đó"
+        },
+        {
+          "id": "C",
+          "text": "các IDE tái cấu trúc mã nguồn cho phương thức"
+        },
+        {
+          "id": "D",
+          "text": "các IDE tự động sinh ra các gợi ý để viết chú thích cho phương thức"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          195
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-344",
+      "chapterId": "chuong-8",
+      "prompt": "Các khái niệm ”lớp lười”, ”mã trùng lặp”, ”phương thức dài”... là dấu hiệu của?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã nguồn ”bốc mùi”"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn có lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Mã nguồn cần rà soát"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn cần tái cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          195
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-345",
+      "chapterId": "chuong-8",
+      "prompt": "Tên phương thức theo nguyên tắc tái cấu trúc mã nguồn của Java là động từ, và...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "được viết toàn bộ bằng chữ thường"
+        },
+        {
+          "id": "B",
+          "text": "viết hoa các chữ cái đầu của từ, riêng từ đầu tiên viết thường"
+        },
+        {
+          "id": "C",
+          "text": "viết hoa các chữ cái đầu của từ, thay khoảng trắng bằng dấu gạch dưới"
+        },
+        {
+          "id": "D",
+          "text": "viết hoa các chữ cái đầu của từ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          195
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-346",
+      "chapterId": "chuong-8",
+      "prompt": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết"
+        },
+        {
+          "id": "B",
+          "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả"
+        },
+        {
+          "id": "C",
+          "text": "Chú thích cho từng dòng lệnh trong mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          196
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-347",
+      "chapterId": "chuong-8",
+      "prompt": "Theo nguyên tắc tái cấu trúc mã nguồn của Java, dấu ngoặc nhọn mở một block mới nên được viết ở...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cùng dòng với khai báo"
+        },
+        {
+          "id": "B",
+          "text": "Dòng tiếp theo sau khai báo, thẳng lề với các khối lệnh của block"
+        },
+        {
+          "id": "C",
+          "text": "Dòng tiếp theo sau khai báo, cùng dòng với các khối lệnh của block"
+        },
+        {
+          "id": "D",
+          "text": "Dòng tiếp theo sau khai báo, thẳng lề với khai báo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          196
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-348",
+      "chapterId": "chuong-8",
+      "prompt": "Check-list của tái cấu trúc mã nguồn KHÔNG bao gồm yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có chức năng mới nào được thêm vào"
+        },
+        {
+          "id": "B",
+          "text": "Pass tất cả các kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Tuân thủ các quy tắc viết mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Code đã dễ đọc, dễ hiểu hơn chưa?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          196
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-349",
+      "chapterId": "chuong-8",
+      "prompt": "Việc này sau đây là KHÔNG được khuyến khích khi xây dựng một hệ thống lớn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coi mỗi module như một chương trình độc lập không liên kết đến các module khác"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng các framework hay thư viện có sẵn"
+        },
+        {
+          "id": "C",
+          "text": "Tuân thủ theo các thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Nắm vững cấu trúc dữ liệu và giải thuật"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          197
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-350",
+      "chapterId": "chuong-8",
+      "prompt": "Vì sao lại ví “phong cách lập trình” tương tự như “thời trang” trong lập trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Việc lập trình theo “phong cách” sẽ giúp phát triển các phần mềm hỗ trợ thời trang."
+        },
+        {
+          "id": "B",
+          "text": "Chúng ta có thể áp dụng các khái niệm trong thiết kế thời trang vào trong phát triển phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Vì các đoạn chú thích mã nguồn có thể được sử dụng để minh họa bằng các họa tiết, giúp mã nguồn đẹp mắt hơn."
+        },
+        {
+          "id": "D",
+          "text": "Không bắt buộc phải theo phong cách lập trình hay ăn mặc hợp thời trang, tuy nhiên việc tuân theo các quy ước sẽ mang lại các hiệu quả nhất định."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          197
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-351",
+      "chapterId": "chuong-8",
+      "prompt": "Việc mã nguồn có phong cách lập trình tốt có thể giúp giảm chi phí phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          197
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-352",
+      "chapterId": "chuong-8",
+      "prompt": "Trong hai loại mô thức lập trình, Imperative Paradigm và Declarative Paradigm, định nghĩa về Declarative Paradigm là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình viên đưa ra các đặc điểm của kết quả muốn có"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình viên cung cấp cho máy tính từng bước để hướng dẫn máy tính làm một công việc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          198
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-353",
+      "chapterId": "chuong-8",
+      "prompt": "Lựa chọn nào sau đây KHÔNG PHẢI là một mục tiêu của việc xây dựng phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện các tác vụ theo chỉ định của thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Giảm chi phí của các giai đoạn kiểm thử và bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Biên soạn tài liệu đi kèm với mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Làm cho mã nguồn dễ đọc, dễ hiểu hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          198
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "13"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ea12e1c0bc1a57328de6de293533c7ad90edf7da1a7b9effd6bf1cc3735245e5.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 198
+        },
+        {
+          "src": "/api/subjects/CNPM/media/dd6b9f0ddd5e3c39d472d66a2713c5be696e54c01f54d445bc2f9c52a17b05d3.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 198
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-354",
+      "chapterId": "chuong-8",
+      "prompt": "Tái cấu trúc mã nguồn được thực hiện khi mã nguồn chương trình có lỗi hoặc chưa hoàn thiện, cần phải bổ sung thêm các tính năng mới hoặc sửa lỗi cho chương trình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          198
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-355",
+      "chapterId": "chuong-8",
+      "prompt": "Tái cấu trúc mã nguồn có thể tạo ra các lỗi mới cho chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          199
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-356",
+      "chapterId": "chuong-8",
+      "prompt": "Kỹ thuật tái cấu trúc mã nguồn sử dụng Null Object được sử dụng khi nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các trường hợp trên"
+        },
+        {
+          "id": "B",
+          "text": "Trong mã nguồn có rất nhiều kiểm tra đối tượng có phải null hay không"
+        },
+        {
+          "id": "C",
+          "text": "Trong mã nguồn có rất nhiều đối tượng mang giá trị null"
+        },
+        {
+          "id": "D",
+          "text": "Trong mã nguồn có nhiều phương thức trả về null"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          199
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "16"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ad3f267f8791d2258c795c50972d9dda71359a533d70fe50b0ca886846b53216.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 199
+        },
+        {
+          "src": "/api/subjects/CNPM/media/6e4560a103ab7f02aac613e2ccbb83b0bf271bc7f55ccf013dc7cecc4283badc.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 199
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-357",
+      "chapterId": "chuong-8",
+      "prompt": "Vai trò của bước xây dựng phần mềm trong quy trình thác nước (waterfall) là lớn hơn hay nhỏ hơn các quy trình khác như (Scrum hay Spiral)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớn hơn"
+        },
+        {
+          "id": "B",
+          "text": "Như nhau"
+        },
+        {
+          "id": "C",
+          "text": "Nhỏ hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          199
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-358",
+      "chapterId": "chuong-8",
+      "prompt": "Trong các loại mô thức lập trình, Procedural paradigm, Structured paradigm, Object-oriented paradigm, và Database oriented paradigm: định nghĩa về Structured paradigm là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng các câu truy vấn, query, để yêu cầu máy tính thực hiện một công việc."
+        },
+        {
+          "id": "B",
+          "text": "Các câu lệnh được tổ chức một cách có cấu trúc (vd. thành các hàm), tương tự như tư tưởng ”chia để trị”"
+        },
+        {
+          "id": "C",
+          "text": "Các thành phần của một chương trình được coi là các đối tượng, và có thể tương tác với nhau bằng cách ”truyền thông điệp”"
+        },
+        {
+          "id": "D",
+          "text": "Các câu lệnh được đưa ra lần lượt"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          200
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-359",
+      "chapterId": "chuong-8",
+      "prompt": "Chú thích cho một hàm nên...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả hàm làm như thế nào? (HOW)"
+        },
+        {
+          "id": "B",
+          "text": "Mô tả tại sao phải có hàm này? (WHY)"
+        },
+        {
+          "id": "C",
+          "text": "Mô tả khi nào cần gọi hàm này? (WHEN)"
+        },
+        {
+          "id": "D",
+          "text": "Mô tả hàm làm gì? (WHAT)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          200
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/524a254588381a6165625b4833de830f9c2ec82d718d9921b026a5bf38774ccb.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 200
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-360",
+      "chapterId": "chuong-8",
+      "prompt": "Việc mã nguồn có phong cách lập trình tốt có thể giúp cải thiện hiệu năng của chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          200
+        ],
+        "section": "Quiz Kết thúc chương 8",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-321": [
+      "B"
+    ],
+    "tn-09-322": [
+      "B"
+    ],
+    "tn-09-323": [
+      "B"
+    ],
+    "tn-09-324": [
+      "B"
+    ],
+    "tn-09-325": [
+      "A"
+    ],
+    "tn-09-326": [
+      "A"
+    ],
+    "tn-09-327": [
+      "A"
+    ],
+    "tn-09-328": [
+      "A"
+    ],
+    "tn-09-329": [
+      "C"
+    ],
+    "tn-09-330": [
+      "B"
+    ],
+    "tn-09-331": [
+      "D"
+    ],
+    "tn-09-332": [
+      "A"
+    ],
+    "tn-09-333": [
+      "A"
+    ],
+    "tn-09-334": [
+      "C"
+    ],
+    "tn-09-335": [
+      "D"
+    ],
+    "tn-09-336": [
+      "C"
+    ],
+    "tn-09-337": [
+      "D"
+    ],
+    "tn-09-338": [
+      "A"
+    ],
+    "tn-09-339": [
+      "D"
+    ],
+    "tn-09-340": [
+      "D"
+    ],
+    "tn-09-341": [
+      "D"
+    ],
+    "tn-09-342": [
+      "A"
+    ],
+    "tn-09-343": [
+      "D"
+    ],
+    "tn-09-344": [
+      "A"
+    ],
+    "tn-09-345": [
+      "B"
+    ],
+    "tn-09-346": [
+      "C"
+    ],
+    "tn-09-347": [
+      "A"
+    ],
+    "tn-09-348": [
+      "C"
+    ],
+    "tn-09-349": [
+      "A"
+    ],
+    "tn-09-350": [
+      "D"
+    ],
+    "tn-09-351": [
+      "A"
+    ],
+    "tn-09-352": [
+      "B"
+    ],
+    "tn-09-353": [
+      "C"
+    ],
+    "tn-09-354": [
+      "B"
+    ],
+    "tn-09-355": [
+      "A"
+    ],
+    "tn-09-356": [
+      "B"
+    ],
+    "tn-09-357": [
+      "C"
+    ],
+    "tn-09-358": [
+      "B"
+    ],
+    "tn-09-359": [
+      "D"
+    ],
+    "tn-09-360": [
+      "A"
+    ]
+  }
+}

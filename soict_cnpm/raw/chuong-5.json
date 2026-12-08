@@ -1,0 +1,1466 @@
+{
+  "id": "c7e7bc738b963a2f21a5d73c6482f61d",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-5",
+  "mode": "chapter",
+  "updatedAt": 1796701291,
+  "submittedAt": 1796701291,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-156",
+      "chapterId": "chuong-5",
+      "prompt": "Những thay đổi của phần mềm có thể là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi yêu cầu người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi yêu cầu nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi trong nhóm phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          80
+        ],
+        "section": "Quiz 0501",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-157",
+      "chapterId": "chuong-5",
+      "prompt": "Lựa chọn nào có thể được chỉ định để quản lý cấu hình trong quy trình quản lý cấu hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Design specification, Activity diagrams"
+        },
+        {
+          "id": "B",
+          "text": "Source Code, Test Plan, Test Script, Test results"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Project plan, Requirement specification, Class diagrams"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          80
+        ],
+        "section": "Quiz 0501",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-158",
+      "chapterId": "chuong-5",
+      "prompt": "Lựa chọn nào phù hợp cho mô tả về ”gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong và sau quá trình kỹ thuật phần mềm”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý nhà thầu phụ"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý cấu hình phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý rủi ro dự án phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Lập kế hoạch dự án phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          81
+        ],
+        "section": "Quiz 0501",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-159",
+      "chapterId": "chuong-5",
+      "prompt": "Thay đổi của phần mềm có thể ảnh hưởng đến các sản phẩm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế hoạch dự án"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Các tài liệu trong quá trình phát triển phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          81
+        ],
+        "section": "Quiz 0501",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-160",
+      "chapterId": "chuong-5",
+      "prompt": "Mô tả nào sau đây không thể hiện sự tiến hóa của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiều yếu tố khác nhau được tạo ra trong suốt thời gian của dự án"
+        },
+        {
+          "id": "B",
+          "text": "Các thành viên của nhóm dự án làm việc đồng thời trên phần mềm đang thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm có thể thay đổi liên tục"
+        },
+        {
+          "id": "D",
+          "text": "Các sản phẩm được tạo ra trong quá trình phát triển phần mềm chỉ có một phiên bản duy nhất"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          81
+        ],
+        "section": "Quiz 0501",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-161",
+      "chapterId": "chuong-5",
+      "prompt": "Vai trò chịu trách nhiệm xác định các mục cấu hình và xác định các thủ tục để tạo các sự tăng trưởng và các bản phát hành?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "B",
+          "text": "Ban kiểm soát thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Lập trình viên"
+        },
+        {
+          "id": "D",
+          "text": "Người quản lý cấu hình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          83
+        ],
+        "section": "Quiz 0502",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-162",
+      "chapterId": "chuong-5",
+      "prompt": "Nhận dạng mục cấu hình là một phần thiết yếu của quản lý cấu hình phần mềm. Mô tả nào phù hợp về nhận dạng mục cấu hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo rằng tại một thời điểm chỉ có một người đang trong quá trình tạo phiên bản mới cho một nhánh (branch) cụ thể"
+        },
+        {
+          "id": "B",
+          "text": "Phát hiện sự không nhất quán trong quá trình phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp thông tin lịch sử về nỗ lực phát triển và bảo trì trong suốt vòng đời của sản phẩm"
+        },
+        {
+          "id": "D",
+          "text": "Mục cấu hình có một tập hợp các đặc trưng riêng biệt giúp xác định nó một cách duy nhất"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          83
+        ],
+        "section": "Quiz 0502",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-163",
+      "chapterId": "chuong-5",
+      "prompt": "Lựa chọn nào đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại đều không đúng"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm soát phiên bản (Version control)"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm toán cấu hình (Configuration audit)"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm soát thay đổi (Change control)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          84
+        ],
+        "section": "Quiz 0502",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-164",
+      "chapterId": "chuong-5",
+      "prompt": "Kiểm soát thay đổi (Change control) có thể được kích hoạt bởi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thay đổi yêu cầu của khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Các lỗi được tìm thấy trong quá trình kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Phát hiện sự không nhất quán trong quá trình phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          84
+        ],
+        "section": "Quiz 0502",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-165",
+      "chapterId": "chuong-5",
+      "prompt": "Phương án nào phù hợp với mô tả về hoạt động đánh giá cấu hình phần mềm bổ sung cho việc xét duyệt kỹ thuật và đảm bảo rằng thay đổi đã được thực hiện đúng cách?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm soát thay đổi (Change control)"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm toán cấu hình (Configuration audit)"
+        },
+        {
+          "id": "C",
+          "text": "Báo cáo trạng thái cấu hình (Configuration status reporting)"
+        },
+        {
+          "id": "D",
+          "text": "Nhận dạng mục cấu hình (Configuration item identification)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          84
+        ],
+        "section": "Quiz 0502",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-166",
+      "chapterId": "chuong-5",
+      "prompt": "Phát biểu nào sau đây là không chính xác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một không gian làm việc (workspace) có thể bắt nguồn từ một kho lưu trữ (repository)"
+        },
+        {
+          "id": "B",
+          "text": "Kho lưu trữ dự án (repository) duy trì phiên bản ”chính” của tất cả các thành phần phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Một không gian làm việc (workspace) có thể bắt nguồn từ cấu hình được bảo tồn của một không gian làm việc khác"
+        },
+        {
+          "id": "D",
+          "text": "Duy trì một hệ thống tệp (file system) dưới dạng vùng làm việc sẽ tiết kiệm không gian hơn so với sử dụng không gian làm việc (workspace)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          86
+        ],
+        "section": "Quiz 0503",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-167",
+      "chapterId": "chuong-5",
+      "prompt": "Phân nhánh phiên bản (version branching) được sử dụng cho?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi đồng thời trên các thành phần mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển thử nghiệm tính năng mới của phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Đường phát triển độc lập của các lập trình viên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          86
+        ],
+        "section": "Quiz 0503",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-168",
+      "chapterId": "chuong-5",
+      "prompt": "Trong quá trình làm việc với công cụ quản lý phiên bản, chuỗi hoạt động nào là phù hợp để chỉnh sửa tệp mã nguồn hiện có?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check-out, sửa đổi bản sao của tệp mã nguồn trên máy cục bộ và check-in"
+        },
+        {
+          "id": "B",
+          "text": "Check-in, sửa đổi bản sao của tệp mã nguồn trên máy cục bộ và check-out"
+        },
+        {
+          "id": "C",
+          "text": "Check-out, thực hiện sửa đổi tệp mã nguồn ở phía máy chủ và check-in"
+        },
+        {
+          "id": "D",
+          "text": "Check-in, thực hiện sửa đổi tệp mã nguồn ở phía máy chủ và check-out"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          87
+        ],
+        "section": "Quiz 0503",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-169",
+      "chapterId": "chuong-5",
+      "prompt": "Trong các hệ thống quản lý phiên bản, lựa chọn nào mô tả phù hợp cho thao tác check-in?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà phát triển hoàn thành các thay đổi của mình trên không gian làm việc riêng, các thành phần đã thay đổi sẽ được trả lại vào kho lưu trữ"
+        },
+        {
+          "id": "B",
+          "text": "Nhà phát triển sao chép những thành phần cần sử dụng hoặc sửa đổi từ kho lưu trữ vào không gian làm việc riêng"
+        },
+        {
+          "id": "C",
+          "text": "Các lựa chọn còn lại đều không đúng"
+        },
+        {
+          "id": "D",
+          "text": "Hợp nhất các nhánh phiên bản để tạo phiên bản mới của thành phần bao gồm tất cả các thay đổi đã được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          87
+        ],
+        "section": "Quiz 0503",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-170",
+      "chapterId": "chuong-5",
+      "prompt": "Trong hệ thống quản lý phiên bản, các hoạt động phân nhánh và hợp nhất phiên bản (version branching and merging) được thể hiện bằng cấu trúc được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các lựa chọn còn lại đều không đúng"
+        },
+        {
+          "id": "B",
+          "text": "Version Graph"
+        },
+        {
+          "id": "C",
+          "text": "History Tree"
+        },
+        {
+          "id": "D",
+          "text": "Structure Chart"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          88
+        ],
+        "section": "Quiz 0503",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-171",
+      "chapterId": "chuong-5",
+      "prompt": "Git là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một nền tảng kho lưu trữ (repository) từ xa"
+        },
+        {
+          "id": "B",
+          "text": "Một hệ thống kiểm soát phiên bản"
+        },
+        {
+          "id": "C",
+          "text": "Tên gọi tắt của GitHub"
+        },
+        {
+          "id": "D",
+          "text": "Một ngôn ngữ lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          89
+        ],
+        "section": "Quiz 0504",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-172",
+      "chapterId": "chuong-5",
+      "prompt": "Một chức năng phần mềm đã được lập trình viên xây dựng không chính xác. Tính năng nào của công cụ quản lý phiên bản có thể được sử dụng để theo vết người lập trình và phiên bản được phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "History log"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Branching"
+        },
+        {
+          "id": "D",
+          "text": "Merging"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          89
+        ],
+        "section": "Quiz 0504",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-173",
+      "chapterId": "chuong-5",
+      "prompt": "Điều nào sau đây cần được xem xét khi lựa chọn công cụ quản lý cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu phần cứng"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Môi trường phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Hỗ trợ hệ điều hành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          90
+        ],
+        "section": "Quiz 0504",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-174",
+      "chapterId": "chuong-5",
+      "prompt": "Cơ chế làm việc của hệ thống quản lý phiên bản Git?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Git không lưu trữ những thay đổi được thực hiện đối với từng tệp theo thời gian mà ghi đè dữ liệu lên tệp cũ"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các phương án còn lại đều không đúng"
+        },
+        {
+          "id": "C",
+          "text": "Git lưu trữ dữ liệu như một luồng các ảnh chụp nhanh (stream of snapshots) trạng thái của dự án theo thời gian"
+        },
+        {
+          "id": "D",
+          "text": "Git lưu trữ dữ liệu dưới dạng một tập hợp các tệp và những thay đổi được thực hiện đối với từng tệp theo thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          90
+        ],
+        "section": "Quiz 0504",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-175",
+      "chapterId": "chuong-5",
+      "prompt": "Lựa chọn nào phù hợp với mô tả về vùng tổ chức hay khu vực trung gian (staging area) trong hệ thống quản lý phiên bản Git?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khu vực này là nơi Git lưu trữ siêu dữ liệu và cơ sở dữ liệu đối tượng cho dự án. Đây là thứ được sao chép khi thực hiện lệnh clone kho lưu trữ từ máy tính khác hoặc kho lưu trữ từ xa trên đám mây"
+        },
+        {
+          "id": "B",
+          "text": "Khu vực sẽ lưu trữ những thay đổi trên tập tin để nó có thể được commit"
+        },
+        {
+          "id": "C",
+          "text": "Khu vực các nhà phát triển làm việc trực tiếp để thay đổi, cập nhật tệp tin"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các phương án còn lại đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          91
+        ],
+        "section": "Quiz 0504",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-176",
+      "chapterId": "chuong-5",
+      "prompt": "Trong hệ thống quản lý phiên bản, thao tác nào đảm bảo rằng những thay đổi trên một tệp mã nguồn được thực hiện bởi một nhà phát triển sẽ có sẵn cho tất cả những nhà phát triển khác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Branching"
+        },
+        {
+          "id": "B",
+          "text": "Check-out"
+        },
+        {
+          "id": "C",
+          "text": "Check-in"
+        },
+        {
+          "id": "D",
+          "text": "Merging"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          92
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-177",
+      "chapterId": "chuong-5",
+      "prompt": "Các từ khóa có thể điền vào vị trí A, B theo thứ tự trong hình minh họa các thao tác của hệ thống quản lý phiên bản?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "check-in, check-out"
+        },
+        {
+          "id": "B",
+          "text": "check-out, check-in"
+        },
+        {
+          "id": "C",
+          "text": "copy, paste"
+        },
+        {
+          "id": "D",
+          "text": "get, set"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          93
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/61ce83d8e6595deaca7071e1b0d22514184a6fcd2bc0d1de1f2b218cfd384703.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 93
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-178",
+      "chapterId": "chuong-5",
+      "prompt": "Mục đích chính của việc báo cáo trạng thái cấu hình / kiểm kê trạng thái là để?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cung cấp một hoặc nhiều mục cấu hình phần mềm và sự chấp thuận của các mục cấu hình thu được thông qua đánh giá kỹ thuật chính thức"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá hiệu suất của các nhà phát triển phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo rằng thông tin thay đổi được truyền đạt giữa tất cả những người có liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo rằng việc kiểm soát của bên thứ ba được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          93
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-179",
+      "chapterId": "chuong-5",
+      "prompt": "Phương án nào có thể được xác định là mục cấu hình phần mềm (Software Configuration Item)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trình điều khiển cho các trường hợp kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu đặc tả yêu cầu phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Tài liệu thiết kế phần mềm, tài liệu hướng dẫn sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          94
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-180",
+      "chapterId": "chuong-5",
+      "prompt": "Câu lệnh trong Git để đặt email người dùng cho kho lưu trữ hiện tại là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git email.user"
+        },
+        {
+          "id": "B",
+          "text": "git email"
+        },
+        {
+          "id": "C",
+          "text": "git config email"
+        },
+        {
+          "id": "D",
+          "text": "git config user.email"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          94
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-181",
+      "chapterId": "chuong-5",
+      "prompt": "Quản lý cấu hình phần mềm (SCM) nằm trong các hoạt động bao trùm (umbrella activities)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          94
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-182",
+      "chapterId": "chuong-5",
+      "prompt": "Đặc trưng của hệ thống kiểm soát phiên bản?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng các cơ chế lưu trữ phiên bản hiệu quả"
+        },
+        {
+          "id": "C",
+          "text": "Ghi lại lịch sử thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Định danh phiên bản và bản phát hành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          95
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-183",
+      "chapterId": "chuong-5",
+      "prompt": "Trong khóa học này, thuật ngữ SCM là viết tắt cho?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Software Configuration Management"
+        },
+        {
+          "id": "B",
+          "text": "System Crossover Management"
+        },
+        {
+          "id": "C",
+          "text": "Supply Chain Management"
+        },
+        {
+          "id": "D",
+          "text": "Software Change Management"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          95
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-184",
+      "chapterId": "chuong-5",
+      "prompt": "Quản lý cấu hình hỗ trợ kiểm soát thay đổi bằng cách?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh"
+        },
+        {
+          "id": "B",
+          "text": "Xác định xu hướng và nguyên nhân gốc rễ"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá tác động của lỗi dịch vụ và tìm kiếm nguyên nhân liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Đánh giá chi phí và tác động liên quan đến sự thay đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          95
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-185",
+      "chapterId": "chuong-5",
+      "prompt": "Câu lệnh để thu được thông tin phiên bản Git đã cài đặt là gì?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "getGitVersion"
+        },
+        {
+          "id": "B",
+          "text": "git help version"
+        },
+        {
+          "id": "C",
+          "text": "gitVersion"
+        },
+        {
+          "id": "D",
+          "text": "git –version"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          96
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-186",
+      "chapterId": "chuong-5",
+      "prompt": "Trong hệ thống quản lý phiên bản Git, mô tả nào phù hợp cho trạng thái Staged của tệp tin?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại đều không đúng"
+        },
+        {
+          "id": "B",
+          "text": "Đánh dấu tệp tin đã được chỉnh sửa trong phiên bản hiện tại để đưa vào snapshot lần commit tiếp theo"
+        },
+        {
+          "id": "C",
+          "text": "Dữ liệu (các thay đổi) đã được lưu trữ an toàn trong kho lưu trữ cục bộ"
+        },
+        {
+          "id": "D",
+          "text": "Tệp tin chưa được theo dõi phiên bản"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          96
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-187",
+      "chapterId": "chuong-5",
+      "prompt": "Hệ thống quản lý phiên bản như hình minh họa được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống quản lý phiên bản phân tán"
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống chia sẻ tệp tin"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều không đúng"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống quản lý phiên bản tập trung"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          97
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/31215023e78efef086706857d104615361d0c431f905ad7e1a22a7228cedfd3a.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 97
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-188",
+      "chapterId": "chuong-5",
+      "prompt": "Phần mềm hiện tại đang phát hành phiên bản 2.0.0. Nhà phát triển đã thực hiện sửa một lỗi (bug) nhỏ trong mã nguồn nhằm khắc phục việc hiển thị không chính xác của một nút bấm trên giao diện. Định danh phiên bản nào phù hợp để gán cho phần mềm sau thao tác sửa lỗi này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3.0.0"
+        },
+        {
+          "id": "B",
+          "text": "2.0.1"
+        },
+        {
+          "id": "C",
+          "text": "1.2.1"
+        },
+        {
+          "id": "D",
+          "text": "2.1.0"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          97
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-189",
+      "chapterId": "chuong-5",
+      "prompt": "Khi một sản phẩm của quá trình phát triển phần mềm được xét duyệt chính thức trở thành baseline thì nó sẽ không được thay đổi tiếp sau đó?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          98
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-190",
+      "chapterId": "chuong-5",
+      "prompt": "Nhiệm vụ nào sau đây không phải là một phần của quản lý cấu hình phần mềm (SCM)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Project planning"
+        },
+        {
+          "id": "B",
+          "text": "Configuration status reporting"
+        },
+        {
+          "id": "C",
+          "text": "Version control"
+        },
+        {
+          "id": "D",
+          "text": "Change control"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          98
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-191",
+      "chapterId": "chuong-5",
+      "prompt": "Câu lệnh để lấy trạng thái hiện tại của kho lưu trữ trong Git là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git getStatus"
+        },
+        {
+          "id": "B",
+          "text": "–status git"
+        },
+        {
+          "id": "C",
+          "text": "git status"
+        },
+        {
+          "id": "D",
+          "text": "git config –status"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          98
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-192",
+      "chapterId": "chuong-5",
+      "prompt": "Phát triển phiên bản 1.2 của thực thể obj thành các phiên bản 1.3 và 2.0 như hình minh họa trong hệ thống quản lý phiên bản được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check-in"
+        },
+        {
+          "id": "B",
+          "text": "Merging"
+        },
+        {
+          "id": "C",
+          "text": "Check-out"
+        },
+        {
+          "id": "D",
+          "text": "Branching"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          99
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "17"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/3a2bddd232c57bbe1b1e6112c73133d119651cd0ade5b52c3311e40ca9480c26.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 99
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-193",
+      "chapterId": "chuong-5",
+      "prompt": "Thuật ngữ nào sau đây phù hợp nhất với phát biểu ”Sự kết hợp các nhánh phiên bản để tạo phiên bản mới của thành phần bao gồm tất cả các thay đổi đã được thực hiện”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Merging"
+        },
+        {
+          "id": "B",
+          "text": "Codeline"
+        },
+        {
+          "id": "C",
+          "text": "Branching"
+        },
+        {
+          "id": "D",
+          "text": "Baseline"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          99
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-194",
+      "chapterId": "chuong-5",
+      "prompt": "Mô tả nào thể hiện sự cần thiết của quản lý cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý cấu hình phần mềm cho phép các nhà phát triển theo dõi các thay đổi và khôi phục bất kỳ thay đổi nào khi gặp sự cố"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý cấu hình phần mềm truyền bá các thay đổi trong các phiên bản chỉ dành cho người quản lý dự án"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý cấu hình phần mềm yêu cầu các vai trò mới trong quy trình quản lý dự án"
+        },
+        {
+          "id": "D",
+          "text": "Các hoạt động trong quản lý cấu hình phần mềm làm cho quy trình phát triển phần mềm phức tạp hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          100
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-195",
+      "chapterId": "chuong-5",
+      "prompt": "Mô tả phù hợp cho việc tìm kiếm các mục cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các mục cấu hình phần mềm chỉ bao gồm các thông số phần cứng và cấu hình mạng cần thiết để triển khai vận hành phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Xác định một lược đồ đặt tên thực thể để định danh cho các mục cấu hình phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả mọi thực thể (các tệp tin, tài liệu,...) trong dự án đều cần được định cấu hình"
+        },
+        {
+          "id": "D",
+          "text": "Các mục cấu hình phần mềm chỉ bao gồm các tệp tin mã nguồn của phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          100
+        ],
+        "section": "Quiz Kết thúc chương 5",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-156": [
+      "C"
+    ],
+    "tn-09-157": [
+      "C"
+    ],
+    "tn-09-158": [
+      "B"
+    ],
+    "tn-09-159": [
+      "C"
+    ],
+    "tn-09-160": [
+      "D"
+    ],
+    "tn-09-161": [
+      "D"
+    ],
+    "tn-09-162": [
+      "D"
+    ],
+    "tn-09-163": [
+      "D"
+    ],
+    "tn-09-164": [
+      "C"
+    ],
+    "tn-09-165": [
+      "B"
+    ],
+    "tn-09-166": [
+      "D"
+    ],
+    "tn-09-167": [
+      "C"
+    ],
+    "tn-09-168": [
+      "A"
+    ],
+    "tn-09-169": [
+      "A"
+    ],
+    "tn-09-170": [
+      "B"
+    ],
+    "tn-09-171": [
+      "B"
+    ],
+    "tn-09-172": [
+      "A"
+    ],
+    "tn-09-173": [
+      "B"
+    ],
+    "tn-09-174": [
+      "C"
+    ],
+    "tn-09-175": [
+      "B"
+    ],
+    "tn-09-176": [
+      "C"
+    ],
+    "tn-09-177": [
+      "B"
+    ],
+    "tn-09-178": [
+      "C"
+    ],
+    "tn-09-179": [
+      "C"
+    ],
+    "tn-09-180": [
+      "D"
+    ],
+    "tn-09-181": [
+      "B"
+    ],
+    "tn-09-182": [
+      "A"
+    ],
+    "tn-09-183": [
+      "A"
+    ],
+    "tn-09-184": [
+      "D"
+    ],
+    "tn-09-185": [
+      "C",
+      "D"
+    ],
+    "tn-09-186": [
+      "B"
+    ],
+    "tn-09-187": [
+      "D"
+    ],
+    "tn-09-188": [
+      "B"
+    ],
+    "tn-09-189": [
+      "B"
+    ],
+    "tn-09-190": [
+      "A"
+    ],
+    "tn-09-191": [
+      "C"
+    ],
+    "tn-09-192": [
+      "D"
+    ],
+    "tn-09-193": [
+      "A"
+    ],
+    "tn-09-194": [
+      "A"
+    ],
+    "tn-09-195": [
+      "B"
+    ]
+  }
+}

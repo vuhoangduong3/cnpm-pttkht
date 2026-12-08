@@ -1,0 +1,1948 @@
+[
+  {
+    "src": "/api/subjects/SystemDesign/media/01e6bdb3f69a4cfe9daddc4ad458d8e8c8710755927e3a9f9c5748697a0cc2de.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/01e6bdb3f69a4cfe9daddc4ad458d8e8c8710755927e3a9f9c5748697a0cc2de.webp",
+    "local": "assets/554943854646948d8f8ef4c2.webp",
+    "bytes": 19604,
+    "sha256": "01e6bdb3f69a4cfe9daddc4ad458d8e8c8710755927e3a9f9c5748697a0cc2de"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/023c0d20b2121d8e7b8a8a37f480e01cc98797b599b5449f9c84dfe19a840367.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/023c0d20b2121d8e7b8a8a37f480e01cc98797b599b5449f9c84dfe19a840367.webp",
+    "local": "assets/45a814183ed28ccdd1e04a25.webp",
+    "bytes": 15696,
+    "sha256": "023c0d20b2121d8e7b8a8a37f480e01cc98797b599b5449f9c84dfe19a840367"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0449d1f598dd14f5728e9932081ec9e69d6711c15b05a8727d75114ffcb6c7ff.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0449d1f598dd14f5728e9932081ec9e69d6711c15b05a8727d75114ffcb6c7ff.webp",
+    "local": "assets/0121d9dab79a1ee1d93c7e18.webp",
+    "bytes": 6660,
+    "sha256": "0449d1f598dd14f5728e9932081ec9e69d6711c15b05a8727d75114ffcb6c7ff"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/04935169dab0ec57bdbbe39f9c2faf82e9af1670c7b6496c3e17d7df0d381522.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/04935169dab0ec57bdbbe39f9c2faf82e9af1670c7b6496c3e17d7df0d381522.webp",
+    "local": "assets/86484ebdac1a031c93892ed6.webp",
+    "bytes": 4336,
+    "sha256": "04935169dab0ec57bdbbe39f9c2faf82e9af1670c7b6496c3e17d7df0d381522"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/05255d21ecb2995c51cae14d81c3419fb0d2f958f307bc2e2adc792b8d46ee95.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/05255d21ecb2995c51cae14d81c3419fb0d2f958f307bc2e2adc792b8d46ee95.webp",
+    "local": "assets/d3d86c4ec5a608c0c02b8417.webp",
+    "bytes": 12924,
+    "sha256": "05255d21ecb2995c51cae14d81c3419fb0d2f958f307bc2e2adc792b8d46ee95"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/06b69294b731fa7c3905c0261e1e840e3180fb890fd9bca2568fad3f00f3d32a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/06b69294b731fa7c3905c0261e1e840e3180fb890fd9bca2568fad3f00f3d32a.webp",
+    "local": "assets/b9568386aa7a67e3c96d8900.webp",
+    "bytes": 10152,
+    "sha256": "06b69294b731fa7c3905c0261e1e840e3180fb890fd9bca2568fad3f00f3d32a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/06fe257ff6586e8a73cd1dff6cb750c0660a70807201a17b972f00614a69c2cd.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/06fe257ff6586e8a73cd1dff6cb750c0660a70807201a17b972f00614a69c2cd.webp",
+    "local": "assets/7eae33b286257f7138df8823.webp",
+    "bytes": 10696,
+    "sha256": "06fe257ff6586e8a73cd1dff6cb750c0660a70807201a17b972f00614a69c2cd"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/09bcb3357f7f09999892fdb65b35d110a4e6cb0a54f38982633a334c8dc04bc6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/09bcb3357f7f09999892fdb65b35d110a4e6cb0a54f38982633a334c8dc04bc6.webp",
+    "local": "assets/e6b8995f59667d1bda6c38ec.webp",
+    "bytes": 2284,
+    "sha256": "09bcb3357f7f09999892fdb65b35d110a4e6cb0a54f38982633a334c8dc04bc6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0a2a03f59db18d98b3d24c2e5daa3e70f8b41145466a856abbba67558f1021e4.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0a2a03f59db18d98b3d24c2e5daa3e70f8b41145466a856abbba67558f1021e4.webp",
+    "local": "assets/a4c562a30749b1cdffbc3237.webp",
+    "bytes": 3592,
+    "sha256": "0a2a03f59db18d98b3d24c2e5daa3e70f8b41145466a856abbba67558f1021e4"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0ceb24a8f8eddea84d6c79fff3e3a6830b09fa8f6c477bb98c542e0207536a1c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0ceb24a8f8eddea84d6c79fff3e3a6830b09fa8f6c477bb98c542e0207536a1c.webp",
+    "local": "assets/b9b2711ce1b446761adbeb43.webp",
+    "bytes": 10632,
+    "sha256": "0ceb24a8f8eddea84d6c79fff3e3a6830b09fa8f6c477bb98c542e0207536a1c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0dd9b48f522dc2a5035cea50c751f986b26c19abe6085dffe21cf7c7f34e101a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0dd9b48f522dc2a5035cea50c751f986b26c19abe6085dffe21cf7c7f34e101a.webp",
+    "local": "assets/ed7a4f2a74c3ac08dac46631.webp",
+    "bytes": 2002,
+    "sha256": "0dd9b48f522dc2a5035cea50c751f986b26c19abe6085dffe21cf7c7f34e101a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0e0e6f38d80cad55e3d95b6baf28e35bd9ad328f9455013b95b2c65964759d72.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0e0e6f38d80cad55e3d95b6baf28e35bd9ad328f9455013b95b2c65964759d72.webp",
+    "local": "assets/f8fa9ad927de3c74f35929bb.webp",
+    "bytes": 902,
+    "sha256": "0e0e6f38d80cad55e3d95b6baf28e35bd9ad328f9455013b95b2c65964759d72"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0f53d2c61a647f7f42b00e51c85aa86eaa3411321d93da898bf48308bb5f1dcb.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0f53d2c61a647f7f42b00e51c85aa86eaa3411321d93da898bf48308bb5f1dcb.webp",
+    "local": "assets/e89d653687e469dfba02a9f0.webp",
+    "bytes": 3146,
+    "sha256": "0f53d2c61a647f7f42b00e51c85aa86eaa3411321d93da898bf48308bb5f1dcb"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0fa68cad746eda8aed9853b524866b5ec307a36eaaee803aada9a0c8d38640c2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0fa68cad746eda8aed9853b524866b5ec307a36eaaee803aada9a0c8d38640c2.webp",
+    "local": "assets/b87a67309a7fcd6e4b9a6200.webp",
+    "bytes": 2598,
+    "sha256": "0fa68cad746eda8aed9853b524866b5ec307a36eaaee803aada9a0c8d38640c2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/0fadeede32a9fb03e0bcf535ca267f85f44757c203acc8419dcd898f2034fc76.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/0fadeede32a9fb03e0bcf535ca267f85f44757c203acc8419dcd898f2034fc76.webp",
+    "local": "assets/b811a63b3d5dada4836861cc.webp",
+    "bytes": 16710,
+    "sha256": "0fadeede32a9fb03e0bcf535ca267f85f44757c203acc8419dcd898f2034fc76"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1019f2db4a8277d79177c52f53ce760b50fc2e817580eda74b47ca0b5509707e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1019f2db4a8277d79177c52f53ce760b50fc2e817580eda74b47ca0b5509707e.webp",
+    "local": "assets/a3628cebcaae94bf5239e715.webp",
+    "bytes": 368,
+    "sha256": "1019f2db4a8277d79177c52f53ce760b50fc2e817580eda74b47ca0b5509707e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/109c8f0faf1dd47afebd51dbab4ea2536437e2eefa46dbd9d449b2b54cbfc7c3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/109c8f0faf1dd47afebd51dbab4ea2536437e2eefa46dbd9d449b2b54cbfc7c3.webp",
+    "local": "assets/12aaf03190ae2ad4e344e4e3.webp",
+    "bytes": 6760,
+    "sha256": "109c8f0faf1dd47afebd51dbab4ea2536437e2eefa46dbd9d449b2b54cbfc7c3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/11b21e4bc847e54aa28f1428f9d0b0d0e3828c0aaab56b53a8c334beb716f042.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/11b21e4bc847e54aa28f1428f9d0b0d0e3828c0aaab56b53a8c334beb716f042.webp",
+    "local": "assets/42d5393edbaecccc550e0705.webp",
+    "bytes": 8584,
+    "sha256": "11b21e4bc847e54aa28f1428f9d0b0d0e3828c0aaab56b53a8c334beb716f042"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/13427f0655ffe2faaf7098ff2a384296df8bcfbf2ec4b6e863c064fa35065c68.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/13427f0655ffe2faaf7098ff2a384296df8bcfbf2ec4b6e863c064fa35065c68.webp",
+    "local": "assets/4038760a5802f0767593674a.webp",
+    "bytes": 6030,
+    "sha256": "13427f0655ffe2faaf7098ff2a384296df8bcfbf2ec4b6e863c064fa35065c68"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/13ce5ae9d647bbe4e925ae2b5c14df9005687e176695a85f324eba8f313e2613.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/13ce5ae9d647bbe4e925ae2b5c14df9005687e176695a85f324eba8f313e2613.webp",
+    "local": "assets/9ec737ca42b6bb4e6bce480c.webp",
+    "bytes": 1386,
+    "sha256": "13ce5ae9d647bbe4e925ae2b5c14df9005687e176695a85f324eba8f313e2613"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/141f0583a45864c53e3bd3c84cd346c1bb40006226d0321c3b0ab26123fe46bf.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/141f0583a45864c53e3bd3c84cd346c1bb40006226d0321c3b0ab26123fe46bf.webp",
+    "local": "assets/d835de6d5346f4069f9129bd.webp",
+    "bytes": 14376,
+    "sha256": "141f0583a45864c53e3bd3c84cd346c1bb40006226d0321c3b0ab26123fe46bf"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/14efa632d7721c06e223cb1ef43c84a76892d4106c74d092f1e9d104e4863b4d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/14efa632d7721c06e223cb1ef43c84a76892d4106c74d092f1e9d104e4863b4d.webp",
+    "local": "assets/95552179a1bfd8b4c81c0462.webp",
+    "bytes": 12516,
+    "sha256": "14efa632d7721c06e223cb1ef43c84a76892d4106c74d092f1e9d104e4863b4d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/156f00f3ce190f2b6c85b28aba5e80f9f6f67dc197d840b4048c5c2dbe0056e2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/156f00f3ce190f2b6c85b28aba5e80f9f6f67dc197d840b4048c5c2dbe0056e2.webp",
+    "local": "assets/eb2f615c46cc19262d8e86cf.webp",
+    "bytes": 3570,
+    "sha256": "156f00f3ce190f2b6c85b28aba5e80f9f6f67dc197d840b4048c5c2dbe0056e2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1591a1c8c51088dd18d5691128099a848744c4855d7fa9ea925cc6585bd00442.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1591a1c8c51088dd18d5691128099a848744c4855d7fa9ea925cc6585bd00442.webp",
+    "local": "assets/0606f6c2d9f83b42680cd48d.webp",
+    "bytes": 4918,
+    "sha256": "1591a1c8c51088dd18d5691128099a848744c4855d7fa9ea925cc6585bd00442"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/15ecd827ddedfc6e40d910f8db0ea4befe13f5956db79d341528978a5fd29313.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/15ecd827ddedfc6e40d910f8db0ea4befe13f5956db79d341528978a5fd29313.webp",
+    "local": "assets/6f3c08ef254589966038b304.webp",
+    "bytes": 5992,
+    "sha256": "15ecd827ddedfc6e40d910f8db0ea4befe13f5956db79d341528978a5fd29313"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/17a1b0d8bcb021fa81b4c37269ff505c4ca82cc3dcc2a7e37580f021460a3c1c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/17a1b0d8bcb021fa81b4c37269ff505c4ca82cc3dcc2a7e37580f021460a3c1c.webp",
+    "local": "assets/de4cebb6f486dd97ef6d1345.webp",
+    "bytes": 2458,
+    "sha256": "17a1b0d8bcb021fa81b4c37269ff505c4ca82cc3dcc2a7e37580f021460a3c1c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1816ccd35dfec66ebe832fd6f3b3ab43d1f87cb102991771be926702078e305c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1816ccd35dfec66ebe832fd6f3b3ab43d1f87cb102991771be926702078e305c.webp",
+    "local": "assets/cf732715935f5a7745d2db30.webp",
+    "bytes": 3338,
+    "sha256": "1816ccd35dfec66ebe832fd6f3b3ab43d1f87cb102991771be926702078e305c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1858e125256064a6c2823e86f0cba52dbe50e391338f24fa34babc67bec306f7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1858e125256064a6c2823e86f0cba52dbe50e391338f24fa34babc67bec306f7.webp",
+    "local": "assets/4f62a37ab9fab44137f1a873.webp",
+    "bytes": 20016,
+    "sha256": "1858e125256064a6c2823e86f0cba52dbe50e391338f24fa34babc67bec306f7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1897ce528f2b9d68f0ce9489ca7f93284287b1186f0c903d5bac82ae89a664e3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1897ce528f2b9d68f0ce9489ca7f93284287b1186f0c903d5bac82ae89a664e3.webp",
+    "local": "assets/263a3b434b81d24aada6fda0.webp",
+    "bytes": 1538,
+    "sha256": "1897ce528f2b9d68f0ce9489ca7f93284287b1186f0c903d5bac82ae89a664e3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/19e9fc7ea0b0dbbc69b7dfb8675380e24fa63c49e783fe219b7c633e575cd696.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/19e9fc7ea0b0dbbc69b7dfb8675380e24fa63c49e783fe219b7c633e575cd696.webp",
+    "local": "assets/b3fad5c176a4ec30706e688c.webp",
+    "bytes": 4024,
+    "sha256": "19e9fc7ea0b0dbbc69b7dfb8675380e24fa63c49e783fe219b7c633e575cd696"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1b4cad41a197becdf47b4a0b8ca6bdde37593041727f06e7403f3cd3b1deaa2e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1b4cad41a197becdf47b4a0b8ca6bdde37593041727f06e7403f3cd3b1deaa2e.webp",
+    "local": "assets/4b2725dcc806d5ac09db4799.webp",
+    "bytes": 5192,
+    "sha256": "1b4cad41a197becdf47b4a0b8ca6bdde37593041727f06e7403f3cd3b1deaa2e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1c18eff9226dbd56e08d26b064038c591d273d3ac74c8d69088dc0dcff18ce71.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1c18eff9226dbd56e08d26b064038c591d273d3ac74c8d69088dc0dcff18ce71.webp",
+    "local": "assets/b762910301f97f3045c43ca9.webp",
+    "bytes": 33702,
+    "sha256": "1c18eff9226dbd56e08d26b064038c591d273d3ac74c8d69088dc0dcff18ce71"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1c28b4405c6be9580d6eaffb5acaffc25b04d15fd4c9c61874aa6bbed65b6dfa.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1c28b4405c6be9580d6eaffb5acaffc25b04d15fd4c9c61874aa6bbed65b6dfa.webp",
+    "local": "assets/e43b11ce48b8f0203c3c91fd.webp",
+    "bytes": 5404,
+    "sha256": "1c28b4405c6be9580d6eaffb5acaffc25b04d15fd4c9c61874aa6bbed65b6dfa"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1dd2e0e23d2efc4573de6543a9bbccbbb9ecd03e0498e78a0381d2da7c692685.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1dd2e0e23d2efc4573de6543a9bbccbbb9ecd03e0498e78a0381d2da7c692685.webp",
+    "local": "assets/ec6a26bfee13e3cc4221cd0f.webp",
+    "bytes": 16696,
+    "sha256": "1dd2e0e23d2efc4573de6543a9bbccbbb9ecd03e0498e78a0381d2da7c692685"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1fac3639b82befce8151433a57dea16da6982789163e0b2c36f31f341885373a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1fac3639b82befce8151433a57dea16da6982789163e0b2c36f31f341885373a.webp",
+    "local": "assets/4fe85c5605d24eff0234472c.webp",
+    "bytes": 5486,
+    "sha256": "1fac3639b82befce8151433a57dea16da6982789163e0b2c36f31f341885373a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/1ffd457535db7e9239cf75c9b25e7d3e82810208bc333be2b431a444b0cbdff2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/1ffd457535db7e9239cf75c9b25e7d3e82810208bc333be2b431a444b0cbdff2.webp",
+    "local": "assets/70f7e5ac711a3b04449ff5f2.webp",
+    "bytes": 3580,
+    "sha256": "1ffd457535db7e9239cf75c9b25e7d3e82810208bc333be2b431a444b0cbdff2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/201fd1788a6605f1e453be04a01b3c6382e9e73ef1206443f8f80d94fd02b9dc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/201fd1788a6605f1e453be04a01b3c6382e9e73ef1206443f8f80d94fd02b9dc.webp",
+    "local": "assets/8153269848d1199d516f6ebc.webp",
+    "bytes": 3790,
+    "sha256": "201fd1788a6605f1e453be04a01b3c6382e9e73ef1206443f8f80d94fd02b9dc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/20fcdcaf23e4db3674976d64e02093b7d58aed53abea608cb154ccf72cf0df8b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/20fcdcaf23e4db3674976d64e02093b7d58aed53abea608cb154ccf72cf0df8b.webp",
+    "local": "assets/229b3abbff095f66f58296ab.webp",
+    "bytes": 1454,
+    "sha256": "20fcdcaf23e4db3674976d64e02093b7d58aed53abea608cb154ccf72cf0df8b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/21168a1f5ae69409c935fb69b23a45c98f97bab388f2d798b0c5d750d7f6b353.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/21168a1f5ae69409c935fb69b23a45c98f97bab388f2d798b0c5d750d7f6b353.webp",
+    "local": "assets/34b51c6ac243a75718a460f2.webp",
+    "bytes": 35044,
+    "sha256": "21168a1f5ae69409c935fb69b23a45c98f97bab388f2d798b0c5d750d7f6b353"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/221cf37346cc52345eae62b64343a08f1dcde2fd88e8a208b8ce01baf6c6cb80.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/221cf37346cc52345eae62b64343a08f1dcde2fd88e8a208b8ce01baf6c6cb80.webp",
+    "local": "assets/f4a676cbc2fb25b4285e9f52.webp",
+    "bytes": 10490,
+    "sha256": "221cf37346cc52345eae62b64343a08f1dcde2fd88e8a208b8ce01baf6c6cb80"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/225285778d28a1ac1e0ce99ef2a7c09a130a71b2a714a5245a6c4242067ea1df.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/225285778d28a1ac1e0ce99ef2a7c09a130a71b2a714a5245a6c4242067ea1df.webp",
+    "local": "assets/d7d4279eb5c06eb92f489f34.webp",
+    "bytes": 19484,
+    "sha256": "225285778d28a1ac1e0ce99ef2a7c09a130a71b2a714a5245a6c4242067ea1df"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2297a06d8cacbffb1372669fd0a4c23f486bb9f88a978c17a588e89411adeef2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2297a06d8cacbffb1372669fd0a4c23f486bb9f88a978c17a588e89411adeef2.webp",
+    "local": "assets/ee7eeae2357171c9e5636dd1.webp",
+    "bytes": 1956,
+    "sha256": "2297a06d8cacbffb1372669fd0a4c23f486bb9f88a978c17a588e89411adeef2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/237e65bf1f869dd7fa40f37b481832279709b2d66039f1b5983ac13cd2d579b6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/237e65bf1f869dd7fa40f37b481832279709b2d66039f1b5983ac13cd2d579b6.webp",
+    "local": "assets/5560d4561c13e91ac75d3ced.webp",
+    "bytes": 1988,
+    "sha256": "237e65bf1f869dd7fa40f37b481832279709b2d66039f1b5983ac13cd2d579b6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/255d83c9ef5150ba8f3b469ccb867c2474c2f934df36d7bcce14ef0894417d03.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/255d83c9ef5150ba8f3b469ccb867c2474c2f934df36d7bcce14ef0894417d03.webp",
+    "local": "assets/6e59c7d835e64e695c2cbe25.webp",
+    "bytes": 123382,
+    "sha256": "255d83c9ef5150ba8f3b469ccb867c2474c2f934df36d7bcce14ef0894417d03"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/271ce037ec1012a3a1811757c1ee14f180d981909cc45666ce7e3374d3af3dc0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/271ce037ec1012a3a1811757c1ee14f180d981909cc45666ce7e3374d3af3dc0.webp",
+    "local": "assets/6ba08c2d3f76983036cb297f.webp",
+    "bytes": 4706,
+    "sha256": "271ce037ec1012a3a1811757c1ee14f180d981909cc45666ce7e3374d3af3dc0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2882d219eadf52288c9b816b2831ee5d025f9cbae452964b13bd6e6ae85056e6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2882d219eadf52288c9b816b2831ee5d025f9cbae452964b13bd6e6ae85056e6.webp",
+    "local": "assets/c2f3313d31f115c6242b529f.webp",
+    "bytes": 2072,
+    "sha256": "2882d219eadf52288c9b816b2831ee5d025f9cbae452964b13bd6e6ae85056e6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/28d9cb2718ad97140c429e8219479965e47f999407e11f5f6ddeae0396c5d243.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/28d9cb2718ad97140c429e8219479965e47f999407e11f5f6ddeae0396c5d243.webp",
+    "local": "assets/82d7b0bc775cb89afb80712a.webp",
+    "bytes": 6234,
+    "sha256": "28d9cb2718ad97140c429e8219479965e47f999407e11f5f6ddeae0396c5d243"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/28e9ac151f9802f5ead38e4378c610c56b65cf1e493ef9021073105bdd62ad62.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/28e9ac151f9802f5ead38e4378c610c56b65cf1e493ef9021073105bdd62ad62.webp",
+    "local": "assets/8b9c96414c0e8209851b799e.webp",
+    "bytes": 1524,
+    "sha256": "28e9ac151f9802f5ead38e4378c610c56b65cf1e493ef9021073105bdd62ad62"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2a182528dca37505268fea970fcf68cb65912f21d9d5ee3d2aa4e7b0b2e288a2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2a182528dca37505268fea970fcf68cb65912f21d9d5ee3d2aa4e7b0b2e288a2.webp",
+    "local": "assets/1b601f6be438bb23ef32222e.webp",
+    "bytes": 4740,
+    "sha256": "2a182528dca37505268fea970fcf68cb65912f21d9d5ee3d2aa4e7b0b2e288a2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2a983491567b9325e0b0ca93d579e9a3afe7f02f5bdc26305f6862b18483c2af.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2a983491567b9325e0b0ca93d579e9a3afe7f02f5bdc26305f6862b18483c2af.webp",
+    "local": "assets/eabedf3a8a7c6aa30970ca5d.webp",
+    "bytes": 14400,
+    "sha256": "2a983491567b9325e0b0ca93d579e9a3afe7f02f5bdc26305f6862b18483c2af"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2a9abf753ce8bf41aa4d0b8ec71323667bc3d74be7ac8e15bf16d2af600c243f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2a9abf753ce8bf41aa4d0b8ec71323667bc3d74be7ac8e15bf16d2af600c243f.webp",
+    "local": "assets/bce1e905997486ff490a51d5.webp",
+    "bytes": 2060,
+    "sha256": "2a9abf753ce8bf41aa4d0b8ec71323667bc3d74be7ac8e15bf16d2af600c243f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2b30c033e3da9c639cc5f33007c07036401ab71542f7298065e135aaac7978fe.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2b30c033e3da9c639cc5f33007c07036401ab71542f7298065e135aaac7978fe.webp",
+    "local": "assets/dd8ab80dc1fe3504f3829df6.webp",
+    "bytes": 7238,
+    "sha256": "2b30c033e3da9c639cc5f33007c07036401ab71542f7298065e135aaac7978fe"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2c3573b39953e51495eae47f518ac7f8a0e66b5c28af7bbe0e17d1bf4da64f55.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2c3573b39953e51495eae47f518ac7f8a0e66b5c28af7bbe0e17d1bf4da64f55.webp",
+    "local": "assets/31292d72f94a8025bcb672b5.webp",
+    "bytes": 7524,
+    "sha256": "2c3573b39953e51495eae47f518ac7f8a0e66b5c28af7bbe0e17d1bf4da64f55"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2c90681cf0cb83b7ffa4d6a412b83bc3aab594b5bebb8a7e43551ca5fe2df87c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2c90681cf0cb83b7ffa4d6a412b83bc3aab594b5bebb8a7e43551ca5fe2df87c.webp",
+    "local": "assets/af36c4a0ae8089bba7ac713d.webp",
+    "bytes": 11698,
+    "sha256": "2c90681cf0cb83b7ffa4d6a412b83bc3aab594b5bebb8a7e43551ca5fe2df87c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2d3a4db49d8c1a615c3cff5218b5f6309885fcc8bc969ad1264df967f67785f4.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2d3a4db49d8c1a615c3cff5218b5f6309885fcc8bc969ad1264df967f67785f4.webp",
+    "local": "assets/bdbbc3a2ad3f58facfe3ee85.webp",
+    "bytes": 634,
+    "sha256": "2d3a4db49d8c1a615c3cff5218b5f6309885fcc8bc969ad1264df967f67785f4"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2d5e91018b67f67dfbf43ecfdbb154bc6b9219c572a0dada053af0fd83011494.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2d5e91018b67f67dfbf43ecfdbb154bc6b9219c572a0dada053af0fd83011494.webp",
+    "local": "assets/55cff05fe1ca03b2efc4deea.webp",
+    "bytes": 11380,
+    "sha256": "2d5e91018b67f67dfbf43ecfdbb154bc6b9219c572a0dada053af0fd83011494"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/2fec982e344a01037bd8c315d6fe3bec9c7cb009aef6649ef58d5d70cf74a9fa.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/2fec982e344a01037bd8c315d6fe3bec9c7cb009aef6649ef58d5d70cf74a9fa.webp",
+    "local": "assets/8fe652710bd99ba3505d7805.webp",
+    "bytes": 1570,
+    "sha256": "2fec982e344a01037bd8c315d6fe3bec9c7cb009aef6649ef58d5d70cf74a9fa"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/31e4f3c4dc6d8cf7ef0a6956f6b84cbb388768fb1a073f8f7b767de536b83132.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/31e4f3c4dc6d8cf7ef0a6956f6b84cbb388768fb1a073f8f7b767de536b83132.webp",
+    "local": "assets/6f2d8b7632fe8fbe16642740.webp",
+    "bytes": 6024,
+    "sha256": "31e4f3c4dc6d8cf7ef0a6956f6b84cbb388768fb1a073f8f7b767de536b83132"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/32143ae62d4ed508ee65b98ce47373deb81703aae885c9507236fa000eacd16f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/32143ae62d4ed508ee65b98ce47373deb81703aae885c9507236fa000eacd16f.webp",
+    "local": "assets/ef354bd6bbcb32fcfcb41e12.webp",
+    "bytes": 7230,
+    "sha256": "32143ae62d4ed508ee65b98ce47373deb81703aae885c9507236fa000eacd16f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/346710259fbf1d61ac05953144338bdf6e0cf71f277faba29ef173da86750cdc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/346710259fbf1d61ac05953144338bdf6e0cf71f277faba29ef173da86750cdc.webp",
+    "local": "assets/9ed3223e4c32a60248dee5a4.webp",
+    "bytes": 12404,
+    "sha256": "346710259fbf1d61ac05953144338bdf6e0cf71f277faba29ef173da86750cdc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/3555185989cae7b5c1ad37ab92b452456fe18973ad8c6ec31f129c76011e752a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/3555185989cae7b5c1ad37ab92b452456fe18973ad8c6ec31f129c76011e752a.webp",
+    "local": "assets/f59e7bbad99fa223712bfb5a.webp",
+    "bytes": 7080,
+    "sha256": "3555185989cae7b5c1ad37ab92b452456fe18973ad8c6ec31f129c76011e752a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/360176272208d8d626f66e3415b6a1630d0a71411fcb7b43792b1b05407e020a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/360176272208d8d626f66e3415b6a1630d0a71411fcb7b43792b1b05407e020a.webp",
+    "local": "assets/dd503ac353c6ad78cf77e958.webp",
+    "bytes": 4930,
+    "sha256": "360176272208d8d626f66e3415b6a1630d0a71411fcb7b43792b1b05407e020a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/363270eb10950c09ccf41ac9455151f82e8697016d5fa5264e5c0a615b3df549.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/363270eb10950c09ccf41ac9455151f82e8697016d5fa5264e5c0a615b3df549.webp",
+    "local": "assets/628b5de173925370a63dc1ee.webp",
+    "bytes": 172,
+    "sha256": "363270eb10950c09ccf41ac9455151f82e8697016d5fa5264e5c0a615b3df549"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/36408b9159f1bef5f981641d36f31b0745495ef34a13b63f1de380bcac692ed0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/36408b9159f1bef5f981641d36f31b0745495ef34a13b63f1de380bcac692ed0.webp",
+    "local": "assets/77ede2ee0001bc20da5bd155.webp",
+    "bytes": 9754,
+    "sha256": "36408b9159f1bef5f981641d36f31b0745495ef34a13b63f1de380bcac692ed0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/36b404f64fec0a38621ee93e60a7df10df821d51c15ee6309a1d1e717c823fe5.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/36b404f64fec0a38621ee93e60a7df10df821d51c15ee6309a1d1e717c823fe5.webp",
+    "local": "assets/25f7bd8221c46bf7827f2d18.webp",
+    "bytes": 7810,
+    "sha256": "36b404f64fec0a38621ee93e60a7df10df821d51c15ee6309a1d1e717c823fe5"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/37befae5ec2d1f43e5f76121e3698ae4673531682a208ad24606094bad3208f0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/37befae5ec2d1f43e5f76121e3698ae4673531682a208ad24606094bad3208f0.webp",
+    "local": "assets/64c0af3b0800f3c3255619e1.webp",
+    "bytes": 128222,
+    "sha256": "37befae5ec2d1f43e5f76121e3698ae4673531682a208ad24606094bad3208f0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/390030c8c61814544cd6610db4e4710eb8d701302c77affdda8e4b32aee010d2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/390030c8c61814544cd6610db4e4710eb8d701302c77affdda8e4b32aee010d2.webp",
+    "local": "assets/b478a5196cad64787d073437.webp",
+    "bytes": 11450,
+    "sha256": "390030c8c61814544cd6610db4e4710eb8d701302c77affdda8e4b32aee010d2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/3b0cd885c2fb261f64b198523423558d45c6e2830524f3e83a1bd890083945e0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/3b0cd885c2fb261f64b198523423558d45c6e2830524f3e83a1bd890083945e0.webp",
+    "local": "assets/69b44b53d677bad218bcb754.webp",
+    "bytes": 25018,
+    "sha256": "3b0cd885c2fb261f64b198523423558d45c6e2830524f3e83a1bd890083945e0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/3b7f5a37ee898b1554d931b0d976f13cf0531b4ff56ad9a23a0662b289727370.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/3b7f5a37ee898b1554d931b0d976f13cf0531b4ff56ad9a23a0662b289727370.webp",
+    "local": "assets/3a23fb48e6ffa174ad5d7bba.webp",
+    "bytes": 3528,
+    "sha256": "3b7f5a37ee898b1554d931b0d976f13cf0531b4ff56ad9a23a0662b289727370"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/3caa16f609a02d776469aaf88f5e60f008a9cd3cf80a70aa32ea50ff8bb5f9fe.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/3caa16f609a02d776469aaf88f5e60f008a9cd3cf80a70aa32ea50ff8bb5f9fe.webp",
+    "local": "assets/f11167bc1d6a3fe132d90b36.webp",
+    "bytes": 34192,
+    "sha256": "3caa16f609a02d776469aaf88f5e60f008a9cd3cf80a70aa32ea50ff8bb5f9fe"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4021879366b6dfa4e577d5feb16787507fc78ab951cbb7e797d117f403feafbc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4021879366b6dfa4e577d5feb16787507fc78ab951cbb7e797d117f403feafbc.webp",
+    "local": "assets/ebca98bfdbf83325f696fcc9.webp",
+    "bytes": 4432,
+    "sha256": "4021879366b6dfa4e577d5feb16787507fc78ab951cbb7e797d117f403feafbc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4022938a48273ed68bf90cb4490f61d95edfa4b760ba9fb193150e8e68bea5e6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4022938a48273ed68bf90cb4490f61d95edfa4b760ba9fb193150e8e68bea5e6.webp",
+    "local": "assets/bf68b631c4fbf741bda02d8b.webp",
+    "bytes": 2566,
+    "sha256": "4022938a48273ed68bf90cb4490f61d95edfa4b760ba9fb193150e8e68bea5e6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/41774f779d4f0f2df0324166d9b3d7bbc7f42dfc3a196b65e026fdbcb4e75499.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/41774f779d4f0f2df0324166d9b3d7bbc7f42dfc3a196b65e026fdbcb4e75499.webp",
+    "local": "assets/9bd62036577ffedb973ef3e0.webp",
+    "bytes": 3162,
+    "sha256": "41774f779d4f0f2df0324166d9b3d7bbc7f42dfc3a196b65e026fdbcb4e75499"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/41ae95bdab5009cd5b41e2871502cfb3cb941f570232d85e91abf6306dd84d07.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/41ae95bdab5009cd5b41e2871502cfb3cb941f570232d85e91abf6306dd84d07.webp",
+    "local": "assets/f1f990d179fb0fc441408f1f.webp",
+    "bytes": 37552,
+    "sha256": "41ae95bdab5009cd5b41e2871502cfb3cb941f570232d85e91abf6306dd84d07"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4345a642144ace7be1b3defd3ee0e0d1eb8db98b8dce4a1bf5b23163219c9231.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4345a642144ace7be1b3defd3ee0e0d1eb8db98b8dce4a1bf5b23163219c9231.webp",
+    "local": "assets/3f4890238fd31567a817ef74.webp",
+    "bytes": 398,
+    "sha256": "4345a642144ace7be1b3defd3ee0e0d1eb8db98b8dce4a1bf5b23163219c9231"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/442a179f0d83b389472b12166151e59ee7ac3fe4f7baac1594d3d3083dff97d9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/442a179f0d83b389472b12166151e59ee7ac3fe4f7baac1594d3d3083dff97d9.webp",
+    "local": "assets/418e45c9fcf820728869913b.webp",
+    "bytes": 12870,
+    "sha256": "442a179f0d83b389472b12166151e59ee7ac3fe4f7baac1594d3d3083dff97d9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/468904762c0c18ffd0463c40ea2f023d433db0d699eb24b68c24fdc849ab7ef0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/468904762c0c18ffd0463c40ea2f023d433db0d699eb24b68c24fdc849ab7ef0.webp",
+    "local": "assets/39431d6ab537580da3f1f417.webp",
+    "bytes": 3580,
+    "sha256": "468904762c0c18ffd0463c40ea2f023d433db0d699eb24b68c24fdc849ab7ef0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/48a88d8210857ffda08538fc09c6f0a698acb9a6b1b3ca40e0c7ae8928aa7bc7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/48a88d8210857ffda08538fc09c6f0a698acb9a6b1b3ca40e0c7ae8928aa7bc7.webp",
+    "local": "assets/2402ac74a4539440d9c29e95.webp",
+    "bytes": 3124,
+    "sha256": "48a88d8210857ffda08538fc09c6f0a698acb9a6b1b3ca40e0c7ae8928aa7bc7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/48aae5eeada45759bbfe180031b09292f623ffe3230fe8ad085b407d09bef5bf.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/48aae5eeada45759bbfe180031b09292f623ffe3230fe8ad085b407d09bef5bf.webp",
+    "local": "assets/4b7588bd8c08b2c2ecef18f0.webp",
+    "bytes": 152,
+    "sha256": "48aae5eeada45759bbfe180031b09292f623ffe3230fe8ad085b407d09bef5bf"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/49e55334b4cb6823bf7c0abfc2d43eee3c32e06d839d22b81b3ac356f76da0f8.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/49e55334b4cb6823bf7c0abfc2d43eee3c32e06d839d22b81b3ac356f76da0f8.webp",
+    "local": "assets/9fbecac3d1591142ced4b2b0.webp",
+    "bytes": 64210,
+    "sha256": "49e55334b4cb6823bf7c0abfc2d43eee3c32e06d839d22b81b3ac356f76da0f8"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4a7010374f8f137aa999952cfc9cb34cc4c2255123ddb0e149c969a29c86e609.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4a7010374f8f137aa999952cfc9cb34cc4c2255123ddb0e149c969a29c86e609.webp",
+    "local": "assets/e631f5ed10e3524a11be6de3.webp",
+    "bytes": 424,
+    "sha256": "4a7010374f8f137aa999952cfc9cb34cc4c2255123ddb0e149c969a29c86e609"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4b582c57427bfaa604aaad62ee91b1d722121b4440904957a72973efd7e9092e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4b582c57427bfaa604aaad62ee91b1d722121b4440904957a72973efd7e9092e.webp",
+    "local": "assets/b676d1d6af5c22cf04357b41.webp",
+    "bytes": 1056,
+    "sha256": "4b582c57427bfaa604aaad62ee91b1d722121b4440904957a72973efd7e9092e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4e7b335673dc2c978f703ee8682cdb001137b69d27e91505801ce88e7ff4e224.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4e7b335673dc2c978f703ee8682cdb001137b69d27e91505801ce88e7ff4e224.webp",
+    "local": "assets/e49b243ff772cb33ae551bd5.webp",
+    "bytes": 19944,
+    "sha256": "4e7b335673dc2c978f703ee8682cdb001137b69d27e91505801ce88e7ff4e224"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4e956cd63aa266116e2a5c7528b7df4eafbeee589c5f9da653589224f1c3ca33.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4e956cd63aa266116e2a5c7528b7df4eafbeee589c5f9da653589224f1c3ca33.webp",
+    "local": "assets/63ba84eb2f007d1e0d7a9d40.webp",
+    "bytes": 11700,
+    "sha256": "4e956cd63aa266116e2a5c7528b7df4eafbeee589c5f9da653589224f1c3ca33"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/4ef6f4cdfdecd0f615430d05a10b02612c52b285379196c47ba413c5a9b617d0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/4ef6f4cdfdecd0f615430d05a10b02612c52b285379196c47ba413c5a9b617d0.webp",
+    "local": "assets/557054cd9a4ecdf30ca21f91.webp",
+    "bytes": 3450,
+    "sha256": "4ef6f4cdfdecd0f615430d05a10b02612c52b285379196c47ba413c5a9b617d0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5040891abe13dfa2cd1eec4645056401c22c2cbbe9ad2a9f576534340ba79f82.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5040891abe13dfa2cd1eec4645056401c22c2cbbe9ad2a9f576534340ba79f82.webp",
+    "local": "assets/6057220f7d6351bf901dff66.webp",
+    "bytes": 7636,
+    "sha256": "5040891abe13dfa2cd1eec4645056401c22c2cbbe9ad2a9f576534340ba79f82"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/50e6d96826fe8f7bfb25fcb6bb39d9bd81dd428665dd4b8c0b3952cc9e517a9c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/50e6d96826fe8f7bfb25fcb6bb39d9bd81dd428665dd4b8c0b3952cc9e517a9c.webp",
+    "local": "assets/78f92826ded32d2bd4bbe7ff.webp",
+    "bytes": 27462,
+    "sha256": "50e6d96826fe8f7bfb25fcb6bb39d9bd81dd428665dd4b8c0b3952cc9e517a9c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5297bcbcdce9497cd699b052c2369a8ee8226aa97d7f7d4a4e1c98037994e28a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5297bcbcdce9497cd699b052c2369a8ee8226aa97d7f7d4a4e1c98037994e28a.webp",
+    "local": "assets/b6a76768225fda0281bfd9a9.webp",
+    "bytes": 11158,
+    "sha256": "5297bcbcdce9497cd699b052c2369a8ee8226aa97d7f7d4a4e1c98037994e28a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5336dee07c49f0fa7bca383df4b6fe4ffbc619d37cbf8dd14ad00596c5d3466a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5336dee07c49f0fa7bca383df4b6fe4ffbc619d37cbf8dd14ad00596c5d3466a.webp",
+    "local": "assets/8544266b8b4e5b8cadd7ef66.webp",
+    "bytes": 5764,
+    "sha256": "5336dee07c49f0fa7bca383df4b6fe4ffbc619d37cbf8dd14ad00596c5d3466a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b.webp",
+    "local": "assets/2873199c80cb24f828e990f2.webp",
+    "bytes": 18032,
+    "sha256": "534a8803b5423a0c518121d360e1ec7cbeac7f9a85cba991f67de502e16dee8b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5352b4bcbd5305b96aff353577c6cf6d0b08575105d4fc41fade27626ff5ce8f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5352b4bcbd5305b96aff353577c6cf6d0b08575105d4fc41fade27626ff5ce8f.webp",
+    "local": "assets/42e67a54f82a0c55f9f3cacd.webp",
+    "bytes": 1278,
+    "sha256": "5352b4bcbd5305b96aff353577c6cf6d0b08575105d4fc41fade27626ff5ce8f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/53fdaba68c23a8b2497735a13ffb80a9ba21e8c07230485a487d466f0e88fa14.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/53fdaba68c23a8b2497735a13ffb80a9ba21e8c07230485a487d466f0e88fa14.webp",
+    "local": "assets/1b12600a25e17c7556720934.webp",
+    "bytes": 1184,
+    "sha256": "53fdaba68c23a8b2497735a13ffb80a9ba21e8c07230485a487d466f0e88fa14"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/55825f3b6a8687ed01100be13630f3faf4d7a0abb15e81a21947e234be823f14.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/55825f3b6a8687ed01100be13630f3faf4d7a0abb15e81a21947e234be823f14.webp",
+    "local": "assets/6a23120fd7617695a6614f2d.webp",
+    "bytes": 1160,
+    "sha256": "55825f3b6a8687ed01100be13630f3faf4d7a0abb15e81a21947e234be823f14"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/57730cd956503436a799d7c23678b3edcc447194200e12e9315e3b9d04e3c30c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/57730cd956503436a799d7c23678b3edcc447194200e12e9315e3b9d04e3c30c.webp",
+    "local": "assets/b700498f8bb359e36f7b020d.webp",
+    "bytes": 2062,
+    "sha256": "57730cd956503436a799d7c23678b3edcc447194200e12e9315e3b9d04e3c30c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/58882f4f2cb882ad1751c51e1f8b71191ea50acba1322f322eff953805858d33.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/58882f4f2cb882ad1751c51e1f8b71191ea50acba1322f322eff953805858d33.webp",
+    "local": "assets/001b245a68754f8bdf7eb243.webp",
+    "bytes": 3136,
+    "sha256": "58882f4f2cb882ad1751c51e1f8b71191ea50acba1322f322eff953805858d33"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5a7da28b8f14d29c09faf3d0c01a765413e230f0e20223e82841084e5031a6db.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5a7da28b8f14d29c09faf3d0c01a765413e230f0e20223e82841084e5031a6db.webp",
+    "local": "assets/3c5799acaac3221302f5eb11.webp",
+    "bytes": 74338,
+    "sha256": "5a7da28b8f14d29c09faf3d0c01a765413e230f0e20223e82841084e5031a6db"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5ab77c2c6d4b8edc984c4cb6d2f9af84121d856eed18cc15e9d858544fa0470a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5ab77c2c6d4b8edc984c4cb6d2f9af84121d856eed18cc15e9d858544fa0470a.webp",
+    "local": "assets/77a6008598a772e2191744d4.webp",
+    "bytes": 3960,
+    "sha256": "5ab77c2c6d4b8edc984c4cb6d2f9af84121d856eed18cc15e9d858544fa0470a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5adf71b1d768a2dfb5791ba23b3891ac15023f1c223683d1f744adb6b947c435.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5adf71b1d768a2dfb5791ba23b3891ac15023f1c223683d1f744adb6b947c435.webp",
+    "local": "assets/e9279e8247a3f687e9317c3e.webp",
+    "bytes": 1168,
+    "sha256": "5adf71b1d768a2dfb5791ba23b3891ac15023f1c223683d1f744adb6b947c435"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5b548a63f34730a456e41c6d8211dddd4805ef165e061576a570463fe01d2e80.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5b548a63f34730a456e41c6d8211dddd4805ef165e061576a570463fe01d2e80.webp",
+    "local": "assets/bc02fe531ebf03c0d4a45882.webp",
+    "bytes": 4218,
+    "sha256": "5b548a63f34730a456e41c6d8211dddd4805ef165e061576a570463fe01d2e80"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5b58b87dd09bc692481a8e3c1e1b2366c95da300516c22f47abb13b30610517b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5b58b87dd09bc692481a8e3c1e1b2366c95da300516c22f47abb13b30610517b.webp",
+    "local": "assets/b8c81f7adda88ab4b6753040.webp",
+    "bytes": 11266,
+    "sha256": "5b58b87dd09bc692481a8e3c1e1b2366c95da300516c22f47abb13b30610517b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5b6711142662a82ca1e71a93501ab8f7587596a4facef5eace6038f2a92a8b39.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5b6711142662a82ca1e71a93501ab8f7587596a4facef5eace6038f2a92a8b39.webp",
+    "local": "assets/ba36bc9e461e68483087f3e2.webp",
+    "bytes": 2374,
+    "sha256": "5b6711142662a82ca1e71a93501ab8f7587596a4facef5eace6038f2a92a8b39"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5be7d667c65d6d15523a4801bb438271742c2a9bee0b87b01a3b5f59ee4eda3f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5be7d667c65d6d15523a4801bb438271742c2a9bee0b87b01a3b5f59ee4eda3f.webp",
+    "local": "assets/c284a089532727052a07522d.webp",
+    "bytes": 4326,
+    "sha256": "5be7d667c65d6d15523a4801bb438271742c2a9bee0b87b01a3b5f59ee4eda3f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5e8f6ddfec4acdae0081093ddff42df4fa6063117ba1704f3d575156b0bcedcd.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5e8f6ddfec4acdae0081093ddff42df4fa6063117ba1704f3d575156b0bcedcd.webp",
+    "local": "assets/88a0f7aedec26f1a5f5d6d74.webp",
+    "bytes": 16182,
+    "sha256": "5e8f6ddfec4acdae0081093ddff42df4fa6063117ba1704f3d575156b0bcedcd"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5e97bdc3f5c1633aa681b61338d270e35c48fdb554f006ace4860758d04f16df.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5e97bdc3f5c1633aa681b61338d270e35c48fdb554f006ace4860758d04f16df.webp",
+    "local": "assets/13221538f189ece5963d0a41.webp",
+    "bytes": 452,
+    "sha256": "5e97bdc3f5c1633aa681b61338d270e35c48fdb554f006ace4860758d04f16df"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5edb223365ee1154281c98874c215e65cd76dadb9503f6e321197c74d6d6d809.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5edb223365ee1154281c98874c215e65cd76dadb9503f6e321197c74d6d6d809.webp",
+    "local": "assets/28425b23141a9df27460c35d.webp",
+    "bytes": 2854,
+    "sha256": "5edb223365ee1154281c98874c215e65cd76dadb9503f6e321197c74d6d6d809"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5f0facb8c3fbb1a240ccf5147f7c29415f64896c522777070dceffe0e48774a2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5f0facb8c3fbb1a240ccf5147f7c29415f64896c522777070dceffe0e48774a2.webp",
+    "local": "assets/1400ef740125b4b12aa928c7.webp",
+    "bytes": 5868,
+    "sha256": "5f0facb8c3fbb1a240ccf5147f7c29415f64896c522777070dceffe0e48774a2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/5fcd8d06f3d9d968d1778edc4e78462dcff4d84755cb16a3295588e9d606cf0d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/5fcd8d06f3d9d968d1778edc4e78462dcff4d84755cb16a3295588e9d606cf0d.webp",
+    "local": "assets/5cc7a1498bf930eb94f47f68.webp",
+    "bytes": 302,
+    "sha256": "5fcd8d06f3d9d968d1778edc4e78462dcff4d84755cb16a3295588e9d606cf0d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/618ef4bc12186d5b020fc65cc57cd5293e3708c5c649eb7f3ea3814955450275.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/618ef4bc12186d5b020fc65cc57cd5293e3708c5c649eb7f3ea3814955450275.webp",
+    "local": "assets/46b02834256a7154df56d165.webp",
+    "bytes": 3484,
+    "sha256": "618ef4bc12186d5b020fc65cc57cd5293e3708c5c649eb7f3ea3814955450275"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/62006b866ce211fb025cad37383ebca304729003aeccc764b74b50fccd96d776.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/62006b866ce211fb025cad37383ebca304729003aeccc764b74b50fccd96d776.webp",
+    "local": "assets/e2ffa6aae14caa9aeb2ea19c.webp",
+    "bytes": 6600,
+    "sha256": "62006b866ce211fb025cad37383ebca304729003aeccc764b74b50fccd96d776"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6562f0beccdfa67e8d8e2bf9bde66067fd2a588f569f783b622d0d8c9d910031.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6562f0beccdfa67e8d8e2bf9bde66067fd2a588f569f783b622d0d8c9d910031.webp",
+    "local": "assets/70665e67d9d10bdb8898ccce.webp",
+    "bytes": 11312,
+    "sha256": "6562f0beccdfa67e8d8e2bf9bde66067fd2a588f569f783b622d0d8c9d910031"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/65775e7b5172bfc67c106032353523b984b0454b024ffb23656d12fd91372892.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/65775e7b5172bfc67c106032353523b984b0454b024ffb23656d12fd91372892.webp",
+    "local": "assets/421703a773eb968516c0c3a0.webp",
+    "bytes": 2446,
+    "sha256": "65775e7b5172bfc67c106032353523b984b0454b024ffb23656d12fd91372892"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/659e2edd9947a5934ea41f6353d5c24db2cdbb066033fb86349d68eac73bd141.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/659e2edd9947a5934ea41f6353d5c24db2cdbb066033fb86349d68eac73bd141.webp",
+    "local": "assets/6201fb2151244bd647135b6d.webp",
+    "bytes": 25690,
+    "sha256": "659e2edd9947a5934ea41f6353d5c24db2cdbb066033fb86349d68eac73bd141"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/67dad4ee71b61fa043b69a486600d76f7c2990766e3da6059dd16ad9a0cab060.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/67dad4ee71b61fa043b69a486600d76f7c2990766e3da6059dd16ad9a0cab060.webp",
+    "local": "assets/5b1f4ccc0e1ab04b9335e8b6.webp",
+    "bytes": 4656,
+    "sha256": "67dad4ee71b61fa043b69a486600d76f7c2990766e3da6059dd16ad9a0cab060"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/68509a9767966a409bfe80728c22f19a63a5e2bef00e6b54adeb9f784a5b42c0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/68509a9767966a409bfe80728c22f19a63a5e2bef00e6b54adeb9f784a5b42c0.webp",
+    "local": "assets/e6206c6164a0cc3fba91c078.webp",
+    "bytes": 3070,
+    "sha256": "68509a9767966a409bfe80728c22f19a63a5e2bef00e6b54adeb9f784a5b42c0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/68d10aa5634ad1c4fcb0582d398e33d922101d3efda005a0f8d2698e3d352017.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/68d10aa5634ad1c4fcb0582d398e33d922101d3efda005a0f8d2698e3d352017.webp",
+    "local": "assets/9e17189bac82c0a3fb286123.webp",
+    "bytes": 7736,
+    "sha256": "68d10aa5634ad1c4fcb0582d398e33d922101d3efda005a0f8d2698e3d352017"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/691062e774622792a5338246b33fbed8bb19aa9fb61596d500f9db3d8a341641.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/691062e774622792a5338246b33fbed8bb19aa9fb61596d500f9db3d8a341641.webp",
+    "local": "assets/a5c4b177fcba5496b6e889ca.webp",
+    "bytes": 5548,
+    "sha256": "691062e774622792a5338246b33fbed8bb19aa9fb61596d500f9db3d8a341641"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6a360f468c5adbcb7a6711d09d86b3c1aa56c3b58eec5c840b4a2de3ca0584ce.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6a360f468c5adbcb7a6711d09d86b3c1aa56c3b58eec5c840b4a2de3ca0584ce.webp",
+    "local": "assets/58de0e98beea6d3e119ff6ae.webp",
+    "bytes": 328,
+    "sha256": "6a360f468c5adbcb7a6711d09d86b3c1aa56c3b58eec5c840b4a2de3ca0584ce"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6a4dfbddb51c792101ae73a404605024b7f25928e4afc395ea5e85ba8f58028c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6a4dfbddb51c792101ae73a404605024b7f25928e4afc395ea5e85ba8f58028c.webp",
+    "local": "assets/181992d3bd35bd0e8543eac8.webp",
+    "bytes": 4880,
+    "sha256": "6a4dfbddb51c792101ae73a404605024b7f25928e4afc395ea5e85ba8f58028c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6aba69df17f6843ae7b118d01a7e0519452c664eb8b55d0761849926669b6d63.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6aba69df17f6843ae7b118d01a7e0519452c664eb8b55d0761849926669b6d63.webp",
+    "local": "assets/775a9a34199453214165d2d3.webp",
+    "bytes": 3470,
+    "sha256": "6aba69df17f6843ae7b118d01a7e0519452c664eb8b55d0761849926669b6d63"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6c098cc5e027e3ccc972ee0ed350888deec3fa3317ab4c95f62a1349268b16e9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6c098cc5e027e3ccc972ee0ed350888deec3fa3317ab4c95f62a1349268b16e9.webp",
+    "local": "assets/cea529fb26fc9cce6947085f.webp",
+    "bytes": 7488,
+    "sha256": "6c098cc5e027e3ccc972ee0ed350888deec3fa3317ab4c95f62a1349268b16e9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6c27b9776aa20f4a055a8b6595a1c3a791c949ef56e9108728735e26e1488ded.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6c27b9776aa20f4a055a8b6595a1c3a791c949ef56e9108728735e26e1488ded.webp",
+    "local": "assets/f0b3638025bbd4df5f7ea891.webp",
+    "bytes": 7372,
+    "sha256": "6c27b9776aa20f4a055a8b6595a1c3a791c949ef56e9108728735e26e1488ded"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6d1d63f25addb4cad60cc3e729d903bb395b961d92bf6968238913fbfaeec967.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6d1d63f25addb4cad60cc3e729d903bb395b961d92bf6968238913fbfaeec967.webp",
+    "local": "assets/eac8557057e5da205f2b54c7.webp",
+    "bytes": 4208,
+    "sha256": "6d1d63f25addb4cad60cc3e729d903bb395b961d92bf6968238913fbfaeec967"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6d2949adbaac0049fd6d9718673fd91057f9ecae345bc5c78a50c5c7dabb3023.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6d2949adbaac0049fd6d9718673fd91057f9ecae345bc5c78a50c5c7dabb3023.webp",
+    "local": "assets/fc95ffc292005948f49bf4cb.webp",
+    "bytes": 22596,
+    "sha256": "6d2949adbaac0049fd6d9718673fd91057f9ecae345bc5c78a50c5c7dabb3023"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6d54401eb0cea866a1eb208a761dad6fadf0ad556c4223c9b826c61a4f8b65b0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6d54401eb0cea866a1eb208a761dad6fadf0ad556c4223c9b826c61a4f8b65b0.webp",
+    "local": "assets/48b811aa092c6fcbf0e83d11.webp",
+    "bytes": 10256,
+    "sha256": "6d54401eb0cea866a1eb208a761dad6fadf0ad556c4223c9b826c61a4f8b65b0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6e5de6d8d32b3fb52279374baa51e65fce6c86889de273fa14a93188fe10e469.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6e5de6d8d32b3fb52279374baa51e65fce6c86889de273fa14a93188fe10e469.webp",
+    "local": "assets/2e36d37f80d6a912d53bb596.webp",
+    "bytes": 13032,
+    "sha256": "6e5de6d8d32b3fb52279374baa51e65fce6c86889de273fa14a93188fe10e469"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/6eefb04d473a741bd04ac98bca0e28bffdee64c4999bec319481cbde04568b5c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/6eefb04d473a741bd04ac98bca0e28bffdee64c4999bec319481cbde04568b5c.webp",
+    "local": "assets/7a1b52165f402a4cbc3c1c93.webp",
+    "bytes": 3444,
+    "sha256": "6eefb04d473a741bd04ac98bca0e28bffdee64c4999bec319481cbde04568b5c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7072caf67ffce5df33b30d41adf078d1bde03a78f83cd23757c40ce96d6b19e1.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7072caf67ffce5df33b30d41adf078d1bde03a78f83cd23757c40ce96d6b19e1.webp",
+    "local": "assets/c83e207e71d1693b06162a8a.webp",
+    "bytes": 2468,
+    "sha256": "7072caf67ffce5df33b30d41adf078d1bde03a78f83cd23757c40ce96d6b19e1"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/712524d43b4cb40abe8ece99465fb6a150d4363490542659606c89d5fdc9f1b0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/712524d43b4cb40abe8ece99465fb6a150d4363490542659606c89d5fdc9f1b0.webp",
+    "local": "assets/3024d5df138ddebc2a047bb4.webp",
+    "bytes": 25296,
+    "sha256": "712524d43b4cb40abe8ece99465fb6a150d4363490542659606c89d5fdc9f1b0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/71c234475f91976746fd57cf9a490e6e32f5d55663d42aef06d92e0b4ce57504.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/71c234475f91976746fd57cf9a490e6e32f5d55663d42aef06d92e0b4ce57504.webp",
+    "local": "assets/2af910bda32f874eb1df9da0.webp",
+    "bytes": 936,
+    "sha256": "71c234475f91976746fd57cf9a490e6e32f5d55663d42aef06d92e0b4ce57504"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/723b35a09fb0fed2e47c940ef53e453eab0fb5e00b9dd6b17b3c3c84f57c6482.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/723b35a09fb0fed2e47c940ef53e453eab0fb5e00b9dd6b17b3c3c84f57c6482.webp",
+    "local": "assets/3f6c479573a0cf9e7963ef7a.webp",
+    "bytes": 4700,
+    "sha256": "723b35a09fb0fed2e47c940ef53e453eab0fb5e00b9dd6b17b3c3c84f57c6482"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/724e6702d9bef1ea552d9cc106e421634281ccbfe8e7dd55cd5e64c677d349b8.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/724e6702d9bef1ea552d9cc106e421634281ccbfe8e7dd55cd5e64c677d349b8.webp",
+    "local": "assets/73640a886f86b85c8864557c.webp",
+    "bytes": 378,
+    "sha256": "724e6702d9bef1ea552d9cc106e421634281ccbfe8e7dd55cd5e64c677d349b8"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/72eea084d32929b9c26e6f7473a30053c1df7dcb85d8af105db09e0ceeceb684.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/72eea084d32929b9c26e6f7473a30053c1df7dcb85d8af105db09e0ceeceb684.webp",
+    "local": "assets/8c2b1496bb60507e2abb1749.webp",
+    "bytes": 30922,
+    "sha256": "72eea084d32929b9c26e6f7473a30053c1df7dcb85d8af105db09e0ceeceb684"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/74284f0c2f996afd655f447ab09d1c8b8742030aa690b9cb1c91821fcbbd7ca1.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/74284f0c2f996afd655f447ab09d1c8b8742030aa690b9cb1c91821fcbbd7ca1.webp",
+    "local": "assets/c70d529f6d3176e2ce4927f1.webp",
+    "bytes": 4012,
+    "sha256": "74284f0c2f996afd655f447ab09d1c8b8742030aa690b9cb1c91821fcbbd7ca1"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7509c03b02238f4ce4ce511116005dbf071ac1f0ad1d23274931f412318824f3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7509c03b02238f4ce4ce511116005dbf071ac1f0ad1d23274931f412318824f3.webp",
+    "local": "assets/88c7c780d7fd9e49abe02655.webp",
+    "bytes": 28718,
+    "sha256": "7509c03b02238f4ce4ce511116005dbf071ac1f0ad1d23274931f412318824f3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/75e33d67a6ff8eac402bbeb414ab262829389b117c321b28a7bde2f5edb607ad.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/75e33d67a6ff8eac402bbeb414ab262829389b117c321b28a7bde2f5edb607ad.webp",
+    "local": "assets/83152ef9afffb2819719c2e6.webp",
+    "bytes": 3360,
+    "sha256": "75e33d67a6ff8eac402bbeb414ab262829389b117c321b28a7bde2f5edb607ad"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/77528c950ad8deab2c27464056e676fa448fc623931cbae2e699df43df738453.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/77528c950ad8deab2c27464056e676fa448fc623931cbae2e699df43df738453.webp",
+    "local": "assets/ae471f5bae3096162d3befc3.webp",
+    "bytes": 1128,
+    "sha256": "77528c950ad8deab2c27464056e676fa448fc623931cbae2e699df43df738453"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/780e79dac3aacbe22a5fe4a1a2760fef5da205995b01044d58028afb59594f29.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/780e79dac3aacbe22a5fe4a1a2760fef5da205995b01044d58028afb59594f29.webp",
+    "local": "assets/0f4353a161b037bd3d52f228.webp",
+    "bytes": 7874,
+    "sha256": "780e79dac3aacbe22a5fe4a1a2760fef5da205995b01044d58028afb59594f29"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/786db64c2116e9375442f71584b33b66ece847b336575b97acf3b27deeeaf0f2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/786db64c2116e9375442f71584b33b66ece847b336575b97acf3b27deeeaf0f2.webp",
+    "local": "assets/7ab41bcbc8f22329218771f9.webp",
+    "bytes": 12956,
+    "sha256": "786db64c2116e9375442f71584b33b66ece847b336575b97acf3b27deeeaf0f2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/78c1baa72d8ba890af66eef58104c585086ae3d7f94e51dc18be7f6c22420072.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/78c1baa72d8ba890af66eef58104c585086ae3d7f94e51dc18be7f6c22420072.webp",
+    "local": "assets/e7eb3564634462ba537e5d3d.webp",
+    "bytes": 7298,
+    "sha256": "78c1baa72d8ba890af66eef58104c585086ae3d7f94e51dc18be7f6c22420072"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/791cec79d0a4b5f8fc58388acadb735c183f8b3139b1fcee87f49de3b87a880a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/791cec79d0a4b5f8fc58388acadb735c183f8b3139b1fcee87f49de3b87a880a.webp",
+    "local": "assets/fe0db1528daf33fa9f308430.webp",
+    "bytes": 8110,
+    "sha256": "791cec79d0a4b5f8fc58388acadb735c183f8b3139b1fcee87f49de3b87a880a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7b257ffda084947d5bce3192a3172067ca5c7229cfcefb3a3ec26143c87e2fe7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7b257ffda084947d5bce3192a3172067ca5c7229cfcefb3a3ec26143c87e2fe7.webp",
+    "local": "assets/14d2ed7a534ea3f7169d3dc8.webp",
+    "bytes": 33702,
+    "sha256": "7b257ffda084947d5bce3192a3172067ca5c7229cfcefb3a3ec26143c87e2fe7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7b5c027b2aea3327b7065018085230a69481bb700dea723c2c91f8ffaa80e7ce.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7b5c027b2aea3327b7065018085230a69481bb700dea723c2c91f8ffaa80e7ce.webp",
+    "local": "assets/d5fa35ea2c5ac8a7171ec59b.webp",
+    "bytes": 1458,
+    "sha256": "7b5c027b2aea3327b7065018085230a69481bb700dea723c2c91f8ffaa80e7ce"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7b9c6b33e4f122cb67915aaf42deb383fc0a1b74ef9cc34af4a71970a79ee458.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7b9c6b33e4f122cb67915aaf42deb383fc0a1b74ef9cc34af4a71970a79ee458.webp",
+    "local": "assets/f2884a110bb56dc7ad7ea418.webp",
+    "bytes": 3492,
+    "sha256": "7b9c6b33e4f122cb67915aaf42deb383fc0a1b74ef9cc34af4a71970a79ee458"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7c0819e3c1415eb9e444d1d83834f54705d186832e94baeecc3b442ff7bed0df.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7c0819e3c1415eb9e444d1d83834f54705d186832e94baeecc3b442ff7bed0df.webp",
+    "local": "assets/e5ca00d3f08261f1380a1e20.webp",
+    "bytes": 3556,
+    "sha256": "7c0819e3c1415eb9e444d1d83834f54705d186832e94baeecc3b442ff7bed0df"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7cbf7f0f21f2c1db920dcd2696a6a1744706d80faa9873a5653838cde4dab031.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7cbf7f0f21f2c1db920dcd2696a6a1744706d80faa9873a5653838cde4dab031.webp",
+    "local": "assets/bee01a2fa005b25b314e3b7a.webp",
+    "bytes": 22376,
+    "sha256": "7cbf7f0f21f2c1db920dcd2696a6a1744706d80faa9873a5653838cde4dab031"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7f9f430f3962b023aa305ca967bc89b4551d34bc5ac6f499d122fa17fc1fbae2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7f9f430f3962b023aa305ca967bc89b4551d34bc5ac6f499d122fa17fc1fbae2.webp",
+    "local": "assets/b09853a103a77d34b44b64f9.webp",
+    "bytes": 9084,
+    "sha256": "7f9f430f3962b023aa305ca967bc89b4551d34bc5ac6f499d122fa17fc1fbae2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/7fff70212afa601175d4bcb82febc08ac2b507906a00397392952590b80f8ff3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/7fff70212afa601175d4bcb82febc08ac2b507906a00397392952590b80f8ff3.webp",
+    "local": "assets/fa066ed1cb002d538c06c55d.webp",
+    "bytes": 650,
+    "sha256": "7fff70212afa601175d4bcb82febc08ac2b507906a00397392952590b80f8ff3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/80f958743d49d5c755ecfd014d27bca0c36c69c9e8e9a28a370a2a5f5805597c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/80f958743d49d5c755ecfd014d27bca0c36c69c9e8e9a28a370a2a5f5805597c.webp",
+    "local": "assets/b5302bd59667e1473d2a4590.webp",
+    "bytes": 38906,
+    "sha256": "80f958743d49d5c755ecfd014d27bca0c36c69c9e8e9a28a370a2a5f5805597c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8171e268ab4996ac14813d3069628127d3af6886aa7f51b5557746880e9c9992.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8171e268ab4996ac14813d3069628127d3af6886aa7f51b5557746880e9c9992.webp",
+    "local": "assets/cf831057f316343cf99ba965.webp",
+    "bytes": 35424,
+    "sha256": "8171e268ab4996ac14813d3069628127d3af6886aa7f51b5557746880e9c9992"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/818af7ae40bddd059d805c67c992ab5d432a8b0ec06f24e7d7e407da79c9841a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/818af7ae40bddd059d805c67c992ab5d432a8b0ec06f24e7d7e407da79c9841a.webp",
+    "local": "assets/ff138593a2f6d9ec3ec95910.webp",
+    "bytes": 1386,
+    "sha256": "818af7ae40bddd059d805c67c992ab5d432a8b0ec06f24e7d7e407da79c9841a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/81aa8abeb5085795a258d24814c0ad86dbd22b7233cf156714b5b6dd185b8b6f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/81aa8abeb5085795a258d24814c0ad86dbd22b7233cf156714b5b6dd185b8b6f.webp",
+    "local": "assets/3cda9d22cd452064ee949005.webp",
+    "bytes": 39000,
+    "sha256": "81aa8abeb5085795a258d24814c0ad86dbd22b7233cf156714b5b6dd185b8b6f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/822b7029c40fc7ae041db92249208363d58556351a847d5d330c027a5a5d4fcc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/822b7029c40fc7ae041db92249208363d58556351a847d5d330c027a5a5d4fcc.webp",
+    "local": "assets/74c17da52135c5f7aa491780.webp",
+    "bytes": 4324,
+    "sha256": "822b7029c40fc7ae041db92249208363d58556351a847d5d330c027a5a5d4fcc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8287f257c1dd27a33c794e5d82cb1f884efb81692a91a931ebaabbb3ef142610.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8287f257c1dd27a33c794e5d82cb1f884efb81692a91a931ebaabbb3ef142610.webp",
+    "local": "assets/451606ad7537f64a02033893.webp",
+    "bytes": 2548,
+    "sha256": "8287f257c1dd27a33c794e5d82cb1f884efb81692a91a931ebaabbb3ef142610"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8536e3964ea6bc0294fb7ccf001249a4ad293b19314c772b7223bed31b888944.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8536e3964ea6bc0294fb7ccf001249a4ad293b19314c772b7223bed31b888944.webp",
+    "local": "assets/014a66cc838c83ffb255defe.webp",
+    "bytes": 1196,
+    "sha256": "8536e3964ea6bc0294fb7ccf001249a4ad293b19314c772b7223bed31b888944"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/85491c12fcc7c0eef81c8efa138052bc558057423acb98065155ed087d9efabb.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/85491c12fcc7c0eef81c8efa138052bc558057423acb98065155ed087d9efabb.webp",
+    "local": "assets/54cc6ff284270ccd47fd5c1f.webp",
+    "bytes": 3254,
+    "sha256": "85491c12fcc7c0eef81c8efa138052bc558057423acb98065155ed087d9efabb"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/856ede432688773c4d5625c616761543511a2ec02d33e1794ff891f4fa0e2895.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/856ede432688773c4d5625c616761543511a2ec02d33e1794ff891f4fa0e2895.webp",
+    "local": "assets/f07150d2eec1c3682be1b35f.webp",
+    "bytes": 14034,
+    "sha256": "856ede432688773c4d5625c616761543511a2ec02d33e1794ff891f4fa0e2895"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8781673b561c1ad09ace0200134e50710124c9c6af47f9a81f3feb1653b73fff.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8781673b561c1ad09ace0200134e50710124c9c6af47f9a81f3feb1653b73fff.webp",
+    "local": "assets/1b1d1363b3cdb9a8ff227f43.webp",
+    "bytes": 8436,
+    "sha256": "8781673b561c1ad09ace0200134e50710124c9c6af47f9a81f3feb1653b73fff"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/885b4900d94ad777d97fb8a145956e677314c56b434eeccd6efeda516e12c036.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/885b4900d94ad777d97fb8a145956e677314c56b434eeccd6efeda516e12c036.webp",
+    "local": "assets/4a76e56cf56d330ad85580f6.webp",
+    "bytes": 4316,
+    "sha256": "885b4900d94ad777d97fb8a145956e677314c56b434eeccd6efeda516e12c036"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8aa4e007ce6f9c19ba2ec692ea011236602b7bd903e2126adf37a2508a7f411e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8aa4e007ce6f9c19ba2ec692ea011236602b7bd903e2126adf37a2508a7f411e.webp",
+    "local": "assets/64b6ec49b4549e2d96b30cda.webp",
+    "bytes": 1568,
+    "sha256": "8aa4e007ce6f9c19ba2ec692ea011236602b7bd903e2126adf37a2508a7f411e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8ae720c20dee6163b95d01cc2775874c830dae6fca9a200791781945d9ca567b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8ae720c20dee6163b95d01cc2775874c830dae6fca9a200791781945d9ca567b.webp",
+    "local": "assets/13b9a99af5ad9ec54f8dc095.webp",
+    "bytes": 15338,
+    "sha256": "8ae720c20dee6163b95d01cc2775874c830dae6fca9a200791781945d9ca567b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8bc6f358b8714d3fe5e5ad3a4b2acabc61eae909853b9ef2160a610ce4bb6601.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8bc6f358b8714d3fe5e5ad3a4b2acabc61eae909853b9ef2160a610ce4bb6601.webp",
+    "local": "assets/007631d8312d83366334dbe6.webp",
+    "bytes": 5778,
+    "sha256": "8bc6f358b8714d3fe5e5ad3a4b2acabc61eae909853b9ef2160a610ce4bb6601"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8c1a02a566ea8bd5435a91efd096debd986818a0448d7256639c7459ca87b297.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8c1a02a566ea8bd5435a91efd096debd986818a0448d7256639c7459ca87b297.webp",
+    "local": "assets/2565de8b3b47d97aad07a94a.webp",
+    "bytes": 21380,
+    "sha256": "8c1a02a566ea8bd5435a91efd096debd986818a0448d7256639c7459ca87b297"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8d026afe3ab61247db124626320dc8d4394460539cf1594a703304cc2fa73c45.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8d026afe3ab61247db124626320dc8d4394460539cf1594a703304cc2fa73c45.webp",
+    "local": "assets/b0938d8b1b9f30b7736d7e20.webp",
+    "bytes": 3628,
+    "sha256": "8d026afe3ab61247db124626320dc8d4394460539cf1594a703304cc2fa73c45"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8e54a728ce7000ae674f3b85e024b8a9fe3d7ece99cf56e5f9868f761c25fac8.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8e54a728ce7000ae674f3b85e024b8a9fe3d7ece99cf56e5f9868f761c25fac8.webp",
+    "local": "assets/c44fd7b0868cd58312225835.webp",
+    "bytes": 7816,
+    "sha256": "8e54a728ce7000ae674f3b85e024b8a9fe3d7ece99cf56e5f9868f761c25fac8"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8e6744b7f63bdbe3e3ce6a4e1c2f637b3329c3a17c9946e316c222f0a9d963cd.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8e6744b7f63bdbe3e3ce6a4e1c2f637b3329c3a17c9946e316c222f0a9d963cd.webp",
+    "local": "assets/3bf4360212c275366e206044.webp",
+    "bytes": 17194,
+    "sha256": "8e6744b7f63bdbe3e3ce6a4e1c2f637b3329c3a17c9946e316c222f0a9d963cd"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/8e9f98bae84686014d3286c87d14a644b0f59793c7f1d6e72f9bec6d4ce458dc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/8e9f98bae84686014d3286c87d14a644b0f59793c7f1d6e72f9bec6d4ce458dc.webp",
+    "local": "assets/3b832e160a2a34fec4e22e59.webp",
+    "bytes": 7838,
+    "sha256": "8e9f98bae84686014d3286c87d14a644b0f59793c7f1d6e72f9bec6d4ce458dc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/905028864b6104fc29d104c67961e4d291bce854a248a771ab1c64545a9fc17f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/905028864b6104fc29d104c67961e4d291bce854a248a771ab1c64545a9fc17f.webp",
+    "local": "assets/b6dd1f428a4007b31b20e09b.webp",
+    "bytes": 19756,
+    "sha256": "905028864b6104fc29d104c67961e4d291bce854a248a771ab1c64545a9fc17f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/907c339098e035e5fd2f8a4384fad33c4e943b887a102fa57efd246213bf8c16.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/907c339098e035e5fd2f8a4384fad33c4e943b887a102fa57efd246213bf8c16.webp",
+    "local": "assets/d6c090c2fe6964d098411b2c.webp",
+    "bytes": 3656,
+    "sha256": "907c339098e035e5fd2f8a4384fad33c4e943b887a102fa57efd246213bf8c16"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/90fc8cb566745e0093add38c5a072688e2ed447f93a81b1a61e1df4ea19e7c38.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/90fc8cb566745e0093add38c5a072688e2ed447f93a81b1a61e1df4ea19e7c38.webp",
+    "local": "assets/3b0d14d413ea4c6fc2087718.webp",
+    "bytes": 25750,
+    "sha256": "90fc8cb566745e0093add38c5a072688e2ed447f93a81b1a61e1df4ea19e7c38"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9106f4f8ed9a3424e2d89a1861b864188d113601b961f35339801430bf1dde40.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9106f4f8ed9a3424e2d89a1861b864188d113601b961f35339801430bf1dde40.webp",
+    "local": "assets/4f8634eff763b43ee2b42f30.webp",
+    "bytes": 10740,
+    "sha256": "9106f4f8ed9a3424e2d89a1861b864188d113601b961f35339801430bf1dde40"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/926fe6488ce23b1bc68064744d9e187994f5e45c21407a6c04b76023d9584bd9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/926fe6488ce23b1bc68064744d9e187994f5e45c21407a6c04b76023d9584bd9.webp",
+    "local": "assets/533563849908c437c708dd96.webp",
+    "bytes": 2572,
+    "sha256": "926fe6488ce23b1bc68064744d9e187994f5e45c21407a6c04b76023d9584bd9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9442ceb1c512c5f3fe63f6a6e76bd686fc40f15a726299b2b35117ed8998aa3e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9442ceb1c512c5f3fe63f6a6e76bd686fc40f15a726299b2b35117ed8998aa3e.webp",
+    "local": "assets/5569a2b3b605051e25fd9145.webp",
+    "bytes": 12938,
+    "sha256": "9442ceb1c512c5f3fe63f6a6e76bd686fc40f15a726299b2b35117ed8998aa3e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/97683e5d135e4edfa1bf8950848a7a960f8f970c05db2b5a569ec6660080f828.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/97683e5d135e4edfa1bf8950848a7a960f8f970c05db2b5a569ec6660080f828.webp",
+    "local": "assets/4b258693cb83eafe5eb5ae13.webp",
+    "bytes": 50998,
+    "sha256": "97683e5d135e4edfa1bf8950848a7a960f8f970c05db2b5a569ec6660080f828"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9830ad40056e15776cbbcb2a2933d75d20c2eac52a786cfd668a4b058aacd22b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9830ad40056e15776cbbcb2a2933d75d20c2eac52a786cfd668a4b058aacd22b.webp",
+    "local": "assets/4d941ace2fb7bfba71da1240.webp",
+    "bytes": 1302,
+    "sha256": "9830ad40056e15776cbbcb2a2933d75d20c2eac52a786cfd668a4b058aacd22b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/98f5535cd417829e4a37c80f000388e9797bfa3fd514f5476ec58a96e9ebc6e1.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/98f5535cd417829e4a37c80f000388e9797bfa3fd514f5476ec58a96e9ebc6e1.webp",
+    "local": "assets/c88e6acfb2c1f020bc697a74.webp",
+    "bytes": 53028,
+    "sha256": "98f5535cd417829e4a37c80f000388e9797bfa3fd514f5476ec58a96e9ebc6e1"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9a1ebac5ff6decf44f3fecd37ad2623d013769acd28a893efc6879b63fe63ac9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9a1ebac5ff6decf44f3fecd37ad2623d013769acd28a893efc6879b63fe63ac9.webp",
+    "local": "assets/6200573969df7db701b35f8c.webp",
+    "bytes": 4554,
+    "sha256": "9a1ebac5ff6decf44f3fecd37ad2623d013769acd28a893efc6879b63fe63ac9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9afed762490c6d6ff3462dfda66ff67b6532aa9cb79dda3b6a4020a86078dc1e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9afed762490c6d6ff3462dfda66ff67b6532aa9cb79dda3b6a4020a86078dc1e.webp",
+    "local": "assets/d0a46ed43b8a914050605417.webp",
+    "bytes": 31474,
+    "sha256": "9afed762490c6d6ff3462dfda66ff67b6532aa9cb79dda3b6a4020a86078dc1e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9dd59e42d97cab867ed9af8308c94527a8b500a1406c4cb32711c9f1e02f8015.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9dd59e42d97cab867ed9af8308c94527a8b500a1406c4cb32711c9f1e02f8015.webp",
+    "local": "assets/5308874d6705ab5d3147ad07.webp",
+    "bytes": 3374,
+    "sha256": "9dd59e42d97cab867ed9af8308c94527a8b500a1406c4cb32711c9f1e02f8015"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9e622c435c3a4b46c7a2501b8da2901de4e10a10e4c221e848f41cc54cdf4c72.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9e622c435c3a4b46c7a2501b8da2901de4e10a10e4c221e848f41cc54cdf4c72.webp",
+    "local": "assets/a186b13c85d371242d7a2fea.webp",
+    "bytes": 13630,
+    "sha256": "9e622c435c3a4b46c7a2501b8da2901de4e10a10e4c221e848f41cc54cdf4c72"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/9f813ba9882ee870aa3714ac436ab8eaa431a17348e19a26290416839bc886d1.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/9f813ba9882ee870aa3714ac436ab8eaa431a17348e19a26290416839bc886d1.webp",
+    "local": "assets/d0e52c75bb337cc9cbf12348.webp",
+    "bytes": 2812,
+    "sha256": "9f813ba9882ee870aa3714ac436ab8eaa431a17348e19a26290416839bc886d1"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a0c285dfdb00f54a263316b7c7bd516a2309e02509d6fe9e76913e3fb300e882.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a0c285dfdb00f54a263316b7c7bd516a2309e02509d6fe9e76913e3fb300e882.webp",
+    "local": "assets/c060977e7d302c9991b9f4f2.webp",
+    "bytes": 15886,
+    "sha256": "a0c285dfdb00f54a263316b7c7bd516a2309e02509d6fe9e76913e3fb300e882"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a0e6de65a61489e2add180ac5e7b2ef2ad16e6b45df73400ae12abf90cceb09b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a0e6de65a61489e2add180ac5e7b2ef2ad16e6b45df73400ae12abf90cceb09b.webp",
+    "local": "assets/ff43110a072868e29efeeaea.webp",
+    "bytes": 4298,
+    "sha256": "a0e6de65a61489e2add180ac5e7b2ef2ad16e6b45df73400ae12abf90cceb09b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a1b3acb1a618d72687bb61702fb0152cc7afbcf89fd241c9503a1518f398cf02.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a1b3acb1a618d72687bb61702fb0152cc7afbcf89fd241c9503a1518f398cf02.webp",
+    "local": "assets/f2aab86d12c9d50898253cee.webp",
+    "bytes": 16944,
+    "sha256": "a1b3acb1a618d72687bb61702fb0152cc7afbcf89fd241c9503a1518f398cf02"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a1bbd31f3863f1f15debbe9454f7d74cc45b1347299c06e88356d1a558563ee0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a1bbd31f3863f1f15debbe9454f7d74cc45b1347299c06e88356d1a558563ee0.webp",
+    "local": "assets/abaf4e783eb77032a306e4cf.webp",
+    "bytes": 12102,
+    "sha256": "a1bbd31f3863f1f15debbe9454f7d74cc45b1347299c06e88356d1a558563ee0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a1c398ad33596f3811b9b33c8238100b1de693fa70a6c23326ade23e2529beef.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a1c398ad33596f3811b9b33c8238100b1de693fa70a6c23326ade23e2529beef.webp",
+    "local": "assets/aab00017e5307fd3cc2f6110.webp",
+    "bytes": 250,
+    "sha256": "a1c398ad33596f3811b9b33c8238100b1de693fa70a6c23326ade23e2529beef"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a2ae56e84558ddb6a8a953740e2b7c85c13e381cf2fcf383b7153fd041a2ec1d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a2ae56e84558ddb6a8a953740e2b7c85c13e381cf2fcf383b7153fd041a2ec1d.webp",
+    "local": "assets/fd562b5e8adb468a0d8f55a6.webp",
+    "bytes": 24632,
+    "sha256": "a2ae56e84558ddb6a8a953740e2b7c85c13e381cf2fcf383b7153fd041a2ec1d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a31db26bacb34b34b0a0877ac7557e7a6fc01c0e7b21d7415576498a3566a67f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a31db26bacb34b34b0a0877ac7557e7a6fc01c0e7b21d7415576498a3566a67f.webp",
+    "local": "assets/284d042789b8b9003bf0b66b.webp",
+    "bytes": 4098,
+    "sha256": "a31db26bacb34b34b0a0877ac7557e7a6fc01c0e7b21d7415576498a3566a67f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a38b9b35df96b115de413535d03fe891fea081a4afa11357b0389b8407a60444.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a38b9b35df96b115de413535d03fe891fea081a4afa11357b0389b8407a60444.webp",
+    "local": "assets/88834eff0318d7e5bfee91d8.webp",
+    "bytes": 1448,
+    "sha256": "a38b9b35df96b115de413535d03fe891fea081a4afa11357b0389b8407a60444"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a392d38048a5bedeab52bdbb6a3bbb7801fcc284f8826b5bbed81a8443ebada6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a392d38048a5bedeab52bdbb6a3bbb7801fcc284f8826b5bbed81a8443ebada6.webp",
+    "local": "assets/e12824cf0cc0e50ebf602ea9.webp",
+    "bytes": 42082,
+    "sha256": "a392d38048a5bedeab52bdbb6a3bbb7801fcc284f8826b5bbed81a8443ebada6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a5614c73ce41fb494ca62e295fa31a48ac1d674ec8bdcf8c7dd8482dc06d7e3b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a5614c73ce41fb494ca62e295fa31a48ac1d674ec8bdcf8c7dd8482dc06d7e3b.webp",
+    "local": "assets/10ea384903111474f9f0b367.webp",
+    "bytes": 3526,
+    "sha256": "a5614c73ce41fb494ca62e295fa31a48ac1d674ec8bdcf8c7dd8482dc06d7e3b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a639938fc7c02c2d0525746ae9f91f557e07e1fc3224ca16fcbc40a117093b44.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a639938fc7c02c2d0525746ae9f91f557e07e1fc3224ca16fcbc40a117093b44.webp",
+    "local": "assets/e2db3564ef02793239de89e0.webp",
+    "bytes": 17146,
+    "sha256": "a639938fc7c02c2d0525746ae9f91f557e07e1fc3224ca16fcbc40a117093b44"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a6ba4e98b98e0b5cd827ce87dac93422cd74d2d91e0d78ee4452f9f26f387756.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a6ba4e98b98e0b5cd827ce87dac93422cd74d2d91e0d78ee4452f9f26f387756.webp",
+    "local": "assets/e5ea53bd21b5a41b63156ec2.webp",
+    "bytes": 7000,
+    "sha256": "a6ba4e98b98e0b5cd827ce87dac93422cd74d2d91e0d78ee4452f9f26f387756"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a6c59181faeb2abec3bf0ca85a2fcd26c89f57511e5773f87fbd47ec0b42036a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a6c59181faeb2abec3bf0ca85a2fcd26c89f57511e5773f87fbd47ec0b42036a.webp",
+    "local": "assets/ee96875d168a53150b1ffc60.webp",
+    "bytes": 6870,
+    "sha256": "a6c59181faeb2abec3bf0ca85a2fcd26c89f57511e5773f87fbd47ec0b42036a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a801455af4079216a1637ff376feb29517807c4a91ccea1f72c0632b11c53062.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a801455af4079216a1637ff376feb29517807c4a91ccea1f72c0632b11c53062.webp",
+    "local": "assets/6e0def7d77293220f0060692.webp",
+    "bytes": 3164,
+    "sha256": "a801455af4079216a1637ff376feb29517807c4a91ccea1f72c0632b11c53062"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a9bddc3134cacf79a4bbe89dae5a8c157ae08cf562408fdabe783616f39633a7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a9bddc3134cacf79a4bbe89dae5a8c157ae08cf562408fdabe783616f39633a7.webp",
+    "local": "assets/6a58a31267b7129fa6a85b06.webp",
+    "bytes": 35092,
+    "sha256": "a9bddc3134cacf79a4bbe89dae5a8c157ae08cf562408fdabe783616f39633a7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/a9dfc527a1f3a1f6a3005c57bcf0f738213129d362a0374c01146f2e41f22be0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/a9dfc527a1f3a1f6a3005c57bcf0f738213129d362a0374c01146f2e41f22be0.webp",
+    "local": "assets/708d99c0ceb5ac6c095695b3.webp",
+    "bytes": 18678,
+    "sha256": "a9dfc527a1f3a1f6a3005c57bcf0f738213129d362a0374c01146f2e41f22be0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/aa5071f73ed6f5c49807a3713daf1ab96b8966a3b66737b59ecd8df831e92a81.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/aa5071f73ed6f5c49807a3713daf1ab96b8966a3b66737b59ecd8df831e92a81.webp",
+    "local": "assets/926e16cd599bff53cdd1ea42.webp",
+    "bytes": 5484,
+    "sha256": "aa5071f73ed6f5c49807a3713daf1ab96b8966a3b66737b59ecd8df831e92a81"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ac5387cbdf8d8b98feb8631cd2d7682d87a94577929b07a6753f493254359aeb.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ac5387cbdf8d8b98feb8631cd2d7682d87a94577929b07a6753f493254359aeb.webp",
+    "local": "assets/f6e81fe1b6c6752cd136b364.webp",
+    "bytes": 4880,
+    "sha256": "ac5387cbdf8d8b98feb8631cd2d7682d87a94577929b07a6753f493254359aeb"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ac9b8e6598331e933b87225d70154dde6ca984b713b361fda8a01cd14100a8a1.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ac9b8e6598331e933b87225d70154dde6ca984b713b361fda8a01cd14100a8a1.webp",
+    "local": "assets/10da43d3e1b4097360814cd2.webp",
+    "bytes": 550,
+    "sha256": "ac9b8e6598331e933b87225d70154dde6ca984b713b361fda8a01cd14100a8a1"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/aca838f016a3ce59c0e50f7033d3851846defed05b300040a6edd97de6fb87dc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/aca838f016a3ce59c0e50f7033d3851846defed05b300040a6edd97de6fb87dc.webp",
+    "local": "assets/dc67681627e8363454a7c94f.webp",
+    "bytes": 130,
+    "sha256": "aca838f016a3ce59c0e50f7033d3851846defed05b300040a6edd97de6fb87dc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ad2ce7460341170aef266968e6cfebe9d7af28ed147a49893c6df3e8024b0a16.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ad2ce7460341170aef266968e6cfebe9d7af28ed147a49893c6df3e8024b0a16.webp",
+    "local": "assets/72a3f992b5ceab38f0cfe137.webp",
+    "bytes": 8218,
+    "sha256": "ad2ce7460341170aef266968e6cfebe9d7af28ed147a49893c6df3e8024b0a16"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ae48f44894d376cb895b9d02661bce05ba5df5ae4feaebbe48d637204d4fec84.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ae48f44894d376cb895b9d02661bce05ba5df5ae4feaebbe48d637204d4fec84.webp",
+    "local": "assets/df6d49a734623b43670e4311.webp",
+    "bytes": 2434,
+    "sha256": "ae48f44894d376cb895b9d02661bce05ba5df5ae4feaebbe48d637204d4fec84"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ae7cc32b701ac9b226bc5429f7d6cfc2d550e0959bd09471e0d55a674a7c68b3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ae7cc32b701ac9b226bc5429f7d6cfc2d550e0959bd09471e0d55a674a7c68b3.webp",
+    "local": "assets/a4b53c1bfde5689790c1db45.webp",
+    "bytes": 11826,
+    "sha256": "ae7cc32b701ac9b226bc5429f7d6cfc2d550e0959bd09471e0d55a674a7c68b3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/afbc72c1639a632252233644f262c42f3cd968cdf63783bb92deb779f0b9ca7c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/afbc72c1639a632252233644f262c42f3cd968cdf63783bb92deb779f0b9ca7c.webp",
+    "local": "assets/15db2934edeb68981f2df20b.webp",
+    "bytes": 7092,
+    "sha256": "afbc72c1639a632252233644f262c42f3cd968cdf63783bb92deb779f0b9ca7c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b1dfb6d833df11c03e48f4c5ad8b32ccefcd46beb265e67491dc4468af147d28.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b1dfb6d833df11c03e48f4c5ad8b32ccefcd46beb265e67491dc4468af147d28.webp",
+    "local": "assets/967a437a68127e639e4e14dc.webp",
+    "bytes": 28366,
+    "sha256": "b1dfb6d833df11c03e48f4c5ad8b32ccefcd46beb265e67491dc4468af147d28"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b2d329134e59a051da2cb074364483f6b4d37b055ec5fc54ab595e34bc7ee5c7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b2d329134e59a051da2cb074364483f6b4d37b055ec5fc54ab595e34bc7ee5c7.webp",
+    "local": "assets/a07150b7a8c8d88bf3f3618e.webp",
+    "bytes": 1196,
+    "sha256": "b2d329134e59a051da2cb074364483f6b4d37b055ec5fc54ab595e34bc7ee5c7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b3118f72feab66358dbb44e4a09ef6b338ba622df8a991a4cc544c01e85f3714.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b3118f72feab66358dbb44e4a09ef6b338ba622df8a991a4cc544c01e85f3714.webp",
+    "local": "assets/571424436a38f9866f74b800.webp",
+    "bytes": 14420,
+    "sha256": "b3118f72feab66358dbb44e4a09ef6b338ba622df8a991a4cc544c01e85f3714"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b3800f732fd4be779b0bcee5a0858b3299e6241d123a8ee3b9a63e40f7f91ca9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b3800f732fd4be779b0bcee5a0858b3299e6241d123a8ee3b9a63e40f7f91ca9.webp",
+    "local": "assets/624a827cc0b73154ea50e516.webp",
+    "bytes": 2396,
+    "sha256": "b3800f732fd4be779b0bcee5a0858b3299e6241d123a8ee3b9a63e40f7f91ca9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b540e74c9c7a664b9469eda4e008e52c7cced5d45d9d59c248194f17faee43d2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b540e74c9c7a664b9469eda4e008e52c7cced5d45d9d59c248194f17faee43d2.webp",
+    "local": "assets/6d32b393405fe3fb20117478.webp",
+    "bytes": 1422,
+    "sha256": "b540e74c9c7a664b9469eda4e008e52c7cced5d45d9d59c248194f17faee43d2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b563d9fbc025d5d87c8c7f81095f52c419009010f273c022b9edbf8ab1b52ba7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b563d9fbc025d5d87c8c7f81095f52c419009010f273c022b9edbf8ab1b52ba7.webp",
+    "local": "assets/c3b99138b1e2d8ba38ca075f.webp",
+    "bytes": 4218,
+    "sha256": "b563d9fbc025d5d87c8c7f81095f52c419009010f273c022b9edbf8ab1b52ba7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b6f74efbe59f443b42c67c5a67c9eaf5a6e5c84d7321fc5695a287a7b48cbb8f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b6f74efbe59f443b42c67c5a67c9eaf5a6e5c84d7321fc5695a287a7b48cbb8f.webp",
+    "local": "assets/c5ecee7cea40c7f4087abe0a.webp",
+    "bytes": 7314,
+    "sha256": "b6f74efbe59f443b42c67c5a67c9eaf5a6e5c84d7321fc5695a287a7b48cbb8f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b7981a572002f00e44404a0165f7c43ee3885e6299d2d2e2d72bbec9fff91b2f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b7981a572002f00e44404a0165f7c43ee3885e6299d2d2e2d72bbec9fff91b2f.webp",
+    "local": "assets/e1627d3dc3fa4da532ec24b5.webp",
+    "bytes": 2580,
+    "sha256": "b7981a572002f00e44404a0165f7c43ee3885e6299d2d2e2d72bbec9fff91b2f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/b7f55b46bd09c3066e69b5f54ab7d051485fc4cf22b8c8a3240dd157cb28fabb.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/b7f55b46bd09c3066e69b5f54ab7d051485fc4cf22b8c8a3240dd157cb28fabb.webp",
+    "local": "assets/8a33c5d6316e4d8cdd9a8815.webp",
+    "bytes": 458,
+    "sha256": "b7f55b46bd09c3066e69b5f54ab7d051485fc4cf22b8c8a3240dd157cb28fabb"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/bad9257afa3762e7a7a267d93621da7dc769929d507f2696825be273a85373c6.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/bad9257afa3762e7a7a267d93621da7dc769929d507f2696825be273a85373c6.webp",
+    "local": "assets/16a532ffc7d3825b680ff1e0.webp",
+    "bytes": 402,
+    "sha256": "bad9257afa3762e7a7a267d93621da7dc769929d507f2696825be273a85373c6"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/bc2ef83a4e5960b2bf8267ca16967ccdf99e293b3baaf734e1916e06443cc2de.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/bc2ef83a4e5960b2bf8267ca16967ccdf99e293b3baaf734e1916e06443cc2de.webp",
+    "local": "assets/4d53046000ed4558cc66e298.webp",
+    "bytes": 4278,
+    "sha256": "bc2ef83a4e5960b2bf8267ca16967ccdf99e293b3baaf734e1916e06443cc2de"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/bf45f9a3d298cc9d265cc338a040884d79bfc44837613fb1fd19b9a14f114ff7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/bf45f9a3d298cc9d265cc338a040884d79bfc44837613fb1fd19b9a14f114ff7.webp",
+    "local": "assets/fc3913ad7f85a8f24b3967fc.webp",
+    "bytes": 24504,
+    "sha256": "bf45f9a3d298cc9d265cc338a040884d79bfc44837613fb1fd19b9a14f114ff7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c0bb53a5c49d366e3fe5ab4c47cebf72b6b0e11159b74c85aa0819958d330e9c.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c0bb53a5c49d366e3fe5ab4c47cebf72b6b0e11159b74c85aa0819958d330e9c.webp",
+    "local": "assets/9937061d36b2c982bff79fb0.webp",
+    "bytes": 4338,
+    "sha256": "c0bb53a5c49d366e3fe5ab4c47cebf72b6b0e11159b74c85aa0819958d330e9c"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c4b37f3ff2e847f4d80dffa371dde80e6011c5b7b22c76566c8cb7d902ef6a2e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c4b37f3ff2e847f4d80dffa371dde80e6011c5b7b22c76566c8cb7d902ef6a2e.webp",
+    "local": "assets/404d08c7cf66a77beba0217a.webp",
+    "bytes": 19766,
+    "sha256": "c4b37f3ff2e847f4d80dffa371dde80e6011c5b7b22c76566c8cb7d902ef6a2e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c5722696cad93666894c70c9c5517c4dbb4d6c7647bb0c9c2db8904933aeb980.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c5722696cad93666894c70c9c5517c4dbb4d6c7647bb0c9c2db8904933aeb980.webp",
+    "local": "assets/077f62ebd0eb5b3c7fe7b3f8.webp",
+    "bytes": 490,
+    "sha256": "c5722696cad93666894c70c9c5517c4dbb4d6c7647bb0c9c2db8904933aeb980"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c5794ea76ef6a03e0d3dcfd1630d3d985c931d43ebb210907d91e2cdf82f02c5.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c5794ea76ef6a03e0d3dcfd1630d3d985c931d43ebb210907d91e2cdf82f02c5.webp",
+    "local": "assets/e548017db9a67e98881d1022.webp",
+    "bytes": 3830,
+    "sha256": "c5794ea76ef6a03e0d3dcfd1630d3d985c931d43ebb210907d91e2cdf82f02c5"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c607a26dd2ef7b2be82a35297f51c810a4ead91f32a5e6d2e133fa7e1f003c3d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c607a26dd2ef7b2be82a35297f51c810a4ead91f32a5e6d2e133fa7e1f003c3d.webp",
+    "local": "assets/81a3242c78c7229bca7becdf.webp",
+    "bytes": 87870,
+    "sha256": "c607a26dd2ef7b2be82a35297f51c810a4ead91f32a5e6d2e133fa7e1f003c3d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c66ae597e8762591106cc124e11c4e884cee08316ca9b99cd64cd10fa2bea573.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c66ae597e8762591106cc124e11c4e884cee08316ca9b99cd64cd10fa2bea573.webp",
+    "local": "assets/2932949aebe0dc0b198c7594.webp",
+    "bytes": 6684,
+    "sha256": "c66ae597e8762591106cc124e11c4e884cee08316ca9b99cd64cd10fa2bea573"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c6bb2f18cb7f5cf7e97efaf467ba22709b160659208081b0d6752c9ba8a48e48.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c6bb2f18cb7f5cf7e97efaf467ba22709b160659208081b0d6752c9ba8a48e48.webp",
+    "local": "assets/ecc93115d534bde423da93b0.webp",
+    "bytes": 1776,
+    "sha256": "c6bb2f18cb7f5cf7e97efaf467ba22709b160659208081b0d6752c9ba8a48e48"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c6cbb19f98571e3c174a77c3a34f6eb81f4a59f85c62c1e090455eada2ab5dfe.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c6cbb19f98571e3c174a77c3a34f6eb81f4a59f85c62c1e090455eada2ab5dfe.webp",
+    "local": "assets/b67525d3aee52f38832d3993.webp",
+    "bytes": 7952,
+    "sha256": "c6cbb19f98571e3c174a77c3a34f6eb81f4a59f85c62c1e090455eada2ab5dfe"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c6d428fe330c9e30e0646215d758aba8498d2900b622d4cd5d8081eccc61eedc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c6d428fe330c9e30e0646215d758aba8498d2900b622d4cd5d8081eccc61eedc.webp",
+    "local": "assets/ff8a9144cdd4637ed761e4a4.webp",
+    "bytes": 2986,
+    "sha256": "c6d428fe330c9e30e0646215d758aba8498d2900b622d4cd5d8081eccc61eedc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c6f62524fb952cc3e617f5abce810d1f023a96192c15b3c814f75ce232643197.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c6f62524fb952cc3e617f5abce810d1f023a96192c15b3c814f75ce232643197.webp",
+    "local": "assets/8ae8a8b62034fb00606051d5.webp",
+    "bytes": 9004,
+    "sha256": "c6f62524fb952cc3e617f5abce810d1f023a96192c15b3c814f75ce232643197"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c73111cc80f12fcab51a33c6656acc5532c9ca16fea530546b4ab8129c91981f.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c73111cc80f12fcab51a33c6656acc5532c9ca16fea530546b4ab8129c91981f.webp",
+    "local": "assets/b99b02a666d7b05e7c1e7cae.webp",
+    "bytes": 3684,
+    "sha256": "c73111cc80f12fcab51a33c6656acc5532c9ca16fea530546b4ab8129c91981f"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c979b97ecdd455bdd67c43b2bf603eff8e677c25449af9b756cabecceebc305d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c979b97ecdd455bdd67c43b2bf603eff8e677c25449af9b756cabecceebc305d.webp",
+    "local": "assets/b5f27b369feeb7ca11ff9514.webp",
+    "bytes": 17684,
+    "sha256": "c979b97ecdd455bdd67c43b2bf603eff8e677c25449af9b756cabecceebc305d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/c9b8f78ea0c0e13e3e49419bcf741d236e39ea58631333861677f025f2f0b7fc.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/c9b8f78ea0c0e13e3e49419bcf741d236e39ea58631333861677f025f2f0b7fc.webp",
+    "local": "assets/96f7e9e74fb6727492609381.webp",
+    "bytes": 1544,
+    "sha256": "c9b8f78ea0c0e13e3e49419bcf741d236e39ea58631333861677f025f2f0b7fc"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cb8fbd7a1a2d74afd269f522322e76e8bd90fd4d5cae240a02810d5baa4318f9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cb8fbd7a1a2d74afd269f522322e76e8bd90fd4d5cae240a02810d5baa4318f9.webp",
+    "local": "assets/bc4390378b3dd1e048a25047.webp",
+    "bytes": 2402,
+    "sha256": "cb8fbd7a1a2d74afd269f522322e76e8bd90fd4d5cae240a02810d5baa4318f9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cba9d8136a0fce5f5883eec9c247dfacafc046bd99c8fcfe7f5f41f2cfdada83.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cba9d8136a0fce5f5883eec9c247dfacafc046bd99c8fcfe7f5f41f2cfdada83.webp",
+    "local": "assets/7b136f5df760dac5177fceb5.webp",
+    "bytes": 5430,
+    "sha256": "cba9d8136a0fce5f5883eec9c247dfacafc046bd99c8fcfe7f5f41f2cfdada83"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ce1ca578bcdfdd2b0fc4697767b29c6323117a66e323299a2d15e6524723f9cb.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ce1ca578bcdfdd2b0fc4697767b29c6323117a66e323299a2d15e6524723f9cb.webp",
+    "local": "assets/73ed9e541350a0b90b6675d2.webp",
+    "bytes": 4442,
+    "sha256": "ce1ca578bcdfdd2b0fc4697767b29c6323117a66e323299a2d15e6524723f9cb"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cf254c5d4921a806b35c5b47a3f5ade342f484b4c1c634dd451885211928c12e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cf254c5d4921a806b35c5b47a3f5ade342f484b4c1c634dd451885211928c12e.webp",
+    "local": "assets/91ddd51e2a21b4ec87c2b217.webp",
+    "bytes": 1452,
+    "sha256": "cf254c5d4921a806b35c5b47a3f5ade342f484b4c1c634dd451885211928c12e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cf35dd07e3295ae47c7899d39692d4e84fd651eed311f40d8492a62d4c8cf82b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cf35dd07e3295ae47c7899d39692d4e84fd651eed311f40d8492a62d4c8cf82b.webp",
+    "local": "assets/eadce4677ea99a4a8476892b.webp",
+    "bytes": 8000,
+    "sha256": "cf35dd07e3295ae47c7899d39692d4e84fd651eed311f40d8492a62d4c8cf82b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cfa107063b6146ef37faf93a6b39212522e1eb30a0febcf10daef919a0409f1e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cfa107063b6146ef37faf93a6b39212522e1eb30a0febcf10daef919a0409f1e.webp",
+    "local": "assets/6cc9f825ef100d39f6eb16ad.webp",
+    "bytes": 3254,
+    "sha256": "cfa107063b6146ef37faf93a6b39212522e1eb30a0febcf10daef919a0409f1e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/cffd52af31cd0b93bf3f30a2e98e27150195ac28eb6d2c6bf2de896a6f07acc5.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/cffd52af31cd0b93bf3f30a2e98e27150195ac28eb6d2c6bf2de896a6f07acc5.webp",
+    "local": "assets/6fcaee0f483bfba151849a7a.webp",
+    "bytes": 7082,
+    "sha256": "cffd52af31cd0b93bf3f30a2e98e27150195ac28eb6d2c6bf2de896a6f07acc5"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d03945a1911bc4b67a5c06c13a2197ca155283a25484736f616a1bab61c37aa7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d03945a1911bc4b67a5c06c13a2197ca155283a25484736f616a1bab61c37aa7.webp",
+    "local": "assets/e10eb46d786b5b35a6fc40bb.webp",
+    "bytes": 5274,
+    "sha256": "d03945a1911bc4b67a5c06c13a2197ca155283a25484736f616a1bab61c37aa7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d333828dc10c6826be7ce01174c741580a0e5f65cb03b577a082c0160b59ae70.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d333828dc10c6826be7ce01174c741580a0e5f65cb03b577a082c0160b59ae70.webp",
+    "local": "assets/af2822a3ea6b7bc3b1c80bde.webp",
+    "bytes": 3978,
+    "sha256": "d333828dc10c6826be7ce01174c741580a0e5f65cb03b577a082c0160b59ae70"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d508829db42ecc7af081ec7c2e1493d15972075dd2facb5be053ae2eb4570899.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d508829db42ecc7af081ec7c2e1493d15972075dd2facb5be053ae2eb4570899.webp",
+    "local": "assets/3680be5b70a8acf2f4a8cc8c.webp",
+    "bytes": 3350,
+    "sha256": "d508829db42ecc7af081ec7c2e1493d15972075dd2facb5be053ae2eb4570899"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d82fc147c35c3d9556f040aef09425853b13263807c8264be97efdea26144b30.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d82fc147c35c3d9556f040aef09425853b13263807c8264be97efdea26144b30.webp",
+    "local": "assets/77faeaad7031da0896a6460c.webp",
+    "bytes": 10320,
+    "sha256": "d82fc147c35c3d9556f040aef09425853b13263807c8264be97efdea26144b30"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d9180d522610095e6a9884a3fd4836733c904add7a8895886a15a2fb9e13d3db.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d9180d522610095e6a9884a3fd4836733c904add7a8895886a15a2fb9e13d3db.webp",
+    "local": "assets/91918faf2b69592d8c1a0585.webp",
+    "bytes": 17242,
+    "sha256": "d9180d522610095e6a9884a3fd4836733c904add7a8895886a15a2fb9e13d3db"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d930a485416092f62764d179effc95df272c840d37d9d0ee9294360bb3de5f81.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d930a485416092f62764d179effc95df272c840d37d9d0ee9294360bb3de5f81.webp",
+    "local": "assets/bdb42f6c7ea073d6b14d39d3.webp",
+    "bytes": 5880,
+    "sha256": "d930a485416092f62764d179effc95df272c840d37d9d0ee9294360bb3de5f81"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d9331a95d4360999bf6d6d74bb611ffa4c3892c076b364746c883b1846b21e22.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d9331a95d4360999bf6d6d74bb611ffa4c3892c076b364746c883b1846b21e22.webp",
+    "local": "assets/71897f16141b934bb3e68238.webp",
+    "bytes": 20254,
+    "sha256": "d9331a95d4360999bf6d6d74bb611ffa4c3892c076b364746c883b1846b21e22"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/d987d14a508cae5828d8c137ce421f1614b3ae5380d31f9b450310e22de50770.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/d987d14a508cae5828d8c137ce421f1614b3ae5380d31f9b450310e22de50770.webp",
+    "local": "assets/a9b5af0c15f16c1b5f397055.webp",
+    "bytes": 5192,
+    "sha256": "d987d14a508cae5828d8c137ce421f1614b3ae5380d31f9b450310e22de50770"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/da060b4afde51e3be0b168d4fb07d767abb5f4a9204bc0a66a81943ca3c66c9b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/da060b4afde51e3be0b168d4fb07d767abb5f4a9204bc0a66a81943ca3c66c9b.webp",
+    "local": "assets/a432fe06f4bc50a184f91bfb.webp",
+    "bytes": 7498,
+    "sha256": "da060b4afde51e3be0b168d4fb07d767abb5f4a9204bc0a66a81943ca3c66c9b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/da936528cd480a9d5586a6e4088e5c728e1356fb23364ad0d7d756d32e5332ba.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/da936528cd480a9d5586a6e4088e5c728e1356fb23364ad0d7d756d32e5332ba.webp",
+    "local": "assets/22eb2dc52cc9da739856c9bb.webp",
+    "bytes": 5368,
+    "sha256": "da936528cd480a9d5586a6e4088e5c728e1356fb23364ad0d7d756d32e5332ba"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/dcc2f92311e5a64d9fdeb54fb1fa9385312e893e236ce9432ae6f90e7412004a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/dcc2f92311e5a64d9fdeb54fb1fa9385312e893e236ce9432ae6f90e7412004a.webp",
+    "local": "assets/7fe4729f0b75c3fc9a9f1b75.webp",
+    "bytes": 4246,
+    "sha256": "dcc2f92311e5a64d9fdeb54fb1fa9385312e893e236ce9432ae6f90e7412004a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/dd64749557111e989f67d699f594df422176f09e8729aedd2c57fe52ff9f77a2.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/dd64749557111e989f67d699f594df422176f09e8729aedd2c57fe52ff9f77a2.webp",
+    "local": "assets/dec49cd438d705104442feb3.webp",
+    "bytes": 2764,
+    "sha256": "dd64749557111e989f67d699f594df422176f09e8729aedd2c57fe52ff9f77a2"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/dd7a234059b124913e69abc791e6288bc21144bab75e28462896e39390b60f5a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/dd7a234059b124913e69abc791e6288bc21144bab75e28462896e39390b60f5a.webp",
+    "local": "assets/c5c2868469c3f398d29a3ec2.webp",
+    "bytes": 10416,
+    "sha256": "dd7a234059b124913e69abc791e6288bc21144bab75e28462896e39390b60f5a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/dedf3c917dfa5fb2b939c1f7b8785b3b28eb7f30f1984f72ce60530e5470ccc3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/dedf3c917dfa5fb2b939c1f7b8785b3b28eb7f30f1984f72ce60530e5470ccc3.webp",
+    "local": "assets/8eec266ef12ddd9cfecd19cc.webp",
+    "bytes": 2220,
+    "sha256": "dedf3c917dfa5fb2b939c1f7b8785b3b28eb7f30f1984f72ce60530e5470ccc3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/deec53eff0ca6f675a03cf2d28aee36a9c37ebc29f1be4a7aa44fb703464756e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/deec53eff0ca6f675a03cf2d28aee36a9c37ebc29f1be4a7aa44fb703464756e.webp",
+    "local": "assets/9b5030d07986e7dd466ee0d4.webp",
+    "bytes": 22302,
+    "sha256": "deec53eff0ca6f675a03cf2d28aee36a9c37ebc29f1be4a7aa44fb703464756e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e031049331282ea54f386cd7e929b97084aa6b66803ae928b3aeeefc1381f319.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e031049331282ea54f386cd7e929b97084aa6b66803ae928b3aeeefc1381f319.webp",
+    "local": "assets/aeba2aa14c74b09aa55994c8.webp",
+    "bytes": 2042,
+    "sha256": "e031049331282ea54f386cd7e929b97084aa6b66803ae928b3aeeefc1381f319"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e4ca70abd6590edee8fcddaa91630353ef74d7dc013c75de47a3de0434cb0a63.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e4ca70abd6590edee8fcddaa91630353ef74d7dc013c75de47a3de0434cb0a63.webp",
+    "local": "assets/9f7675a2b24228f2c9e8eb37.webp",
+    "bytes": 4756,
+    "sha256": "e4ca70abd6590edee8fcddaa91630353ef74d7dc013c75de47a3de0434cb0a63"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e58883692b233ab198ab68ab75a775fdba384683baa6dc6747f0cd61b74e89f8.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e58883692b233ab198ab68ab75a775fdba384683baa6dc6747f0cd61b74e89f8.webp",
+    "local": "assets/99719a0e7cb736b5d4e6a87c.webp",
+    "bytes": 3846,
+    "sha256": "e58883692b233ab198ab68ab75a775fdba384683baa6dc6747f0cd61b74e89f8"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e5e77dd85770d49179733f744e816b02a437743b998bbdb4ecddb902d0dd1faa.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e5e77dd85770d49179733f744e816b02a437743b998bbdb4ecddb902d0dd1faa.webp",
+    "local": "assets/ec34ecb8b06546971b658eb6.webp",
+    "bytes": 7174,
+    "sha256": "e5e77dd85770d49179733f744e816b02a437743b998bbdb4ecddb902d0dd1faa"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e820043d6e8bde40be46377ac5b31e1a0b0a71f0cc10e1625ad94d2fc92c4157.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e820043d6e8bde40be46377ac5b31e1a0b0a71f0cc10e1625ad94d2fc92c4157.webp",
+    "local": "assets/ea97bcec06e8139933f04bc5.webp",
+    "bytes": 3492,
+    "sha256": "e820043d6e8bde40be46377ac5b31e1a0b0a71f0cc10e1625ad94d2fc92c4157"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e87672e73b42b2b43b330d3392753953272762cc61553bef7ccb31803dff36cd.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e87672e73b42b2b43b330d3392753953272762cc61553bef7ccb31803dff36cd.webp",
+    "local": "assets/c835611b18fce7b82ab7fa4b.webp",
+    "bytes": 8982,
+    "sha256": "e87672e73b42b2b43b330d3392753953272762cc61553bef7ccb31803dff36cd"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e8fbcdfb701dff4f39497e449d533f31b3307d665edeaef68bdf82f2eaaf45a7.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e8fbcdfb701dff4f39497e449d533f31b3307d665edeaef68bdf82f2eaaf45a7.webp",
+    "local": "assets/a3dc9a916820c3917b2600d3.webp",
+    "bytes": 8834,
+    "sha256": "e8fbcdfb701dff4f39497e449d533f31b3307d665edeaef68bdf82f2eaaf45a7"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e9649931501768659e309b3072fa94391ba1abcd58bd5376ebb3645d9baaa4de.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e9649931501768659e309b3072fa94391ba1abcd58bd5376ebb3645d9baaa4de.webp",
+    "local": "assets/6dd37fd79a4f9ea6e4281847.webp",
+    "bytes": 3298,
+    "sha256": "e9649931501768659e309b3072fa94391ba1abcd58bd5376ebb3645d9baaa4de"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/e9ec7c10ed0d49ac886029d31e6b07c9fb6fc14f29a61f5bfe8cdaa3b39d8d65.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/e9ec7c10ed0d49ac886029d31e6b07c9fb6fc14f29a61f5bfe8cdaa3b39d8d65.webp",
+    "local": "assets/350bba589598e7d80da2786f.webp",
+    "bytes": 288,
+    "sha256": "e9ec7c10ed0d49ac886029d31e6b07c9fb6fc14f29a61f5bfe8cdaa3b39d8d65"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ea778e762da269ff47c208c3d20f07cde1f3e44c75e64ebd42261137469e4d6b.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ea778e762da269ff47c208c3d20f07cde1f3e44c75e64ebd42261137469e4d6b.webp",
+    "local": "assets/f01a45b4c96e199d48584614.webp",
+    "bytes": 3650,
+    "sha256": "ea778e762da269ff47c208c3d20f07cde1f3e44c75e64ebd42261137469e4d6b"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/eaef4f42bbe4d99f700935409b9ad27c0fd5bad8c69c65816b4a02538b6f2d2d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/eaef4f42bbe4d99f700935409b9ad27c0fd5bad8c69c65816b4a02538b6f2d2d.webp",
+    "local": "assets/23eb04793b1634bacb514b12.webp",
+    "bytes": 17638,
+    "sha256": "eaef4f42bbe4d99f700935409b9ad27c0fd5bad8c69c65816b4a02538b6f2d2d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ebe771d24906fb689970dd7768da4c273e843b80c43d14be15723d1d7be93014.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ebe771d24906fb689970dd7768da4c273e843b80c43d14be15723d1d7be93014.webp",
+    "local": "assets/bfc98ba6edab9ad9ec6950b3.webp",
+    "bytes": 3572,
+    "sha256": "ebe771d24906fb689970dd7768da4c273e843b80c43d14be15723d1d7be93014"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ed94fa691489dfe0740fdbc0b2df966942303c9598f31c334ca40751ef9fc9cf.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ed94fa691489dfe0740fdbc0b2df966942303c9598f31c334ca40751ef9fc9cf.webp",
+    "local": "assets/a92dff07cf5e14e8838e72a0.webp",
+    "bytes": 1698,
+    "sha256": "ed94fa691489dfe0740fdbc0b2df966942303c9598f31c334ca40751ef9fc9cf"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ee98b35b151ac06cea5dc347965f4578fbb32916576e57ff41e09ac3a7a127ac.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ee98b35b151ac06cea5dc347965f4578fbb32916576e57ff41e09ac3a7a127ac.webp",
+    "local": "assets/9dbc6b528a7aad00ed398e5a.webp",
+    "bytes": 4690,
+    "sha256": "ee98b35b151ac06cea5dc347965f4578fbb32916576e57ff41e09ac3a7a127ac"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/efa597f0d258872b4dd9ccdbaf425b924e9a50f4771cf62fd5bfba76ca832e09.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/efa597f0d258872b4dd9ccdbaf425b924e9a50f4771cf62fd5bfba76ca832e09.webp",
+    "local": "assets/8d2acd6c7704e68baee61da0.webp",
+    "bytes": 19962,
+    "sha256": "efa597f0d258872b4dd9ccdbaf425b924e9a50f4771cf62fd5bfba76ca832e09"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f0db38cd786f62cce46ae4b41fd17ae6a1dddca1e904c003e6b87f19e8de261d.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f0db38cd786f62cce46ae4b41fd17ae6a1dddca1e904c003e6b87f19e8de261d.webp",
+    "local": "assets/2d82257d98e6d2dfb702a84e.webp",
+    "bytes": 19952,
+    "sha256": "f0db38cd786f62cce46ae4b41fd17ae6a1dddca1e904c003e6b87f19e8de261d"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f27a5f5d61fa6da5f28357245ce90996ad66579b28b81179e336152148a14ba3.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f27a5f5d61fa6da5f28357245ce90996ad66579b28b81179e336152148a14ba3.webp",
+    "local": "assets/fe8d20031eaa306d7f57d5c6.webp",
+    "bytes": 3412,
+    "sha256": "f27a5f5d61fa6da5f28357245ce90996ad66579b28b81179e336152148a14ba3"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f2a783f5fec22ad0d65db07396e05986bffb04d0fa2dab0dc7848f3715ed2026.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f2a783f5fec22ad0d65db07396e05986bffb04d0fa2dab0dc7848f3715ed2026.webp",
+    "local": "assets/6817a14208ea325953008fab.webp",
+    "bytes": 5134,
+    "sha256": "f2a783f5fec22ad0d65db07396e05986bffb04d0fa2dab0dc7848f3715ed2026"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f436804e545433176c0f240b29501822485e8cc08fae8334e7445864ec519e2e.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f436804e545433176c0f240b29501822485e8cc08fae8334e7445864ec519e2e.webp",
+    "local": "assets/7c7c7fc807506d1c89b7024f.webp",
+    "bytes": 18172,
+    "sha256": "f436804e545433176c0f240b29501822485e8cc08fae8334e7445864ec519e2e"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f7ec3102c58b03ff09ff4167f3f6257f4f3e6216f680fe5228d9f10e2d4d5d61.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f7ec3102c58b03ff09ff4167f3f6257f4f3e6216f680fe5228d9f10e2d4d5d61.webp",
+    "local": "assets/89d3d5a8011b017fe33e9b96.webp",
+    "bytes": 5194,
+    "sha256": "f7ec3102c58b03ff09ff4167f3f6257f4f3e6216f680fe5228d9f10e2d4d5d61"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f8b0930b78dd3d0a258248fc0fed57fdc9e5dc03e98f3af967d3a37a70b5f251.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f8b0930b78dd3d0a258248fc0fed57fdc9e5dc03e98f3af967d3a37a70b5f251.webp",
+    "local": "assets/0ffe7c399d32931fb1c4a9a0.webp",
+    "bytes": 478,
+    "sha256": "f8b0930b78dd3d0a258248fc0fed57fdc9e5dc03e98f3af967d3a37a70b5f251"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/f903e7e98a818f4b07be5e131734907c7fd66e4f0c3936dd4e9da12a91f838a9.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/f903e7e98a818f4b07be5e131734907c7fd66e4f0c3936dd4e9da12a91f838a9.webp",
+    "local": "assets/3c3210e426cac49a3afb803b.webp",
+    "bytes": 1154,
+    "sha256": "f903e7e98a818f4b07be5e131734907c7fd66e4f0c3936dd4e9da12a91f838a9"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/fa622a04414ac0648e5302dc7868501fd1521369f0ada2e867d2357e73936de0.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/fa622a04414ac0648e5302dc7868501fd1521369f0ada2e867d2357e73936de0.webp",
+    "local": "assets/23f1b226accf2ed8ef25b820.webp",
+    "bytes": 6242,
+    "sha256": "fa622a04414ac0648e5302dc7868501fd1521369f0ada2e867d2357e73936de0"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/fbf2696b20c06acb9e692b9f96277fa0d7efc2bbadd04b5bac9bcd82d9e79938.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/fbf2696b20c06acb9e692b9f96277fa0d7efc2bbadd04b5bac9bcd82d9e79938.webp",
+    "local": "assets/6458988d418a4b0a7e7d1bc2.webp",
+    "bytes": 4294,
+    "sha256": "fbf2696b20c06acb9e692b9f96277fa0d7efc2bbadd04b5bac9bcd82d9e79938"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/fc843fbcf67e8fb696dc6d01308dc1540dc35c74c01b35f8d4c99bc416e01a9a.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/fc843fbcf67e8fb696dc6d01308dc1540dc35c74c01b35f8d4c99bc416e01a9a.webp",
+    "local": "assets/58a84af4657db63ad6e27b40.webp",
+    "bytes": 9184,
+    "sha256": "fc843fbcf67e8fb696dc6d01308dc1540dc35c74c01b35f8d4c99bc416e01a9a"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/fe944f45a77f1cb785c7f72296bdc4472e85bb1cef19bef040d5f98c8ae35993.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/fe944f45a77f1cb785c7f72296bdc4472e85bb1cef19bef040d5f98c8ae35993.webp",
+    "local": "assets/68aa5b2683e9b82c971993d5.webp",
+    "bytes": 402,
+    "sha256": "fe944f45a77f1cb785c7f72296bdc4472e85bb1cef19bef040d5f98c8ae35993"
+  },
+  {
+    "src": "/api/subjects/SystemDesign/media/ff42aa3b28f2d5230a4c2bd70674052c0b57b7a70fa8c832c37020a80bea4252.webp",
+    "url": "https://soict-revision-app.vercel.app/api/subjects/SystemDesign/media/ff42aa3b28f2d5230a4c2bd70674052c0b57b7a70fa8c832c37020a80bea4252.webp",
+    "local": "assets/6d6b7200330886744aa7a9f4.webp",
+    "bytes": 11574,
+    "sha256": "ff42aa3b28f2d5230a4c2bd70674052c0b57b7a70fa8c832c37020a80bea4252"
+  }
+]

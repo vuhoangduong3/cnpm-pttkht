@@ -1,0 +1,632 @@
+{
+  "id": "272a675d7ad035e1048becd28481961e",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-17",
+  "mode": "chapter",
+  "updatedAt": 1796702271,
+  "submittedAt": 1796702271,
+  "total": 16,
+  "answered": 0,
+  "score": 0,
+  "gradable": 8,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-17-thi-th-20241-1",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Loại sơ đồ nào thuộc nhóm hành vi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ triển khai"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ tuần tự"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-2",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Mô hình hóa chức năng là hoạt động tiêu biểu trong pha nào trong SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Thực thi"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-3",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Các thành phần nào được tập trung làm rõ trong mô hình hóa chức năng? (chọn tất cả)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các bên liên quan và mối quan tâm"
+        },
+        {
+          "id": "B",
+          "text": "Sự kiện kích hoạt ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Công nghệ lưu trữ dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Công nghệ tương tác người-máy"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-4",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Chọn biểu diễn đúng mô tả trong tiến trình thực hiện CSD Do A luôn thực hiện CSD Do B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "4"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9442ceb1c512c5f3fe63f6a6e76bd686fc40f15a726299b2b35117ed8998aa3e.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-5",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Trong sơ đồ ca sử dụng quan hệ nào có nghĩa khi kết nối tác nhân và CSD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tương tác"
+        },
+        {
+          "id": "B",
+          "text": "Bao gồm"
+        },
+        {
+          "id": "C",
+          "text": "Triển khai"
+        },
+        {
+          "id": "D",
+          "text": "Kế thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-6",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Những thành phần nào có trong SSD? (chọn tất cả)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "CSDL"
+        },
+        {
+          "id": "C",
+          "text": "Tác Nhân"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-7",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Trong sơ đồ tuần tự đường kẻ đứt nét thẳng đứng gắn với đối tượng biểu diễn thông tin gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trục thời gian, thời gian sống"
+        },
+        {
+          "id": "B",
+          "text": "Trang trí cho đẹp, không có chức năng gì"
+        },
+        {
+          "id": "C",
+          "text": "Liên kết với hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Liên kết với các đối tượng khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "7"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-8",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Trong biểu diễn lớp đầy đủ các thuộc tính được liệt kê ở ngăn nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "8"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/0449d1f598dd14f5728e9932081ec9e69d6711c15b05a8727d75114ffcb6c7ff.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-9",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Khi giản lược biểu diễn lớp thành phần nào không thể lược bỏ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuộc tính"
+        },
+        {
+          "id": "B",
+          "text": "Phương Thức"
+        },
+        {
+          "id": "C",
+          "text": "A và B"
+        },
+        {
+          "id": "D",
+          "text": "Tên lớp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "9"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-10",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Trong quan hệ kế thừa như trong sơ đồ 1 đối tượng A có thể kế thừa bao nhiêu đối tượng B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20241",
+        "number": "10"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/cb8fbd7a1a2d74afd269f522322e76e8bd90fd4d5cae240a02810d5baa4318f9.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-11",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Chọn nhận xét đúng về thuộc tính x trong sơ đồ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "11"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/786db64c2116e9375442f71584b33b66ece847b336575b97acf3b27deeeaf0f2.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-12",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Khi giản lược sơ đồ lớp trong mô hình hóa lĩnh vực thành phần nào trong các thành phần được liệt kê được ưu tiên giữ lại cuối cùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểu dữ liệu thuộc tính"
+        },
+        {
+          "id": "B",
+          "text": "Mã định danh đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Tên thuộc tính có giá trị nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Phương thức tạo và hủy đối tượng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-13",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Sơ đồ nào biểu diễn A là 1 bộ phận của B tuy nhiên B không sở hữu A?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "13"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a31db26bacb34b34b0a0877ac7557e7a6fc01c0e7b21d7415576498a3566a67f.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-14",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Chọn các nhận xét đúng về đối tượng gửi thông điệp? (chọn tất cả)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ có thể là tác nhân"
+        },
+        {
+          "id": "B",
+          "text": "Không bắt buộc"
+        },
+        {
+          "id": "C",
+          "text": "Được gắn với gốc mũi tên"
+        },
+        {
+          "id": "D",
+          "text": "Được gắn với ngọn mũi tên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-17-thi-th-20241-15",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Chọn các sơ đồ tuần tự tương thích với sơ đồ lớp? (chọn tất cả)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "15"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6d54401eb0cea866a1eb208a761dad6fadf0ad556c4223c9b826c61a4f8b65b0.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-17-thi-th-20241-16",
+      "chapterId": "tai-lieu-17",
+      "prompt": "Chọn SSD đúng cú pháp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20241",
+        "number": "16"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/659e2edd9947a5934ea41f6353d5c24db2cdbb066033fb86349d68eac73bd141.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-17-thi-th-20241-1": [
+      "D"
+    ],
+    "tn-17-thi-th-20241-2": [
+      "B"
+    ],
+    "tn-17-thi-th-20241-3": [
+      "A",
+      "B"
+    ],
+    "tn-17-thi-th-20241-5": [
+      "C"
+    ],
+    "tn-17-thi-th-20241-6": [
+      "A",
+      "C"
+    ],
+    "tn-17-thi-th-20241-8": [
+      "B"
+    ],
+    "tn-17-thi-th-20241-12": [
+      "D"
+    ],
+    "tn-17-thi-th-20241-14": [
+      "B",
+      "C"
+    ]
+  }
+}

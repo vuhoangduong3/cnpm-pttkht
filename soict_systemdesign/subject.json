@@ -1,0 +1,131 @@
+{
+  "id": "SystemDesign",
+  "title": "SystemDesign",
+  "questionCount": 503,
+  "gradedCount": 458,
+  "quizPoolCount": 426,
+  "essayCount": 70,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "chapters": [
+    {
+      "id": "tai-lieu-01",
+      "title": "Cuối kì 20181",
+      "kind": "collection",
+      "questionCount": 0
+    },
+    {
+      "id": "tai-lieu-02",
+      "title": "Cuối kì 20202",
+      "kind": "collection",
+      "questionCount": 0
+    },
+    {
+      "id": "tai-lieu-03",
+      "title": "Cuối kì 20211",
+      "kind": "collection",
+      "questionCount": 39
+    },
+    {
+      "id": "tai-lieu-04",
+      "title": "Cuối kì 20212",
+      "kind": "collection",
+      "questionCount": 0
+    },
+    {
+      "id": "tai-lieu-05",
+      "title": "Cuối kì 20221",
+      "kind": "collection",
+      "questionCount": 48
+    },
+    {
+      "id": "tai-lieu-06",
+      "title": "Cuối kì 20222",
+      "kind": "collection",
+      "questionCount": 48
+    },
+    {
+      "id": "tai-lieu-07",
+      "title": "Cuối kì 20232",
+      "kind": "collection",
+      "questionCount": 20
+    },
+    {
+      "id": "tai-lieu-08",
+      "title": "Cuối kì 20241",
+      "kind": "collection",
+      "questionCount": 16
+    },
+    {
+      "id": "tai-lieu-09",
+      "title": "Cuối kì 20242",
+      "kind": "collection",
+      "questionCount": 60
+    },
+    {
+      "id": "tai-lieu-10",
+      "title": "Cuối kì 20251",
+      "kind": "collection",
+      "questionCount": 11
+    },
+    {
+      "id": "tai-lieu-11",
+      "title": "Cuối kì 20252",
+      "kind": "collection",
+      "questionCount": 0
+    },
+    {
+      "id": "tai-lieu-12",
+      "title": "Giữa kì 20242",
+      "kind": "collection",
+      "questionCount": 160
+    },
+    {
+      "id": "tai-lieu-13",
+      "title": "Thi thử kì 20202",
+      "kind": "collection",
+      "questionCount": 0
+    },
+    {
+      "id": "tai-lieu-14",
+      "title": "Thi thử kì 20212",
+      "kind": "collection",
+      "questionCount": 3
+    },
+    {
+      "id": "tai-lieu-15",
+      "title": "Thi thử kì 20221",
+      "kind": "collection",
+      "questionCount": 24
+    },
+    {
+      "id": "tai-lieu-16",
+      "title": "Thi thử kì 20232",
+      "kind": "collection",
+      "questionCount": 5
+    },
+    {
+      "id": "tai-lieu-17",
+      "title": "Thi thử kì 20241",
+      "kind": "collection",
+      "questionCount": 16
+    },
+    {
+      "id": "tai-lieu-18",
+      "title": "Thi thử kì 20242",
+      "kind": "collection",
+      "questionCount": 17
+    },
+    {
+      "id": "tai-lieu-19",
+      "title": "Tổng ôn 1",
+      "kind": "collection",
+      "questionCount": 20
+    },
+    {
+      "id": "tai-lieu-20",
+      "title": "Tổng ôn 2",
+      "kind": "collection",
+      "questionCount": 16
+    }
+  ]
+}

@@ -1,0 +1,6260 @@
+{
+  "id": "9fc0801ba2910df16aeb2e0e9dd80834",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-12",
+  "mode": "chapter",
+  "updatedAt": 1796702234,
+  "submittedAt": 1796702234,
+  "total": 160,
+  "answered": 0,
+  "score": 0,
+  "gradable": 158,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-12-m-1-1",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người ta viết ra lớp LoginView đại diện cho giao diện đồ hoạ của người dùng. Họ cũng viết ra lớp AccountModel đại diện cho tài khoản của người dùng. Họ cũng viết ra lớp LoginControl trong đó cài đặt các chức năng nghiệp vụ của hệ thống. Họ cũng viết ra lớp FileControl trong đó cài đặt chức năng lưu thông tin đăng nhập (username, password, token) vào ổ cứng của máy và mã hoá thông tin đó. Nếu chia các lớp trên vào 3 tầng: tầng cao nhất gần như không cần tương tác với phần cứng thiết bị, tầng thấp hơn có tương tác với phần cứng thiết bị và tầng cuối cùng bắt buộc phải tương tác với phần cứng thiết bị thì các đáp án dưới đây có đáp án nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp FileControl sẽ phải phụ thuộc vào LoginView"
+        },
+        {
+          "id": "B",
+          "text": "Lớp LoginView sẽ phải phụ thuộc vào FileControl"
+        },
+        {
+          "id": "C",
+          "text": "Lớp FileControl sẽ phải phụ thuộc AccountModel"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án còn lại đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "1"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-2",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phân tích hệ thống trong phát triển phần mềm hướng đối tượng tập trung vào điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu bài toán và yêu cầu nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tạo tài liệu hướng dẫn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "2"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-3",
+      "chapterId": "tai-lieu-12",
+      "prompt": "UML 2.x phân các loại biểu đồ thành bao nhiêu nhóm lớn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 nhóm"
+        },
+        {
+          "id": "B",
+          "text": "2 nhóm: Cấu trúc và Hành vi"
+        },
+        {
+          "id": "C",
+          "text": "3 nhóm: Cấu trúc, Hành vi và Triển khai"
+        },
+        {
+          "id": "D",
+          "text": "4 nhóm: Phân tích, Thiết kế, Lập trình, Kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "3"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-4",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình hướng đối tượng, \"lớp\" (class) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp các đối tượng có hành vi khác nhau"
+        },
+        {
+          "id": "B",
+          "text": "Một đơn vị lưu trữ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Một khuôn mẫu cho các đối tượng chia sẻ cùng cấu trúc và hành vi"
+        },
+        {
+          "id": "D",
+          "text": "Một phần mềm cụ thể"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "4"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-5",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong UML, mối quan hệ \"kế thừa\" giữa các lớp được biểu diễn như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một đường thẳng liền"
+        },
+        {
+          "id": "B",
+          "text": "Một đường mũi tên rỗng (open arrowhead)"
+        },
+        {
+          "id": "C",
+          "text": "Một đường nét đứt"
+        },
+        {
+          "id": "D",
+          "text": "Một đường mũi tên tô đậm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "5"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-6",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt lớn nhất giữa \"generalization\" và \"realization\" trong UML là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Generalization cho phép kế thừa; Realization áp dụng cho interface"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai đều giống nhau"
+        },
+        {
+          "id": "C",
+          "text": "Realization chỉ dùng trong database modeling"
+        },
+        {
+          "id": "D",
+          "text": "Generalization dùng cho object, Realization dùng cho component"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "6"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-7",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của mô hình hóa nghiệp vụ (Business Modeling) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển phần mềm nhanh hơn"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu và phân tích quy trình nghiệp vụ hiện tại"
+        },
+        {
+          "id": "C",
+          "text": "Tạo giao diện người dùng hấp dẫn"
+        },
+        {
+          "id": "D",
+          "text": "Lập trình cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "7"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-8",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Business Object Model (BOM) mô tả điều gì trong mô hình nghiệp vụ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng nghiệp vụ và mối quan hệ giữa chúng"
+        },
+        {
+          "id": "B",
+          "text": "Các quy trình nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Các thiết bị phần cứng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "8"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-9",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Đặc điểm nào sau đây phân biệt Business Actor với System Actor?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Business Actor luôn là người thật"
+        },
+        {
+          "id": "B",
+          "text": "System Actor tương tác với hệ thống máy tính; Business Actor tương tác với nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Business Actor chỉ tồn tại trong hệ thống phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Không có sự khác biệt"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "9"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-10",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của giai đoạn phân tích trong phát triển hệ thống là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Hiểu yêu cầu và mô hình hóa hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Viết tài liệu hướng dẫn sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Mã đề 1",
+        "number": "10"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-11",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Actor trong Use Case Diagram có thể là đối tượng nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người dùng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống bên ngoài"
+        },
+        {
+          "id": "C",
+          "text": "Cả A và B"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ phần mềm hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "11"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-12",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi phân tích hệ thống, việc phân loại lớp phân tích thành Boundary, Control và Entity nhằm mục đích gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm số lượng lớp"
+        },
+        {
+          "id": "B",
+          "text": "Tăng tốc độ lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tính tổ chức và rõ ràng của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Phân chia tài nguyên phần cứng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "12"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-13",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của thiết kế kiến trúc hệ thống là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Tối ưu hóa cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Định hình cấu trúc tổng thể và các thành phần chính của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Lập trình chi tiết các module"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "13"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-14",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một hệ thống quản lý nhân sự trong công ty. Có một usecase như sau: nhân viên mới (Employee) đăng ký vào hệ thống. Khi đăng ký thành công thì nhân viên đó sẽ được gán một mức lương, và việc gán này do nghiệp vụ xét lương (SalaryAssignment) tiến hành. Ngoài ra khi ấy chức năng đăng ký sẽ phải được gọi thêm chức năng gán người hướng dẫn. Người hướng dẫn đó phải thuộc nhóm nhân viên quản lý (Manager) ngoài ra nếu cứ 10 nhân viên mới sẽ có một người thanh tra (Inspector) để kiểm soát độc lập việc hướng dẫn của Manager. Việc xác định người hướng dẫn và người thanh tra thuộc về nghiệp vụ (GuideSupporter). Hãy xác định phát biểu nào đúng dưới đây",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Employee là lớp thuộc nhóm điều khiển"
+        },
+        {
+          "id": "B",
+          "text": "SalaryAssignment là lớp thuộc nhóm dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Trách nhiệm của lớp Manager là xác thực đăng nhập"
+        },
+        {
+          "id": "D",
+          "text": "Lớp Inspector là lớp thuộc nhóm dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "14"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-15",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế hệ thống, tại sao cần xác định kiến trúc tổng thể trước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để dễ viết hướng dẫn sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Để lập trình viên tự do sáng tạo"
+        },
+        {
+          "id": "C",
+          "text": "Để định hướng phát triển thống nhất và kiểm soát chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Để quảng cáo sản phẩm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "15"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-16",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế kiến trúc hệ thống, yếu tố \"availability\" mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng thay đổi khi có yêu cầu mới"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng hệ thống duy trì hoạt động liên tục"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng tăng tốc độ truyền tải dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Khả năng bảo vệ khỏi tấn công mạng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "16"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-17",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của phân tích Use Case là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hóa các chức năng hệ thống từ góc nhìn người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Lập trình giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Viết tài liệu hướng dẫn sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "17"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-18",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một Use Case \"Base\" có mối quan hệ với một Use Case \"Extension\" thông qua cơ chế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Include"
+        },
+        {
+          "id": "B",
+          "text": "Extend"
+        },
+        {
+          "id": "C",
+          "text": "Generalization"
+        },
+        {
+          "id": "D",
+          "text": "Realization"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "18"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-19",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong phân tích Use Case, \"Alternative Flow\" dùng để mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các trường hợp giao tiếp với hệ thống khác"
+        },
+        {
+          "id": "B",
+          "text": "Các trường hợp sử dụng giao diện khác"
+        },
+        {
+          "id": "C",
+          "text": "Các kịch bản thực hiện khác với luồng chính"
+        },
+        {
+          "id": "D",
+          "text": "Các chức năng không cần thiết"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "19"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-20",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong phân tích Use Case, mô tả các điều kiện tiền đề (Preconditions) nhằm mục đích gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng độ dài tài liệu"
+        },
+        {
+          "id": "B",
+          "text": "Định nghĩa trạng thái hệ thống trước khi thực hiện Use Case"
+        },
+        {
+          "id": "C",
+          "text": "Giải thích chi tiết thuật toán xử lý"
+        },
+        {
+          "id": "D",
+          "text": "Tạo cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "20"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-21",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Thiết kế hệ thống phần mềm bao gồm yếu tố nào dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu hướng dẫn sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Thành phần phần mềm và mối quan hệ giữa chúng"
+        },
+        {
+          "id": "C",
+          "text": "Các thiết bị phần cứng"
+        },
+        {
+          "id": "D",
+          "text": "Ngôn ngữ lập trình cụ thể"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "21"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-22",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một nguyên lý thiết kế phần mềm tốt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên kết chặt chẽ giữa các thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối lỏng giữa các thành phần"
+        },
+        {
+          "id": "C",
+          "text": "Tăng số lượng lớp đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Phụ thuộc nhiều vào ngôn ngữ lập trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Mã đề 1",
+        "number": "22"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-23",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Thiết kế hướng đối tượng sử dụng nguyên tắc \"Information Hiding\" nhằm mục đích gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo vệ dữ liệu nội bộ lớp"
+        },
+        {
+          "id": "B",
+          "text": "Tiết kiệm bộ nhớ hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tốc độ xử lý"
+        },
+        {
+          "id": "D",
+          "text": "Tăng kích thước mã nguồn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "23"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-24",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Lợi ích của nguyên lý \"Program to Interface, not to Implementation\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng độ gắn kết giữa các thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Giảm khả năng mở rộng hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tính linh hoạt và khả năng thay thế"
+        },
+        {
+          "id": "D",
+          "text": "Giảm hiệu suất hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "24"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-25",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của thiết kế Use Case là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả luồng sự kiện và hành vi hệ thống từ góc nhìn người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Viết mã nguồn hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Xác định giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "25"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-26",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế Use Case, Main Flow mô tả?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luồng lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Luồng hoạt động bình thường từ đầu đến kết thúc thành công"
+        },
+        {
+          "id": "C",
+          "text": "Luồng xử lý dữ liệu phụ"
+        },
+        {
+          "id": "D",
+          "text": "Luồng tương tác mạng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "26"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-27",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Preconditions trong Use Case dùng để?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định cách bố trí giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Thiết lập quyền truy cập dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Định nghĩa trạng thái yêu cầu trước khi Use Case bắt đầu"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các chức năng mở rộng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "27"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-28",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Use Case phải đạt tiêu chí nào dưới đây để dễ bảo trì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gắn liền chặt chẽ với giao diện đồ họa"
+        },
+        {
+          "id": "B",
+          "text": "Liệt kê tất cả các thông báo lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Tập trung vào yêu cầu phần cứng"
+        },
+        {
+          "id": "D",
+          "text": "Gắn với quy trình nghiệp vụ thay vì giao diện cụ thể"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "28"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-29",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Subsystem trong thiết kế hệ thống là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một nhóm các thành phần thực hiện chung một chức năng lớn"
+        },
+        {
+          "id": "B",
+          "text": "Một phần của giao diện người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Một cơ sở dữ liệu riêng biệt"
+        },
+        {
+          "id": "D",
+          "text": "Một đoạn mã nguồn độc lập"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "29"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-30",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một subsystem thường chứa những gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp các Actor"
+        },
+        {
+          "id": "B",
+          "text": "Một bộ cơ sở dữ liệu độc lập"
+        },
+        {
+          "id": "C",
+          "text": "Các thành phần liên quan để thực hiện chức năng nghiệp vụ lớn"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ một chức năng nhỏ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "30"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-31",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một tiêu chí quan trọng khi phân chia subsystem là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân chia theo số lượng dòng mã"
+        },
+        {
+          "id": "B",
+          "text": "Phân chia theo sở thích cá nhân"
+        },
+        {
+          "id": "C",
+          "text": "Phân chia theo số lượng lập trình viên"
+        },
+        {
+          "id": "D",
+          "text": "Phân chia theo mức độ thay đổi nghiệp vụ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "31"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-32",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Nếu một subsystem có nhiều giao diện phức tạp, điều đó dẫn tới vấn đề gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ dàng mở rộng"
+        },
+        {
+          "id": "B",
+          "text": "Tăng độ bảo mật hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Giảm chi phí phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Tăng rủi ro lỗi tích hợp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "32"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-33",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Lớp (Class) trong thiết kế hướng đối tượng là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một bảng cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Một đoạn mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Một khuôn mẫu định nghĩa thuộc tính và hành vi của đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Một giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "33"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-34",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mối quan hệ \"Association\" giữa các lớp mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp kế thừa lớp khác"
+        },
+        {
+          "id": "B",
+          "text": "Một lớp lưu trữ dữ liệu cho lớp khác"
+        },
+        {
+          "id": "C",
+          "text": "Một lớp chứa một lớp khác"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp sử dụng dịch vụ của lớp khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "34"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-35",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Polymorphism\" trong thiết kế hướng đối tượng có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng tốc độ chương trình"
+        },
+        {
+          "id": "B",
+          "text": "Cho phép các đối tượng khác kiểu có thể được xử lý như cùng một kiểu thông qua giao diện chung"
+        },
+        {
+          "id": "C",
+          "text": "Giảm số lượng lớp cần thiết"
+        },
+        {
+          "id": "D",
+          "text": "Tối ưu hóa lưu trữ dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "35"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-36",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Lợi ích của việc thiết kế lớp với \"High Cohesion\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ bảo trì, dễ mở rộng, dễ hiểu"
+        },
+        {
+          "id": "B",
+          "text": "Tăng sự phụ thuộc giữa các module"
+        },
+        {
+          "id": "C",
+          "text": "Tăng độ phức tạp hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Giảm tính mở rộng của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "36"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-37",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cơ sở dữ liệu (Database) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một chương trình phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Một tập hợp dữ liệu có tổ chức được lưu trữ và truy cập dễ dàng"
+        },
+        {
+          "id": "C",
+          "text": "Một ngôn ngữ lập trình"
+        },
+        {
+          "id": "D",
+          "text": "Một mạng máy tính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "37"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-38",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Quan hệ một-nhiều (One-to-Many) được mô hình hóa bằng cách nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo bảng trung gian"
+        },
+        {
+          "id": "B",
+          "text": "Dùng nhiều khóa chính"
+        },
+        {
+          "id": "C",
+          "text": "Dùng khóa ngoại (Foreign Key) từ bảng con về bảng cha"
+        },
+        {
+          "id": "D",
+          "text": "Gộp hai bảng lại"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Mã đề 1",
+        "number": "38"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-39",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế cơ sở dữ liệu lớn, yếu tố nào sau đây đặc biệt quan trọng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng mở rộng và hiệu suất truy vấn"
+        },
+        {
+          "id": "B",
+          "text": "Số lượng lập trình viên"
+        },
+        {
+          "id": "C",
+          "text": "Màu sắc giao diện nhập liệu"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Mã đề 1",
+        "number": "39"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-1-40",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Theo em đâu là phát biểu đúng về mô tả biểu đồ lớp này: Một công trình (Build) có các thông số về diện tích (sqr kiểu double), số định danh (id kiểu String) và địa chỉ (adr kiểu String) và số người sống trong công trình (peo kiểu int). Một công trình xây dựng có thể là: (i) một căn phòng khép kín (Room) với thông số về số cửa sổ (wid kiểu int). (ii) một căn hộ cụ thể (Home) với thông số về số tầng (fls kiểu int). (iii) Một chung cư (Cond) là tập hợp nhiều Room bên trong. Chung cư có thông số về số tầng (fls) và số lượng Room trong một tầng. (iv) Khoảng không gian trống (Park) có thêm thông số về tỉ lệ bao phủ cây xanh bên trong diện tích đó (gre kiểu double).",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối tượng của lớp Room sẽ chỉ có duy nhất thuộc tính wid."
+        },
+        {
+          "id": "B",
+          "text": "Đối tượng của lớp Home sẽ có thuộc tính fls và gre."
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng của lớp Park sẽ chỉ có thuộc tính gre và sqr."
+        },
+        {
+          "id": "D",
+          "text": "Đối tượng Home sẽ có thể có các thuộc tính của Build"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Mã đề 1",
+        "number": "40"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-1",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của phân tích và thiết kế hệ thống là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thu thập dữ liệu khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Tạo phần mềm chạy thử"
+        },
+        {
+          "id": "C",
+          "text": "Hiểu yêu cầu và xây dựng mô hình hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Viết mã nguồn chương trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "1"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-2",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phân tích hệ thống trong phát triển phần mềm hướng đối tượng tập trung vào điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu bài toán và yêu cầu nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tạo tài liệu hướng dẫn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "2"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-3",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Vì sao UML không được coi là phương pháp luận phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì UML chỉ mô tả hệ thống, không quy định quy trình phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Vì UML không hỗ trợ mô hình hành vi"
+        },
+        {
+          "id": "C",
+          "text": "Vì UML chỉ dành cho lập trình viên"
+        },
+        {
+          "id": "D",
+          "text": "Vì UML không có biểu đồ cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "3"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-4",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Thuộc tính\" (attribute) trong một lớp biểu diễn điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hành động mà lớp thực hiện"
+        },
+        {
+          "id": "B",
+          "text": "Dữ liệu hoặc đặc điểm của lớp"
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng con của lớp"
+        },
+        {
+          "id": "D",
+          "text": "Một chức năng phụ của lớp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "4"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-5",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mối quan hệ \"liên kết\" (association) giữa các lớp thể hiện điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp kế thừa lớp khác."
+        },
+        {
+          "id": "B",
+          "text": "Các lớp có thuộc tính chung"
+        },
+        {
+          "id": "C",
+          "text": "Các lớp tương tác và liên quan trong thực thi"
+        },
+        {
+          "id": "D",
+          "text": "Các lớp hoàn toàn độc lập"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "5"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-6",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình hướng đối tượng, \"kết tập\" (aggregation) khác \"liên kết\" (association) như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kết tập mô tả sở hữu yếu, association mô tả sở hữu mạnh"
+        },
+        {
+          "id": "B",
+          "text": "Kết tập mô tả sở hữu mạnh hơn association"
+        },
+        {
+          "id": "C",
+          "text": "Không khác gì nhau"
+        },
+        {
+          "id": "D",
+          "text": "Kết tập yêu cầu cùng tồn tại vật lý"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "6"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-7",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Thành phần nào dưới đây thuộc mô hình nghiệp vụ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp (Class)"
+        },
+        {
+          "id": "B",
+          "text": "Use Case nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn chương trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "7"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-8",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Ai là người chủ yếu chịu trách nhiệm cung cấp thông tin để xây dựng mô hình nghiệp vụ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình viên"
+        },
+        {
+          "id": "B",
+          "text": "Quản trị hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Người dùng cuối và chuyên gia nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử viên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "8"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-9",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Business Modeling được sử dụng nhiều nhất trong giai đoạn nào của vòng đời phát triển hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế chi tiết"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Triển khai hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Bảo trì hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "9"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-10",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Đối tượng nào thường chịu trách nhiệm thu thập và phân tích yêu cầu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập trình viên"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích viên hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Quản trị mạng"
+        },
+        {
+          "id": "D",
+          "text": "Người kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "10"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-11",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Primary Actor\" trong Use Case Analysis là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người trực tiếp nhận giá trị từ hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Người đứng ngoài hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống máy chủ"
+        },
+        {
+          "id": "D",
+          "text": "Cơ sở dữ liệu backend"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "11"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-12",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình lớp phân tích, lớp Control chịu trách nhiệm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xử lý luồng điều khiển và nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lưu trữ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Giao tiếp người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tương tác cơ sở dữ liệu trực tiếp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Mã đề 2",
+        "number": "12"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-13",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người ta muốn xây dựng chức năng đăng nhập trên app mobile. Như vậy họ cần viết ra giao diện đồ hoạ trong đó cho phép người dùng nhập username, password, nhấn nút Login hoặc nhấn nút Forgot password. Người phát triển cần khai báo lớp đại diện cho bảng Account trong CSDL của phía server. Người phát triển cũng cần khai báo lớp cài đặt các chức năng như: validate username và password, gửi https request đến server (ngoài các thông tin username, password còn có các thông tin khác như DeviceID, screensize, timestamp…), nhận dữ liệu từ server trả về, chuyển sang màn hình trang chủ nếu đăng nhập thành công, báo lỗi nếu server không cho đăng nhập… Vậy các đáp án dưới đây thì đáp án nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp đại diện cho một tài khoản Account là lớp thuộc nhóm boundary"
+        },
+        {
+          "id": "B",
+          "text": "Lớp đại diện cho một tài khoản Account là lớp thuộc nhóm control"
+        },
+        {
+          "id": "C",
+          "text": "Lớp đại diện cho một tài khoản Account là lớp thuộc nhóm entity"
+        },
+        {
+          "id": "D",
+          "text": "Lớp đại diện cho một tài khoản Account là lớp thuộc cả nhóm control và boundary"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đáp án còn lại đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "13"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-14",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Yếu tố nào sau đây thuộc về yêu cầu phi chức năng cần xét khi thiết kế kiến trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xử lý nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Tính mở rộng (scalability)"
+        },
+        {
+          "id": "C",
+          "text": "Chức năng tìm kiếm dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Chức năng gửi email"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "14"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-15",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế hệ thống, thuật ngữ \"interface\" đề cập đến gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Cách các thành phần hệ thống tương tác với nhau"
+        },
+        {
+          "id": "C",
+          "text": "Một đoạn mã HTML"
+        },
+        {
+          "id": "D",
+          "text": "Tên gọi phần mềm giao tiếp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "15"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-16",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một hệ thống có kiến trúc loose coupling (kết nối lỏng) có lợi điểm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành phần phụ thuộc mạnh vào nhau"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi một thành phần không ảnh hưởng lớn đến thành phần khác"
+        },
+        {
+          "id": "C",
+          "text": "Tốc độ xử lý cao hơn mọi lúc"
+        },
+        {
+          "id": "D",
+          "text": "Phụ thuộc hoàn toàn vào hệ điều hành"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "16"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-17",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một Use Case thường mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện đồ họa"
+        },
+        {
+          "id": "B",
+          "text": "Một tập hợp các đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Một chức năng hoặc kịch bản mà hệ thống cung cấp cho người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Một sơ đồ mạng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "17"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-18",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Include\" trong Use Case Diagram mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một Use Case chính bao gồm một Use Case phụ"
+        },
+        {
+          "id": "B",
+          "text": "Một Use Case được thực hiện song song"
+        },
+        {
+          "id": "C",
+          "text": "Một Use Case độc lập"
+        },
+        {
+          "id": "D",
+          "text": "Một Use Case thay thế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "18"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-19",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một Use Case tốt cần đáp ứng tiêu chí nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả chi tiết mọi tình huống kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Mô tả từ góc nhìn người dùng, rõ ràng và có thể kiểm chứng"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ liệt kê các API kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Tập trung vào giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "19"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-20",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Postconditions\" trong Use Case có vai trò gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định trạng thái hệ thống sau khi hoàn thành Use Case"
+        },
+        {
+          "id": "B",
+          "text": "Ghi nhận lỗi hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Triển khai chương trình thực tế"
+        },
+        {
+          "id": "D",
+          "text": "Lưu trữ các đối tượng tạm thời"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "20"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-21",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một lớp trong thiết kế hệ thống chứa những gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ hành vi"
+        },
+        {
+          "id": "C",
+          "text": "Dữ liệu và hành vi"
+        },
+        {
+          "id": "D",
+          "text": "Các bảng cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "21"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-22",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"High Cohesion\" trong thiết kế lớp có nghĩa là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp thực hiện nhiều nhiệm vụ không liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Lớp tập trung vào một chức năng chính"
+        },
+        {
+          "id": "C",
+          "text": "Lớp có rất nhiều thuộc tính"
+        },
+        {
+          "id": "D",
+          "text": "Lớp phụ thuộc vào nhiều lớp khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "22"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-23",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong UML, mối quan hệ \"Aggregation\" giữa hai lớp mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp kế thừa lớp khác"
+        },
+        {
+          "id": "B",
+          "text": "Một lớp bị ràng buộc tuyệt đối với lớp khác"
+        },
+        {
+          "id": "C",
+          "text": "Một lớp là thành phần hợp thành của lớp khác, nhưng tồn tại độc lập"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp điều khiển tất cả hành động của lớp kia"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "23"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-24",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao nên thiết kế lớp có \"High Cohesion\" và \"Low Coupling\"?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để tăng số lượng đối tượng trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Để hệ thống dễ bảo trì, dễ mở rộng"
+        },
+        {
+          "id": "C",
+          "text": "Để đơn giản hóa giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Để tối ưu hóa lưu trữ dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "24"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-25",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một Use Case tốt nên có đặc điểm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngắn gọn, rõ ràng, tập trung vào hành vi người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Càng dài càng tốt"
+        },
+        {
+          "id": "C",
+          "text": "Miêu tả chi tiết giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Tập trung vào các chi tiết kỹ thuật"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Mã đề 2",
+        "number": "25"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-26",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế Use Case, Extension Points là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các điểm kết thúc Use Case"
+        },
+        {
+          "id": "B",
+          "text": "Các vị trí nơi các luồng mở rộng có thể gắn vào luồng chính"
+        },
+        {
+          "id": "C",
+          "text": "Các điểm giao tiếp hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Các lỗi hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "26"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-27",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Postconditions mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các bước trung gian"
+        },
+        {
+          "id": "B",
+          "text": "Các đối tượng giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Các lỗi hệ thống tiềm ẩn"
+        },
+        {
+          "id": "D",
+          "text": "Trạng thái hệ thống sau khi hoàn tất Use Case"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "27"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-28",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Actor có thể tương tác với bao nhiêu Use Case?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ 1"
+        },
+        {
+          "id": "B",
+          "text": "Bất kỳ số lượng nào"
+        },
+        {
+          "id": "C",
+          "text": "Tối đa 3"
+        },
+        {
+          "id": "D",
+          "text": "Tối đa 5"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "28"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-29",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của việc phân chia hệ thống thành các subsystem là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm thời gian kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Tăng độ phức tạp hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Dễ dàng quản lý, phát triển và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Giảm chi phí phần cứng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "29"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-30",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế subsystem, yếu tố nào nên được ưu tiên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kết nối chặt chẽ giữa các subsystem"
+        },
+        {
+          "id": "B",
+          "text": "Tách biệt tối đa các subsystem với nhau"
+        },
+        {
+          "id": "C",
+          "text": "Tăng số lượng subsystem không giới hạn"
+        },
+        {
+          "id": "D",
+          "text": "Gộp toàn bộ chức năng vào một subsystem"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "30"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-31",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao việc phân chia subsystem theo tính biến đổi (volatility) lại quan trọng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để dễ phát hiện lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Để giảm khả năng mở rộng hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Để tăng chi phí kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Để cô lập thay đổi và giảm ảnh hưởng dây chuyền"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "31"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-32",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao cần hạn chế số lượng giao tiếp trực tiếp giữa các subsystem?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để dễ dàng thay đổi subsystem mà không ảnh hưởng subsystem khác"
+        },
+        {
+          "id": "B",
+          "text": "Để tăng độ gắn kết hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Để giảm chi phí phần cứng"
+        },
+        {
+          "id": "D",
+          "text": "Để tăng tốc độ lập trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "32"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-33",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một thuộc tính (Attribute) trong lớp biểu thị điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hành động của lớp"
+        },
+        {
+          "id": "B",
+          "text": "Dữ liệu hoặc trạng thái của đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Một cơ sở dữ liệu phụ"
+        },
+        {
+          "id": "D",
+          "text": "Một giao diện đồ họa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "33"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-34",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế lớp, mối quan hệ \"Aggregation\" có đặc điểm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp có thể tồn tại độc lập với lớp chứa nó"
+        },
+        {
+          "id": "B",
+          "text": "Sự kết hợp chặt chẽ sống/chết cùng nhau"
+        },
+        {
+          "id": "C",
+          "text": "Hai lớp hoàn toàn tách biệt"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp điều khiển mọi hành vi của lớp khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "34"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-35",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao cần áp dụng nguyên tắc \"Single Responsibility\" khi thiết kế lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để lớp dễ bảo trì và thay đổi khi yêu cầu thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Để lớp thực hiện nhiều chức năng cùng lúc"
+        },
+        {
+          "id": "C",
+          "text": "Để tăng sự phụ thuộc giữa các lớp"
+        },
+        {
+          "id": "D",
+          "text": "Để giảm tốc độ lập trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "35"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-36",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi nào nên sử dụng Interface thay vì Abstract Class?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi cần cài đặt nhiều phương thức chung"
+        },
+        {
+          "id": "B",
+          "text": "Khi cần định nghĩa hành vi mà nhiều lớp khác nhau có thể thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "Khi cần kế thừa dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Khi cần giảm số lượng lớp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "36"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-37",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của thiết kế cơ sở dữ liệu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm thời gian lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Bảo đảm dữ liệu được lưu trữ chính xác và truy xuất hiệu quả"
+        },
+        {
+          "id": "C",
+          "text": "Tối ưu hóa giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế hệ thống mạng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Mã đề 2",
+        "number": "37"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-38",
+      "chapterId": "tai-lieu-12",
+      "prompt": "với biểu đồ lớp dưới đây, đâu là phát biểu sai?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một Course có thể không có Course điều kiện tiên quyết"
+        },
+        {
+          "id": "B",
+          "text": "Một Student có thể không có Schedule nào"
+        },
+        {
+          "id": "C",
+          "text": "Một Professor có thể không có CourseOffering nào cả"
+        },
+        {
+          "id": "D",
+          "text": "Một CourseOffering có thể không có Professor đăng ký cả"
+        },
+        {
+          "id": "E",
+          "text": "Một Schedule có thể có từ 1 đến 2 khoá học làm khoá học bắt buộc (primary)"
+        },
+        {
+          "id": "F",
+          "text": "Một Professor chỉ có thể dạy tối đa một Course"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "section": "Mã đề 2",
+        "number": "38"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7509c03b02238f4ce4ce511116005dbf071ac1f0ad1d23274931f412318824f3.webp",
+          "alt": "Trích đề gốc, trang 8"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-39",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Thành phần nào dưới đây KHÔNG phải là yếu tố của kiến trúc hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành phần phần mềm (components)"
+        },
+        {
+          "id": "B",
+          "text": "Giao diện lập trình ứng dụng (API)"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu phi chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Nội dung quảng cáo sản phẩm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Mã đề 2",
+        "number": "39"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-2-40",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người ta muốn xây dựng chức năng đăng nhập trên app mobile. Như vậy họ cần viết ra giao diện đồ hoạ trong đó cho phép người dùng nhập username, password, nhấn nút Login hoặc nhấn nút Forgot password. Người phát triển cần khai báo lớp đại diện cho bảng Account trong CSDL của phía server. Người phát triển cũng cần khai báo lớp cài đặt các chức năng như: validate username và password, gửi https request đến server (ngoài các thông tin username, password còn có các thông tin khác như DeviceID, screensize, timestamp…), nhận dữ liệu từ server trả về, chuyển sang màn hình trang chủ nếu đăng nhập thành công, báo lỗi nếu server không cho đăng nhập… Vậy các đáp án dưới đây thì đáp án nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp thực hiện xác thực dữ liệu người dùng nhập vào là lớp thuộc nhóm boundary"
+        },
+        {
+          "id": "B",
+          "text": "Lớp thực hiện xác thực dữ liệu người dùng nhập vào là lớp thuộc nhóm control"
+        },
+        {
+          "id": "C",
+          "text": "Lớp thực hiện xác thực dữ liệu người dùng nhập vào là lớp thuộc nhóm entity"
+        },
+        {
+          "id": "D",
+          "text": "Lớp đại diện cho giao diện đồ hoạ là lớp thuộc cả nhóm entity và boundary"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đáp án còn lại đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Mã đề 2",
+        "number": "40"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-1",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Theo em đâu là phát biểu đúng về mối quan hệ của giao diện ở ngôn ngữ Java:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các giao diện có thể có quan hệ kế thừa (inheritance)"
+        },
+        {
+          "id": "B",
+          "text": "Lớp có thể kế thừa giao diện (quan hệ inheritance)."
+        },
+        {
+          "id": "C",
+          "text": "Lớp có thể kết tập bên trong giao diện (quan hệ aggregation)."
+        },
+        {
+          "id": "D",
+          "text": "Giao diện không thể kết tập bên trong lớp (quan hệ aggregation)."
+        },
+        {
+          "id": "E",
+          "text": "Lớp không thể cài đặt giao diện (quan hệ implement)."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "1"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-2",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong UML, biểu đồ nào thường được dùng để mô tả hành vi động của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Sequence Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Component Diagram"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "2"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-3",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong các loại biểu đồ UML, biểu đồ nào phù hợp nhất để mô tả cách các thành phần vật lý được phân phối trong hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activity Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Use Case Diagram"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "3"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-4",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Theo em đâu là phát biểu đúng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu hai lớp ở hai hệ thống con thì chúng không được có quan hệ phụ thuộc dạng <<local>>"
+        },
+        {
+          "id": "B",
+          "text": "Nếu hai lớp ở hai hệ thống con thì chúng không được có quan hệ phụ thuộc dạng <<parameter>>"
+        },
+        {
+          "id": "C",
+          "text": "Nếu hai lớp ở hai hệ thống con thì chúng không được có quan hệ phụ thuộc dạng <<global>>"
+        },
+        {
+          "id": "D",
+          "text": "Nếu hai lớp ở hai hệ thống con thì chúng không được có quan hệ phụ thuộc dạng <<self>>."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "4"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-5",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một \"tổng quát hóa\" (generalization) trong UML Usecase dùng để mô tả mối quan hệ nào?(Usecase)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các đáp án khác đều sai"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ kế thừa giữa lớp cha và lớp con"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ cộng tác giữa đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ chia sẻ thuộc tính"
+        },
+        {
+          "id": "E",
+          "text": "Quan hệ giữa hành vi và giao diện"
+        },
+        {
+          "id": "F",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "5"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-6",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Composition\" trong UML được đặc trưng bởi điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ hợp tác lỏng lẻo"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ sở hữu mạnh, sống-chết cùng nhau"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ phản hồi tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ chỉ tồn tại lúc runtime"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "6"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-7",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một lợi ích lớn của việc xây dựng mô hình nghiệp vụ là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm thời gian lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Giảm chi phí mua phần cứng"
+        },
+        {
+          "id": "C",
+          "text": "Làm rõ quy trình kinh doanh và xác định điểm cải tiến"
+        },
+        {
+          "id": "D",
+          "text": "Làm tăng kích thước cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "7"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-8",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình hóa nghiệp vụ, \"actor\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một đối tượng vật lý trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Một lớp lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Một bảng cơ sở dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Một vai trò tương tác với quy trình nghiệp vụ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "8"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-9",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong một Business Use Case Diagram, mối quan hệ \"include\" mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một hành vi bắt buộc được sử dụng chung"
+        },
+        {
+          "id": "B",
+          "text": "Một hành vi mở rộng tùy chọn"
+        },
+        {
+          "id": "C",
+          "text": "Một hành vi thay thế"
+        },
+        {
+          "id": "D",
+          "text": "Một hành vi loại trừ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "9"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-10",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt giữa \"Essential Use Case\" và \"Concrete Use Case\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concrete Use Case mang tính trừu tượng hơn"
+        },
+        {
+          "id": "B",
+          "text": "Essential Use Case tập trung vào bản chất, không quan tâm giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Essential Use Case có chi tiết kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Không có sự khác biệt"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "10"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-11",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong phân tích hệ thống, biểu đồ nào thường dùng để mô tả chức năng hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Business Object Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Use Case Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Component Diagram"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "11"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-12",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi mô hình hóa Use Case, mối quan hệ \"extend\" thể hiện điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một chức năng bắt buộc phải thực hiện"
+        },
+        {
+          "id": "B",
+          "text": "Một chức năng được thực hiện song song"
+        },
+        {
+          "id": "C",
+          "text": "Một chức năng thay thế"
+        },
+        {
+          "id": "D",
+          "text": "Một chức năng tùy chọn mở rộng cho Use Case chính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "12"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-13",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế kiến trúc, mô hình nhiều lớp (multi-layered architecture) thường gồm những lớp nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện người dùng, lớp xử lý nghiệp vụ, lớp dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Lớp mạng, lớp ứng dụng, lớp vật lý"
+        },
+        {
+          "id": "C",
+          "text": "Lớp báo cáo, lớp điều khiển, lớp giao tiếp"
+        },
+        {
+          "id": "D",
+          "text": "Lớp lưu trữ, lớp bảo mật, lớp trình diễn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "13"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-14",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một kiến trúc phần mềm tốt cần thỏa mãn điều kiện nào dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phức tạp để khó sao chép"
+        },
+        {
+          "id": "B",
+          "text": "Linh hoạt, mở rộng được và dễ bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Càng ít lớp càng tốt"
+        },
+        {
+          "id": "D",
+          "text": "Phụ thuộc vào nền tảng cụ thể"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Mã đề 3",
+        "number": "14"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-15",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Hãy chọn phương án đúng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai thông điệp đầu tiên là khách hàng thêm hàng vào đơn hàng"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án còn lại đều sai"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp thứ 4 và 5 (checkAvailable và return done) là sự kiểm tra tình trạng có sẵn trong kho của đơn hàng."
+        },
+        {
+          "id": "D",
+          "text": "Ba thông điệp cuối cùng là kiểm tra nếu có hàng thì cộng vào đơn hàng"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "15"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/225285778d28a1ac1e0ce99ef2a7c09a130a71b2a714a5245a6c4242067ea1df.webp",
+          "alt": "Trích đề gốc, trang 10"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-16",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một trong những mục tiêu chính khi xác định các Subsystem trong thiết kế kiến trúc là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo ra hệ thống nhiều lớp mạng"
+        },
+        {
+          "id": "B",
+          "text": "Giảm số lượng lập trình viên cần thiết"
+        },
+        {
+          "id": "C",
+          "text": "Tăng chi phí phát triển hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Phân chia hệ thống thành các đơn vị quản lý dễ dàng hơn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "16"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-17",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Chọn phát biểu đúng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp Cash không thể truyền thông điệp trực tiếp đến Person được"
+        },
+        {
+          "id": "B",
+          "text": "Lớp Transaction không thể truyền thông điệp đến với Cash"
+        },
+        {
+          "id": "C",
+          "text": "Lớp Account có quan hệ <<dependency>> với Person và vai trò của Person là <<local>>."
+        },
+        {
+          "id": "D",
+          "text": "Lớp Transaction có quan hệ <<dependency>> với Product và vai trò của Product là <<parameter>>"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "17"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/712524d43b4cb40abe8ece99465fb6a150d4363490542659606c89d5fdc9f1b0.webp",
+          "alt": "Trích đề gốc, trang 10"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-18",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi mô tả Use Case, luồng chính (Main Flow) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luồng xử lý tất cả các trường hợp ngoại lệ"
+        },
+        {
+          "id": "B",
+          "text": "Luồng các bước thực hiện bình thường thành công"
+        },
+        {
+          "id": "C",
+          "text": "Luồng phản hồi lỗi từ hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Luồng giao diện đồ họa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "18"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-19",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Actor phụ (Secondary Actor) là gì trong một Use Case?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Actor chính tương tác đầu tiên với hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Actor giám sát hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Actor hỗ trợ để Use Case hoàn thành"
+        },
+        {
+          "id": "D",
+          "text": "Actor dùng để thay thế Actor chính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "19"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-20",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao việc phân tích kỹ lưỡng các Use Case lại giúp ích cho kiểm thử phần mềm sau này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì Use Case tạo tài liệu hướng dẫn sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Vì Use Case cung cấp cấu trúc cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Vì Use Case mô tả chi tiết các thuật toán"
+        },
+        {
+          "id": "D",
+          "text": "Vì Use Case định nghĩa các kịch bản để viết test case"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Mã đề 3",
+        "number": "20"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-21",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Theo em phát biểu nào là đúng",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "B",
+          "text": "Trong biểu đồ lớp, các comment là những thứ không cần phải đặt tên"
+        },
+        {
+          "id": "C",
+          "text": "Các quan hệ association bắt buộc phải có tên"
+        },
+        {
+          "id": "D",
+          "text": "Các quan hệ Tổng quát hoá là các quan hệ không cần có tên"
+        },
+        {
+          "id": "E",
+          "text": "Các quan hệ Dependency không cần được đặt tên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          10,
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "21"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/390030c8c61814544cd6610db4e4710eb8d701302c77affdda8e4b32aee010d2.webp",
+          "alt": "Trích đề gốc, trang 11"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-12-m-3-22",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Low Coupling\" giữa các lớp trong hệ thống nhằm mục đích gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm hệ thống phức tạp hơn"
+        },
+        {
+          "id": "B",
+          "text": "Tăng khả năng tái sử dụng và bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Giảm hiệu suất hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Giảm số lượng lớp cần thiết"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "22"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-23",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong thiết kế hệ thống, \"Generalization\" mô tả gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp sử dụng lớp khác"
+        },
+        {
+          "id": "B",
+          "text": "Một đối tượng chứa đối tượng khác"
+        },
+        {
+          "id": "C",
+          "text": "Một lớp kế thừa từ lớp trừu tượng"
+        },
+        {
+          "id": "D",
+          "text": "Một quy trình nhập liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "23"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-24",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế hệ thống, Dependency Injection hỗ trợ nguyên tắc nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "High Cohesion"
+        },
+        {
+          "id": "B",
+          "text": "Tight Binding"
+        },
+        {
+          "id": "C",
+          "text": "High Coupling"
+        },
+        {
+          "id": "D",
+          "text": "Low Coupling"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "24"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-25",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt giữa Include và Extend trong Use Case là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Include tái sử dụng, Extend thêm hành vi tùy chọn"
+        },
+        {
+          "id": "B",
+          "text": "Include mở rộng hành vi, Extend tái sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Include và Extend giống hệt nhau"
+        },
+        {
+          "id": "D",
+          "text": "Include dành cho Actor, Extend dành cho System"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "25"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-26",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Actor trong thiết kế Use Case là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một phần mềm hỗ trợ"
+        },
+        {
+          "id": "B",
+          "text": "Một vai trò tương tác với hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Một phần giao diện đồ họa"
+        },
+        {
+          "id": "D",
+          "text": "Một bảng dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "26"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-27",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người ta muốn xây dựng chức năng đăng nhập trên app mobile. Như vậy họ cần viết ra giao diện đồ hoạ trong đó cho phép người dùng nhập username, password, nhấn nút Login hoặc nhấn nút Forgot password. Người phát triển cần khai báo lớp đại diện cho tài khoản Account. Người phát triển cũng cần khai báo lớp cài đặt các chức năng như: validate username và password, gửi https request đến server (ngoài các thông tin username, password còn có các thông tin khác như DeviceID, screensize, timestamp…), nhận dữ liệu từ server trả về, chuyển sang màn hình trang chủ nếu đăng nhập thành công, báo lỗi nếu server không cho đăng nhập… Vậy các đáp án dưới đây thì đáp án nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm xác thực dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm gửi HTTP request đến server"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các đáp án còn lại đều sai"
+        },
+        {
+          "id": "D",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm nhận dữ liệu từ server trả về"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả các hàm ở các đáp án đều cần có trong lớp đại diện tài khoản"
+        },
+        {
+          "id": "F",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm đổi màu nút Login nếu người dùng bắt đầu nhập dữ liệu vào ô username và password"
+        },
+        {
+          "id": "G",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm đổi màu nút Login nếu người dùng bắt đầu đè tay lên nút Login"
+        },
+        {
+          "id": "H",
+          "text": "Người phát triển cần viết ra lớp đại diện tài khoản và trong lớp đó có hàm kiểm tra kết nối mạng của thiết bị"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "27"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-28",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người ta tổ chức sân chơi cho các bé vào tham gia chơi. Sân chơi (Playground) có nhiều phòng chơi (Room), mỗi phòng chơi chỉ có chứa tối đa 5 trẻ (Child). Các trẻ sau khi vào mua vé (Ticket) vào được phép chọn lựa các phòng chơi nhất định. Nếu muốn chơi nhiều hơn số lượng phòng chơi đã xác định thì bố mẹ của bé (hoặc người giám hộ) phải trả thêm tiền. Hiện nay mỗi trẻ sau khi mua vé vào thì được phép chơi tối đa 7 phòng. Hãy xác định phát biểu nào đúng về liên kết giữa các đối tượng như sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi đối tượng Room có liên kết đến một vài đối tượng Playground"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi đối tượng Room có liên kết đến tối đa 2 đối tượng Ticket"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi đối tượng Playground có liên kết đến tối đa 7 đối tượng Room"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi đối tượng Room có liên kết đến tối đa 5 đối tượng Child."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Mã đề 3",
+        "number": "28"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-29",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong UML, subsystem thường được biểu diễn dưới dạng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một package"
+        },
+        {
+          "id": "B",
+          "text": "Một class"
+        },
+        {
+          "id": "C",
+          "text": "Một node"
+        },
+        {
+          "id": "D",
+          "text": "Một actor"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          11,
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "29"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-30",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Giao diện (interface) của subsystem nên được thiết kế như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Càng nhiều phương thức càng tốt"
+        },
+        {
+          "id": "B",
+          "text": "Càng đơn giản, rõ ràng càng tốt"
+        },
+        {
+          "id": "C",
+          "text": "Ẩn toàn bộ chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Không cần thiết kế giao diện subsystem"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "30"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-31",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi subsystem có mức kết dính nội bộ cao (high cohesion) thì điều gì xảy ra?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subsystem khó bảo trì hơn"
+        },
+        {
+          "id": "B",
+          "text": "Subsystem cần nhiều giao tiếp mạng"
+        },
+        {
+          "id": "C",
+          "text": "Subsystem dễ hiểu, dễ bảo trì và dễ mở rộng"
+        },
+        {
+          "id": "D",
+          "text": "Subsystem cần nhiều Actor hơn"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "31"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-32",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Subsystem nên được phân chia dựa trên điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theo các module giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Theo vị trí địa lý hoặc theo thời điểm bắt đầu cài đặt"
+        },
+        {
+          "id": "C",
+          "text": "Theo nhóm phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Theo các chức năng nghiệp vụ chính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-33",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Hãy chọn đáp án đúng khi biểu diễn trên biểu đồ cộng tác:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Co_op và Company có thể có mối quan hệ phụ thuộc dạng <<local>>."
+        },
+        {
+          "id": "B",
+          "text": "Section và CourseSchedule có mối quan hệ phụ thuộc dạng <<not cancelled>>"
+        },
+        {
+          "id": "C",
+          "text": "Student có mối quan hệ phụ thuộc dạng <<self>> đến chính nó"
+        },
+        {
+          "id": "D",
+          "text": "CourseSchedule và Co_op có mối quan hệ phụ thuộc dạng <<xor>>"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "33"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1858e125256064a6c2823e86f0cba52dbe50e391338f24fa34babc67bec306f7.webp",
+          "alt": "Trích đề gốc, trang 12"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-34",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt giữa Aggregation và Composition là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có khác biệt"
+        },
+        {
+          "id": "B",
+          "text": "Aggregation có quan hệ yếu hơn Composition"
+        },
+        {
+          "id": "C",
+          "text": "Aggregation yêu cầu cùng tồn tại"
+        },
+        {
+          "id": "D",
+          "text": "Composition cho phép các đối tượng độc lập"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "34"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-35",
+      "chapterId": "tai-lieu-12",
+      "prompt": "“Dependency Inversion Principle\" (DIP) khuyến khích điều gì trong thiết kế lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp cấp thấp phụ thuộc vào lớp cấp cao"
+        },
+        {
+          "id": "B",
+          "text": "Các lớp phụ thuộc trực tiếp vào nhau"
+        },
+        {
+          "id": "C",
+          "text": "Lớp cấp cao và lớp cấp thấp phụ thuộc vào abstraction"
+        },
+        {
+          "id": "D",
+          "text": "Các lớp cấp thấp điều khiển toàn bộ chương trình"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "35"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-36",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Nguyên lý \"Liskov Substitution Principle\" (LSP) yêu cầu gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một lớp cha phải kế thừa lớp con"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "C",
+          "text": "Một lớp con không cần thực hiện đầy đủ các hành vi của lớp cha"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp con có thể thay đổi hành vi lớp cha một cách tự do"
+        },
+        {
+          "id": "E",
+          "text": "Một lớp con có thể thay thế lớp cha mà không làm thay đổi hành vi mong đợi của chương trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "36"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-37",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình quan hệ, dữ liệu được tổ chức dưới dạng nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảng (Tables)"
+        },
+        {
+          "id": "B",
+          "text": "Đồ thị"
+        },
+        {
+          "id": "C",
+          "text": "Cây"
+        },
+        {
+          "id": "D",
+          "text": "Dòng mã lệnh"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "37"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-38",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế cơ sở dữ liệu, điều nào sau đây cần được xác định đầu tiên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Các bảng dữ liệu và mối quan hệ giữa chúng"
+        },
+        {
+          "id": "C",
+          "text": "Các quy tắc lập trình"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế báo cáo"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "38"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-39",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kỹ thuật \"Indexing\" trong cơ sở dữ liệu có tác dụng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm chậm quá trình tìm kiếm"
+        },
+        {
+          "id": "B",
+          "text": "Tăng kích thước file dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tốc độ truy vấn dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Xóa dữ liệu dư thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Mã đề 3",
+        "number": "39"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-3-40",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một nhân viên của công ty an ninh được phân loại là bảo vệ hoặc vệ sĩ. Nếu là bảo vệ thì họ chỉ được trông các nhà hàng, khách sạn, nhà kho. Mỗi địa điểm trên có từ 7 đến 12 người bảo vệ. Các vệ sĩ chỉ đi trông các yếu nhân. Mỗi yếu nhân cần có từ 3 đến 9 người vệ sĩ. Mọi nhóm bảo vệ và vệ sĩ đều có trưởng nhóm bảo vệ và trưởng nhóm vệ sĩ. Người ta xây dựng phần mềm xét thưởng cuối năm và các trưởng nhóm sẽ có mức thưởng lớn hơn nhân viên bình thường; nếu cùng làm tốt công việc thì trưởng nhóm vệ sĩ sẽ được thưởng cao hơn. Hãy xác định phát biểu nào đúng nhất về thiết kế của các lớp đại diện cho các đối tượng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp bảo vệ có kế thừa lớp vệ sĩ"
+        },
+        {
+          "id": "B",
+          "text": "Lớp trưởng nhóm vệ sĩ có kế thừa lớp bảo vệ"
+        },
+        {
+          "id": "C",
+          "text": "Lớp bảo vệ và lớp trưởng nhóm vệ sĩ sẽ cùng cài đặt chung một giao diện. Lớp vệ sĩ và lớp trưởng nhóm bảo vệ sẽ cài đặt chung một giao diện khác"
+        },
+        {
+          "id": "D",
+          "text": "Lớp trưởng nhóm kế thừa lớp nhân viên và trưởng nhóm bảo vệ sẽ cài đặt chung giao diện với lớp bảo vệ."
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          12,
+          13
+        ],
+        "section": "Mã đề 3",
+        "number": "40"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-1",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Chọn câu trả lời sai",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ghế ngồi có đặc trưng về việc dành cho loại thương gia."
+        },
+        {
+          "id": "B",
+          "text": "Có hai loại số hiệu chuyến bay"
+        },
+        {
+          "id": "C",
+          "text": "Một loại máy bay có thể được gán nhiều số hiệu"
+        },
+        {
+          "id": "D",
+          "text": "Trên máy bay có thể không có ghế ngồi nào"
+        },
+        {
+          "id": "E",
+          "text": "Mỗi số hiệu chuyến bay chỉ có nhiều nhất là thuộc về một loại máy bay"
+        },
+        {
+          "id": "F",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "G",
+          "text": "Từ A đến E không có câu trả lời nào sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "1"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a9dfc527a1f3a1f6a3005c57bcf0f738213129d362a0374c01146f2e41f22be0.webp",
+          "alt": "Trích đề gốc, trang 14"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-2",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khác biệt chính giữa phân tích hệ thống và thiết kế hệ thống là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích lập trình hệ thống, thiết kế kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích xác định yêu cầu, thiết kế xác định giải pháp"
+        },
+        {
+          "id": "C",
+          "text": "A và B đúng"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích cài đặt phần mềm, thiết kế bảo trì hệ thống"
+        },
+        {
+          "id": "E",
+          "text": "D và F đúng"
+        },
+        {
+          "id": "F",
+          "text": "Phân tích tạo giao diện người dùng, thiết kế viết tài liệu hướng dẫn"
+        },
+        {
+          "id": "G",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "2"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-3",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế hệ thống, đâu là mục tiêu chính cần đạt được?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình hóa hệ thống dưới dạng tài liệu hướng dẫn sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hóa hệ thống để trình diễn marketing"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình hóa hệ thống đủ chi tiết để chuyển sang lập trình"
+        },
+        {
+          "id": "D",
+          "text": "A và C đúng"
+        },
+        {
+          "id": "E",
+          "text": "Mô hình hóa hệ thống để kiểm tra tính hợp lệ của yêu cầu khách hàng"
+        },
+        {
+          "id": "F",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "3"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-4",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Đặc trưng chính của mô hình hóa hướng đối tượng là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tập trung vào dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "A và B đúng"
+        },
+        {
+          "id": "D",
+          "text": "Tập trung vào giao diện người dùng"
+        },
+        {
+          "id": "E",
+          "text": "Tập trung vào các đối tượng và mối quan hệ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-5",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một lớp được mô tả là tập các đối tượng chia sẻ cùng các:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attributes, operations and relationships (mối quan hệ)"
+        },
+        {
+          "id": "B",
+          "text": "A và C đúng"
+        },
+        {
+          "id": "C",
+          "text": "Identity(đặc tính), behaviour and state (trạng thái)"
+        },
+        {
+          "id": "D",
+          "text": "C và E đúng"
+        },
+        {
+          "id": "E",
+          "text": "Attributes (thuộc tính), behaviour (hành vi) and operations (hành động)"
+        },
+        {
+          "id": "F",
+          "text": "E và G đúng"
+        },
+        {
+          "id": "G",
+          "text": "Relationships, operations and multiplicity (bản số)"
+        },
+        {
+          "id": "H",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "5"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-6",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mô hình hóa hướng đối tượng ưu tiên quản lý những gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý dữ liệu trong cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý hành vi và trạng thái của đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý hệ thống mạng"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý báo cáo người dùng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "6"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-7",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Biểu đồ nào dùng phổ biến trong mô hình hóa nghiệp vụ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Sequence Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Business Use Case Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "7"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-8",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Business Use Case và System Use Case khác nhau chủ yếu ở đâu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loại actor tương tác"
+        },
+        {
+          "id": "B",
+          "text": "Loại biểu đồ sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Ngôn ngữ lập trình"
+        },
+        {
+          "id": "D",
+          "text": "Phạm vi mô tả"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "8"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-9",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một Use Case bao gồm những thành phần chính nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên, tác nhân liên quan, luồng sự kiện"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ kiến trúc mạng"
+        },
+        {
+          "id": "D",
+          "text": "Các thiết bị phần cứng liên quan"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "9"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-10",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi mô hình hóa quy trình nghiệp vụ, một \"Business Worker\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tác nhân ngoài hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Một vai trò chịu trách nhiệm thực hiện một phần quy trình nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Một yêu cầu khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Một thiết bị máy tính hỗ trợ xử lý nghiệp vụ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-11",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi phân tích hệ thống, mục đích chính của mô hình hóa các lớp phân tích (Analysis Classes) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tối ưu hóa cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Tạo khuôn mẫu thiết kế phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Gắn kết chức năng với các đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Triển khai hệ thống thực tế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "11"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-12",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong quá trình phân tích, việc sử dụng mô hình phân tích hướng đối tượng chủ yếu nhằm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo tốc độ hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tạo sơ đồ vật lý hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng mô hình hệ thống dễ hiểu, dễ thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Mã đề 4",
+        "number": "12"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-13",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cụm từ tốt nhất để biểu diễn mới quan hệ tổng quát hoá là :",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Is a kind of\"."
+        },
+        {
+          "id": "B",
+          "text": "\"Is a part of\""
+        },
+        {
+          "id": "C",
+          "text": "\"Is a replica of\""
+        },
+        {
+          "id": "D",
+          "text": "\"Is composed of\""
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "13"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-14",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mô hình MVC (Model-View-Controller) là một ví dụ cho loại kiến trúc nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc client-server"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc tầng (Layered Architecture)"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc phân tán"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc dữ liệu tập trung"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "14"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-15",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Lớp Business Logic (lớp xử lý nghiệp vụ) trong kiến trúc nhiều lớp thường chịu trách nhiệm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiển thị giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Lưu trữ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện xử lý nghiệp vụ cốt lõi"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý quyền truy cập"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "15"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-16",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế kiến trúc phần mềm, quyết định về việc phân phối (deployment) hệ thống ảnh hưởng trực tiếp đến:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chức năng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Phương pháp lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Độ phức tạp của giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tính khả dụng (availability) và hiệu suất (performance)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "16"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-17",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong biểu đồ Use Case, đường nối giữa Actor và Use Case biểu thị điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mối quan hệ giao tiếp (communication)"
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện (realization)"
+        },
+        {
+          "id": "C",
+          "text": "Kế thừa"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện người dùng"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "17"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-18",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi phân tích hệ thống, một lý do chính để tạo biểu đồ Use Case là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định sơ đồ mạng vật lý"
+        },
+        {
+          "id": "B",
+          "text": "Giúp định nghĩa và xác định phạm vi hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Lập trình thử nghiệm hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Triển khai các giao thức bảo mật"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "18"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-19",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi xác định Use Case, hành động nào nên được ưu tiên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào giải pháp kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào tối ưu hóa mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Tập trung vào nhu cầu và mục tiêu của người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tập trung vào bảo mật hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "19"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-20",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi một hệ thống lớn có rất nhiều Use Case, kỹ thuật nào thường được dùng để quản lý tốt hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng mức chi tiết mô tả cho từng Use Case để tránh thiếu sót"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng mô hình phân lớp (layered model) để tách biệt các chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Liên kết trực tiếp Use Case với các giao diện người dùng để dễ theo dõi"
+        },
+        {
+          "id": "D",
+          "text": "Gom nhóm các Use Case theo mục tiêu nghiệp vụ vào các Subsystem hoặc Packages"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "20"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-21",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong UML, lớp trừu tượng (abstract class) thường được sử dụng để làm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả hành vi chung cho các lớp con nhưng không định nghĩa chi tiết nội dung của các hành vi đó"
+        },
+        {
+          "id": "B",
+          "text": "Khởi tạo đối tượng trực tiếp trong hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Cấu trúc dữ liệu được tối ưu để thực hiện truy vấn nhanh hơn"
+        },
+        {
+          "id": "D",
+          "text": "Liên kết trực tiếp với lớp giao diện để tăng khả năng tái sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "21"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-22",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế hệ thống, mối quan hệ giữa các lớp nên được thiết kế như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Càng nhiều càng tốt"
+        },
+        {
+          "id": "B",
+          "text": "Tối giản và chỉ khi cần thiết"
+        },
+        {
+          "id": "C",
+          "text": "Bất kỳ lớp nào cũng liên kết với bất kỳ lớp nào"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi lớp chỉ có một liên kết duy nhất"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "22"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-23",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt giữa \"Composition\" và \"Aggregation\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Composition là mối quan hệ lỏng, Aggregation là mối quan hệ chặt"
+        },
+        {
+          "id": "B",
+          "text": "Aggregation đòi hỏi sự sống còn của đối tượng phụ"
+        },
+        {
+          "id": "C",
+          "text": "Composition yêu cầu đối tượng thành phần phải sống cùng đối tượng cha"
+        },
+        {
+          "id": "D",
+          "text": "Không có sự khác biệt"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "23"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-24",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một thiết kế hệ thống hướng đối tượng hiệu quả cần ưu tiên điều nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã nguồn khó đọc để tăng bảo mật"
+        },
+        {
+          "id": "B",
+          "text": "Các lớp đa chức năng để giảm số lượng lớp"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện càng nhiều phương thức càng tốt, để giảm số lượng giao diện khai báo"
+        },
+        {
+          "id": "D",
+          "text": "Các lớp đơn nhiệm, dễ hiểu, và dễ kiểm thử"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "24"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-25",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Biểu đồ nào giúp hiển thị các khía cạnh Động liên quan đến một hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ trình tự"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "A và B"
+        },
+        {
+          "id": "D",
+          "text": "E và F"
+        },
+        {
+          "id": "E",
+          "text": "Biểu đồ triển khai"
+        },
+        {
+          "id": "F",
+          "text": "Biểu đồ trường hợp sử dụng"
+        },
+        {
+          "id": "G",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "25"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-26",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một lợi ích của việc thiết kế Use Case chi tiết là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng số lượng lớp cần thiết"
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp cơ sở vững chắc cho việc kiểm thử hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Làm tăng độ phức tạp hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Hạn chế sáng tạo trong lập trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "26"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-27",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tại sao cần phải xác định rõ các Alternative Flow trong Use Case?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để đơn giản hóa hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Để giảm số lượng Actor"
+        },
+        {
+          "id": "C",
+          "text": "Để xử lý các trường hợp ngoại lệ và tình huống bất thường"
+        },
+        {
+          "id": "D",
+          "text": "Để mô tả cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "27"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-28",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi mô hình hóa Use Case, nên tránh điều gì sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả rõ ràng mục tiêu người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Phân biệt rõ luồng chính và luồng thay thế"
+        },
+        {
+          "id": "C",
+          "text": "Xác định rõ các Actor"
+        },
+        {
+          "id": "D",
+          "text": "Viết Use Case như một hướng dẫn lập trình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "28"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-29",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục nào dưới đây không là mục tiêu của UML:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coding."
+        },
+        {
+          "id": "B",
+          "text": "Visualizing"
+        },
+        {
+          "id": "C",
+          "text": "A và B"
+        },
+        {
+          "id": "D",
+          "text": "E và F"
+        },
+        {
+          "id": "E",
+          "text": "Specifying"
+        },
+        {
+          "id": "F",
+          "text": "Documenting"
+        },
+        {
+          "id": "G",
+          "text": "C và D"
+        },
+        {
+          "id": "H",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "29"
+      },
+      "note": "Đề gốc lặp nhãn E. Phương án “Tất cả đều sai” được chuẩn hóa thành H.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-30",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mối quan hệ giữa các subsystem nên được kiểm soát như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tự do tạo liên kết trực tiếp"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm soát chặt chẽ, chỉ thông qua giao diện đã định nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả subsystem đều kế thừa lẫn nhau"
+        },
+        {
+          "id": "D",
+          "text": "Không cần kiểm soát"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Mã đề 4",
+        "number": "30"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-31",
+      "chapterId": "tai-lieu-12",
+      "prompt": "\"Facade Pattern\" thường được sử dụng trong thiết kế subsystem nhằm mục đích gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng số lượng lớp cần thiết"
+        },
+        {
+          "id": "B",
+          "text": "Tăng kết nối giữa các subsystem"
+        },
+        {
+          "id": "C",
+          "text": "Ẩn đi sự phức tạp bên trong subsystem và cung cấp giao diện đơn giản ra bên ngoài"
+        },
+        {
+          "id": "D",
+          "text": "Tối ưu hóa lưu trữ dữ liệu"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "31"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-32",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Việc tách subsystem giúp ích gì cho kiểm thử hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm khả năng phát hiện lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Tăng chi phí kiểm thử"
+        },
+        {
+          "id": "C",
+          "text": "Làm cho kiểm thử phức tạp hơn"
+        },
+        {
+          "id": "D",
+          "text": "Giúp dễ kiểm thử độc lập từng phần"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "32"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-33",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi thiết kế lớp, nguyên lý \"Encapsulation\" (đóng gói) có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ẩn dữ liệu nội bộ và chỉ cho phép truy cập thông qua phương thức"
+        },
+        {
+          "id": "B",
+          "text": "Công khai toàn bộ dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tốc độ chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Giảm chi phí phát triển"
+        },
+        {
+          "id": "E",
+          "text": "Che giấu các thuộc tính nguy hiểm"
+        },
+        {
+          "id": "F",
+          "text": "A và C đúng"
+        },
+        {
+          "id": "G",
+          "text": "D và A đúng"
+        },
+        {
+          "id": "H",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "33"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-34",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Hãy chọn ra câu trả lời đúng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có hai nhóm đối tượng của lớp cụ thể User và Student tham gia làm bài kiểm tra"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi câu hỏi được đảm nhận bởi chỉ một Instructor."
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ đã quy định Người quản lý khoá học và người dạy lớp học bắt buộc phải là một"
+        },
+        {
+          "id": "D",
+          "text": "Một thể hiện của Answer có thể được tạo ra (trả lời) bởi nhiều Student khác nhau"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "34"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1dd2e0e23d2efc4573de6543a9bbccbbb9ecd03e0498e78a0381d2da7c692685.webp",
+          "alt": "Trích đề gốc, trang 16"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-35",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi một lớp có mức độ Cohesion thấp, điều gì thường xảy ra?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp dễ hiểu và dễ bảo trì"
+        },
+        {
+          "id": "B",
+          "text": "Lớp tối ưu hóa hiệu suất"
+        },
+        {
+          "id": "C",
+          "text": "Lớp có nhiều nhiệm vụ không liên quan, khó hiểu và khó bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Lớp dễ kiểm thử hơn"
+        },
+        {
+          "id": "E",
+          "text": "Đáp án khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "35"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-36",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Thiết kế lớp theo \"Open/Closed Principle\" nghĩa là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp phải luôn mở cho việc thay đổi trực tiếp"
+        },
+        {
+          "id": "B",
+          "text": "Lớp chỉ hoạt động với dữ liệu tĩnh"
+        },
+        {
+          "id": "C",
+          "text": "Lớp luôn được đóng hoàn toàn"
+        },
+        {
+          "id": "D",
+          "text": "Lớp nên mở để mở rộng nhưng đóng cho việc sửa đổi trực tiếp"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "F",
+          "text": "A và B đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "36"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-37",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Tính đa hình có thể được mô tả như là :",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Che dấu nhiều cài đặt khác nhau dựa trên cùng một giao diện."
+        },
+        {
+          "id": "B",
+          "text": "C và E đúng"
+        },
+        {
+          "id": "C",
+          "text": "Các thuộc tính và phương thức khác nhau của các lớp con có cùng lớp cha"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "E",
+          "text": "Các lớp kết hợp (association class) vời ràng buộc {or}"
+        },
+        {
+          "id": "F",
+          "text": "E và G đúng"
+        },
+        {
+          "id": "G",
+          "text": "Sự tổng quát hoá (Generalization) các lớp con thừa kế"
+        },
+        {
+          "id": "H",
+          "text": "Một lớp có thể có nhiều lớp cha"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "37"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-38",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự kết hợp giữa tên của một thao tác (operation) và các tham số (parameter) của nó được xem là _____________ của thao tác đó.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arguments"
+        },
+        {
+          "id": "B",
+          "text": "Signature."
+        },
+        {
+          "id": "C",
+          "text": "Responsibilities"
+        },
+        {
+          "id": "D",
+          "text": "Attributes"
+        },
+        {
+          "id": "E",
+          "text": "Đáp án khác"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "38"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    },
+    {
+      "id": "tn-12-m-4-39",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong các đối tượng sau đây, đối tượng nào chỉ gửi thông điệp đến các đối tượng cùng loại với nó:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối tượng biên"
+        },
+        {
+          "id": "B",
+          "text": "Đối tượng điều khiển"
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng thực thể."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "E",
+          "text": "A và B"
+        },
+        {
+          "id": "F",
+          "text": "Tất cả ba loại đối tượng đều chỉ gửi thông điệp đến đối tượng cùng loại với nó"
+        },
+        {
+          "id": "G",
+          "text": "Tất cả ba loại đối tượng đều có thể gửi thông điệp đến các đối tượng khác loại với nó"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "39"
+      },
+      "gradable": false,
+      "gradingNote": "Đáp án tô trong đề cần đối chiếu với quy ước tương tác của các lớp phân tích."
+    },
+    {
+      "id": "tn-12-m-4-40",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một cách tiếp cận để tách một hệ thống thành các hệ thống con gọi là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Phân rã chức năng"
+        },
+        {
+          "id": "E",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - giữa kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Mã đề 4",
+        "number": "40"
+      },
+      "note": "Đáp án theo phần tô màu trong tài liệu.",
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-12-m-1-1": [
+      "D"
+    ],
+    "tn-12-m-1-2": [
+      "B"
+    ],
+    "tn-12-m-1-3": [
+      "B"
+    ],
+    "tn-12-m-1-4": [
+      "C"
+    ],
+    "tn-12-m-1-5": [
+      "B"
+    ],
+    "tn-12-m-1-6": [
+      "A"
+    ],
+    "tn-12-m-1-7": [
+      "B"
+    ],
+    "tn-12-m-1-8": [
+      "A"
+    ],
+    "tn-12-m-1-9": [
+      "B"
+    ],
+    "tn-12-m-1-10": [
+      "C"
+    ],
+    "tn-12-m-1-11": [
+      "C"
+    ],
+    "tn-12-m-1-12": [
+      "C"
+    ],
+    "tn-12-m-1-13": [
+      "C"
+    ],
+    "tn-12-m-1-14": [
+      "B"
+    ],
+    "tn-12-m-1-15": [
+      "C"
+    ],
+    "tn-12-m-1-16": [
+      "B"
+    ],
+    "tn-12-m-1-17": [
+      "B"
+    ],
+    "tn-12-m-1-18": [
+      "B"
+    ],
+    "tn-12-m-1-19": [
+      "C"
+    ],
+    "tn-12-m-1-20": [
+      "B"
+    ],
+    "tn-12-m-1-21": [
+      "B"
+    ],
+    "tn-12-m-1-22": [
+      "B"
+    ],
+    "tn-12-m-1-23": [
+      "A"
+    ],
+    "tn-12-m-1-24": [
+      "C"
+    ],
+    "tn-12-m-1-25": [
+      "A"
+    ],
+    "tn-12-m-1-26": [
+      "B"
+    ],
+    "tn-12-m-1-27": [
+      "C"
+    ],
+    "tn-12-m-1-28": [
+      "D"
+    ],
+    "tn-12-m-1-29": [
+      "A"
+    ],
+    "tn-12-m-1-30": [
+      "C"
+    ],
+    "tn-12-m-1-31": [
+      "D"
+    ],
+    "tn-12-m-1-32": [
+      "D"
+    ],
+    "tn-12-m-1-33": [
+      "C"
+    ],
+    "tn-12-m-1-34": [
+      "D"
+    ],
+    "tn-12-m-1-35": [
+      "B"
+    ],
+    "tn-12-m-1-36": [
+      "A"
+    ],
+    "tn-12-m-1-37": [
+      "B"
+    ],
+    "tn-12-m-1-38": [
+      "C"
+    ],
+    "tn-12-m-1-39": [
+      "A"
+    ],
+    "tn-12-m-1-40": [
+      "D"
+    ],
+    "tn-12-m-2-1": [
+      "C"
+    ],
+    "tn-12-m-2-2": [
+      "B"
+    ],
+    "tn-12-m-2-3": [
+      "A"
+    ],
+    "tn-12-m-2-4": [
+      "B"
+    ],
+    "tn-12-m-2-5": [
+      "C"
+    ],
+    "tn-12-m-2-6": [
+      "B"
+    ],
+    "tn-12-m-2-7": [
+      "B"
+    ],
+    "tn-12-m-2-8": [
+      "C"
+    ],
+    "tn-12-m-2-9": [
+      "B"
+    ],
+    "tn-12-m-2-10": [
+      "B"
+    ],
+    "tn-12-m-2-11": [
+      "A"
+    ],
+    "tn-12-m-2-12": [
+      "A"
+    ],
+    "tn-12-m-2-13": [
+      "C"
+    ],
+    "tn-12-m-2-14": [
+      "B"
+    ],
+    "tn-12-m-2-15": [
+      "B"
+    ],
+    "tn-12-m-2-16": [
+      "B"
+    ],
+    "tn-12-m-2-17": [
+      "C"
+    ],
+    "tn-12-m-2-18": [
+      "A"
+    ],
+    "tn-12-m-2-19": [
+      "B"
+    ],
+    "tn-12-m-2-20": [
+      "A"
+    ],
+    "tn-12-m-2-21": [
+      "C"
+    ],
+    "tn-12-m-2-22": [
+      "B"
+    ],
+    "tn-12-m-2-23": [
+      "C"
+    ],
+    "tn-12-m-2-24": [
+      "B"
+    ],
+    "tn-12-m-2-25": [
+      "A"
+    ],
+    "tn-12-m-2-26": [
+      "B"
+    ],
+    "tn-12-m-2-27": [
+      "D"
+    ],
+    "tn-12-m-2-28": [
+      "B"
+    ],
+    "tn-12-m-2-29": [
+      "C"
+    ],
+    "tn-12-m-2-30": [
+      "B"
+    ],
+    "tn-12-m-2-31": [
+      "D"
+    ],
+    "tn-12-m-2-32": [
+      "A"
+    ],
+    "tn-12-m-2-33": [
+      "B"
+    ],
+    "tn-12-m-2-34": [
+      "A"
+    ],
+    "tn-12-m-2-35": [
+      "A"
+    ],
+    "tn-12-m-2-36": [
+      "B"
+    ],
+    "tn-12-m-2-37": [
+      "B"
+    ],
+    "tn-12-m-2-38": [
+      "E"
+    ],
+    "tn-12-m-2-39": [
+      "D"
+    ],
+    "tn-12-m-2-40": [
+      "B"
+    ],
+    "tn-12-m-3-1": [
+      "A"
+    ],
+    "tn-12-m-3-2": [
+      "B"
+    ],
+    "tn-12-m-3-3": [
+      "C"
+    ],
+    "tn-12-m-3-4": [
+      "C"
+    ],
+    "tn-12-m-3-5": [
+      "A"
+    ],
+    "tn-12-m-3-6": [
+      "B"
+    ],
+    "tn-12-m-3-7": [
+      "C"
+    ],
+    "tn-12-m-3-8": [
+      "D"
+    ],
+    "tn-12-m-3-9": [
+      "A"
+    ],
+    "tn-12-m-3-10": [
+      "B"
+    ],
+    "tn-12-m-3-11": [
+      "C"
+    ],
+    "tn-12-m-3-12": [
+      "D"
+    ],
+    "tn-12-m-3-13": [
+      "A"
+    ],
+    "tn-12-m-3-14": [
+      "B"
+    ],
+    "tn-12-m-3-15": [
+      "C"
+    ],
+    "tn-12-m-3-16": [
+      "D"
+    ],
+    "tn-12-m-3-17": [
+      "A"
+    ],
+    "tn-12-m-3-18": [
+      "B"
+    ],
+    "tn-12-m-3-19": [
+      "C"
+    ],
+    "tn-12-m-3-20": [
+      "D"
+    ],
+    "tn-12-m-3-22": [
+      "B"
+    ],
+    "tn-12-m-3-23": [
+      "C"
+    ],
+    "tn-12-m-3-24": [
+      "D"
+    ],
+    "tn-12-m-3-25": [
+      "A"
+    ],
+    "tn-12-m-3-26": [
+      "B"
+    ],
+    "tn-12-m-3-27": [
+      "C"
+    ],
+    "tn-12-m-3-28": [
+      "D"
+    ],
+    "tn-12-m-3-29": [
+      "A"
+    ],
+    "tn-12-m-3-30": [
+      "B"
+    ],
+    "tn-12-m-3-31": [
+      "C"
+    ],
+    "tn-12-m-3-32": [
+      "D"
+    ],
+    "tn-12-m-3-33": [
+      "E"
+    ],
+    "tn-12-m-3-34": [
+      "B"
+    ],
+    "tn-12-m-3-35": [
+      "C"
+    ],
+    "tn-12-m-3-36": [
+      "E"
+    ],
+    "tn-12-m-3-37": [
+      "A"
+    ],
+    "tn-12-m-3-38": [
+      "B"
+    ],
+    "tn-12-m-3-39": [
+      "C"
+    ],
+    "tn-12-m-3-40": [
+      "D"
+    ],
+    "tn-12-m-4-1": [
+      "F"
+    ],
+    "tn-12-m-4-2": [
+      "B"
+    ],
+    "tn-12-m-4-3": [
+      "C"
+    ],
+    "tn-12-m-4-4": [
+      "E"
+    ],
+    "tn-12-m-4-5": [
+      "A"
+    ],
+    "tn-12-m-4-6": [
+      "B"
+    ],
+    "tn-12-m-4-7": [
+      "C"
+    ],
+    "tn-12-m-4-8": [
+      "D"
+    ],
+    "tn-12-m-4-9": [
+      "A"
+    ],
+    "tn-12-m-4-10": [
+      "B"
+    ],
+    "tn-12-m-4-11": [
+      "C"
+    ],
+    "tn-12-m-4-12": [
+      "D"
+    ],
+    "tn-12-m-4-13": [
+      "A"
+    ],
+    "tn-12-m-4-14": [
+      "B"
+    ],
+    "tn-12-m-4-15": [
+      "C"
+    ],
+    "tn-12-m-4-16": [
+      "D"
+    ],
+    "tn-12-m-4-17": [
+      "A"
+    ],
+    "tn-12-m-4-18": [
+      "B"
+    ],
+    "tn-12-m-4-19": [
+      "C"
+    ],
+    "tn-12-m-4-20": [
+      "D"
+    ],
+    "tn-12-m-4-21": [
+      "A"
+    ],
+    "tn-12-m-4-22": [
+      "B"
+    ],
+    "tn-12-m-4-23": [
+      "C"
+    ],
+    "tn-12-m-4-24": [
+      "D"
+    ],
+    "tn-12-m-4-25": [
+      "A"
+    ],
+    "tn-12-m-4-26": [
+      "B"
+    ],
+    "tn-12-m-4-27": [
+      "C"
+    ],
+    "tn-12-m-4-28": [
+      "D"
+    ],
+    "tn-12-m-4-29": [
+      "A"
+    ],
+    "tn-12-m-4-30": [
+      "B"
+    ],
+    "tn-12-m-4-31": [
+      "C"
+    ],
+    "tn-12-m-4-32": [
+      "D"
+    ],
+    "tn-12-m-4-33": [
+      "A"
+    ],
+    "tn-12-m-4-34": [
+      "D"
+    ],
+    "tn-12-m-4-35": [
+      "C"
+    ],
+    "tn-12-m-4-36": [
+      "D"
+    ],
+    "tn-12-m-4-37": [
+      "A"
+    ],
+    "tn-12-m-4-38": [
+      "B"
+    ],
+    "tn-12-m-4-40": [
+      "D"
+    ]
+  }
+}

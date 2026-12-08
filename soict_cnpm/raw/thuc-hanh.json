@@ -1,0 +1,2296 @@
+{
+  "id": "85cda8ca284c07889d4ed9dfa52eacec",
+  "subjectId": "CNPM",
+  "chapterId": "thuc-hanh",
+  "mode": "chapter",
+  "updatedAt": 1796701373,
+  "submittedAt": 1796701373,
+  "total": 65,
+  "answered": 0,
+  "score": 0,
+  "gradable": 65,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-421",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có điều nào được đề cập"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm là tập hợp các chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm là tập hợp các chương trình, tài liệu và dữ liệu phục vụ cho nó"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm là tài liệu và dữ liệu đã được cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          239
+        ],
+        "section": "Quiz Pr01",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-422",
+      "chapterId": "thuc-hanh",
+      "prompt": "Tài liệu nào bao gồm kiến trúc tổng thể của phần mềm và kiểm tra tính khả thi của nó với yêu cầu của khách hàng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hướng dẫn sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Chi tiết mã phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Chi tiết kiến trúc phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Kế hoạch chi tiết"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          239
+        ],
+        "section": "Quiz Pr01",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-423",
+      "chapterId": "thuc-hanh",
+      "prompt": "Tài liệu SRS dùng để mô tả cho:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cụ thể phần mềm/hệ thống là ”Cái gì”?"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tính toán chi phí và lập kế hoạch cho hệ thống/phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "”Làm thế nào” để thiết kế hệ thống?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          240
+        ],
+        "section": "Quiz Pr01",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-424",
+      "chapterId": "thuc-hanh",
+      "prompt": "Bước nào không phải là bước của kỹ thuật xác định yêu cầu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Gợi ý yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          240
+        ],
+        "section": "Quiz Pr01",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-425",
+      "chapterId": "thuc-hanh",
+      "prompt": "Điều nào sau đây không được xác định trong tài liệu Đặc tả yêu cầu phần mềm (SRS) tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu về chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Thuật toán triển khai phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu phi chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Mục tiêu thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          240
+        ],
+        "section": "Quiz Pr01",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-426",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm là tài liệu và dữ liệu đã được cấu trúc"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm là tập hợp các chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Không có điều nào được đề cập"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm là tập hợp các chương trình, tài liệu và dữ liệu phục vụ cho nó"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          241
+        ],
+        "section": "Quiz Pr01",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-427",
+      "chapterId": "thuc-hanh",
+      "prompt": "Tài liệu nào bao gồm kiến trúc tổng thể của phần mềm và kiểm tra tính khả thi của nó với yêu cầu của khách hàng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế hoạch chi tiết"
+        },
+        {
+          "id": "B",
+          "text": "Hướng dẫn sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Chi tiết kiến trúc phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Chi tiết mã phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          241
+        ],
+        "section": "Quiz Pr01",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-428",
+      "chapterId": "thuc-hanh",
+      "prompt": "Tài liệu SRS dùng để mô tả cho:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "”Làm thế nào” để thiết kế hệ thống?"
+        },
+        {
+          "id": "B",
+          "text": "Cụ thể phần mềm/hệ thống là ”Cái gì”?"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tính toán chi phí và lập kế hoạch cho hệ thống/phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          241
+        ],
+        "section": "Quiz Pr01",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-429",
+      "chapterId": "thuc-hanh",
+      "prompt": "Bước nào không phải là bước của kỹ thuật xác định yêu cầu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu thiết kế"
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Gợi ý yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          242
+        ],
+        "section": "Quiz Pr01",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-430",
+      "chapterId": "thuc-hanh",
+      "prompt": "Điều nào sau đây không được xác định trong tài liệu Đặc tả yêu cầu phần mềm (SRS) tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu phi chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu về chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Thuật toán triển khai phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Mục tiêu thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          242
+        ],
+        "section": "Quiz Pr01",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-431",
+      "chapterId": "thuc-hanh",
+      "prompt": "Product Backlog nên được sắp xếp dựa trên cơ sở?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự phức tạp của item"
+        },
+        {
+          "id": "B",
+          "text": "Rủi ro liên quan đến item"
+        },
+        {
+          "id": "C",
+          "text": "Kích thước của các item"
+        },
+        {
+          "id": "D",
+          "text": "Giá trị của item"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          243
+        ],
+        "section": "Quiz Pr02",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-432",
+      "chapterId": "thuc-hanh",
+      "prompt": "Việc tồn đọng của sprint là trách nhiệm của ....",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Product Owner"
+        },
+        {
+          "id": "B",
+          "text": "Mọi người"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Scrum Master"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          243
+        ],
+        "section": "Quiz Pr02",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-433",
+      "chapterId": "thuc-hanh",
+      "prompt": "Ai nên hiểu/biết nhất về mục tiêu kinh doanh hoặc giá trị bản phát hành và có thể giải thích các lựa chọn một cách rõ ràng nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm phát triển"
+        },
+        {
+          "id": "B",
+          "text": "Người quản lý"
+        },
+        {
+          "id": "C",
+          "text": "Scrum Master"
+        },
+        {
+          "id": "D",
+          "text": "Product Owner"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          244
+        ],
+        "section": "Quiz Pr02",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-434",
+      "chapterId": "thuc-hanh",
+      "prompt": "Danh sách các nhiệm vụ ưu tiên mà nhóm dự án cần thực hiện trong phạm vi quản lý dự án",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Product backlog"
+        },
+        {
+          "id": "B",
+          "text": "Sprint backlog"
+        },
+        {
+          "id": "C",
+          "text": "Nhiệm vụ được định nghĩa “Xong”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          244
+        ],
+        "section": "Quiz Pr02",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-435",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mục tiêu của Sprint là tạo ra một Phần tăng trưởng có giá trị (có giá trị) và hữu ích (hữu ích) cho sản phẩm công nghệ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          244
+        ],
+        "section": "Quiz Pr02",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-436",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các hành động sau đây:\n- Tổ chức các cuộc họp giữa các bên liên quan để gỡ rối các vấn đề hiện tại, xem xét và tiếp nhận các ý kiến đóng góp của thành viên\n- Xây dựng và gợi ý về tình huống sử dụng giả định cho khách hàng\n- Thiết lập thêm kênh trao đổi trực tiếp giữa khách hàng với nhóm phát triển (qua Zalo, điện thoại) là các hành động ngăn ngừa rủi ro ”Thiếu sự tương tác, trao đổi đa chiều dẫn đến hiểu lầm, bất đồng quan điểm”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          246
+        ],
+        "section": "Quiz Pr03",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-437",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các hành động sau đây:\n- Kiểm tra kỹ các điều khoản về bàn giao sản phẩm trước khi ký hợp đồng\n- Thiết lập và thỏa thuận với khách hàng về các tiêu chí nghiệm thu sản phẩm một cách định lượng\n- Kiểm thử với dữ liệu, hệ thống thật nếu có thể là các hành động ngăn ngừa rủi ro ”Ước tính thời gian và chi phí quá lạc quan”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          247
+        ],
+        "section": "Quiz Pr03",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-438",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mục nào sau đây không thuộc cấu trúc tuyên ngôn dự án (điều lệ dự án)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuyên bố phạm vi dự án"
+        },
+        {
+          "id": "B",
+          "text": "Cấu trúc phân cấp công việc"
+        },
+        {
+          "id": "C",
+          "text": "Thông tin chung"
+        },
+        {
+          "id": "D",
+          "text": "Các bên liên quan"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          247
+        ],
+        "section": "Quiz Pr03",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-439",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mục nào sau đây không thuộc cấu trúc tuyên bố phạm vi dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kinh phí"
+        },
+        {
+          "id": "B",
+          "text": "Sản phẩm bàn giao"
+        },
+        {
+          "id": "C",
+          "text": "Chiến lược truyền thông"
+        },
+        {
+          "id": "D",
+          "text": "Lịch trình thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          248
+        ],
+        "section": "Quiz Pr03",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-440",
+      "chapterId": "thuc-hanh",
+      "prompt": "Cấu trúc phân cấp công việc hướng quy trình sẽ phân chia phạm vi dự án thành các quy trình cần thiết để hoàn thành nó. Những quy trình này sẽ ở cấp đầu tiên trong cấu trúc. Đến một cấp nào đó, các nút trong cấu trúc phân cấp công việc theo quy trình sẽ giống các nút trong cấu trúc phân cấp công việc theo sản phẩm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          248
+        ],
+        "section": "Quiz Pr03",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-441",
+      "chapterId": "thuc-hanh",
+      "prompt": "Câu lệnh nào của Git được sử dụng để tạo bản sao từ kho lưu trữ từ xa trên Github?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git log"
+        },
+        {
+          "id": "B",
+          "text": "git commit"
+        },
+        {
+          "id": "C",
+          "text": "git push"
+        },
+        {
+          "id": "D",
+          "text": "git clone"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          249
+        ],
+        "section": "Quiz Pr04",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-442",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phát biểu nào phù hợp cho vấn đề xung đột (conflicts) mã nguồn trong các hệ thống kiểm soát phiên bản?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xung đột chỉ xảy ra tại kho lưu trữ cục bộ của thành viên, không xuất hiện tại kho lưu trữ từ xa như Github"
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống kiểm soát phiên ban Git luôn có thể xử lý xung đột tự động"
+        },
+        {
+          "id": "C",
+          "text": "Xung đột có thể xảy ra khi hai hoặc nhiều nhà phát triển thay đổi cùng một tệp mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn còn lại đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          249
+        ],
+        "section": "Quiz Pr04",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-443",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong hệ thống kiểm soát phiên bản Git, mục đích của tệp tin ”.gitignore”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả các thông tin cơ bản về phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Chứa thông tin username và email của nhà phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Chứa nội dung của giấy phép sao chép và sử dụng, bao gồm một số thông tin bản quyền"
+        },
+        {
+          "id": "D",
+          "text": "Cho biết những tệp nào không được đồng bộ hóa với kho lưu trữ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          250
+        ],
+        "section": "Quiz Pr04",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-444",
+      "chapterId": "thuc-hanh",
+      "prompt": "Câu lệnh nào của Git được sử dụng để kiểm tra trạng thái các tệp tin được đánh dấu quản lý phiên bản?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git status"
+        },
+        {
+          "id": "B",
+          "text": "git commit"
+        },
+        {
+          "id": "C",
+          "text": "git log"
+        },
+        {
+          "id": "D",
+          "text": "git push"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          250
+        ],
+        "section": "Quiz Pr04",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-445",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mô tả phù hợp cho câu lệnh: {$ git branch dev}?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại đều sai"
+        },
+        {
+          "id": "B",
+          "text": "Đẩy một nhánh có tên là dev lên kho lưu trữ từ xa"
+        },
+        {
+          "id": "C",
+          "text": "Xóa ra một nhánh có tên là dev tại kho lưu trữ cục bộ"
+        },
+        {
+          "id": "D",
+          "text": "Tạo ra một nhánh có tên là dev tại kho lưu trữ cục bộ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          250
+        ],
+        "section": "Quiz Pr04",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-446",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả thi về mặt kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án đều đúng"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng triển khai được"
+        },
+        {
+          "id": "D",
+          "text": "Tính khả thi về mặt ngân sách"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          252
+        ],
+        "section": "Quiz Pr05",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-447",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mục đích của việc sử dụng ngôn ngữ mô hình hoá UML trong quá trình mô hình hoá hệ thống phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "B",
+          "text": "Giúp xây dựng tài liệu hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Giúp tương tác giữa các đối tượng tham gia dự án"
+        },
+        {
+          "id": "D",
+          "text": "Giúp mô hình hoá yêu cầu phần mềm và các thành phần của hệ thống bằng một hệ thống các biểu đồ trực quan ở nhiều mức độ chi tiết khác nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          252
+        ],
+        "section": "Quiz Pr05",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-448",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các biểu đồ nào của UML thể hiện góc nhìn động của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ gói"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ thành phần và biểu đồ triển khai"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ cộng tác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          253
+        ],
+        "section": "Quiz Pr05",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-449",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các biểu đồ nào của UML thể hiện góc nhìn tĩnh (static view) của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ máy hữu hạn"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ cộng tác"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ lớp và biểu đồ triển khai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          253
+        ],
+        "section": "Quiz Pr05",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-450",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong hình vẽ dưới đây, đâu là phát biểu đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A kế thừa mọi quan hệ từ B"
+        },
+        {
+          "id": "B",
+          "text": "B kế thừa mọi quan hệ từ A"
+        },
+        {
+          "id": "C",
+          "text": "A không được là abstract"
+        },
+        {
+          "id": "D",
+          "text": "B được gọi là base-use-case"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          254
+        ],
+        "section": "Quiz Pr05",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2647ec148a7f29d6d11c8c40ffefb6d0a8467e5dadfeee9af30c0466788c4420.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 254
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-451",
+      "chapterId": "thuc-hanh",
+      "prompt": "Đâu là phát biểu đúng về biểu đồ hoạt động trong UML? (1) Nút chia của sơ đồ hoạt động UML2 được sử dụng để mô hình hóa các luồng song song và tạo mã thông báo cho tất cả các cạnh đi ra. (2) Nút chia là một nút thay thế cho nút quyết định và chỉ hợp lệ khi được kết hợp với nút nối. (3) Một nút ghép giúp đồng bộ hóa nhiều luồng thay thế. (4) Nút ghép hợp nhất các mã thông báo ngay khi chúng có sẵn trên tất cả các cạnh đến (5) Nút cuối cùng của hoạt động chỉ có thể được mô hình hóa một lần trong mỗi mô hình (6) Các phân vùng không được có độ sâu phân cấp nhiều hơn một.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 và 6"
+        },
+        {
+          "id": "B",
+          "text": "1 và 4"
+        },
+        {
+          "id": "C",
+          "text": "1 và 2"
+        },
+        {
+          "id": "D",
+          "text": "1, 3 và 4"
+        },
+        {
+          "id": "E",
+          "text": "2 và 3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          255
+        ],
+        "section": "Quiz Pr06",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-452",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mục đích của biểu đồ hoạt động trong mô hình hoá phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn khía cạnh động trong đó tác nhân tương tác với nhau và tương tác với hệ thống phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn các tương tác giữa các thành phần khác nhau trong hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình hoá thuật toán"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình hoá nghiệp vụ của hệ thống phần mềm và giúp đặc tả trực quan luồng sự kiện của các ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          256
+        ],
+        "section": "Quiz Pr06",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-453",
+      "chapterId": "thuc-hanh",
+      "prompt": "Biểu đồ nào giúp mô hình hoá nghiệp vụ của hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ hoạt động"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ máy trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ tuần tự"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          256
+        ],
+        "section": "Quiz Pr06",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-454",
+      "chapterId": "thuc-hanh",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B thực hiện Z đồng thời"
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Z một cách riêng biệt"
+        },
+        {
+          "id": "C",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "D",
+          "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          257
+        ],
+        "section": "Quiz Pr06",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/08affc4578f768b04912e818699b6c20976fd7a1d3bebcbc678145ee8a7d66db.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 257
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-455",
+      "chapterId": "thuc-hanh",
+      "prompt": "Một biểu đồ hoạt động chỉ có thể có 1 nút bắt đầu và 1 nút kết thúc",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          257
+        ],
+        "section": "Quiz Pr06",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-456",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mô tả về chữ ký cho các phương thức trong lớp, gồm các thông tin nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên phương thức và danh sách tham số (kiểu dữ liệu và thứ tự của tham số)"
+        },
+        {
+          "id": "B",
+          "text": "Kiểu dữ liệu trả về (return type)"
+        },
+        {
+          "id": "C",
+          "text": "Giới hạn truy cập của phương phức (public / protected / private)"
+        },
+        {
+          "id": "D",
+          "text": "Phạm vi của phương thức (static / non-static)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          258
+        ],
+        "section": "Quiz Pr07",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-457",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong mô hình kiến trúc MVC, thành phần tương ứng với V là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đóng gói thông tin hay dữ liệu nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Xử lý logic nghiệp vụ, phối hợp các thành phần khác"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện hiển thị, tương tác người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn còn lại đều sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          258
+        ],
+        "section": "Quiz Pr07",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-458",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các thành phần của một sơ đồ thực thể - quan hệ (ER diagram)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu, chỉ mục (index), tập hợp"
+        },
+        {
+          "id": "B",
+          "text": "Tập thực thể, thuộc tính, quan hệ"
+        },
+        {
+          "id": "C",
+          "text": "Bảng, dòng, cột"
+        },
+        {
+          "id": "D",
+          "text": "Đối tượng, trạng thái, thao tác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          259
+        ],
+        "section": "Quiz Pr07",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-459",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phát biểu phù hợp cho các lớp phân tích thuộc nhóm lớp thực thể (entity class)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại đều sai"
+        },
+        {
+          "id": "B",
+          "text": "Lớp chứa logic điều khiển của ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Ranh giới giữa hệ thống và các tác nhân"
+        },
+        {
+          "id": "D",
+          "text": "Đóng gói thông tin hệ thống sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          259
+        ],
+        "section": "Quiz Pr07",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-460",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong thiết kế hướng đối tượng, cơ chế nào sau đây cho phép một số lớp đối tượng trong hệ thống phân cấp lớp có các phương thức khác nhau có cùng tên??",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polymorphism"
+        },
+        {
+          "id": "B",
+          "text": "Aggregation"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều sai"
+        },
+        {
+          "id": "D",
+          "text": "Composition"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          259
+        ],
+        "section": "Quiz Pr07",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-461",
+      "chapterId": "thuc-hanh",
+      "prompt": "Nên cung cấp cho người dùng nhiều mẫu thử giao diện để họ lựa chọn.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          261
+        ],
+        "section": "Quiz Pr08",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-462",
+      "chapterId": "thuc-hanh",
+      "prompt": "Trong số những mẫu thử đưa ra cho người dùng xem và thảo luận, người thiết kế chủ động chọn lấy một mẫu thử để dùng làm bản thiết kế chính thức, mà không cần chỉnh sửa theo góp ý của người dùng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          261
+        ],
+        "section": "Quiz Pr08",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-463",
+      "chapterId": "thuc-hanh",
+      "prompt": "Màn hình trang chính của ứng dụng cần chứa các phần tử giao diện cho phép điều hướng (trực tiếp hoặc gián tiếp) đến tất cả các chức năng của ứng dụng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          262
+        ],
+        "section": "Quiz Pr08",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-464",
+      "chapterId": "thuc-hanh",
+      "prompt": "Khi thiết kế luồng duyệt tin trong mỗi màn hình, cần lưu ý kiểm tra lại thứ tự các nhóm thông tin và điều chỉnh nếu cần.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          262
+        ],
+        "section": "Quiz Pr08",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-465",
+      "chapterId": "thuc-hanh",
+      "prompt": "Cần lập hướng dẫn phong cách thiết kế ứng dụng để đảm bảo tính nhất quán của các phần tử giao diện.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          262
+        ],
+        "section": "Quiz Pr08",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-466",
+      "chapterId": "thuc-hanh",
+      "prompt": "Khi xây dựng phần mềm, cần phải lưu ý",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không được viết mã nguồn xử lý trực tiếp trên giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế biểu đồ lớp phải độc lập với thiết kế kiến trúc hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lưu ý"
+        },
+        {
+          "id": "D",
+          "text": "Tổng hợp các chức năng có liên quan của mô hình vào cùng một lớp model"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          264
+        ],
+        "section": "Quiz Pr09",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-467",
+      "chapterId": "thuc-hanh",
+      "prompt": "Các phương thức như addKhoanThu(), showAllKhoanThu()... cần phải",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nằm trong lớp KhoanThu nếu lớp đó là trừu tượng"
+        },
+        {
+          "id": "B",
+          "text": "Nằm trong lớp KhoanThu"
+        },
+        {
+          "id": "C",
+          "text": "Phải được viết trong phương thức main()"
+        },
+        {
+          "id": "D",
+          "text": "Nằm bên ngoài lớp KhoanThu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          264
+        ],
+        "section": "Quiz Pr09",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-468",
+      "chapterId": "thuc-hanh",
+      "prompt": "Quá trình tái cấu trúc mã nguồn nên được thực hiện",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên tục trong suốt thời gian xây dựng phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Khi nhà phát triển có thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Sau khi đã xây dựng các test case"
+        },
+        {
+          "id": "D",
+          "text": "Sớm nhất có thể"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          265
+        ],
+        "section": "Quiz Pr09",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-469",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mã bốc mùi ”Shotgun Surgery” là mã nguồn có dấu hiệu...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có nhiều đoạn mã bị trùng lặp do thiết kế dạng copy-pasta"
+        },
+        {
+          "id": "B",
+          "text": "Khi có một thay đổi, phải thực hiện thay đổi ở nhiều lớp"
+        },
+        {
+          "id": "C",
+          "text": "Nhiều dữ liệu được truyền qua lại trong mã nguồn mà không được gói lại thành một đối tượng riêng biệt"
+        },
+        {
+          "id": "D",
+          "text": "Có nhiều thay đổi được thực hiện trong một lớp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          265
+        ],
+        "section": "Quiz Pr09",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-470",
+      "chapterId": "thuc-hanh",
+      "prompt": "Mã bốc mùi ”Data Clump” là mã nguồn có dấu hiệu...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có nhiều đoạn mã bị trùng lặp do thiết kế dạng copy-pasta"
+        },
+        {
+          "id": "B",
+          "text": "Có nhiều thay đổi được thực hiện trong một lớp"
+        },
+        {
+          "id": "C",
+          "text": "Nhiều dữ liệu được truyền qua lại trong mã nguồn mà không được gói lại thành một đối tượng riêng biệt"
+        },
+        {
+          "id": "D",
+          "text": "Khi có một thay đổi, phải thực hiện thay đổi ở nhiều lớp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          265
+        ],
+        "section": "Quiz Pr09",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-471",
+      "chapterId": "thuc-hanh",
+      "prompt": "Theo quy ước viết mã Java (Java coding convention), tên biến nên là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Động từ, viết thường chữ cái đầu tiên"
+        },
+        {
+          "id": "B",
+          "text": "Danh từ, viết hoa chữ cái đầu tiên"
+        },
+        {
+          "id": "C",
+          "text": "Danh từ, viết thường chữ cái đầu tiên"
+        },
+        {
+          "id": "D",
+          "text": "Động từ, viết hoa chữ cái đầu tiên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          267
+        ],
+        "section": "Quiz Pr10",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-472",
+      "chapterId": "thuc-hanh",
+      "prompt": "Theo quy ước viết mã Java (Java coding convention), tên lớp và tên giao diện nên là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Động từ, viết hoa chữ cái đầu tiên"
+        },
+        {
+          "id": "B",
+          "text": "Danh từ, viết hoa chữ cái đầu tiên"
+        },
+        {
+          "id": "C",
+          "text": "Động từ, viết thường chữ cái đầu tiên"
+        },
+        {
+          "id": "D",
+          "text": "Danh từ, viết thường chữ cái đầu tiên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          267
+        ],
+        "section": "Quiz Pr10",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-473",
+      "chapterId": "thuc-hanh",
+      "prompt": "Theo quy ước viết mã Java (Java coding convention), tên phương thức nên là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Động từ, viết hoa chữ cái đầu tiên"
+        },
+        {
+          "id": "B",
+          "text": "Danh từ, viết hoa chữ cái đầu tiên"
+        },
+        {
+          "id": "C",
+          "text": "Danh từ, viết thường chữ cái đầu tiên"
+        },
+        {
+          "id": "D",
+          "text": "Động từ, viết thường chữ cái đầu tiên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          268
+        ],
+        "section": "Quiz Pr10",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-474",
+      "chapterId": "thuc-hanh",
+      "prompt": "Viết chú thích tài liệu theo Javadoc có ưu điểm là...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các ý trên"
+        },
+        {
+          "id": "B",
+          "text": "Hỗ trợ cho các IDE trong việc cung cấp các gợi ý khi viết mã"
+        },
+        {
+          "id": "C",
+          "text": "Dễ dàng sinh tài liệu từ mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Giúp mã nguồn có phong cách viết mã tốt và nhất quán"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          268
+        ],
+        "section": "Quiz Pr10",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-475",
+      "chapterId": "thuc-hanh",
+      "prompt": "Thẻ (tag) nào là bắt buộc đối với phương thức có kiểu trả về trong Javadoc",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "@author và @version"
+        },
+        {
+          "id": "B",
+          "text": "@param"
+        },
+        {
+          "id": "C",
+          "text": "@author, @version, @param và @return"
+        },
+        {
+          "id": "D",
+          "text": "@return"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          268
+        ],
+        "section": "Quiz Pr10",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-476",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phương pháp kiểm thử nào được sử dụng cho công tác kiểm tra với cấu trúc và giải thuật của chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hộp đen."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử tích hợp."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp trắng."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử dưới lên."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          270
+        ],
+        "section": "Quiz Pr11",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-477",
+      "chapterId": "thuc-hanh",
+      "prompt": "Kỹ thuật này sử dụng các đặc tả yêu cầu để sinh các ca kiểm thử?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hồi quy."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử chấp nhận."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp trắng"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử hộp đen."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          270
+        ],
+        "section": "Quiz Pr11",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-478",
+      "chapterId": "thuc-hanh",
+      "prompt": "Đâu là mô tả phù hợp đối với việc thiết kế ca kiểm thử",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các dữ liệu kiểm thử đã được xử lý đúng mới được chuẩn bị kiểm thử."
+        },
+        {
+          "id": "B",
+          "text": "Các trường hợp kiểm thử được chuẩn bị trước, sau đó dữ liệu kiểm thử có thể đáp ứng yêu cầu được xác định trong trường hợp kiểm thử được chuẩn bị."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế ca kiểm thử phụ thuộc vào dữ liệu được yêu cầu."
+        },
+        {
+          "id": "D",
+          "text": "Cần chuẩn bị đầy đủ các dữ liệu trong thực tế tương ứng với các ca kiểm thử."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          271
+        ],
+        "section": "Quiz Pr11",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-479",
+      "chapterId": "thuc-hanh",
+      "prompt": "Phương pháp kiểm thử nào phù hợp với việc kiểm thử các chức năng của chương trình",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hộp trắng"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp đen."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử chấp nhận."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          271
+        ],
+        "section": "Quiz Pr11",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-480",
+      "chapterId": "thuc-hanh",
+      "prompt": "Khi thực hiện một ca kiểm thử nhận được kết quả là đạt. Khẳng định nào là đúng nhất",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử đã thành công."
+        },
+        {
+          "id": "B",
+          "text": "Đối tượng kiểm thử không có lỗi."
+        },
+        {
+          "id": "C",
+          "text": "Không khẳng định được gì."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử này không phát hiện được lỗi."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          271
+        ],
+        "section": "Quiz Pr11",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-481",
+      "chapterId": "thuc-hanh",
+      "prompt": "Ai là người thích hợp nhất trong công việc kiểm thử chấp nhận",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử viên."
+        },
+        {
+          "id": "D",
+          "text": "Kĩ sư phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          273
+        ],
+        "section": "Quiz Pr12",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-482",
+      "chapterId": "thuc-hanh",
+      "prompt": "Ai là người thích hợp nhất trong công việc kiểm thử hộp trắng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử viên."
+        },
+        {
+          "id": "B",
+          "text": "Lập trình viên."
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng."
+        },
+        {
+          "id": "D",
+          "text": "Kĩ sư phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          273
+        ],
+        "section": "Quiz Pr12",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-483",
+      "chapterId": "thuc-hanh",
+      "prompt": "Chỉ ra phát biểu sai khi nói về các kĩ thuật kiểm thử và phân tích",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử tích hợp cần đến mã nguồn của chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hộp trắng cần phân tích mã nguồn của chương trình."
+        },
+        {
+          "id": "C",
+          "text": "Các kĩ thuật đều được tiến hành với mã nguồn chương trình."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử hộp đen có sử dụng đến chương trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          274
+        ],
+        "section": "Quiz Pr12",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-484",
+      "chapterId": "thuc-hanh",
+      "prompt": "Chỉ ra phát biểu sai trong kiểm thử hộp trắng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phù hợp với việc kiểm thử chấp nhận."
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng cho kiểm thử đơn vị."
+        },
+        {
+          "id": "C",
+          "text": "Lập trình viên đóng vai trò quan trọng trong quá trình này."
+        },
+        {
+          "id": "D",
+          "text": "Được sử dụng trong quá trình kiểm thử tích hợp."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          274
+        ],
+        "section": "Quiz Pr12",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-485",
+      "chapterId": "thuc-hanh",
+      "prompt": "Vai trò của kiểm thử tích hợp là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra từng đơn vị chương trình."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử tính hợp lệ của các module."
+        },
+        {
+          "id": "C",
+          "text": "Đây là một kĩ thuật kiểm thử phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra giao diện giữa các module."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          274
+        ],
+        "section": "Quiz Pr12",
+        "number": "5"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-421": [
+      "C"
+    ],
+    "tn-09-422": [
+      "C"
+    ],
+    "tn-09-423": [
+      "A"
+    ],
+    "tn-09-424": [
+      "C"
+    ],
+    "tn-09-425": [
+      "B"
+    ],
+    "tn-09-426": [
+      "D"
+    ],
+    "tn-09-427": [
+      "C"
+    ],
+    "tn-09-428": [
+      "B"
+    ],
+    "tn-09-429": [
+      "B"
+    ],
+    "tn-09-430": [
+      "C"
+    ],
+    "tn-09-431": [
+      "D"
+    ],
+    "tn-09-432": [
+      "C"
+    ],
+    "tn-09-433": [
+      "D"
+    ],
+    "tn-09-434": [
+      "A"
+    ],
+    "tn-09-435": [
+      "A"
+    ],
+    "tn-09-436": [
+      "A"
+    ],
+    "tn-09-437": [
+      "B"
+    ],
+    "tn-09-438": [
+      "B"
+    ],
+    "tn-09-439": [
+      "C"
+    ],
+    "tn-09-440": [
+      "A"
+    ],
+    "tn-09-441": [
+      "D"
+    ],
+    "tn-09-442": [
+      "C"
+    ],
+    "tn-09-443": [
+      "D"
+    ],
+    "tn-09-444": [
+      "A"
+    ],
+    "tn-09-445": [
+      "D"
+    ],
+    "tn-09-446": [
+      "B"
+    ],
+    "tn-09-447": [
+      "A"
+    ],
+    "tn-09-448": [
+      "D"
+    ],
+    "tn-09-449": [
+      "D"
+    ],
+    "tn-09-450": [
+      "B"
+    ],
+    "tn-09-451": [
+      "B"
+    ],
+    "tn-09-452": [
+      "D"
+    ],
+    "tn-09-453": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-09-454": [
+      "B"
+    ],
+    "tn-09-455": [
+      "B"
+    ],
+    "tn-09-456": [
+      "A"
+    ],
+    "tn-09-457": [
+      "C"
+    ],
+    "tn-09-458": [
+      "B"
+    ],
+    "tn-09-459": [
+      "D"
+    ],
+    "tn-09-460": [
+      "A"
+    ],
+    "tn-09-461": [
+      "A"
+    ],
+    "tn-09-462": [
+      "B"
+    ],
+    "tn-09-463": [
+      "A"
+    ],
+    "tn-09-464": [
+      "A"
+    ],
+    "tn-09-465": [
+      "A"
+    ],
+    "tn-09-466": [
+      "A"
+    ],
+    "tn-09-467": [
+      "D"
+    ],
+    "tn-09-468": [
+      "C"
+    ],
+    "tn-09-469": [
+      "B"
+    ],
+    "tn-09-470": [
+      "C"
+    ],
+    "tn-09-471": [
+      "C"
+    ],
+    "tn-09-472": [
+      "B"
+    ],
+    "tn-09-473": [
+      "D"
+    ],
+    "tn-09-474": [
+      "A"
+    ],
+    "tn-09-475": [
+      "D"
+    ],
+    "tn-09-476": [
+      "C"
+    ],
+    "tn-09-477": [
+      "D"
+    ],
+    "tn-09-478": [
+      "B"
+    ],
+    "tn-09-479": [
+      "C"
+    ],
+    "tn-09-480": [
+      "D"
+    ],
+    "tn-09-481": [
+      "B"
+    ],
+    "tn-09-482": [
+      "C"
+    ],
+    "tn-09-483": [
+      "C"
+    ],
+    "tn-09-484": [
+      "A"
+    ],
+    "tn-09-485": [
+      "D"
+    ]
+  }
+}

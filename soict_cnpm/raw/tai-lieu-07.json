@@ -1,0 +1,7387 @@
+{
+  "id": "d9e9d1ec1abeec9f7a3e40a0045efb90",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-07",
+  "mode": "chapter",
+  "updatedAt": 1796701433,
+  "submittedAt": 1796701433,
+  "total": 199,
+  "answered": 0,
+  "score": 0,
+  "gradable": 198,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-07-001",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là ưu điểm của mô hình chữ V?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn khác đều sai"
+        },
+        {
+          "id": "B",
+          "text": "Công việc đều có mức độ quan trọng như nhau"
+        },
+        {
+          "id": "C",
+          "text": "Công việc liên quan chặt chẽ với nhau"
+        },
+        {
+          "id": "D",
+          "text": "Công việc được kiểm tra ở mỗi giai đoạn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-002",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán"
+        },
+        {
+          "id": "D",
+          "text": "Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-003",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện cần nhất quán"
+        },
+        {
+          "id": "B",
+          "text": "Đặt người dùng làm trung tâm"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp khả tăng tương tác đa dạng cho người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Giảm tải bộ nhớ cho người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-004",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu phải luôn thống nhất"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu rất dễ bị thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu rất khó phát hiện"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu luôn được biết một cách chính xác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-005",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ usecase, một tác nhân đại diện cho:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cùng một người dùng thực hiện nhiều hành động khác nhau"
+        },
+        {
+          "id": "B",
+          "text": "Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó"
+        },
+        {
+          "id": "C",
+          "text": "Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác"
+        },
+        {
+          "id": "D",
+          "text": "Một người dùng, khách hàng và không quan tâm đến vai trò của họ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-006",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activity Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Object Diagram"
+        },
+        {
+          "id": "D",
+          "text": "State Machine Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-007",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là quy trình đúng của mô hình xoắn ốc (spiral)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá"
+        },
+        {
+          "id": "D",
+          "text": "Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-008",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chương trình sẽ không có bất kỳ lỗi nào"
+        },
+        {
+          "id": "B",
+          "text": "Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm"
+        },
+        {
+          "id": "C",
+          "text": "Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-009",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Object Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Component Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-010",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qua tin nhắn riêng"
+        },
+        {
+          "id": "B",
+          "text": "Thông qua các cuộc họp công cộng"
+        },
+        {
+          "id": "C",
+          "text": "Thông qua email an toàn"
+        },
+        {
+          "id": "D",
+          "text": "Thông qua các cuộc trò chuyện trực tiếp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-011",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lệnh để xem phiên bản Git đã cài đặt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git --version"
+        },
+        {
+          "id": "B",
+          "text": "gitVersion"
+        },
+        {
+          "id": "C",
+          "text": "getGitVersion"
+        },
+        {
+          "id": "D",
+          "text": "git help version"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-012",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Activity Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Class Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Package Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-013",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình phát triển phần mềm xoắn ốc có đặc điểm là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp"
+        },
+        {
+          "id": "B",
+          "text": "Kết thúc với việc xuất xưởng sản phẩm phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Nhiều hỗn độn hơn với mô hình gia tăng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn còn lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-014",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian\"",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ trình tự (sequence diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ trạng thái (state diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ giao tiếp (communication diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động (activity diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-015",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giải thuật và cấu trúc dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc và cấu trúc"
+        },
+        {
+          "id": "C",
+          "text": "Tính tin cậy và tính sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Chức năng và hành vi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          8,
+          9
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-016",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn nào sau đây một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cuộc họp đánh giá vận tốc"
+        },
+        {
+          "id": "B",
+          "text": "Cuộc họp rủi ro Sprint"
+        },
+        {
+          "id": "C",
+          "text": "Cuộc họp lập kế hoạch hồi cứu"
+        },
+        {
+          "id": "D",
+          "text": "Cuộc họp đứng hàng ngày"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-017",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Tính gắn kết (cohension) là một chỉ số chất lượng để đánh giá thiết kế một module?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào một nhiệm vụ đơn nhất"
+        },
+        {
+          "id": "B",
+          "text": "Được kết nối với các module khác và thế giới bên ngoài"
+        },
+        {
+          "id": "C",
+          "text": "Có thể được viết gọn hơn"
+        },
+        {
+          "id": "D",
+          "text": "Hoàn thành chức năng của nó một cách kịp thời"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-018",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đối với các nhóm Agile, thước đo tiến độ chính là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ Burndown"
+        },
+        {
+          "id": "B",
+          "text": "Bảng Kanban"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm làm việc"
+        },
+        {
+          "id": "D",
+          "text": "Sự hài lòng của khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-019",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã có dễ hiểu không?"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá lập trình viên để thăng chức"
+        },
+        {
+          "id": "C",
+          "text": "Huấn luyện thành viên mới"
+        },
+        {
+          "id": "D",
+          "text": "Sản xuất các trường hợp kiểm thử mới"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-020",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Cách viết chú thích nào sau đây là phù hợp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chú thích cho từng câu lệnh đơn trong chương trình"
+        },
+        {
+          "id": "B",
+          "text": "Chú thích mô tả phân công nhiệm vụ của người lập trình viên"
+        },
+        {
+          "id": "C",
+          "text": "Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về"
+        },
+        {
+          "id": "D",
+          "text": "Chú thích cho tất cả các biến khai báo trong chương trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          10,
+          11
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-021",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình RAD"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình tăng dần"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình xoắn ốc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-022",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn nào sau đây mô tả một yêu cầu chức năng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây"
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới"
+        },
+        {
+          "id": "C",
+          "text": "Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại"
+        },
+        {
+          "id": "D",
+          "text": "Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-023",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đáp ứng kém"
+        },
+        {
+          "id": "B",
+          "text": "Thiếu nhất quán"
+        },
+        {
+          "id": "C",
+          "text": "Không có hướng dẫn / giúp đỡ"
+        },
+        {
+          "id": "D",
+          "text": "Quá nhiều ghi nhớ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-024",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập hợp những thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Ràng buộc hay kết nối giữa các thành phần"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình ngữ nghĩa"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-025",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định những lối tắt trực quan"
+        },
+        {
+          "id": "B",
+          "text": "Thiết lập những trường hợp mặc định có ý nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Biểu lộ thông tin theo cách diễn tiến (tăng dần)"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn còn lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          12,
+          13
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-026",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ mở rộng (extends relationship)"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ bao gồm (includes relationship)"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ tổng quát hoá (generalization relationship)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-027",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Development Team"
+        },
+        {
+          "id": "B",
+          "text": "Product Owner"
+        },
+        {
+          "id": "C",
+          "text": "Scrum Master"
+        },
+        {
+          "id": "D",
+          "text": "Delivery Manager"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          13,
+          14
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-028",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mục đích của biểu đồ gói (package diagram) là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn các đối tượng cộng tác trong một usecase như thế nào"
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp"
+        },
+        {
+          "id": "D",
+          "text": "Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "28"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-029",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự chính xác"
+        },
+        {
+          "id": "B",
+          "text": "Sự phức tạp"
+        },
+        {
+          "id": "C",
+          "text": "Chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Phạm vi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-030",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "people, product, process, project"
+        },
+        {
+          "id": "B",
+          "text": "people, performance, payoff, product"
+        },
+        {
+          "id": "C",
+          "text": "people, process, payoff, product"
+        },
+        {
+          "id": "D",
+          "text": "people, product, performance, process"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          14,
+          15
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "30"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-031",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào một nhiệm vụ duy nhất"
+        },
+        {
+          "id": "B",
+          "text": "Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Có thể được xây dựng một cách vững chắc"
+        },
+        {
+          "id": "D",
+          "text": "Kết nối với module khác và môi trường bên ngoài"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "31"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-032",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Branch management"
+        },
+        {
+          "id": "B",
+          "text": "Risk management"
+        },
+        {
+          "id": "C",
+          "text": "Configuration item identification"
+        },
+        {
+          "id": "D",
+          "text": "Deployment management"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          15,
+          16
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-033",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ phân tích"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ thực thể quan hệ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "33"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-034",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều nào sau đây không phải là một trong các giá trị của Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cá nhân & Tương tác"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm làm việc"
+        },
+        {
+          "id": "C",
+          "text": "Hợp tác khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Lập kế hoạch và Họp hành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "34"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-035",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggregation (kết tập)"
+        },
+        {
+          "id": "B",
+          "text": "Inheritance (kế thừa)"
+        },
+        {
+          "id": "C",
+          "text": "Coupling (liên kết)"
+        },
+        {
+          "id": "D",
+          "text": "Cohesion (gắn kết)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "35"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-036",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi Instructor có một hoặc nhiều Student"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi Student có thể liên kết với nhiều Instructor"
+        },
+        {
+          "id": "D",
+          "text": "Nhiều Student có thể được liên kết với mỗi Instructor"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "36"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-037",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một giáo viên chỉ dạy hai khóa học"
+        },
+        {
+          "id": "B",
+          "text": "Một số giáo viên có thể không dạy bất kỳ khóa học nào"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên"
+        },
+        {
+          "id": "D",
+          "text": "Một số giáo viên có thể dạy ba khóa học"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          17,
+          18
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "37"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-038",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Về con người"
+        },
+        {
+          "id": "B",
+          "text": "Về hỗ trợ"
+        },
+        {
+          "id": "C",
+          "text": "Về tiến độ"
+        },
+        {
+          "id": "D",
+          "text": "Về hiệu năng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "38"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-039",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu diễn lịch biểu dự án, \"critical path\" là đường?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là một đường duy nhất"
+        },
+        {
+          "id": "B",
+          "text": "Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án"
+        },
+        {
+          "id": "C",
+          "text": "Có thời gian ngắn nhất"
+        },
+        {
+          "id": "D",
+          "text": "Không tồn tại khái niệm về \"critical path\""
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          18,
+          19
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "39"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-040",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gộp hai tập thực thể thành một tập thực thể"
+        },
+        {
+          "id": "B",
+          "text": "Giữ nguyên không cần thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Tách thành hai quan hệ một - nhiều và nhiều - một"
+        },
+        {
+          "id": "D",
+          "text": "Xoá đi một quan hệ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "40"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-041",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã"
+        },
+        {
+          "id": "B",
+          "text": "Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp”"
+        },
+        {
+          "id": "C",
+          "text": "Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "41"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-042",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Ưu tiên cao nhất của phát triển phần mềm Agile là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo trì phần mềm liên tục"
+        },
+        {
+          "id": "B",
+          "text": "Sự tích hợp phần mềm liên tục"
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp / phân phối phần mềm liên tục"
+        },
+        {
+          "id": "D",
+          "text": "Việc triển khai phần mềm liên tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "42"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-043",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kỹ thuật kiểm thử tích hợp"
+        },
+        {
+          "id": "B",
+          "text": "Kỹ thuật kiểm thử hộp đen"
+        },
+        {
+          "id": "C",
+          "text": "Kỹ thuật kiểm thử hộp trắng"
+        },
+        {
+          "id": "D",
+          "text": "Kỹ thuật kiểm thử hồi quy"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "43"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-044",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các yêu cầu được tổng hợp lại theo nhiều hình thức"
+        },
+        {
+          "id": "B",
+          "text": "Các yêu cầu được ghi nhận lại theo nhiều hình thức"
+        },
+        {
+          "id": "C",
+          "text": "Xem xét các yêu cầu không thực tế, không thể đạt được"
+        },
+        {
+          "id": "D",
+          "text": "Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          20,
+          21
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "44"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-045",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Git là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một nền tảng kho lưu trữ từ xa"
+        },
+        {
+          "id": "B",
+          "text": "Một hệ thống kiểm soát phiên bản"
+        },
+        {
+          "id": "C",
+          "text": "Một ngôn ngữ lập trình"
+        },
+        {
+          "id": "D",
+          "text": "Một biệt danh cho GitHub"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "45"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-046",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ trình tự (sequence diagram), dòng đời họat động (life line) là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ họat động trong suốt phần kịch bản tương ứng"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp phản hồi"
+        },
+        {
+          "id": "C",
+          "text": "Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Thông điệp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          21,
+          22
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "46"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-047",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu phi chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu phần cứng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn còn lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-048",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "initialize git"
+        },
+        {
+          "id": "B",
+          "text": "start git"
+        },
+        {
+          "id": "C",
+          "text": "git start"
+        },
+        {
+          "id": "D",
+          "text": "git init"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "48"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-049",
+      "chapterId": "tai-lieu-07",
+      "prompt": "SRS là viết tắt của cụm từ nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solution Requirement Specification"
+        },
+        {
+          "id": "B",
+          "text": "Solve Requirement Specification"
+        },
+        {
+          "id": "C",
+          "text": "Studying Requirement Specification"
+        },
+        {
+          "id": "D",
+          "text": "Software Requirement Specification"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          22,
+          23
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "49"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-050",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dụng sơ đồ nào của UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ triển khai (Deployment Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ trạng thái (State Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "50"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-051",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế một giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình một thành phần phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử đơn vị cho một thành phẩn"
+        },
+        {
+          "id": "D",
+          "text": "Đánh giá chất lượng của thành phần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          23,
+          24
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "51"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-052",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quá nhiều ghi nhớ"
+        },
+        {
+          "id": "B",
+          "text": "Không có hướng dẫn / giúp đỡ"
+        },
+        {
+          "id": "C",
+          "text": "Thiếu nhất quán"
+        },
+        {
+          "id": "D",
+          "text": "Không nhạy cảm với ngữ cảnh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "52"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-053",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\"",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "extend"
+        },
+        {
+          "id": "B",
+          "text": "delegation"
+        },
+        {
+          "id": "C",
+          "text": "generalization"
+        },
+        {
+          "id": "D",
+          "text": "include"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          24,
+          25
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "53"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-054",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Association (kết hợp)"
+        },
+        {
+          "id": "B",
+          "text": "Aggregation (kết tập)"
+        },
+        {
+          "id": "C",
+          "text": "Composition (hợp thành)"
+        },
+        {
+          "id": "D",
+          "text": "Generalization (tổng quát hóa)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "54"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-055",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây là sai khi nói về thiết kế?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế không là code, code không là thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "55"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-056",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý phát hành"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý phiên bản"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          25,
+          26
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "56"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-057",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inheritance"
+        },
+        {
+          "id": "B",
+          "text": "Abstraction"
+        },
+        {
+          "id": "C",
+          "text": "Polymorphism"
+        },
+        {
+          "id": "D",
+          "text": "Encapsulation"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "57"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-058",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Bản chất lặp"
+        },
+        {
+          "id": "D",
+          "text": "Nói chung không tạo ra những sản phẩm bỏ đi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          26,
+          27
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "58"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-059",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Biểu đồ lớp UML nào sau đây mô hình hóa chính xác nhất phát biểu: “A Person keeps animals as pets. An animal has a single person as its owner”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 3"
+        },
+        {
+          "id": "B",
+          "text": "Option 4"
+        },
+        {
+          "id": "C",
+          "text": "Option 2"
+        },
+        {
+          "id": "D",
+          "text": "Option 1"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "59"
+      },
+      "note": "Tài liệu nguồn thiếu sơ đồ của câu này.",
+      "gradable": false,
+      "gradingNote": "PDF gốc hiển thị tên bốn phương án, nhưng các vùng sơ đồ đều trống."
+    },
+    {
+      "id": "tn-07-060",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Burndown chart thể hiện thông tin gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biên bản của các cuộc họp đứng hàng ngày"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm"
+        },
+        {
+          "id": "D",
+          "text": "Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          27,
+          28
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "60"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-061",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Vòng đời của một phần mềm có thể kéo dài trong bao lâu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Từ 3 đến 8 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Tuỳ vào độ phức tạp của dự án"
+        },
+        {
+          "id": "C",
+          "text": "Mãi mãi"
+        },
+        {
+          "id": "D",
+          "text": "Từ 1 đến 4 tuần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "61"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-062",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ ra những quyết định logic chính khi chúng xuất hiện"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài"
+        },
+        {
+          "id": "C",
+          "text": "Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          28,
+          29
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "62"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-063",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó"
+        },
+        {
+          "id": "B",
+          "text": "Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh"
+        },
+        {
+          "id": "C",
+          "text": "Ước lượng thời gian truy nhập và dung lượng"
+        },
+        {
+          "id": "D",
+          "text": "Giúp phần mềm có hiệu quả kinh tế cao"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          29
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "63"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-064",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\"",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ lớp (class diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ trạng thái (state diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ cộng tác (collaboration diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động (activity diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          29
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "64"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-065",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lệnh để xem lịch sử commit cho kho lưu trữ là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git --full-log"
+        },
+        {
+          "id": "B",
+          "text": "git history"
+        },
+        {
+          "id": "C",
+          "text": "git log"
+        },
+        {
+          "id": "D",
+          "text": "git commits"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "65"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-066",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Class"
+        },
+        {
+          "id": "B",
+          "text": "Package"
+        },
+        {
+          "id": "C",
+          "text": "Subsystem hoặc Component"
+        },
+        {
+          "id": "D",
+          "text": "Class và interface"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "66"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-067",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô tả về quy trình xoắn ốc (spriral model): \"Khi quá trình tiến hóa này bắt đầu, nhóm công nghệ phần mềm di chuyển xung quanh hình xoắn ốc theo chiều kim đồng hồ, bắt đầu từ trung tâm. Vòng đầu tiên xung quanh hình xoắn ốc có thể dẫn đến sự phát triển của đặc điểm kỹ thuật sản phẩm; các lần đi tiếp theo vòng xoắn ốc có thể được sử dụng để phát triển một nguyên mẫu và sau đó là các phiên bản phần mềm phức tạp hơn. Mỗi lần đi qua khu vực lập kế hoạch dẫn đến điều chỉnh kế hoạch dự án. Chi phí và lịch trình được điều chỉnh dựa trên phản hồi thu được từ đánh giá của khách hàng.\" Mô hình xoắn ốc quan tâm đến mấy chiều?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          30,
+          31
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "67"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-068",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "State Transition Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Activity Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Object Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Communication Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          31
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "68"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-069",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình phát triển phần mềm gia tăng là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một mô hình cách mạng không nhưng không được dùng cho sản phẩm thương mại"
+        },
+        {
+          "id": "B",
+          "text": "Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn"
+        },
+        {
+          "id": "D",
+          "text": "Một hướng hợp lý khi yêu cầu được xác định rõ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "69"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-070",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khái niệm về hệ thống (system) là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định"
+        },
+        {
+          "id": "B",
+          "text": "Một phần mềm hoàn chỉnh"
+        },
+        {
+          "id": "C",
+          "text": "Một tập hợp của nhiều thành phần độc lập"
+        },
+        {
+          "id": "D",
+          "text": "Một tập hợp của nhiều tổ chức"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "70"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-071",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm hệ thống (System software)"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm nghiệp vụ (Business software)"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm thời gian thực (Real time software)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          32,
+          33
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "71"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-072",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Chọn phát biểu đúng nhất trong các phát biểu sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác"
+        },
+        {
+          "id": "B",
+          "text": "Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "72"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-073",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Giả sử ta đã thực thi/chạy bộ kiểm tử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P"
+        },
+        {
+          "id": "B",
+          "text": "Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi"
+        },
+        {
+          "id": "D",
+          "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          33,
+          34
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "73"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-074",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Ba giai đoạn tổng quát của công nghệ phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "What, How, Where"
+        },
+        {
+          "id": "B",
+          "text": "Definition, Development, Support"
+        },
+        {
+          "id": "C",
+          "text": "Programming, Debugging, Maintenance"
+        },
+        {
+          "id": "D",
+          "text": "Analysis, Design, Testing"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "74"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-075",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình quy trình phần mềm dựa trên mẫu thử là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng"
+        },
+        {
+          "id": "B",
+          "text": "Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt"
+        },
+        {
+          "id": "C",
+          "text": "Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          34,
+          35
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "75"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-076",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp"
+        },
+        {
+          "id": "C",
+          "text": "Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "76"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-077",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nỗ lực và thời gian là tối thiểu"
+        },
+        {
+          "id": "B",
+          "text": "Theo một cách thức đầy đủ"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Mục tiêu nhằm khám phá lỗi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "77"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-078",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Ca sử dụng (usecase) chứa những mô tả về?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Những testcases cho sản phẩm phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước"
+        },
+        {
+          "id": "C",
+          "text": "Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Kế hoạch xây dựng cho sản phẩm phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "78"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-079",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Object Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Component Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Package Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Profile Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "79"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-080",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một hình chữ nhật"
+        },
+        {
+          "id": "B",
+          "text": "Một hình tròn hay một hình oval"
+        },
+        {
+          "id": "C",
+          "text": "Một hình bình hành"
+        },
+        {
+          "id": "D",
+          "text": "Một hình thoi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          36,
+          37
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "80"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-081",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Ký hiệu sau được sử dụng trong biểu đồ UML nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ hoạt động"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ trình tự"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ lớp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          37
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "81"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-082",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Relationship diagram"
+        },
+        {
+          "id": "B",
+          "text": "Class diagram"
+        },
+        {
+          "id": "C",
+          "text": "Activity diagram"
+        },
+        {
+          "id": "D",
+          "text": "Deployment diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          37,
+          38
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "82"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-083",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution"
+        },
+        {
+          "id": "B",
+          "text": "Implement design, Validate design, Integration, Test solution, Document solution"
+        },
+        {
+          "id": "C",
+          "text": "Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution"
+        },
+        {
+          "id": "D",
+          "text": "Design solution, Test solution, Validate design, Test solution, Integration, Document solution"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "83"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-084",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hoạt động sau đây thuộc loại bảo trì nào “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo trì thích nghi (Adaptive maintenance)"
+        },
+        {
+          "id": "B",
+          "text": "Bảo trì phòng tránh (Preventive maintenance)"
+        },
+        {
+          "id": "C",
+          "text": "Bảo trì sửa lỗi (Corrective maintenance)"
+        },
+        {
+          "id": "D",
+          "text": "Bảo trì hoàn chỉnh (Perfective maintenance)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "84"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-085",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Package Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Component Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Object Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Deployment Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "85"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-086",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hướng tiếp cận nào để những phân tích tác vụ của người dùng trong thiết kế giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan sát thao tác người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Nghiên cứu những hệ thống tự động liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Người dùng cho biết những ưa thích qua bảng câu hỏi"
+        },
+        {
+          "id": "D",
+          "text": "Dựa vào ý kiến của những lập trình viên có kinh nghiệm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "86"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-087",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự tin cậy cao hơn"
+        },
+        {
+          "id": "B",
+          "text": "Không đòi hỏi làm việc nhiều với khách hàng"
+        },
+        {
+          "id": "C",
+          "text": "Dễ dàng thực hiện nhanh"
+        },
+        {
+          "id": "D",
+          "text": "Cho phép tái sử dụng nguyên mẫu đầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          39,
+          40
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "87"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-088",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mốc giới hay Đường cơ sở (baseline)"
+        },
+        {
+          "id": "B",
+          "text": "Kho lưu trữ (repository)"
+        },
+        {
+          "id": "C",
+          "text": "Cơ sở dữ liệu dự án (project database)"
+        },
+        {
+          "id": "D",
+          "text": "Bản phát hành (release)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          40
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "88"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-089",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trách nhiệm chính của Scrum Master là gì?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thu hẹp khoảng cách giữa Team và Customer"
+        },
+        {
+          "id": "B",
+          "text": "Loại bỏ các trở ngại"
+        },
+        {
+          "id": "C",
+          "text": "Tạo điều kiện cho cuộc họp khi và khi được yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Tư vấn cho Development Team và Product Owner"
+        },
+        {
+          "id": "E",
+          "text": "Giúp Product Owner đặt hàng Product Backlog"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          40,
+          41
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "89"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-090",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phức tạp / không thân thiện"
+        },
+        {
+          "id": "B",
+          "text": "Không nhạy cảm với ngữ cảnh"
+        },
+        {
+          "id": "C",
+          "text": "Không có hướng dẫn / giúp đỡ"
+        },
+        {
+          "id": "D",
+          "text": "Thiếu nhất quán"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "90"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-091",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu sai về kiểm thử phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp"
+        },
+        {
+          "id": "B",
+          "text": "Bộ dữ liệu kiểm thử phải có tính chọn lọc"
+        },
+        {
+          "id": "C",
+          "text": "Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi"
+        },
+        {
+          "id": "D",
+          "text": "Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "91"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-092",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định xu hướng và nguyên nhân gốc rễ"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá rủi ro và tác động liên quan đến thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "92"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-093",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Kiểm thử chấp nhận thường được thực hiện bởi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Kỹ sư hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Người phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Những người dùng cuối"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "93"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-094",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra phạm vi"
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng cấu trúc phân chia công việc (WBS)"
+        },
+        {
+          "id": "C",
+          "text": "Hoạch định phạm vi"
+        },
+        {
+          "id": "D",
+          "text": "Xác định phạm vi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          42,
+          43
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "94"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-095",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu đúng về biểu đồ trạng thái (State diagram)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài"
+        },
+        {
+          "id": "B",
+          "text": "Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Đưa ra hình ảnh về các đối tượng dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          43
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "95"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-096",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coupling"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Cardinality"
+        },
+        {
+          "id": "D",
+          "text": "Linkness"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          43,
+          44
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "96"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-097",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "DFD có thể chứa tham số về thời gian"
+        },
+        {
+          "id": "B",
+          "text": "DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "DFD chỉ ra các mối quan hệ giữa các thực thể"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "97"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-098",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git snapshot"
+        },
+        {
+          "id": "B",
+          "text": "git save"
+        },
+        {
+          "id": "C",
+          "text": "git commit"
+        },
+        {
+          "id": "D",
+          "text": "git com"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "98"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-099",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử từ dưới lên"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hộp đen"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp trắng"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử từ trên xuống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          44,
+          45
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "99"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-100",
+      "chapterId": "tai-lieu-07",
+      "prompt": "100 Hình sau thuộc loại biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Package Diagram"
+        },
+        {
+          "id": "B",
+          "text": "Use-Case Diagram"
+        },
+        {
+          "id": "C",
+          "text": "Deployment Diagram"
+        },
+        {
+          "id": "D",
+          "text": "Object Diagram"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "100"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-101",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thẩm định là công việc chỉ được thực hiện sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giai đoạn đặc tả"
+        },
+        {
+          "id": "B",
+          "text": "Giai đoạn thiết kế và lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Các giai đoạn phát triển phần mềm như: đặc tả, thiết kế, lập trình."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các giai đoạn phát triển phần mềm như: đặc tả, thiết kế, lập trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          49
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-102",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong thiết kế phần mềm, giai đoạn thiết kế kiến trúc là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các kiến trúc dữ liệu được dùng trong việc thực hiện hệ thống được thiết kế chỉ tiết và được đặc tả"
+        },
+        {
+          "id": "B",
+          "text": "Các hệ con tạo nên hệ tổng thể và các quan hệ của chúng là được minh định và ghi thành tài liệu."
+        },
+        {
+          "id": "C",
+          "text": "Các dịch vụ cung cấp bởi một hệ con được phân chia qua các thành phần của hệ con đó"
+        },
+        {
+          "id": "D",
+          "text": "Đối với các hệ con, đặc tả các dịch vụ mà nó phải cung cấp và các ràng buộc mà nó phải tuân theo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          50
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-103",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng một hệ thống thực thi được dựa vào thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng giải pháp cho vấn đề."
+        },
+        {
+          "id": "D",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          50
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-104",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Định nghĩa nào mô tả đúng nhất về vòng đời của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một quá trình phân tích và thiết kế phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ."
+        },
+        {
+          "id": "C",
+          "text": "Khoảng thời gian phần mềm được vận hành và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Khoảng thời gian phần mềm được phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          51
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-105",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Tình huống sau đây được mô hình hoá như thế nào bằng biểu đồ class diagram? Mỗi một nhà hàng có ít nhất 1 nhà bếp, một nhà bếp là một phần của chính xác một nhà hàng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6bf273c0846b4c9d4be9b4362491825556852c2b179038b9613a96c17de241ab.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Option 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6b786d88e2f7a5c987a09354389563490902d554e64fe1554a72a71a2998f540.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Option 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c4495d640a5c3aa9268b07e4c9ecc3cc5245c363825459e88677d898da723c1e.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Option 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/a0b783743492483b599f8fd0f2377ebe868ca2147577a05a8833ace942e15f77.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 52
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          52
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-106",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. Những tổ hợp tác nhân nào giao tiếp với Use Case C?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "R"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "U"
+        },
+        {
+          "id": "D",
+          "text": "S ∧ U"
+        },
+        {
+          "id": "E",
+          "text": "U ∧ T"
+        },
+        {
+          "id": "F",
+          "text": "U ∧ R ∧ S"
+        },
+        {
+          "id": "G",
+          "text": "T"
+        },
+        {
+          "id": "H",
+          "text": "U ∧ R"
+        },
+        {
+          "id": "I",
+          "text": "T ∧ T"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          53
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/a44014f95c7b93975a383f997c3586909a97072e540ad87ac4f1b179f2d4969b.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 53
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-107",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn đặc tả phần mềm có nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng không gian giải pháp cho vấn đề."
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng một hệ thống thực hiện được dựa vào thiết kế."
+        },
+        {
+          "id": "C",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        },
+        {
+          "id": "D",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-108",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn bảo trì phần mềm có nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi và phát triển hệ thống đã được xây dựng."
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng không gian giải pháp cho vấn đề."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng một hệ thống thực hiện được dựa vào thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-109",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đặc điểm của giao diện dòng lệnh?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện đơn giản, thao tác thực hiện tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "Có nhiều cửa sổ, có thể tương tác song song"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng cửa sổ, menu, icon,...bàn phím, chuột"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện đơn giản, có thể tương tác song song"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          55
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-110",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Ưu điểm chính của việc sử dụng Mô hình tăng dần (Incremental Model) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng có thể phản hồi trên từng bản gia tăng phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Được sử dụng khi có nhu cầu muốn đưa sản phẩm ra thị trường một cách nhanh chóng"
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu có thể được thay đổi ở bất kỳ giai đoạn phát triển nào"
+        },
+        {
+          "id": "D",
+          "text": "Dễ bảo trì hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          55
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-111",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Biểu đồ dịch chuyển trạng thái:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đưa ra hình ảnh về các đối tượng dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài Phản hồi: State Transition Diagram: dùng trong pha thiết kế và phát triển phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          56
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-112",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây là đúng nhất về Kỹ nghệ phần mềm (Software engineering)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm thế nào để viết mã chính xác"
+        },
+        {
+          "id": "B",
+          "text": "Làm thế nào để phát triển phần mềm thông qua cách tiếp cận có hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Làm thế nào để giải quyết các yêu cầu của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các tùy chọn trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          56
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-113",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Cái nào trong số này không phải là một trong những ràng buộc của một dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi"
+        },
+        {
+          "id": "B",
+          "text": "Tài nguyên"
+        },
+        {
+          "id": "C",
+          "text": "Đội nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Ngân sách"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          57
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-114",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Tính khả thi của phần mềm dựa vào các yếu tố sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghiệp vụ và tiếp thị"
+        },
+        {
+          "id": "B",
+          "text": "Phạm vi, ràng buộc và thị trường"
+        },
+        {
+          "id": "C",
+          "text": "Công nghệ, tiền bạc, thời gian và tài nguyên"
+        },
+        {
+          "id": "D",
+          "text": "Kỹ năng và năng lực của nhà phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          57
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-115",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hệ thống 2 Kiểm thử đơn vị > Kiểm thử tích hợp"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử đơn vị > Kiểm thử tích hợp > Kiểm thử hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hệ thống >2 Kiểm thử tích hợp 2 Kiểm thử đơn vị"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử đơn vị > Kiểm thử hệ thống > Kiểm thử tích hợp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-116",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khái niệm \"Đặc tả yêu cầu\", nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp\"."
+        },
+        {
+          "id": "B",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chỉ tiết phần mềm\""
+        },
+        {
+          "id": "C",
+          "text": "\"Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... \""
+        },
+        {
+          "id": "D",
+          "text": "\"Các dịch vụ được đặc tả một cách chỉ tiết, chính xác để có thể dùng làm cơ sở hợp đồng giữa hai bên.\""
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-117",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây ko liên quan đến việc áp dụng phương pháp phát triển phần mềm nhanh (agile methodology) trong quy trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loại bỏ việc sử dụng lập kế hoạch và kiểm tra dự án"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ những thành phần chủ chốt, quan trọng của hệ thống được phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Quy trình cho phép nhóm sắp xếp các nhiệm vụ"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng chiến lược phát triển sản phẩm theo mô hình tăng dần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          59
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-118",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Làm thế nào để bạn mô hình hóa tình huống sau với sơ đồ use case UML 2? Giám đốc (director) hoặc thư ký (secretary) của ông ta được phép tạo cuộc hẹn nhưng không ai khác có thể làm điều đó.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/1fa3835cd7f0eb43b0e71aab9765cdb7c8b51c12a39c28ca7948674b4ba86e55.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 59
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Hình 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/706655716b178c970b5d2430c139e810966ed5d737a44dd66fa693ac57174e3d.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 59
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Hình 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/17116c1ce9fbe497331621378e34fba7eea3496cf6c7579ff02dda65342e27d3.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 59
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Hình 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4f8fc0d51d18618ecec8285de0ab2408548a8e6e843747926f4f960c19e9ce61.webp",
+              "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+              "page": 59
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          59
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-119",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp"
+        },
+        {
+          "id": "B",
+          "text": "Nhiều hỗn độn hơn với mô hình gia tăng"
+        },
+        {
+          "id": "C",
+          "text": "Kết thúc với việc xuất xưởng sản phẩm phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ phù hợp cho thiết kế phần cứng máy tính"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          60
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-120",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn nào có thể lặp lại nhiều lần?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tả, thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả, thiết kế, kiểm định."
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả, lập trình, bảo trì."
+        },
+        {
+          "id": "D",
+          "text": "Đặc tả, thiết kế, lập trình, kiểm định, bảo trì."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          60
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-121",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là giải pháp cho thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình đặc tả theo sơ đồ luồng dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Các thủ tục được thể hiện dưới dạng các bubbles"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục"
+        },
+        {
+          "id": "D",
+          "text": "Nhấn mạnh vào phân rã các thủ tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-122",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Giai đoạn kiểm định và bảo trì chiếm khoảng bao nhiêu phần trăm (%) trong quá trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-123",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Yêu cầu nào là yêu cầu chức năng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cảnh báo người dùng khi dung lượng trống trên đĩa còn 20%"
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện thao tác thêm, xem, xóa, sửa dữ liệu nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Cảnh báo ngày hệ thống bị sai"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu chỉnh lại ngày giờ hệ thống mỗi khi làm việc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          62
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-124",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình bàn giao sản phẩm, yêu cầu về \"đào tạo\" nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bên trúng thầu phải hướng dẫn sử dụng phần mềm cho người sử dụng."
+        },
+        {
+          "id": "B",
+          "text": "Bên mời thầu đã phải được đào tạo để sử dụng tốt phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Bên mời thầu phải hướng dẫn các chức năng cụ thể về phần mềm cho bên trúng thầu."
+        },
+        {
+          "id": "D",
+          "text": "Bên trúng thầu phải hướng dẫn các nhân viên kỹ thuật về cách vận hành phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          62
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-125",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình nguyên mẫu (prototyping model) của phát triển phần mềm là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng"
+        },
+        {
+          "id": "B",
+          "text": "Một cách tiếp cận hữu ích khi khách hàng không thể xác định các yêu cầu một cách rõ ràng"
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn"
+        },
+        {
+          "id": "D",
+          "text": "Một mô hình rủi ro hiếm khi tạo ra một sản phẩm có ý nghĩa"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          63
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-126",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều nào sau đây là một yêu cầu chức năng (functional requirement)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng bảo trì."
+        },
+        {
+          "id": "B",
+          "text": "Tính di động."
+        },
+        {
+          "id": "C",
+          "text": "Độ bền."
+        },
+        {
+          "id": "D",
+          "text": "Không yêu cầu nào trong số được đề cập trên."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          63
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-127",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào sau đây về biểu đồ class sau là đúng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng"
+        },
+        {
+          "id": "B",
+          "text": "Một chuỗi các liên kết kết tập tạo thành một đồ thị có hướng không có chu trình"
+        },
+        {
+          "id": "C",
+          "text": "A là một phần của B"
+        },
+        {
+          "id": "D",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây"
+        },
+        {
+          "id": "F",
+          "text": "B là một phần của A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          64
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "27"
+      },
+      "note": "Sơ đồ được đối chiếu từ câu tương ứng trong Quiz cô Mai Anh.",
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2cf87ac9e430c45a104e49d3d0300d5b8c6f5134667157b6867ee0fbb7c4a031.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 15
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-128",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát triển phần mềm Agile dựa trên",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển gia tăng"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển lặp đi lặp lại"
+        },
+        {
+          "id": "C",
+          "text": "Phát triển tuyến tính"
+        },
+        {
+          "id": "D",
+          "text": "Cả phát triển tăng dần và lặp đi lặp lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          64
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "28"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-129",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Có bao nhiêu giai đoạn trong phân tích yêu cầu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          65
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-130",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Có bao nhiêu giai đoạn trong phân tích yêu cầu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          65
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "30"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-131",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn một mô hình phù hợp cho",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm phát triển và người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Loại dự án và rủi ro liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những điều đã đề cập"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          66
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "31"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-132",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều nào sau đây không đúng về giai đoạn đầu của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí liên quan khi bắt đầu dự án là cao nhất"
+        },
+        {
+          "id": "B",
+          "text": "Các bên liên quan có ảnh hưởng tối đa trong giai đoạn này"
+        },
+        {
+          "id": "C",
+          "text": "Sự không chắc chắn cao nhất là ở giai đoạn này của dự án"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          66
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-133",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Để tỉnh chỉnh các yêu cầu đối với phần mềm, mô hình nguyên mẫu sử dụng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhận xét (feedback)"
+        },
+        {
+          "id": "B",
+          "text": "Kế hoạch nhanh chóng (quick plan)"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu ném (throwaway prototype)"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế nhanh (quick design)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          67
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "33"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-134",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý cấu hình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          67
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "34"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-135",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô tả nào phù hợp nhất với mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào xây dựng các tài liệu trong tiến trình phát triển."
+        },
+        {
+          "id": "B",
+          "text": "Nhấn mạnh đặc điểm toán học của yêu cầu."
+        },
+        {
+          "id": "C",
+          "text": "Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lập trình, kiểm thử."
+        },
+        {
+          "id": "D",
+          "text": "Dễ dàng thích nghỉ với các thay đổi xảy ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          68
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "35"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-136",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Yếu tố nào trong kỹ nghệ phần mềm \"cung cấp sự hỗ trợ tự động hay bán tự động cho các phương pháp\".",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Công cụ"
+        },
+        {
+          "id": "B",
+          "text": "Thủ tục"
+        },
+        {
+          "id": "C",
+          "text": "Kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          68
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "36"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-137",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Bên mời thầu yêu cầu bên dự thầu phải dịch vụ cụ thể cần được cung cấp",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu về kỹ thuật."
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu về sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu về tài nguyên phải đáp ứng."
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          69
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "37"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-138",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn kiểm định phần mềm có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra."
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng không gian giải pháp cho vấn đề."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng một hệ thống thực hiện được dựa vào thiết kế."
+        },
+        {
+          "id": "D",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          69
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "38"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-139",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là câu hỏi quan trọng nhất mà Kỹ nghệ phần mềm hướng tới trả lời?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm thế nào để đảm bảo chất lượng của phần mềm mà chúng ta phát triển?"
+        },
+        {
+          "id": "B",
+          "text": "Làm thế nào để đáp ứng nhu cầu ngày càng tăng trong khi vẫn duy trì kiểm soát ngân sách?"
+        },
+        {
+          "id": "C",
+          "text": "Làm thế nào để tránh được sự chậm trễ về thời gian kê biên? (How do we avoid distrasous time delays?)"
+        },
+        {
+          "id": "D",
+          "text": "Làm thế nào để đảm bảo độ tin cậy của phần mềm mà chúng ta phát triển?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          70
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "39"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-140",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình vòng đời nào sau đây có thể được chọn nếu nhóm phát triển có ít kinh nghiệm hơn về các dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xoắn ốc (Spiral)"
+        },
+        {
+          "id": "B",
+          "text": "Thác nước (Waterfall)"
+        },
+        {
+          "id": "C",
+          "text": "RAD"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình tăng cường lặp đi lặp lại (Iterative Enhancement Model)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          70
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "40"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-141",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hai mô hình nào không cho phép xác định các yêu cầu ở giai đoạn sớm trong chu trình phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thác nước & RAD"
+        },
+        {
+          "id": "B",
+          "text": "Prototyping & Spiral"
+        },
+        {
+          "id": "C",
+          "text": "Prototyping & RAD"
+        },
+        {
+          "id": "D",
+          "text": "Thác nước & Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          71
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "41"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-142",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong 6 giai đoạn của thiết kế phần mềm: 1/Thiết kế kiến trúc 2/Thiết kế cấu trúc dữ liệu 3/Đặc tả trìu tượng 4/Thiết kế thuật toán 5/Thiết kế giao diện 6/Thiết kế các thành phần.Quá trình thiết kế chỉ tiết được thực hiện theo thứ tự:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-3-5-6-2-4."
+        },
+        {
+          "id": "B",
+          "text": "1-3-2-4-6-5."
+        },
+        {
+          "id": "C",
+          "text": "[H-3-5-2-4-6."
+        },
+        {
+          "id": "D",
+          "text": "1-2-3-4-5-6."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          71
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "42"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-143",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý thay đổi (Change Control)"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản (Version Control)"
+        },
+        {
+          "id": "C",
+          "text": "SCls"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          72
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "43"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-144",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng liên lạc với nhau thông qua trao đổi thông báo."
+        },
+        {
+          "id": "B",
+          "text": "Các đối tượng độc lập với nhau và không liên lạc."
+        },
+        {
+          "id": "C",
+          "text": "Các đối tượng liên lạc với nhau thông qua các biến dùng chung."
+        },
+        {
+          "id": "D",
+          "text": "Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          72
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "44"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-145",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Bên mời thầu yêu cầu bên dự thầu phải kế hoạch nhân sự, quản lý nhân viên\". Là nội dung của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu về phần mềm."
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu về công ty."
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu về kế hoạch nhân sự"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về quản lý."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          73
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "45"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-146",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. Những tổ hợp tác nhân nào giao tiếp với Use Case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X"
+        },
+        {
+          "id": "B",
+          "text": "Y ∧ Y ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "D",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "E",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X ∨ (Y ∧ Y)"
+        },
+        {
+          "id": "G",
+          "text": "(X ∨ Y) ∧ Y"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "I",
+          "text": "X ∧ (X ∨ Y)"
+        },
+        {
+          "id": "J",
+          "text": "Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          74
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "46"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f271d7d8e11ddbe559b053f746d06ba83383bbaaaaa95be82ecef5cf746cdb9d.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 74
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-07-147",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Loại mô hình nào không được có trong kiến trúc phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Động"
+        },
+        {
+          "id": "C",
+          "text": "Xử lý"
+        },
+        {
+          "id": "D",
+          "text": "Cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          75
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-148",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Chương trình được xem như là một tập hợp các đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          77
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "49"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-149",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khái niệm vòng đời phần mềm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một vòng đời phần mềm là quá trình phát triển từ khi nhận dự án đến khi phần mềm bị loại bỏ."
+        },
+        {
+          "id": "B",
+          "text": "Một vòng đời phần mềm là quá trình phát triển theo chu kỳ từ giai đoạn đặc tả đến giai đoạn bảo trì phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Một vòng đời phần mềm là quá trình phát triển từ giai đoạn thiết kế đến bảo trì phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Một vòng đời phần mềm quá trình phát triển từ giai đoạn đặc tả đến kiểm định phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          77
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "50"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-150",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình phát triển phần mềm gia tăng (incremental model) là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng"
+        },
+        {
+          "id": "B",
+          "text": "Một cách tiếp cận tốt khi một sản phẩm cốt lõi hoạt động được yêu cầu nhanh chóng"
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn"
+        },
+        {
+          "id": "D",
+          "text": "Một mô hình tiến hóa không được sử dụng cho các sản phẩm thương mại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          78
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "51"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-151",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả chuyển"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "D",
+          "text": "Cả tính khả chuyển và khả năng bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          78
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "52"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-152",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Quan hệ kết tập (aggregation) trong biểu đồ class là một trường hợp đặc biệt của",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "association"
+        },
+        {
+          "id": "B",
+          "text": "realization"
+        },
+        {
+          "id": "C",
+          "text": "generalization"
+        },
+        {
+          "id": "D",
+          "text": "composition"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          79
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "53"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-153",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Bước nào sau đây không phải là một bước của yêu cầu kỹ thuật phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "phân tích"
+        },
+        {
+          "id": "C",
+          "text": "tài liệu"
+        },
+        {
+          "id": "D",
+          "text": "khơi gợi yêu cầu (elicitation)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          79
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "54"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-154",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lý do khiến người phát triển phần mềm phải tạo nguyên mẫu:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm."
+        },
+        {
+          "id": "B",
+          "text": "Tạo nguyên mẫu dùng làm bản test cho phần mềm sau này"
+        },
+        {
+          "id": "C",
+          "text": "Tạo nguyên mẫu giúp hạ thấp chỉ phí sửa lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          80
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "55"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-155",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong yêu cầu phi chức năng, phát biểu \"Yêu cầu về hệ thống được phát triển như tốc độ, bộ nhớ, độ tin cậy, tính di chuyển được, tính dùng lại được,..\" là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu về quá trình phát triển phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Các yêu cầu ngoại lại."
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu về sản phẩm"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về phương pháp lập trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          80
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "56"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-156",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mật độ lỗi (defect density) dùng để đo lường:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chất lượng sản phẩm cuối"
+        },
+        {
+          "id": "B",
+          "text": "Dự án phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Quá trình sản xuất"
+        },
+        {
+          "id": "D",
+          "text": "Chất lượng bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          81
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "57"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-157",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình quy trình phần mềm tiến hóa kết hợp tính chất lặp đi lặp lại của nguyên mẫu với khía cạnh có kiểm soát và có hệ thống của mô hình thác nước là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình tạo mẫu tiến hóa"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình xoắn ốc"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình gia tăng"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình Agile"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          81
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "58"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-158",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các thành phần sau, thành phần nào không chính xác trong các giai đoạn gọi thầu: 1/Đưa thông báo mời thầu lên các phương tiện thông tin đại chúng 2/Lập ra các yêu cầu và chọn thứ tự ưu tiên giữa chúng 3/Lập danh mục các hạng mục và dự tính chỉ phí 4/Xây dựng các yêu cầu dự thầu 5/Nhận đơn dự thầu 6/Đánh giá và lựa chọn đơn dự thầu. 7/Ký hợp đồng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1và5."
+        },
+        {
+          "id": "B",
+          "text": "1và3"
+        },
+        {
+          "id": "C",
+          "text": "1và7"
+        },
+        {
+          "id": "D",
+          "text": "2và3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          82
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "59"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-159",
+      "chapterId": "tai-lieu-07",
+      "prompt": "\"Xác định yêu cầu chức năng”, nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tả trìu tượng các rằng buộc mà hệ thống phải tuân theo."
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả các yêu cầu của người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả trìu tượng các dịch vụ mà hệ thống phải cung cấp."
+        },
+        {
+          "id": "D",
+          "text": "Đặc tả trìu tượng các nhu cầu của người dùng mà hệ thống phải cung cấp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          82
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "60"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-160",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Yêu cầu nào sau đây là yêu cầu phù hợp với mô-đun của phần mềm từ quan điểm của kỹ sư phát triển (developers)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sẵn sàng (available)"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng kiểm tra (Testability)"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng sử dụng (Usablity)"
+        },
+        {
+          "id": "D",
+          "text": "Tính linh hoạt (Flexibility )"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          83
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "61"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-161",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Câu nào giải thích đúng về mô hình thác nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Việc phát triển phần mềm được thực hiện tuần tự. Kết quả của giai đoạn trước được sử dụng làm đầu vào của giai đoạn tiếp theo và không thể quay lại các giai đoạn trước."
+        },
+        {
+          "id": "B",
+          "text": "Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính, trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)."
+        },
+        {
+          "id": "C",
+          "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi."
+        },
+        {
+          "id": "D",
+          "text": "Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau. Các bản phát hành của sản phẩm được tạo ra bởi sự tích hợp dần dần của các bộ phận này"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          83
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "62"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-162",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống (system application)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows, Office, Unikey"
+        },
+        {
+          "id": "B",
+          "text": "Windows, Partion Magic, BK Antivirus"
+        },
+        {
+          "id": "C",
+          "text": "MySQL, Access, Python"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các câu trả lời đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          84
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "63"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-163",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát."
+        },
+        {
+          "id": "B",
+          "text": "Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh."
+        },
+        {
+          "id": "C",
+          "text": "Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau."
+        },
+        {
+          "id": "D",
+          "text": "Các lớp con nên được thiết kế để thay thế được các lớp cha."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          84
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "64"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/9f958b83a4401c80c09164399395486960c515934f8eb760445b106557e34661.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "id": "tn-07-164",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mối quan hệ thường thấy giữa độ kết dính (cohesion) và tính liên kết (coupling) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi độ kết dính tăng, độ liên kết cũng tăng"
+        },
+        {
+          "id": "B",
+          "text": "Không có mối liên quan cụ thể nào giữa độ kết dính và tính liên kết"
+        },
+        {
+          "id": "C",
+          "text": "Khi độ kết dính tăng, độ liên kết sẽ giảm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          85
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "65"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-165",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm."
+        },
+        {
+          "id": "B",
+          "text": "Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia."
+        },
+        {
+          "id": "C",
+          "text": "Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít Kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          85
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "66"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-166",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các mô hình sau, mô hình nào không phải là mô hình phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình tuần tự tuyến tính."
+        },
+        {
+          "id": "B",
+          "text": "Mô hình bản mẫu"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình tương tranh"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình song song"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          86
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "67"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/2e00a3a17ebae6fea2121186a97af2b6a807ca359007cdd325ac7d7fe01018f2.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 86
+        }
+      ]
+    },
+    {
+      "id": "tn-07-167",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Nếu phần mềm thoả mãn yêu cầu các chức năng không gây mâu thuẫn, có nghĩa phần mềm đã đáp ứng được nguyên tắc",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đầy đủ"
+        },
+        {
+          "id": "B",
+          "text": "Tráng kiện"
+        },
+        {
+          "id": "C",
+          "text": "Hợp lý"
+        },
+        {
+          "id": "D",
+          "text": "-Không mâu thuẫn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          86
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "68"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-168",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mục đích của tham chiếu chéo những yêu cầu (ma trận) trong tài liệu thiết kế là nhằm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cho phép người quản lý theo dõi năng suất của nhóm thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Xác mình là tất cả các yêu cầu đã được xem xét trong thiết kế"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ ra chỉ phí kết hợp với mỗi yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp cho việc thực thi tên của những nhà thiết kế cho mỗi yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          87
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "69"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-169",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong Sơ đồ Use case của UML, mối quan hệ tổng quát hóa (generalization relationship) giữa usecase A và usecase B",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B kế thừa tất cả các mối quan hệ từ A"
+        },
+        {
+          "id": "B",
+          "text": "A không được trừu tượng"
+        },
+        {
+          "id": "C",
+          "text": "B có thể được thực thi thay vì A"
+        },
+        {
+          "id": "D",
+          "text": "A kế thừa tất cả các mối quan hệ từ B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          87
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "70"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-170",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng không gian giải pháp cho vấn đề."
+        },
+        {
+          "id": "B",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng một hệ thống thực hiện được dựa vào thiết kế."
+        },
+        {
+          "id": "D",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          88
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "71"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-171",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Câu nào không phải là đặc trưng cho một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một phần mềm không bị hao mòn"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển một sản phẩm phần mềm rất tốn kém"
+        },
+        {
+          "id": "C",
+          "text": "Một phần mềm nên được hỗ trợ trong suốt toàn bộ vòng đời của nó"
+        },
+        {
+          "id": "D",
+          "text": "Các thay đổi yêu cầu không được xem xét sau khi phát hành sản phẩm phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          88
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "72"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-172",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Mô hình phát triển dựa vào thành phần:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ phù hợp cho thiết kế phần cứng máy tính"
+        },
+        {
+          "id": "B",
+          "text": "Không thể hỗ trợ phát triển những thành phần sử dụng lại"
+        },
+        {
+          "id": "C",
+          "text": "Dựa vào những kỹ thuật hỗ trợ đối tượng"
+        },
+        {
+          "id": "D",
+          "text": "Không định chỉ phí hiệu quả bằng những độ đo phần mềm có thể định lượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          89
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "73"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-173",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong yêu cầu phi chức năng, phát biểu \"Yêu cầu về các chuẩn phải tuân theo, các yêu cầu về ngôn ngữ lập trình, phương pháp thiết kế, yêu cầu về phân phát....\" là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các yêu cầu về sản phẩm"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu về phương pháp thiết kế và lập trình."
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu ngoại lai,"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về quá trình phát triển phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          89
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "74"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-174",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Các dự án phần mềm có đặc trưng nào cơ bản nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thành viên trong đội dự án phải có cùng ý tưởng."
+        },
+        {
+          "id": "B",
+          "text": "Phức tạp và sản phẩm ít hữu hình."
+        },
+        {
+          "id": "C",
+          "text": "Rất khó tiêu tiền nên thường không giải ngân được."
+        },
+        {
+          "id": "D",
+          "text": "Người quản lý không cần chuyên môn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          90
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "75"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-175",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thông tin nào sau đây có thể thêm vào các quan hệ associations trong class diagram",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên của quan hệ có thể có thêm các kí hiệu chỉ phạm vi truy cập"
+        },
+        {
+          "id": "B",
+          "text": "Multiplicity ở hai đầu của association"
+        },
+        {
+          "id": "C",
+          "text": "Mũi tên ở một đầu để chỉ chiều của quan hệ"
+        },
+        {
+          "id": "D",
+          "text": "Tên của quan hệ có thể có ở cả hai đầu của association"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          90
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "76"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-176",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong thiết kế hướng đối tượng, phát biểu nào sau đây không thể hiện sự liên kết (coupling) giữa hai class A và B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A là lớp con của B"
+        },
+        {
+          "id": "B",
+          "text": "Phương thức của A có tham số tham chiếu tới B"
+        },
+        {
+          "id": "C",
+          "text": "A có một thuộc tính tham chiếu tới B"
+        },
+        {
+          "id": "D",
+          "text": "A có gọi tới một phương thức của B thông qua một biến cục bộ tham chiếu tới B"
+        },
+        {
+          "id": "E",
+          "text": "Không lựa chọn nào đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          91
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "77"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-177",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các mô hình phát triển phần mềm sau, mô hình nào chính là mô hình thác nước:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình RAD"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình tuần tự tuyến tính."
+        },
+        {
+          "id": "C",
+          "text": "Mô hình bảMô hình xoáy ốc."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          91
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "78"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-178",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "D",
+          "text": "Tam giác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          92
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "79"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-179",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong thiết kế phần mềm, giai đoạn thiết kế kiến trúc là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các kiến trúc dữ liệu được dùng trong việc thực hiện hệ thống được thiết kế chỉ tiết và được đặc tả"
+        },
+        {
+          "id": "B",
+          "text": "Các hệ con tạo nên hệ tổng thể và các quan hệ của chúng là được minh định và ghi thành tài liệu"
+        },
+        {
+          "id": "C",
+          "text": "Các dịch vụ cung cấp bởi một hệ con được phân chia qua các thành phần của hệ con đó"
+        },
+        {
+          "id": "D",
+          "text": "Đối với các hệ con, đặc tả các dịch vụ mà nó phải cung cấp và các rằng buộc mà nó phải tuân theo."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          92
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "80"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-180",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khái niệm \"Đặc tả thiết kế\", nghĩa là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... \""
+        },
+        {
+          "id": "B",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chỉ tiết phần mềm\"."
+        },
+        {
+          "id": "C",
+          "text": "\"Các dịch vụ được đặc tả một cách chỉ tiết, chính xác để có thể dùng làm cơ sở hợp đồng giữa hai bên.\""
+        },
+        {
+          "id": "D",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp\""
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          93
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "81"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-181",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Hệ thống phần mềm phải tuân thủ các ràng buộc về: thời gian, tốc độ xử",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phi chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Chức năng"
+        },
+        {
+          "id": "C",
+          "text": "Chức năng và phi chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Hệ thống phần cứng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          93
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "82"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-182",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong Sơ đồ Usecase của UML, một usecase A bao gồm (includes) một usecase B có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B không thể được thực hiện mà không có A"
+        },
+        {
+          "id": "B",
+          "text": "Hành vi của B luôn phải được chèn vào hành vi của A"
+        },
+        {
+          "id": "C",
+          "text": "Hành vi của A luôn phải được chèn vào hành vi của B"
+        },
+        {
+          "id": "D",
+          "text": "B được thực hiện đầu tiên sau đó A được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          94
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "83"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-183",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn lập trình phần mềm có nghĩa là ..",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra"
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng một hệ thống thực hiện được dựa vào thiết kế."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng không gian giải pháp cho vấn đề."
+        },
+        {
+          "id": "D",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          94
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "84"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-184",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này."
+        },
+        {
+          "id": "B",
+          "text": "Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "Tạo nguyên mẫu giúp hạ thấp chỉ phí sửa lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các phương án đều đúng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          95
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "85"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-185",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đâu là các loại yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "B",
+          "text": "Độ tin cậy"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          95
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "86"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-186",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Tạo nguyên mẫu giúp cho chỉ phí sửa lỗi giảm xuống, vì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu có bản nguyên mẫu, thì phần mềm không cần phải bảo trì"
+        },
+        {
+          "id": "B",
+          "text": "Nếu khách hàng chấp nhận nguyên mẫu, thì khách hàng cũng chấp nhận phần mềm chính thức. Nên không mất chỉ phí sửa lỗi."
+        },
+        {
+          "id": "C",
+          "text": "Tạo nguyên mẫu cho phép phát hiện sớm các lỗi, giúp cho việc sửa chữa diễn ra vào thời kỳ đầu của quá trình phát triển phần mềm. Vì vậy chỉ phí bảo trì giảm"
+        },
+        {
+          "id": "D",
+          "text": "Tạo nguyên mẫu dùng làm tài liệu cho người sử dụng, vì vậy không tốn kém tiền đào tạo."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          96
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "87"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-187",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Bên mời thầu yêu cầu bên dự thầu phải phải cung cấp để đảm bảo tính chác chắn của hợp đồng\".Là nội dung của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu về phần mềm."
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu về hợp đồng."
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu về thông tin của bên dự thầu."
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về thống tin của công ty mời thầu."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          96
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "88"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-188",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Khái niệm \"Định ra yêu cầu\", nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "\"Các dịch vụ được đặc tả bằng ngôn ngữ tự nhiên, có thể dùng làm cơ sở hợp đồng\" giữa hai bên"
+        },
+        {
+          "id": "B",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ chuyên ngành để mô tả chỉ tiết phần mềm.\""
+        },
+        {
+          "id": "C",
+          "text": "\"Yêu cầu được đặc tả bởi các biểu đồ ngữ cảnh, đồ thị và lược đồ quan hệ,... \""
+        },
+        {
+          "id": "D",
+          "text": "\"Yêu cầu được viết bằng ngôn ngữ tự nhiên về các dịch cụ mà hệ thống phải cung cấp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          97
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "89"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-189",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Bước đầu tiên của phân tích yêu cầu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định bên liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Liệt kê các yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Thu thập yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những điều đã đề cập"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          97
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "90"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-190",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thiết kế phần mềm là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một hoạt động phải chịu các ràng buộc"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ định bản chất và thành phần của sản phẩm phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Đáp ứng nhu cầu và mong đợi của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          98
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "91"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-191",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong chất lượng thiết kế phần mềm, độ đo \"sự kết dính\" là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ đo về tính khớp lại với nhau của các phần trong mô đun đó Phản hồi: Gắn kết đề cập đến mức độ mà các phần tử của một mô-đun thuộc về nhau. Tính gắn kết là thước đo mức độ liên quan hoặc tập trung của các trách nhiệm của một mô-đun đơn lẻ."
+        },
+        {
+          "id": "B",
+          "text": "Độ ghép nối với nhau giữa các đơn vị hay mô đun của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Các phần tử trong mô đun được ghép lại trong một dãy điều khiển"
+        },
+        {
+          "id": "D",
+          "text": "Các thành phần cùng thực hiện các chức năng tương tự đặt vào một mô đun"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          98
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "92"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-192",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các thành phần cấu hình"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý nhánh phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          99
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "93"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-193",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Xác định yêu cầu phi chức năng”, nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tả các yêu cầu của người dùng."
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả trìu tượng các nhu cầu của người dùng mà hệ thống phải cung cấp."
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả trìu tượng các dịch vụ mà hệ thống phải cung cấp"
+        },
+        {
+          "id": "D",
+          "text": "Đặc tả trìu tượng các rằng buộc mà hệ thống phải tuân theo."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          99
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "94"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-194",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Phát biểu nào là phù hợp nhất cho usecases?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn."
+        },
+        {
+          "id": "B",
+          "text": "Tập hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân."
+        },
+        {
+          "id": "C",
+          "text": "Mô tả sự biến đổi trạng thái của hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Mô tả về môi trường kĩ thuật của hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          100
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "95"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-195",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục"
+        },
+        {
+          "id": "B",
+          "text": "Ưu điểm là biểu diễn được luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế cấu trúc tuân theo biểu đồ cấu trúc"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          100
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "96"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-196",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Một node trên biểu đồ deployment có thể là những lựa chọn nào sau đây?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết bị (device)"
+        },
+        {
+          "id": "B",
+          "text": "Môi trường thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Máy tính"
+        },
+        {
+          "id": "D",
+          "text": "Các tệp mã máy (binary files)"
+        },
+        {
+          "id": "E",
+          "text": "Không lựa chọn nào đúng cả"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          101
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "97"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-197",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Có thể chọn mô hình nào nếu người dùng tham gia vào tất cả các giai đoạn của SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình nguyên mẫu"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình gia tăng"
+        },
+        {
+          "id": "D",
+          "text": "Cả mô hình nguyên mẫu và gia tăng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          101
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "98"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-198",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi (Scope of Software)"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu tham chiếu (References)"
+        },
+        {
+          "id": "C",
+          "text": "Thành phần cấu hình (Configuration Item)"
+        },
+        {
+          "id": "D",
+          "text": "Cấu hình cơ bản (Baseline)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          102
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "99"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-07-199",
+      "chapterId": "tai-lieu-07",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả thi về kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Nền kinh tế khả thi"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những thứ ở đây"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          102
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "100"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/ce76bcfa9a1faf21685a8dec33de209ea3a911f39f2c63912180d0ebfdb7562f.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 102
+        }
+      ]
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-07-001": [
+      "D"
+    ],
+    "tn-07-002": [
+      "C"
+    ],
+    "tn-07-003": [
+      "C"
+    ],
+    "tn-07-004": [
+      "D"
+    ],
+    "tn-07-005": [
+      "C"
+    ],
+    "tn-07-006": [
+      "D"
+    ],
+    "tn-07-007": [
+      "D"
+    ],
+    "tn-07-008": [
+      "B",
+      "C"
+    ],
+    "tn-07-009": [
+      "B"
+    ],
+    "tn-07-010": [
+      "D"
+    ],
+    "tn-07-011": [
+      "A"
+    ],
+    "tn-07-012": [
+      "B"
+    ],
+    "tn-07-013": [
+      "A"
+    ],
+    "tn-07-014": [
+      "C"
+    ],
+    "tn-07-015": [
+      "D"
+    ],
+    "tn-07-016": [
+      "D"
+    ],
+    "tn-07-017": [
+      "A"
+    ],
+    "tn-07-018": [
+      "C"
+    ],
+    "tn-07-019": [
+      "A",
+      "C"
+    ],
+    "tn-07-020": [
+      "C"
+    ],
+    "tn-07-021": [
+      "A"
+    ],
+    "tn-07-022": [
+      "B"
+    ],
+    "tn-07-023": [
+      "B"
+    ],
+    "tn-07-024": [
+      "C"
+    ],
+    "tn-07-025": [
+      "D"
+    ],
+    "tn-07-026": [
+      "B"
+    ],
+    "tn-07-027": [
+      "B"
+    ],
+    "tn-07-028": [
+      "D"
+    ],
+    "tn-07-029": [
+      "C"
+    ],
+    "tn-07-030": [
+      "A"
+    ],
+    "tn-07-031": [
+      "D"
+    ],
+    "tn-07-032": [
+      "A",
+      "C"
+    ],
+    "tn-07-033": [
+      "B"
+    ],
+    "tn-07-034": [
+      "D"
+    ],
+    "tn-07-035": [
+      "C"
+    ],
+    "tn-07-036": [
+      "C"
+    ],
+    "tn-07-037": [
+      "A"
+    ],
+    "tn-07-038": [
+      "C"
+    ],
+    "tn-07-039": [
+      "B"
+    ],
+    "tn-07-040": [
+      "C"
+    ],
+    "tn-07-041": [
+      "B"
+    ],
+    "tn-07-042": [
+      "C"
+    ],
+    "tn-07-043": [
+      "C"
+    ],
+    "tn-07-044": [
+      "D"
+    ],
+    "tn-07-045": [
+      "B"
+    ],
+    "tn-07-046": [
+      "C"
+    ],
+    "tn-07-047": [
+      "A"
+    ],
+    "tn-07-048": [
+      "D"
+    ],
+    "tn-07-049": [
+      "D"
+    ],
+    "tn-07-050": [
+      "A"
+    ],
+    "tn-07-051": [
+      "B",
+      "C"
+    ],
+    "tn-07-052": [
+      "D"
+    ],
+    "tn-07-053": [
+      "A"
+    ],
+    "tn-07-054": [
+      "B"
+    ],
+    "tn-07-055": [
+      "B"
+    ],
+    "tn-07-056": [
+      "B"
+    ],
+    "tn-07-057": [
+      "D"
+    ],
+    "tn-07-058": [
+      "B"
+    ],
+    "tn-07-060": [
+      "B"
+    ],
+    "tn-07-061": [
+      "B"
+    ],
+    "tn-07-062": [
+      "C"
+    ],
+    "tn-07-063": [
+      "A"
+    ],
+    "tn-07-064": [
+      "D"
+    ],
+    "tn-07-065": [
+      "C"
+    ],
+    "tn-07-066": [
+      "C"
+    ],
+    "tn-07-067": [
+      "C"
+    ],
+    "tn-07-068": [
+      "D"
+    ],
+    "tn-07-069": [
+      "B"
+    ],
+    "tn-07-070": [
+      "A"
+    ],
+    "tn-07-071": [
+      "D"
+    ],
+    "tn-07-072": [
+      "B"
+    ],
+    "tn-07-073": [
+      "A"
+    ],
+    "tn-07-074": [
+      "B"
+    ],
+    "tn-07-075": [
+      "A"
+    ],
+    "tn-07-076": [
+      "C"
+    ],
+    "tn-07-077": [
+      "C"
+    ],
+    "tn-07-078": [
+      "B"
+    ],
+    "tn-07-079": [
+      "B"
+    ],
+    "tn-07-080": [
+      "B"
+    ],
+    "tn-07-081": [
+      "A"
+    ],
+    "tn-07-082": [
+      "C"
+    ],
+    "tn-07-083": [
+      "C"
+    ],
+    "tn-07-084": [
+      "D"
+    ],
+    "tn-07-085": [
+      "D"
+    ],
+    "tn-07-086": [
+      "A"
+    ],
+    "tn-07-087": [
+      "D"
+    ],
+    "tn-07-088": [
+      "A"
+    ],
+    "tn-07-089": [
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-07-090": [
+      "A"
+    ],
+    "tn-07-091": [
+      "C"
+    ],
+    "tn-07-092": [
+      "C"
+    ],
+    "tn-07-093": [
+      "D"
+    ],
+    "tn-07-094": [
+      "B"
+    ],
+    "tn-07-095": [
+      "A"
+    ],
+    "tn-07-096": [
+      "C"
+    ],
+    "tn-07-097": [
+      "C"
+    ],
+    "tn-07-098": [
+      "C"
+    ],
+    "tn-07-099": [
+      "B"
+    ],
+    "tn-07-100": [
+      "A"
+    ],
+    "tn-07-101": [
+      "D"
+    ],
+    "tn-07-102": [
+      "B"
+    ],
+    "tn-07-103": [
+      "C"
+    ],
+    "tn-07-104": [
+      "B"
+    ],
+    "tn-07-105": [
+      "B"
+    ],
+    "tn-07-106": [
+      "C"
+    ],
+    "tn-07-107": [
+      "D"
+    ],
+    "tn-07-108": [
+      "A"
+    ],
+    "tn-07-109": [
+      "A"
+    ],
+    "tn-07-110": [
+      "B"
+    ],
+    "tn-07-111": [
+      "D"
+    ],
+    "tn-07-112": [
+      "B"
+    ],
+    "tn-07-113": [
+      "C"
+    ],
+    "tn-07-114": [
+      "C"
+    ],
+    "tn-07-115": [
+      "B"
+    ],
+    "tn-07-116": [
+      "D"
+    ],
+    "tn-07-117": [
+      "A"
+    ],
+    "tn-07-118": [
+      "B"
+    ],
+    "tn-07-119": [
+      "A"
+    ],
+    "tn-07-120": [
+      "D"
+    ],
+    "tn-07-121": [
+      "C"
+    ],
+    "tn-07-122": [
+      "C"
+    ],
+    "tn-07-123": [
+      "B"
+    ],
+    "tn-07-124": [
+      "A"
+    ],
+    "tn-07-125": [
+      "B"
+    ],
+    "tn-07-126": [
+      "D"
+    ],
+    "tn-07-127": [
+      "A",
+      "B",
+      "F"
+    ],
+    "tn-07-128": [
+      "D"
+    ],
+    "tn-07-129": [
+      "C"
+    ],
+    "tn-07-130": [
+      "C"
+    ],
+    "tn-07-131": [
+      "D"
+    ],
+    "tn-07-132": [
+      "A"
+    ],
+    "tn-07-133": [
+      "A"
+    ],
+    "tn-07-134": [
+      "A"
+    ],
+    "tn-07-135": [
+      "D"
+    ],
+    "tn-07-136": [
+      "A"
+    ],
+    "tn-07-137": [
+      "A"
+    ],
+    "tn-07-138": [
+      "D"
+    ],
+    "tn-07-139": [
+      "B"
+    ],
+    "tn-07-140": [
+      "A"
+    ],
+    "tn-07-141": [
+      "B"
+    ],
+    "tn-07-142": [
+      "A"
+    ],
+    "tn-07-143": [
+      "B"
+    ],
+    "tn-07-144": [
+      "A"
+    ],
+    "tn-07-145": [
+      "D"
+    ],
+    "tn-07-146": [
+      "D",
+      "E",
+      "G"
+    ],
+    "tn-07-147": [
+      "A"
+    ],
+    "tn-07-148": [
+      "A"
+    ],
+    "tn-07-149": [
+      "B"
+    ],
+    "tn-07-150": [
+      "B"
+    ],
+    "tn-07-151": [
+      "D"
+    ],
+    "tn-07-152": [
+      "A"
+    ],
+    "tn-07-153": [
+      "A"
+    ],
+    "tn-07-154": [
+      "D"
+    ],
+    "tn-07-155": [
+      "C"
+    ],
+    "tn-07-156": [
+      "A"
+    ],
+    "tn-07-157": [
+      "B"
+    ],
+    "tn-07-158": [
+      "C"
+    ],
+    "tn-07-159": [
+      "C"
+    ],
+    "tn-07-160": [
+      "B"
+    ],
+    "tn-07-161": [
+      "A"
+    ],
+    "tn-07-162": [
+      "B"
+    ],
+    "tn-07-163": [
+      "B"
+    ],
+    "tn-07-164": [
+      "C"
+    ],
+    "tn-07-165": [
+      "D"
+    ],
+    "tn-07-166": [
+      "D"
+    ],
+    "tn-07-167": [
+      "B"
+    ],
+    "tn-07-168": [
+      "B"
+    ],
+    "tn-07-169": [
+      "A"
+    ],
+    "tn-07-170": [
+      "A"
+    ],
+    "tn-07-171": [
+      "D"
+    ],
+    "tn-07-172": [
+      "C"
+    ],
+    "tn-07-173": [
+      "D"
+    ],
+    "tn-07-174": [
+      "B"
+    ],
+    "tn-07-175": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-07-176": [
+      "E"
+    ],
+    "tn-07-177": [
+      "B"
+    ],
+    "tn-07-178": [
+      "A"
+    ],
+    "tn-07-179": [
+      "B"
+    ],
+    "tn-07-180": [
+      "B"
+    ],
+    "tn-07-181": [
+      "A"
+    ],
+    "tn-07-182": [
+      "B"
+    ],
+    "tn-07-183": [
+      "B"
+    ],
+    "tn-07-184": [
+      "D"
+    ],
+    "tn-07-185": [
+      "D"
+    ],
+    "tn-07-186": [
+      "C"
+    ],
+    "tn-07-187": [
+      "C"
+    ],
+    "tn-07-188": [
+      "D"
+    ],
+    "tn-07-189": [
+      "A"
+    ],
+    "tn-07-190": [
+      "D"
+    ],
+    "tn-07-191": [
+      "A"
+    ],
+    "tn-07-192": [
+      "B"
+    ],
+    "tn-07-193": [
+      "D"
+    ],
+    "tn-07-194": [
+      "B"
+    ],
+    "tn-07-195": [
+      "D"
+    ],
+    "tn-07-196": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-07-197": [
+      "B"
+    ],
+    "tn-07-198": [
+      "D"
+    ],
+    "tn-07-199": [
+      "D"
+    ]
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "id": "424e3200a5f39a22db7cbbc46715dc20",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-05",
+  "mode": "chapter",
+  "updatedAt": 1796701422,
+  "submittedAt": 1796701422,
+  "total": 30,
+  "answered": 0,
+  "score": 0,
+  "gradable": 30,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-05-001",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không lựa chọn nào đúng"
+        },
+        {
+          "id": "B",
+          "text": "Tính khả chuyển của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tính đúng đắn của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Khả năng bảo trì được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-002",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Công nghệ phần mềm giúp giải quyết câu hỏi nào sau đây:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm thế nào để đảm bảo phần mềm có độ tin cậy cao, chất lượng tốt?"
+        },
+        {
+          "id": "B",
+          "text": "Làm thế nào để đảm bảo phần mềm giao diện đẹp, dễ nhìn, dễ dùng?"
+        },
+        {
+          "id": "C",
+          "text": "Làm thế nào để dự án thành công đúng thời hạn và không vượt quá chi phí ban đầu?"
+        },
+        {
+          "id": "D",
+          "text": "Làm thế nào để đảm bảo phần mềm đáp ứng được các yêu cầu của khách hàng mà không vượt quá chi phí đưa ra?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-003",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Nhóm phát triển phần mềm cần phải hiểu .......",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Mong đợi của người dùng về phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Mong đợi của khách hàng về phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-004",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Phát biểu nào sau đây đúng cho mô hình thác nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước"
+        },
+        {
+          "id": "C",
+          "text": "Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính , trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)"
+        },
+        {
+          "id": "D",
+          "text": "Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được taọ ra bởi sự tích hợp dần dần của các bộ phận này"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-005",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Phát biểu nào sau đây về biểu đồ class sau là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A là một phần của B"
+        },
+        {
+          "id": "B",
+          "text": "Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây"
+        },
+        {
+          "id": "C",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này không bị ảnh hưởng"
+        },
+        {
+          "id": "D",
+          "text": "Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Nếu một thể hiện của B bị xoá, thể hiện của A liên kết với B qua quan hệ này cũng bị xoá theo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/860e7f9c9bd82548991a5d3b4212c0f8a1c988b7375ced8eead1bac244e25574.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-006",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Một yếu tố không biết trước mà khi nó xảy ra thì có thể ảnh hưởng đến việc hoàn thành các mục tiêu của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chất lượng phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Trạng thái dự án"
+        },
+        {
+          "id": "C",
+          "text": "Cấu hình hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Rủi ro dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-007",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Một cấu hình PM thường gồm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu (Document)"
+        },
+        {
+          "id": "B",
+          "text": "Chương trình (code)"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các thành phần trên"
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu Data"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-008",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong sơ đồ use-case của UML, một usecase A bao gồm (includes) một usecase B có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B được thực hiện đầu tiên sau đó A sẽ được thực hiện"
+        },
+        {
+          "id": "B",
+          "text": "B không thể được thực hiện mà không có A"
+        },
+        {
+          "id": "C",
+          "text": "Hành vi của B luôn phải được chèn vào hành vi của A"
+        },
+        {
+          "id": "D",
+          "text": "Hành vi của A luôn phải được chèn vào hành vi của B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-009",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong sơ đồ use-case của UML, mối quan hệ tổng quát hoá (generalization relationship) giữa usecase A và usecase B (được hiểu là B là một trường hợp đặc biệt của A) có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B kế thừa tất cả các mối quan hệ từ A"
+        },
+        {
+          "id": "B",
+          "text": "B có thể được thực thi thay vì A"
+        },
+        {
+          "id": "C",
+          "text": "A kế thừa tất cả các mối quan hệ từ B"
+        },
+        {
+          "id": "D",
+          "text": "A không được trừu tượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-010",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Yêu cầu phi chức năng nào phù hợp với quan điểm của đội phát triển về một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính linh hoạt"
+        },
+        {
+          "id": "B",
+          "text": "Tính kiểm thử được"
+        },
+        {
+          "id": "C",
+          "text": "Tính sử dụng được"
+        },
+        {
+          "id": "D",
+          "text": "Tính sẵn có"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-011",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Quan hệ kết tập (aggregation) trong biểu đồ class là một trường hợp đặc biệt của .....",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "composition"
+        },
+        {
+          "id": "B",
+          "text": "association"
+        },
+        {
+          "id": "C",
+          "text": "realization"
+        },
+        {
+          "id": "D",
+          "text": "generalization"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-012",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống)"
+        },
+        {
+          "id": "B",
+          "text": "System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm)"
+        },
+        {
+          "id": "C",
+          "text": "Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng)"
+        },
+        {
+          "id": "D",
+          "text": "Interface programming (Lập trình giao diện)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-013",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Mối quan hệ thường thấy giữa độ kết dính (cohesion) và tính liên kết (coupling) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi độ kết dính tăng, độ liên kết sẽ giảm"
+        },
+        {
+          "id": "B",
+          "text": "Khi độ kết dính tăng, độ liên kết cũng tăng"
+        },
+        {
+          "id": "C",
+          "text": "Không có mối liên quan cụ thể nào giữa độ kết dính và tính liên kết"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-014",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Thông tin nào sau đây có thể thêm vào các quan hệ associations trong class diagram",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên của quan hệ có thể có thêm các kí hiệu chỉ phạm vi truy cập"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "C",
+          "text": "Mũi tên ở một đầu để chỉ chiều của quan hệ"
+        },
+        {
+          "id": "D",
+          "text": "Multiplicity ở hai đầu của association"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-015",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đáp ứng sự thay đổi dựa trên tài liệu toàn diện"
+        },
+        {
+          "id": "B",
+          "text": "Cộng tác với khách hàng trong quá trình đàm phán hợp"
+        },
+        {
+          "id": "C",
+          "text": "Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm làm việc dựa trên các quy trình và công cụ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-016",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Các ràng buộc của quản lý dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tinh thần làm việc của các thành viên cao, lợi nhuận cao."
+        },
+        {
+          "id": "B",
+          "text": "Cân bằng giữa các yếu tố: thời gian, chi phí, chất lượng sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "Dự án được triển khai bằng một quy trình công phu với người quản lý quyết đoán, tin cậy."
+        },
+        {
+          "id": "D",
+          "text": "Tìm nhân lực phù hợp và một nhà đầu tư chính."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-017",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Điều nào sau đây không đúng về giai đoạn đầu của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các bên liên quan có ảnh hưởng tối đa trong giai đoạn này"
+        },
+        {
+          "id": "B",
+          "text": "Chi phí liên quan khi bắt đầu dự án là cao nhất"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các câu trả lời đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Sự không chắc chắn cao nhất là ở giai đoạn này của dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-018",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Một node trên biểu đồ deployment có thể là những lựa chọn nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "B",
+          "text": "Môi trường thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Máy tính"
+        },
+        {
+          "id": "D",
+          "text": "Các tệp mã máy (binary files)"
+        },
+        {
+          "id": "E",
+          "text": "Thiết bị (device)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-019",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Lựa chọn đáp án không phải là ràng buộc của một dự án.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi dự án"
+        },
+        {
+          "id": "B",
+          "text": "Tài nguyên dự án"
+        },
+        {
+          "id": "C",
+          "text": "Đội nhóm phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Ngân sách dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-020",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Tam giác"
+        },
+        {
+          "id": "D",
+          "text": "Hình chữ nhật"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-021",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong thiết kế hướng đối tượng, phát biểu nào sau đây không thể hiện sự liên kết (coupling) giữa hai class A và B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A là lớp con của B"
+        },
+        {
+          "id": "B",
+          "text": "Không lựa chọn nào đúng"
+        },
+        {
+          "id": "C",
+          "text": "A có một thuộc tính tham chiếu tới B"
+        },
+        {
+          "id": "D",
+          "text": "Phương thức của A có tham số tham chiếu tới B"
+        },
+        {
+          "id": "E",
+          "text": "A có gọi tới một phương thức của B thông qua một biến cục bộ tham chiếu tới B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-022",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "B",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Là QA Leader"
+        },
+        {
+          "id": "D",
+          "text": "Là đại diện từ phía khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-023",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Độ dài tối đa của một Sprint trong Scrum nên là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 tuần"
+        },
+        {
+          "id": "B",
+          "text": "8 tuần"
+        },
+        {
+          "id": "C",
+          "text": "4 tuần"
+        },
+        {
+          "id": "D",
+          "text": "1 tuần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-024",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Định nghĩa nào mô tả đúng nhất về vòng đời phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ"
+        },
+        {
+          "id": "B",
+          "text": "Là khoảng thời gian phần mềm được phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Là khoảng thời gian phần mềm được vận hành và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Là một quá trình phân tích và thiết kế phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-025",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thu thập các yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Xác định các bên liên quan trong hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Liệt kê các yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-026",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Phần mềm được phát triển theo thời gian và liên tục có những thay đổi. Thay đổi đó là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi về yêu cầu nghiệp vụ, về công nghệ sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các thành phần trên"
+        },
+        {
+          "id": "C",
+          "text": "Thay đổi tỏng kế hoạch phát triển PM"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi về yêu cầu người dùng dẫn tới thay đổi về chương trình, dữ liệu và tài liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-027",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Mô tả nào sau đây phù hợp với khái niệm ”mô hình người dùng”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một nhận thức thiết kế của các mô hình sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Hình ảnh nhận thức của người dùng về giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Một hồ sơ của tất cả người dùng cuối của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Giao diện ”nhìn và cảm nhận” cùng với thông tin hỗ trợ mô tả cú pháp và ngữ nghĩa giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-028",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Áp dụng các phương pháp luận và các kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "D",
+          "text": "Áp dụng các quy trình một cách có hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "28"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-029",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là đại diện từ phía khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "C",
+          "text": "Là QA Leader"
+        },
+        {
+          "id": "D",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-030",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Khái niệm Quản lý cấu hình phần mềm (SCM)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp cho việc kiểm soát tác động của các thây đổi trong xây dựng PM."
+        },
+        {
+          "id": "B",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong quá trình kỹ thuật phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm trong và sau quá trình kỹ thuật phần mềm."
+        },
+        {
+          "id": "D",
+          "text": "Gồm các nguyên tắc và kỹ thuật đánh giá và kiểm soát sự thay đổi đối với các sản phẩm phần mềm sau quá trình kỹ thuật phần mềm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Kiểm tra giữa kỳ",
+        "number": "30"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-05-001": [
+      "A"
+    ],
+    "tn-05-002": [
+      "D"
+    ],
+    "tn-05-003": [
+      "A"
+    ],
+    "tn-05-004": [
+      "B"
+    ],
+    "tn-05-005": [
+      "C"
+    ],
+    "tn-05-006": [
+      "D"
+    ],
+    "tn-05-007": [
+      "C"
+    ],
+    "tn-05-008": [
+      "B"
+    ],
+    "tn-05-009": [
+      "A"
+    ],
+    "tn-05-010": [
+      "B"
+    ],
+    "tn-05-011": [
+      "B"
+    ],
+    "tn-05-012": [
+      "D"
+    ],
+    "tn-05-013": [
+      "A"
+    ],
+    "tn-05-014": [
+      "B"
+    ],
+    "tn-05-015": [
+      "C"
+    ],
+    "tn-05-016": [
+      "B"
+    ],
+    "tn-05-017": [
+      "B"
+    ],
+    "tn-05-018": [
+      "A"
+    ],
+    "tn-05-019": [
+      "C"
+    ],
+    "tn-05-020": [
+      "A"
+    ],
+    "tn-05-021": [
+      "B"
+    ],
+    "tn-05-022": [
+      "B"
+    ],
+    "tn-05-023": [
+      "C"
+    ],
+    "tn-05-024": [
+      "A"
+    ],
+    "tn-05-025": [
+      "B"
+    ],
+    "tn-05-026": [
+      "B"
+    ],
+    "tn-05-027": [
+      "C"
+    ],
+    "tn-05-028": [
+      "C"
+    ],
+    "tn-05-029": [
+      "D"
+    ],
+    "tn-05-030": [
+      "C"
+    ]
+  }
+}

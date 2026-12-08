@@ -1,0 +1,124 @@
+{
+  "id": "a5e28e326d84c58b66b84263f8287af2",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-14",
+  "mode": "chapter",
+  "updatedAt": 1796702243,
+  "submittedAt": 1796702243,
+  "total": 3,
+  "answered": 0,
+  "score": 0,
+  "gradable": 3,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-14-m-u-20212-1",
+      "chapterId": "tai-lieu-14",
+      "prompt": "Hệ thống thông tin được hiểu là gì? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp gồm nhiều phần tử có quan hệ với nhau và kết hợp với nhau tùy theo từng mục đích"
+        },
+        {
+          "id": "B",
+          "text": "Một tập hợp gồm nhiều phần tử có quan hệ với nhau và cùng hoạt động hướng tới một mục đích chung"
+        },
+        {
+          "id": "C",
+          "text": "Là các phần tử rời rạc có thể có hoặc không có quan hệ với nhau tùy theo từng mục đích"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-14-m-u-20212-2",
+      "chapterId": "tai-lieu-14",
+      "prompt": "Cái nào dưới đây không phải là mục tiêu của mô hình hóa UML? (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tả (Specifying)"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu hoá (Documenting)"
+        },
+        {
+          "id": "C",
+          "text": "Trực quan hóa (Visualizing)"
+        },
+        {
+          "id": "D",
+          "text": "Lập trình (Coding)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-14-m-u-20212-3",
+      "chapterId": "tai-lieu-14",
+      "prompt": "Mục đích chính của phát triển một hệ thống thông tin là: (Chọn một đáp án)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thêm lợi nhuận"
+        },
+        {
+          "id": "B",
+          "text": "Giảm chi phí"
+        },
+        {
+          "id": "C",
+          "text": "Giải quyết vấn đề của người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tiết kiệm năng lượng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "3"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-14-m-u-20212-1": [
+      "B"
+    ],
+    "tn-14-m-u-20212-2": [
+      "D"
+    ],
+    "tn-14-m-u-20212-3": [
+      "C"
+    ]
+  }
+}

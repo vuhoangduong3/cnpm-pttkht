@@ -1,0 +1,620 @@
+{
+  "questions": [
+    {
+      "id": "tl-01-001",
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Đề 1",
+        "number": "Tự luận"
+      },
+      "title": "Tình huống cửa hàng BKStore",
+      "prompt": "Cửa hàng BKStore cần xây dựng một hệ thống bán hàng trên nền tảng Web. Hệ thống cho phép khách hàng có thể truy cập xem thông tin các sản phẩm được bày bán và đặt mua hàng trực tuyến vào mọi thời điểm trong ngày 24/7. Với mục tiêu tạo sự tiện lợi cho khách hàng, hệ thống cho phép mọi khách hàng đều có thể xem thông tin sản phẩm. Chỉ khi thanh toán đơn hàng thì mới yêu cầu đăng nhập tài khoản hoặc đăng ký thành viên. Giao diện Web cần được thiết kế để tương thích tốt với các kích thước màn hình hiển thị khác nhau bao gồm cả màn hình điện thoại di động. Các sản phẩm bày bán được sắp xếp theo danh mục và được trình bày bằng hình ảnh kèm theo mô tả chi tiết. Khách hàng đặt mua sản phẩm bằng cách chọn các sản phẩm mong muốn vào giỏhàng. Khách hàng có thể tìm kiếm sản phẩm theo nhiều tiêu chí khác nhau như: tên sản phẩm, chủng loại, giá thành. Để phục vụ cho các khách hàng là người nước ngoài hệ thống cần cung cấp chức năng chuyển đổi ngôn ngữ hiển thị với hai ngôn ngữ là tiếng Việt và tiếng Anh. Sau khi chọn xong giỏhàng, khách hàng sẽ thực hiện các bước thanh toán. Khách hàng được yêu cầu cung cấp các thông tin các nhân như: họ tên, số điện thoại liên hệ, địa chỉ, email để dùng cho việc giao hàng. Khách hàng có thể lựa chọn phương thức thanh toán: thanh toán khi giao hàng hoặc thanh toán trực tuyến. Nếu chọn thanh toán trực tuyến, khách hàng cần cung cấp các thông tin: ngân hàng, số tài khoản/số thẻ, họ tên chủ tài khoản. Hệ thống sẽ kết nối với hệ thống thanh toán của ngân hàng để kiểm tra thông tin tài khoản và thực hiện thanh toán. Tất cả những thông tin do khách hàng cung cấp đều được hệ thống mã hoá trước khi lưu trữ hoặc truyền tải nhằm đảm bảo tính bảo mật. Trong trường hợp khách hàng có cung cấp địa chỉ email, hệ thống sẽ gửi thông tin đơn đặt hàng cùng với ngày dự kiến giao hàng cho khách hàng. Hệ thống cũng cung cấp chức năng tích luỹđiểm thưởng cho khách hàng (dựa trên giá trị đơn hàng đặt mua) phục vụ cho các chương trình khuyến mãi hoặc đổi quà. Bộ phận giao hàng sẽ truy cập vào hệ thống để xác nhận các đơn đặt hàng của khách hàng. Mỗi đơn hàng sau khi xác nhận sẽ được xem xét xử lý trong khoảng thời gian từ1 đến 3 ngày. Hệ thống hỗ trợ kết xuất danh sách đơn hàng theo nhiều tiêu chí khác nhau: ngày đặt hàng, khu vực giao hàng, loại mặt hàng, trạng thái. Dựa vào danh sách kết xuất, bộ phận giao hàng sẽ phân chia lực lượng giao hàng sao cho hiệu quả nhất. Những đơn đặt hàng đã được giao nhận xong sẽ được bộ phận giao hàng cập nhật lại tình trạng là hoàn tất. Vào cuối mỗi ngày, sau khi tiến hành kiểm kê các sản phẩm tồn kho, bộ phận bán hàng chịu trách nhiệm cập nhật lại danh sách các sản phẩm được bày bán. Công việc bao gồm: cập nhật lại số lượng sản phẩm tồn, thêm vào thông tin các sản phẩm mới nhập, ẩn đi các sản phẩm hết hàng. Ngoài ra bộ phận bán hàng cũng tiến hành thống kê doanh thu của từng loại sản phẩm vào cuối mỗi tháng. Các nhân viên sau khi xác thực tài khoản thành công mới được phép truy cập vào hệ thống để thực hiện công việc nghiệp vụ của mình. Thông tin tài khoản và các cấu hình của website được quản lý bởi bộ phận quản trị hệ thống.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "(2 điểm) Yêu cầu của quản lý của hàng cần phải nhanh chóng quảng bá thông tin các sản phẩm đang bày bán. Nhóm phát triển đưa ra đề xuất một phiên bản tạm của hệ thống được xây dựng và cài đặt trên một máy chủ thử nghiệm. Việc phát triển tiếp theo của hệ thống sẽ thông qua các kinh nghiệm thu được từ quá trình hoạt động của phiên bản tạm và phản hồi của khách hàng và các bộ phận. Em hãy phân tích ưu nhược điểm của chiến lược phát triển nói trên trong việc xây dựng hệ thống phần mềm này?",
+          "points": 2.0
+        },
+        {
+          "id": "b",
+          "prompt": "(2 điểm) Các quy tắc cơ bản trong thiết kế giao diện người dùng? Hãy thiết kế chi tiết giao diện màn hình hỗ trợ bộ phận giao hàng kết xuất danh sách đơn hàng theo các tiêu chí:\n● Trạng thái đơn hàng\n● Loại mặt hàng\n● Ngày đặt hàng: trong một khoảng nào đó\n● Khu vực giao hàng: các quận huyện trong thành phố",
+          "points": 2.0
+        },
+        {
+          "id": "c",
+          "prompt": "(2 điểm) Chức năng quy đổi điểm thưởng tích luỹ được xác định như sau:\n- Nếu đơn hàng có ít hơn 3 loại sản phẩm thì được tích luỹ 1 điểm\n- Nếu đơn hàng có từ 3 loại sản phẩm trở lên:\n+ Nếu giá trị đơn hàng < 500.000đ thì được tính 2 điểm\n+ Nếu giá trị đơn hàng >= 500.000đ đến dưới 1.600.000đ thì được tính 3 điểm\n+ Nếu giá trị đơn hàng >= 1.600.000đ thì được tính 4 điểm Hãy áp dụng phương pháp phân lớp tương đương trong kỹ thuật kiểm thử hộp đen đưa ra các trường hợp kiểm thử tối thiểu cho mô đun tính điểm tích luỹ. Em thấy phương pháp phân lớp tương đương có nhược điểm gì trong trường hợp này?",
+          "points": 2.0
+        }
+      ]
+    },
+    {
+      "id": "tl-01-002",
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Đề 2",
+        "number": "Tự luận"
+      },
+      "title": "Tình huống cửa hàng BKStore",
+      "prompt": "Cửa hàng BKStore cần xây dựng một hệ thống bán hàng trên nền tảng Web. Hệ thống cho phép khách hàng có thể truy cập xem thông tin các sản phẩm được bày bán và đặt mua hàng trực tuyến vào mọi thời điểm trong ngày 24/7. Với mục tiêu tạo sự tiện lợi cho khách hàng, hệ thống cho phép mọi khách hàng đều có thể xem thông tin sản phẩm. Chỉ khi thanh toán đơn hàng thì mới yêu cầu đăng nhập tài khoản hoặc đăng ký thành viên.Giao diện Web cần được thiết kế để tương thích tốt với các kích thước màn hình hiển thị khác nhau bao gồm cả màn hình điện thoại di động. Các sản phẩm bày bán được sắp xếp theo danh mục và được trình bày bằng hình ảnh kèm theo mô tả chi tiết. Khách hàng đặt mua sản phẩm bằng cách chọn các sản phẩm mong muốn vào giỏ hàng. Khách hàng có thể tìm kiếm sản phẩm theo nhiều tiêu chí khác nhau như: tên sản phẩm, chủng loại, giá thành. Để phục vụ cho các khách hàng là người nước ngoài hệ thống cần cung cấp chức năng chuyển đổi ngôn ngữ hiển thị với hai ngôn ngữ là tiếng Việt và tiếng Anh. Sau khi chọn xong giỏ hàng, khách hàng sẽ thực hiện các bước thanh toán. Khách hàng được yêu cầu cung cấp các thông tin các nhân như: họ tên, số điện thoại liên hệ, địa chỉ, email để dùng cho việc giao hàng. Khách hàng có thể lựa chọn phương thức thanh toán: thanh toán khi giao hàng hoặc thanh toán trực tuyến. Nếu chọn thanh toán trực tuyến, khách hàng cần cung cấp các thông tin: ngân hàng, số tài khoản/số thẻ, họ tên chủ tài khoản. Hệ thống sẽ kết nối với hệ thống thanh toán của ngân hàng để kiểm tra thông tin tài khoản và thực hiện thanh toán. Tất cả những thông tin do khách hàng cung cấp đều được hệ thống mã hoá trước khi lưu trữ hoặc truyền tải nhằm đảm bảo tính bảo mật. Trong trường hợp khách hàng có cung cấp địa chỉ email, hệ thống sẽ gửi thông tin đơn đặt hàng cùng với ngày dự kiến giao hàng cho khách hàng. Hệ thống cũng cung cấp chức năng tích luỹ điểm thưởng cho khách hàng (dựa trên giá trị đơn hàng đặt mua) phục vụ cho các chương trình khuyến mãi hoặc đổi quà. Bộ phận giao hàng sẽ truy cập vào hệ thống để xác nhận các đơn đặt hàng của khách hàng. Mỗi đơn hàng sau khi xác nhận sẽ được xem xét xử lý trong khoảng thời gian từ 1 đến 3 ngày. Hệ thống hỗ trợ kết xuất danh sách đơn hàng theo nhiều tiêu chí khác nhau: ngày đặt hàng, khu vực giao hàng, loại mặt hàng, trạng thái. Dựa vào danh sách kết xuất, bộ phận giao hàng sẽ phân chia lực lượng giao hàng sao cho hiệu quả nhất. Những đơn đặt hàng đã được giao nhận xong sẽ được bộ phận giao hàng cập nhật lại tình trạng là hoàn tất. Vào cuối mỗi ngày, sau khi tiến hành kiểm kê các sản phẩm tồn kho, bộ phận bán hàng chịu trách nhiệm cập nhật lại danh sách các sản phẩm được bày bán. Công việc bao gồm: cập nhật lại số lượng sản phẩm tồn, thêm vào thông tin các sản phẩm mới nhập, ẩn đi các sản phẩm hết hàng. Ngoài ra bộ phận bán hàng cũng tiến hành thống kê doanh thu của từng loại sản phẩm vào cuối mỗi tháng. Các nhân viên sau khi xác thực tài khoản thành công mới được phép truy cập vào hệ thống để thực hiện công việc nghiệp vụ của mình. Thông tin tài khoản và các cấu hình của website được quản lý bởi bộ phận quản trị hệ thống.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "(2 điểm) Phân biệt yêu cầu chức năng (functional reqquirements) và yêu cầu phi chức năng (nonfunctional reqquirements)? Hãy xác định các tác nhân của hệ thống bán hàng được mô tả ở trên và xác định các yêu cầu chức năng và phi chức năng của hệ thống này?",
+          "points": 2.0
+        },
+        {
+          "id": "b",
+          "prompt": "(2 điểm) Phân biệt hai giải pháp mô hình các yêu cầu: phân tích cấu trúc và phân tích hướng đối tượng? Hãy xây dựng biểu đồ hoạt động (activity diagram) cho chức năng thanh toán đơn hàng theo mô tả của hệ thống trên.",
+          "points": 2.0
+        },
+        {
+          "id": "c",
+          "prompt": "(2 điểm) Trong một module xử lý có xây dựng một phương thức như sau:: int process(int n,int a) { int t=0; if (n%2==0){ switch (a){ case 4: t = 2; break; case 6: t = 3; break; } } else { for(int i =1; i<=n; i++) t = t+(i%2); } return t; } Hãy áp dụng phương pháp Basis path testing trong kỹ thuật kiểm thử hộp trắng đưa ra các trường hợp kiểm thử tối thiểu cho phương thức trên.",
+          "points": 2.0
+        }
+      ]
+    },
+    {
+      "id": "tl-02-001",
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+        "pages": [
+          24,
+          25
+        ],
+        "section": "Tự luận",
+        "number": "FastFood"
+      },
+      "title": "Tình huống hệ thống đặt hàng FastFood",
+      "prompt": "Một cửa hàng bán đồ ăn nhanh FastFood muốn xây dựng một hệ thống bán hàng và đặt hàng online cho phép người dùng có thể sử dụng trình duyệt web để thực hiện đặt hàng các món ăn và giao về nhà. Để đặt hàng, người dùng sẽ tìm kiếm các sản phẩm mình cần để đặt hàng, khi tìm kiếm theo keyword (pizza, coca, spagheti,…) thì hệ thống sẽ hiển thị ra các sản phẩm có cùng từ khoá trong tên, người dùng có thể xem chi tiết từng sản phẩm, thêm sản phẩm vào giỏ hàng. Nếu không muốn tìm kiếm theo từ khoá, có thể từ menu của trang chủ, lựa chọn các hạng mục sản phẩm mình muốn và xem danh sách các sản phẩm có trong hạng mục đó, rồi thêm sản phẩm vào giỏ hàng giống như trường hợp trên. Giả sử rằng, hệ thống phân chia ra 3 hạng mục chính: món khai vị, món chính, món tráng miệng. Trong từng hạng mục sẽ có các sản phẩm tương ứng. Khi khách hàng đã chọn xong các sản phẩm và tiến hành đặt hàng, sẽ cần điền các thông tin liên quan: địa chỉ giao hàng (họ tên, số điện thoại, email, địa chỉ chi tiết) và lựa chọn phương thức thanh toán: (i) bằng tiền mặt (2) bằng thẻ tín dụng. Tuỳ phương thức thanh toán mà sau đó khách hàng sẽ điền tiếp các thông tin liên quan. Hệ thống cũng cho phép khách hàng có thể tạo tài khoản mới để lưu trữ các thông tin của khách hàng phục vụ cho các lần đặt hàng tiếp theo.",
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/6ba477442620043dbb42621146208e4b17b68cf37dde77da02f099fd34c79393.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
+          "page": 25
+        }
+      ],
+      "parts": [
+        {
+          "id": "1",
+          "prompt": "(1.5 points) Hãy vẽ biểu đồ usecase mô tả cho use-case đặt hàng, đặt tên là PlaceOrder. Sinh viên cần phải vẽ được quan hệ với các usecase khác RegisterCustomer – cho phép khách hàng tạo tài khoản mới và đăng nhập hệ thống và Payment cho phép khách hàng có thể thực hiện một trong 2 phương án thanh toán (i) Cash (ii) CreditCard.",
+          "points": 1.5
+        },
+        {
+          "id": "2",
+          "prompt": "(1.5 points) Bằng kinh nghiệm của mình đối với việc sử dụng các hệ thống thương mại điện tử hiện có trên thị trường, hãy vẽ bảng mô tả chi tiết usecase PlaceOrder.",
+          "points": 1.5
+        },
+        {
+          "id": "3",
+          "prompt": "(2.0 points) Để phát triển module PlaceOrder, các class sau được xem xét trong hệ: OrderInfo, OrderItem, Pizza, Drink, User and PlaceOrderControl. Hãy xây dựng chi tiết biểu đồ class cho module này bằng cách thêm các quan hệ giữa các class, các thuộc tính, các phương thức hoặc các class khác nếu cần thiết.",
+          "points": 2.0
+        },
+        {
+          "id": "4",
+          "prompt": "(1.0 points) Đối với phương thức thanh toán, hiện tại đang có 2 hình thức được cho phép là PayByCash và PayByCreditCard. Tuy nhiên, trong tương lai, cần phải xem xét thêm các hình thức thanh toán khác là PayByMoMo, PayByZalopay etc. Dựa trên các kinh nghiệm đã làm với project môn học và ý tưởng của chính mình, em hãy thử đưa ra giải pháp để có thể xem xét các loại phương pháp thanh toán nói trên.",
+          "points": 1.0
+        }
+      ]
+    },
+    {
+      "id": "tl-03-001",
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Tự luận MOOC",
+        "number": "612cf8"
+      },
+      "title": "Câu 612cf8 · Tự luận MOOC",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai.",
+      "parts": []
+    },
+    {
+      "id": "tl-04-001",
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Tự luận",
+        "number": "10"
+      },
+      "title": "Câu 10 · Tự luận",
+      "prompt": "Please provide the solution in the form of a UC (Use Case) diagram for the order management process.",
+      "context": "process is described as follows: The order management process is performed by the store administrator. The administrator must log into the system to manage and process orders. When a customer successfully creates an order, it is added to the system. Once the order is recorded, it will have the status \"RECEIVED,\" and this status applies to orders that have been successfully paid or for which the customer has chosen the \"CASH\" payment method. Orders that have not been successfully paid (using the \"MOMO\" and \"ZALO\" payment methods) will have the status \"PENDING,\" and this status will be recorded within 24 hours. If the order is paid during this time, the payment provider (ZALO or MOMO) will send information to the system, which will automatically update the status to \"RECEIVED.\" After 24 hours, if the status is still \"PENDING,\" the system will automatically cancel the order and change its status to \"CANCELED.\" Orders with the \"RECEIVED\" status will be updated by the administrator with the statuses \"CONFIRMED\" - \"PREPARED\" - \"SHIPPED.\" When the order reaches the \"SHIPPED\" status, the system's delivery partner (VIETTELPOST) will take over and manage the delivery process. The final status will be \"DELIVERED,\" confirmed by the system through the VIETTELPOST service. At this point, the order management process ends. Customers can cancel their orders that have just been recorded within an hour of a successful order. In this case, the order status will change to \"CANCELLED,\" and the process will end.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/e1ea4873b1685958d02bcd269ebf8d730b3f4912f3f6fb19d51bb7cc1208afe3.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 5
+        },
+        {
+          "src": "/api/subjects/CNPM/media/902df7cb443eaf8e32ce794944e29f3483569a4f51e89933213ebeca5540815d.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 6
+        },
+        {
+          "src": "/api/subjects/CNPM/media/f0dcae5928aa123a96964c476398f8c23728750a478dfb0e402decb6e2da8c3c.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 7
+        }
+      ],
+      "parts": []
+    },
+    {
+      "id": "tl-06-001",
+      "source": {
+        "file": "Công nghệ phần mềm - phần tự luận cuối kì 20231.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Tự luận",
+        "number": "1"
+      },
+      "title": "Câu 1 · Tự luận",
+      "prompt": "Cho biểu đồ UC dưới đây. Những tác nhân nào sẽ giao tiếp với UC B? Hãy giải thích.",
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f28be450fce5925ca5093e2693d30f11a60e2056d818568bc13610e8ca2592dd.webp",
+          "file": "Công nghệ phần mềm - phần tự luận cuối kì 20231.pdf",
+          "page": 1
+        }
+      ],
+      "parts": [
+        {
+          "id": "1",
+          "prompt": "Xác định các tác nhân giao tiếp với UC B và giải thích.",
+          "points": 1.5
+        }
+      ]
+    },
+    {
+      "id": "tl-06-002",
+      "source": {
+        "file": "Công nghệ phần mềm - phần tự luận cuối kì 20231.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Tự luận",
+        "number": "2"
+      },
+      "title": "Tình huống cửa hàng bán thiết bị nghe nhạc và sách",
+      "prompt": "Một cửa hàng bán các trang thiết bị nghe nhạc và sách (CD, DVD, Book) cho phép hai hình thức bán hàng: bán hàng trực tiếp tại cửa hàng hoặc đặt hàng online trên web. Khi muốn mua hàng, khách hàng có thể tìm kiếm các sản phẩm mình thích, thêm vào giỏ hàng và có thể thay đổi số lượng các sản phẩm trong giỏ hàng. Khi đã chọn đủ các sản phẩm mình thích, khách hàng tiến hành đặt hàng. Khách đặt hàng sẽ phải cung cấp hai loại thông tin: thông tin giao hàng và chọn hình thức giao hàng, thông tin thanh toán và chọn hình thức thanh toán tương ứng. Khách hàng có thể thanh toán bằng tiền mặt hoặc bằng thẻ ngân hàng. Khi chọn hình thức thanh toán bằng thẻ ngân hàng, hệ thống sẽ yêu cầu điền thông tin thẻ. Khách hàng cung cấp thông tin trên thẻ và tiến hành thanh toán online. Khi việc thanh toán hoàn tất, đơn hàng sẽ được ghi nhận và thêm vào hệ thống. Người quản lý cửa hàng cần xác nhận đơn hàng và chuyển đơn hàng cho bộ phận giao nhận và thực hiện chuyển hàng tới khách hàng. Cửa hàng dùng ViettelPost làm đơn vị vận chuyển. Nếu khách hàng trực tiếp đến cửa hàng thì đơn hàng được tạo bởi người quản lý tương tự như các bước trên, ngoại trừ việc chuyển đơn hàng cho bộ phận giao nhận mà khách sẽ nhận hàng ngay lập tức.",
+      "review": "ocr",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Vẽ biểu đồ UC cho chức năng đặt hàng nói trên.",
+          "points": 2
+        },
+        {
+          "id": "b",
+          "prompt": "Giả sử trong cửa hàng có bán các mặt hàng sau: DigitalCompactDisc (DVD), CompactDisc (CD), Book. Trên hệ thống khi xem chi tiết thông tin đơn hàng thì với DVD và CD, khách hàng có thể xem/nghe thử. Với sách thì khách hàng có thể xem chi tiết và xem một số chương mẫu hệ thống đưa ra. Ngoài ra, khách hàng cũng có thể đặt hàng CD mình tự tạo từ các bài hát được lưu trữ trong hệ thống. Khách hàng chọn các bài hát (Track) và thêm vào CD (tối đa 10 tracks/CD) và hoàn tất. Từ mô tả này, hãy thể hiện các quan hệ giữa các class trong hệ thống và điền vào hình dưới đây.",
+          "points": 1.5,
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/861d57d584b9d64ca7cf2b91f582e1862042dfe25966a2a5801026c9c8225ca4.webp",
+              "file": "Công nghệ phần mềm - phần tự luận cuối kì 20231.pdf",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tl-07-001",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          45,
+          46
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "101"
+      },
+      "title": "Câu 101 · Ôn tập tổng hợp 20231",
+      "prompt": "Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do?",
+      "answer": "Chi phí tăng cao: Sửa lỗi ở giai đoạn sau càng tốn kém hơn, vì nó có thể đòi hỏi phải thay đổi nhiều phần của hệ thống đã được xây dựng. Thời gian tăng lên: Sửa lỗi ở giai đoạn muộn có thể làm trễ lịch trình phát triển, ảnh hưởng đến các công việc khác và gây trễ hạn. Khả năng tương tác: Càng gần cuối quá trình phát triển, các thành viên trong nhóm phát triển có thể đã chuyển sang các dự án mới hoặc không còn hiểu rõ về mã nguồn cũ, làm tăng khả năng gặp khó khăn khi giải quyết vấn đề. Ảnh hưởng đến chất lượng sản phẩm: Việc sửa lỗi ở giai đoạn muộn có thể dẫn đến việc triển khai sản phẩm với chất lượng thấp hơn, ảnh hưởng đến trải nghiệm người dùng và uy tín của sản phẩm. Rủi ro về tính bảo mật: Nếu vấn đề liên quan đến bảo mật, việc phát hiện muộn có thểlà",
+      "parts": []
+    },
+    {
+      "id": "tl-07-002",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          46
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "102"
+      },
+      "title": "Câu 102 · Ôn tập tổng hợp 20231",
+      "prompt": "Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không khi sử dụng cùng các phụ thuộc giữa A và B để tính toán cho cohesion và coupling, nếu cả hai kỹ sư đang thực hiện những phép tính hợp lý và hữu ích? Trong 1–2 câu, giải thích tại sao có hoặc tại sao không. hầ",
+      "answer": "Không khả thi. Mức độ gắn kết (cohesion) và mức độ liên kết (coupling) là hai khái niệm đối lập trong thiết kế phần mềm. Mức độ gắn kết đo lường sự liên quan chặt chẽ giữa các thành phần bên trong một module, trong khi mức độ liên kết đo lường mức độ phụ thuộc giữa các module khác nhau. Do đó, sự phụ thuộc giữa A và B sẽ được sử dụng khác nhau khi tính toán cho cohesion và coupling. Linh và Hùng sử dụng những sự phụ thuộc này để đo lường các khía cạnh khác nhau của thiết kế",
+      "parts": []
+    },
+    {
+      "id": "tl-07-003",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          46,
+          47
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "103"
+      },
+      "title": "Câu 103 · Ôn tập tổng hợp 20231",
+      "prompt": "Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định về điều kiện đăng ký kết hôn, theo đó: độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, còn đối với nữ là từ đủ 18 tuổi. Một lập trình viên xây dựng một phương thức như sau với hai tham số vào là tuổi người nam và tuổi người nữ, kết quả trả về là số năm phải chờ đợi để đủ tuổi kết hôn theo quy định của pháp luật. Hãy giúp lập trình viên này xây dựng testcase để kiểm thử cho phương thức theo kỹ thuật kiểm thử luồng điều khiển của kiểm thử hộp trắng trong 2 tình huống:\na) Bao phủ lệnh\nb) Bao phủ nhánh",
+      "parts": []
+    },
+    {
+      "id": "tl-07-004",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "104"
+      },
+      "title": "Câu 104 · Ôn tập tổng hợp 20231",
+      "prompt": "Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? ôi t",
+      "answer": "1 số lý do: Không thể kiểm tra tất cả các trường hợp: Phần mềm thường phức tạp, với hàng triệu dòng mã và nhiều kịch bản sử dụng khác nhau. Kiểm thử không thể kiểm tra mọi trường hợp có thể xảy ra trong mọi điều kiện sử dụng. Hạn chế về thời gian và nguồn lực: Kiểm thử thường bị hạn chế về thời gian và nguồn lực, điều này có thể làm giảm khả năng kiểm tra mọi khía cạnh của phần mềm và bỏ qua một số trường hợp lỗi. Ngôn ngữ và logic hạn chế của con người: Người kiểm thử thường chỉ có thể tập trung vào một số lượng giới hạn các trường hợp kiểm thử và không thể dự đoán mọi tình huống mà người dùng có thể gặp phải. Thay đổi liên tục: Phần mềm thường xuyên trải qua sự thay đổi, cập nhật, và mở rộng. Các thay đổi này có thể đưa vào những lỗi mới mà kiểm thử trước đó không phát hiện. Chưa thể kiểm soát mọi yếu tố: Có nhiều yếu tố không thể kiểm soát được trong",
+      "parts": []
+    },
+    {
+      "id": "tl-07-005",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          47,
+          48
+        ],
+        "section": "Ôn tập tổng hợp 20231",
+        "number": "105"
+      },
+      "title": "Câu 105 · Ôn tập tổng hợp 20231",
+      "prompt": "Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không?",
+      "answer": "Việc chọn một mô hình quy trình phần mềm phù hợp cho một dự án cụ thể đòi hỏi sự xem xét cẩn thận về các yếu tố khác nhau. Dưới đây là một số bước và yếu tố để xác định xem một mô hình quy trình phần mềm có thích hợp hay không: 1.Yêu cầu dự án: Đánh giá yêu cầu của dự án phần mềm. Mức độ chi tiết và sự biến động của yêu cầu có thể ảnh hưởng đến việc chọn mô hình. 2.Độ phức tạp của dự án: Nếu dự án có độ phức tạp cao, có nhiều sự thay đổi và mở rộng dự kiến, mô hình linh hoạt như Scrum hoặc Agile có thể phù hợp hơn. 3.Thời gian và nguồn lực: Xác định thời gian và nguồn lực có sẵn cho dự án. Các mô hình như Waterfall có thể yêu cầu nhiều thời gian hơn, trong khi các mô hình linh hoạt có thể phù hợp với các dự án có hạn nguồn lực và thời gian ngắn. 4.Tính ổn định của yêu cầu: Nếu yêu cầu dự án ổn định và ít thay đổi, mô hình Waterfall hoặc mô hình V-Model có thể phù hợp. 5.Quản lý dự án và nhóm phát triển: Đánh giá kỹ năng và kinh nghiệm của đội ngũ phát triển và phong cách quản lý dự án. Mô hình như Scrum yêu cầu sự linh hoạt và tương tác liên tục, trong khi Waterfall yêu cầu kế hoạch cẩn thận và quản lý chi tiết. 6.Yêu cầu về kiểm soát và đảm bảo chất lượng: Nếu kiểm soát và đảm bảo chất lượng là yếu tố quan trọng, các mô hình như Six Sigma hoặc mô hình V-Model có thể được xem xét. 7.Phản hồi từ khách hàng: Nếu sự tương tác liên tục và phản hồi từ khách hàng là quan trọng, các mô hình Agile như Scrum có thể là lựa chọn tốt. 8.Đặc điểm của ngành công nghiệp: Một số ngành công nghiệp yêu cầu các tiêu chuẩn cụ thể, và các mô hình quy trình phần mềm có thể được chọn dựa trên sự tuân thủ với các tiêu chuẩn đó. 9.Sự linh hoạt và sự thay đổi: Nếu dự án đối mặt với sự thay đổi thường xuyên, mô hình linh hoạt như Agile có thểlà l",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/0f3a93e1d3e693ec0e090077e233dad6d33cef58179ce2492c06a4200d93f030.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 48
+        }
+      ],
+      "parts": []
+    },
+    {
+      "id": "tl-07-006",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+        "pages": [
+          76
+        ],
+        "section": "Quiz nhập môn CNPM 1",
+        "number": "48"
+      },
+      "title": "Câu 48 · Quiz nhập môn CNPM 1",
+      "prompt": "Đây là biểu đồ hoạt động với ước tính thời gian cho từng hoạt động trong tuần (a) Đối với mỗi hoạt động trong biểu đồ, hãy tính toán độ chùng (slack) (b) Đường trọng yếu trên đồ thì là đường nào? (critical path) (c) Giả sử rằng có sẵn một nhân viên bổ sung có thể làm việc cho hoạt động BE hoặc hoạt động BC nhưng không phải cả hai một lúc tuần xuống 3 tuần. Thời gian hoàn thành dự án sẽ giảm bao nhiêu? từ 9 tuần xuống còn 6 tuần. Thời gian hoàn thành dự án sẽ giảm bao nhiêu?",
+      "review": "source_answer_excerpt",
+      "answer": "Đường trọng yếu A → B → C → E (16 tuần). Các đường A → B → E, A → B → D → E và A → D → E có độ chùng lần lượt 8, 4 và 2 tuần. Khi giảm BE, thời gian dự án không đổi.",
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/5ae7b283d8dac0a361a76fbbee8158d629a9aefe7579e5bace8adc46b0eec1fb.webp",
+          "file": "Công nghệ phần mềm - quiz 100 câu.pdf",
+          "page": 76
+        }
+      ],
+      "parts": []
+    },
+    {
+      "id": "tl-08-001",
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "31"
+      },
+      "title": "Câu 31 · Quiz tiếng Việt",
+      "prompt": "Đây là biểu đồ hoạt động với ước tính thời gian cho từng hoạt động trong tuần (a) Đối với mỗi hoạt động trong biểu đồ, hãy tính toán độ chùng (slack) (b) Đường trọng yếu trên đồ thì là đường nào? (critical path) (c) Giả sử rằng có sẵn một nhân viên bổ sung có thể làm việc cho hoạt động BE hoặc hoạt động BC nhưng không phải cả hai một lúc\ni. Nếu cô ấy thực hiện hoạt động BE, thời gian ước tính cho BE sẽ giảm từ 5 tuần xuống 3 tuần. Thời gian hoàn thành dự án sẽ giảm bao nhiêu? ii. Nếu cô ấy làm việc theo hoạt động BC, thời gian ước tính cho BC sẽ giảm từ 9 tuần xuống còn 6 tuần. Thời gian hoàn thành dự án sẽ giảm bao nhiêu?",
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/d80ca7149047663d0c3101d7a97f44979a37b9a89876c3a7939612ecb6567f6d.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 13
+        }
+      ],
+      "parts": []
+    },
+    {
+      "id": "tl-11-001",
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập cuối kì 20252.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Ôn tập cuối kỳ 20252",
+        "number": "1"
+      },
+      "title": "Tình huống hệ thống học trực tuyến (E-Learning)",
+      "prompt": "Một trường đại học muốn xây dựng Hệ thống học trực tuyến (E-Learning) gồm 3 module: s (1) Ứng dụng web dành cho sinh viên và giảng viên s (2) Module quản lý nội dung khóa học (CMS) * (3) Module báo cáo & thống kê kết quả học tập Module 1 - Ứng dụng web cung cấp các chức năng: Sinh viên: đăng ký khóa học, xem bài giảng (video, PDF), làm bài kiểm tra trực tuyến, xem điểm số và phản hồi của giảng viên. Giảng viên: tạo khóa học, upload bài giảng, tạo đề kiểm tra, chấm điểm bài tu luận. Admin: quản lý tài khoản người dùng, phân quyền hệ thống. Mô tả dữ liệu: Một Course (khóa học) gồm: course_id, course_name, description, start_date, end_date, và chứa nhiều Lecture (bai giảng). Mỗi Lecture gồm: lecture_id, title, content, video_url, và có thể đính kèm nhiều Document. Một Document gồm: doc_id, file_name, file_url, file_type. Mỗi khóa học thuộc một Category (category_id, category_name). Student (student _id, full_name, email, password). Instructor (instructor_id, full name, email, expertise). Yêu cầu",
+      "review": "ocr",
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/91f32c756d4d87966a39ebf87cb1b6a7df3aa84920eb81b3aa4073f7c9169c1b.webp",
+          "file": "Công nghệ phần mềm - ôn tập cuối kì 20252.pdf",
+          "page": 1
+        },
+        {
+          "src": "/api/subjects/CNPM/media/d075732e21ec475b58aaaa25c0ebccc26df63b2f1db8d8c03211bb21e7a8c90d.webp",
+          "file": "Công nghệ phần mềm - ôn tập cuối kì 20252.pdf",
+          "page": 2
+        }
+      ],
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Vẽ sơ đồ Use-case cho Module 1 (ứng dụng web)."
+        },
+        {
+          "id": "b",
+          "prompt": "Xây dựng đặc tả use-case cho \"Làm bài kiểm tra trực tuyến\" (Take Online Exam)."
+        },
+        {
+          "id": "c",
+          "prompt": "Vẽ sơ đồ lớp cho các lớp: Course, Lecture, Document, Category, Student, Instructor."
+        }
+      ]
+    },
+    {
+      "id": "tl-13-001",
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập tự luận.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Case Study 2024II",
+        "number": "1"
+      },
+      "title": "Ứng dụng mobile banking VCB",
+      "prompt": "tags: medium, case-study, k1, 2024II, vn \u0003 → \u0003 → \u0003 → 4 points 0 penalty editor \u0002 \u0001 \u0002 \u0001 \u0002 \u0001 Mô tả chung Hệ thống ngân hàng VCB muốn xây dựng một ứng dụng mobile Banking cho khách hàng cá nhân. Ứng dụng cho phép quản lý 1 tài khoản thanh toán, và có thể mở nhiều tài khoản tiết kiệm với các loại hình tiết kiệm theo thời gian linh hoạt. Có hai loại tiết kiệm, tiết kiệm linh hoạt cho phép người dùng có thểrút một phần bất cứ thời gian nào và vẫn được duy trì lãi cho khoảng thời gian còn lại. Loại thứ2 là tài khoản tiết kiệm bền vững, chỉrút khi đến hạn hoặc tự động quay vòng chu kỳ mới. Ngoài ra người dùng có thể mở các tài khoản vay trên tài khoản của mình. Ứng dụng mobile banking cho phép người dùng: Đăng nhập, Đăng ký tài khoản vay, Mở tài khoản tiết kiệm, Chuyển khoản nội bộ, Chuyển khoản liên ngân hàng, Thanh toán học phí (thông qua cổng Napas có kết nối với các trường đại học hoặc các trường THPT, THCS trong địa bàn Hà Nội), Thanh toán tiền điện thoại (thông qua dịch vụnạp thẻ của các nhà cung cấp dịch vụViettel, MobiFone, VinaFone), Truy vấn giao dịch, Truy vấn số dư.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Hãy vẽ sơ đồ Usecase tổng quan cho mô tả trên của ứng dụng (1.5 điểm)",
+          "points": 1.5
+        },
+        {
+          "id": "b",
+          "prompt": "Giả sử hệ thống được xây dựng thành các thành phần, giao tiếp với nhau thông qua API. Hãy vẽ sơ đồ kiến trúc dưới dạng Component Diagram cho các thành phần sau đây: Login, Authenticaton, CurrentAccountService, BankingService, NapasService. Thể hiện các API cho chức năng chuyển khoản nội bộ và chuyển khoản liên ngân hàng. (1.0 điểm)",
+          "points": 1.0
+        },
+        {
+          "id": "c",
+          "prompt": "Hãy vẽ sơ đồ lớp cho các class sau đây: User, CurrentAccount, SavingAccount, LoanAccount. Đây chỉ là các class cơ bản, hãy đưa ra thêm các class khác nếu cần để thể hiện cho nhóm chức năng: Tạo tài khoản vay, tạo tài khoản tiết kiệm (1.5 điểm). Chú ý các quan hệ cần thiết giữa các class. Biết rằng tất cả các tài khoản đều có cơ chế tính lãi theo tháng khác nhau. Riêng tài khoản vay thì không tính lãi mà tính công nợtheo tháng. Khoản công nợđó sẽ được trừtrực tiếp vào tài khoản thanh toán vào ngày 30 hàng tháng.",
+          "points": 1.5
+        }
+      ]
+    },
+    {
+      "id": "tl-13-002",
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập tự luận.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Case Study 2024II",
+        "number": "2"
+      },
+      "title": "Hanoi Metro mobile application",
+      "prompt": "tags: medium, case-study, k2, 2024II, eng \u0003 → \u0003 → \u0003 → 4 points 0 penalty editor \u0002 \u0001 \u0002 \u0001 \u0002 \u0001 Description Hanoi metro line system provides two-way lines which consists of 6 gates: A, B, C, D, E, F. User can enter line from any gate and can exist line from any gate. Hanoi Metro provides three kinds of tickets: One-way ticket, 24h ticket and Prepaid Ticket. Each one has a specific way to verify whether the ticket is invalid or not. To enter a line, user need to provide his/her ticket to the Ticket-Post. The Ticket-Post is a machine, that can read the ticket and verify it is valid or not. The ticket can be display in the mobile application of Hanoi Metro using bar-code. The Ticket-Post can scan bar code to verify. When using Pre-paid Ticket, each user has an amount which has been paid before, each time the ticket-post scan the ticket, this amount will be reduced depending on the enter gate. The mobile application allows users to buy ticket (One-way and 24h), pre-pay for Pre-paid Ticket, sign-in, sign-up, change password, searching information of a gate, view the incoming time of metro at a specific gate and get notification if there is a problem of metro or line.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Provide the general use-case diagram for the mobile application (1.5 points).",
+          "points": 1.5
+        },
+        {
+          "id": "b",
+          "prompt": "Supposing that the application provides different components including: Login, Authentication, OneWayTicketService, 24hTick- etService, PrePaidTicketService, InformationService. Draw the component based diagram for the functionality related to buy/use Pre-paid Ticket to enter metro line. (1.0 points)",
+          "points": 1.0
+        },
+        {
+          "id": "c",
+          "prompt": "The system needs some classes such as, Line, Gate, User, Ticket, PrePaidTicketControl, and others. Provide the class diagram for the functionality related to buy/use PrePaidTicket. You can add more classes if necessary (1.5 points).",
+          "points": 1.5
+        }
+      ]
+    },
+    {
+      "id": "tl-13-003",
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập tự luận.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "section": "Case Study 2024II",
+        "number": "3"
+      },
+      "title": "Hệ thống tính lương / Payroll system",
+      "prompt": "tags: medium, case-study, k3, 2024II, eng-vn \u0003 → \u0003 → \u0003 → 4 points 0 penalty editor \u0002 \u0001 \u0002 \u0001 \u0002 \u0001 Mô tả chung Một công ty muốn phát triển hệ thống trảlương. Nhân viên phải được trả đúng số tiền, đúng hạn, theo phương pháp mà họ chỉ định. Một số nhân viên làm việc theo giờ. Họ được trảlương theo giờ, là một trong những trường thông tin trong hồ sơ nhân viên của họ. Nếu họ làm việc hơn 8 giờ mỗi ngày, họ sẽ được trả gấp 1,5 lần mức lương bình thường cho những giờ làm thêm đó. Họ được trảlương vào mỗi thứSáu. Một số nhân viên được trảlương cố định. Họ được trảlương vào ngày làm việc cuối cùng của tháng. Lương hàng tháng của họ là một trong những trường thông tin trong hồ sơ nhân viên của họ. Một số nhân viên hưởng lương cũng được trả hoa hồng dựa trên doanh số bán hàng của họ. Họ nộp biên lai bán hàng ghi lại ngày và số tiền bán hàng. Tỷ lệ hoa hồng là một trường thông tin trong hồ sơ nhân viên của họ. Họ được trảlương hoa hồng vào mỗi thứSáu cách tuần. Nhân viên có thể chọn phương thức thanh toán của mình. Họ có thể yêu cầu gửi séc lương đến địa chỉbưu chính mà họ lựa chọn, yêu cầu người trảlương giữséc lương để nhận hoặc yêu cầu gửi séc lương trực tiếp vào tài khoản ngân hàng mà họ lựa chọn. Phòng Nhân sự quản lý nhân viên trong công ty và dữ liệu liên quan của họ. Phòng nhân sự có thể thêm nhân viên mới, cập nhật thông tin chi tiết của nhân viên hoặc xóa nhân viên, có thể tìm kiếm nhân viên và có thể xem thông tin chi tiết của một nhân viên cụ thể. Đối với những nhân viên chọn được trảlương trực tiếp, phải cung cấp tài khoản ngân hàng (tức là số tài khoản và tên ngân hàng). Nếu nhân viên chọn được trảlương qua thư, người này phải cung cấp địa chỉ thư để nhận séc lương. Khi nhận được thẻchấm công từ máy chấm công, ứng dụng tính lương sẽ tạo bản ghi thẻchấm công (bao gồm ngày và giờ làm việc vào ngày đó) và liên kết với hồ sơ nhân viên phù hợp. Khi nhận được biên lai bán hàng từ phần mềm CRM, ứng dụng tính lương sẽ tạo bản ghi biên lai bán hàng mới và liên kết với nhân viên được trảlương phù hợp. Ứng dụng tính lương sẽchạy một lần mỗi ngày làm việc và trảlương cho nhân viên khi đến ngày trảlương tương ứng. Hệ thống sẽ được thông báo ngày từng nhân viên được trảlương. Hệ thống sẽ tạo ra các khoản thanh toán cho các hồ sơ từ lần cuối cùng nhân viên được trảlương cho đến ngày đã chỉ định. Để đơn giản hóa, không cần phải quan tâm đến kết nối và thao tác cơ sở dữ liệu. Dữ liệu được quản lý và thao tác trên bộ nhớ dưới dạng kho dữ liệu. (English version) A company wants to develop a payroll system. Employees must be paid the right amount, on time, and in the manner they specify. Some employees work hourly. They are paid hourly, which is one of the fields in their employee record. If they work more than 8 hours a day, they are paid 1.5 times their regular rate for those extra hours. They are paid every Friday. Some employees are salaried. They are paid on the last working day of the month. Their monthly salary is one of the fields in their employee record. Some salaried employees are also paid commissions based on their sales. They submit sales receipts that record the date and amount of the sale. The commission rate is a field in their employee record. They are paid commissions every other Friday. Employees can choose their payment method. They can request that their paychecks be sent to a postal address of their choice, have their paychecks held for collection, or have their paychecks directly deposited into a bank account of their choice. The HR department manages the employees in the company and their related data. The HR department can add new employees, update employee details, or delete employees, can search for employees, and can view the details of a specific employee. For employees who choose to be paid directly, a bank account (i.e. account number and bank name) must be provided. If an employee chooses to be paid by mail, he or she must provide a mailing address for the paycheck. When a time card is received from the time clock, the payroll application creates a time card record (including the date and time worked on that day) and links it to the appropriate employee record. When a sales receipt is received from the CRM software, the payroll application creates a new sales receipt record and links it to the appropriate paid employee. The payroll application will run once per working day and pay employees when the corresponding payday arrives. The system will be notified of each employee’s pay date. The system will generate payments for records from the last time the employee was paid up to the specified date. For simplicity, there is no need to worry about database connections and operations. Data is managed and operated in memory as a data warehouse.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Hãy vẽ sơ đồ Use-case tương ứng với ứng dụng trảlương của công ty (1.5 điểm) (Provide the use-case diagram of the application, 1.5 points).",
+          "points": 1.5
+        },
+        {
+          "id": "b",
+          "prompt": "Hãy vẽ sơ đồ triển khai (deployment diagram) cho cả hệ thống nói trên (1.0 điểm) (Provide the deployment diagram for the whole system, 1.0 points).",
+          "points": 1.0
+        },
+        {
+          "id": "c",
+          "prompt": "Hãy đưa ra sơ đồ lớp cho các class sau đây: Employee, Payment, SaleRecipe (tương ứng với nhân viên, phương thức thanh toán lương, Biên lai bán hàng). Chú ý bổ sung thêm các class sao cho phù hợp với yêu cầu mô tả(1.5 điểm) (Provide the class diagram for the following classes: Employee, Payment, SaleRecipe. Students can add more necessary classes using the above description, 1.5 points).",
+          "points": 1.5
+        }
+      ]
+    },
+    {
+      "id": "tl-14-001",
+      "source": {
+        "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20242.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "section": "Đáp án và barem kíp 5",
+        "number": "a–c"
+      },
+      "title": "Ứng dụng mobile banking VCB",
+      "prompt": "tags: medium, case-study, k1, 2024II, vn \u0003 → \u0003 → \u0003 → 4 points 0 penalty editor \u0002 \u0001 \u0002 \u0001 \u0002 \u0001 Mô tảchung Hệthống ngân hàng VCB muốn xây dựng một ứng dụng mobile Banking cho khách hàng cá nhân. Ứng dụng cho phép quản lý 1 tài khoản thanh toán, và có thểmởnhiều tài khoản tiết kiệm với các loại hình tiết kiệm theo thời gian linh hoạt. Có hai loại tiết kiệm, tiết kiệm linh hoạt cho phép người dùng có thểrút một phần bất cứthời gian nào và vẫn được duy trì lãi cho khoảng thời gian còn lại. Loại thứ2 là tài khoản tiết kiệm bền vững, chỉrút khi đến hạn hoặc tựđộng quay vòng chu kỳmới. Ngoài ra người dùng có thểmởcác tài khoản vay trên tài khoản của mình. Ứng dụng mobile banking cho phép người dùng: Đăng nhập, Đăng ký tài khoản vay, Mởtài khoản tiết kiệm, Chuyển khoản nội bộ, Chuyển khoản liên ngân hàng, Thanh toán học phí (thông qua cổng Napas có kết nối với các trường đại học hoặc các trường THPT, THCS trong địa bàn Hà Nội), Thanh toán tiền điện thoại (thông qua dịch vụnạp thẻ của các nhà cung cấp dịch vụViettel, MobiFone, VinaFone), Truy vấn giao dịch, Truy vấn sốdư.",
+      "parts": [
+        {
+          "id": "a",
+          "prompt": "Hãy vẽ sơ đồ Usecase tổng quan cho mô tả của ứng dụng (1.5 điểm)",
+          "points": 1.5,
+          "answer": "• Xác định đúng các Actors, tên actor và biểu diễn đúng ký pháp UML: 0.6 điểm o Bank User (0.1 điểm), o Napas Service (0.1 điểm) và o Telecom Provider (0.1 điểm) o với các sub actors tương ứng Viettel/MobiFone/VinaFone (0.1 điểm x 3)\n• Xác định đúng các Usecases, tên usecase và biểu diễn đúng ký pháp UML: 0.35 điểm o Đăng nhập, Đăng kí tài khoản vay, Mở tài khoản tiết kiệm, Chuyển khoản nội bộ, Chuyển khoản liên ngân hàng, Thanh toán học phí, Thanh toán tiền điện thoại. o Mỗi UC đúng sẽ được 0.05 điểm → 0.05 điểm x 7 = 0.35 điểm cho các UC.\n• Xác định đúng các Mối quan hệ, và biểu diễn đúng ký pháp UML: 0.55 điểm o Liên kết nối với Bank User từ 7 UC: 0.05 x 7 = 0.35 điểm o Liên kết giữa UC Chuyển khoản liên ngân hàng với Napas Services: 0.05 điểm o Liên kết giữa UC Thanh toán học phí với Napas Service: 0.05 điểm o Liên kết giữa UC Thanh toán tiền điện thoại với Telecom Provider: 0.1 điểm",
+          "answerMedia": [
+            {
+              "src": "/api/subjects/CNPM/media/8f2a8c29d7b6818ff748a8e98beb8b4022fb51142dd4abf127a3714393808842.webp",
+              "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20242.pdf",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "prompt": "Hãy vẽ sơ đồ kiến trúc dưới dạng Component Diagram cho các thành phần sau đây: Login, Authenticaton, CurrentAccountService, BankingService, NapasService (1.0 điểm)",
+          "points": 1.0,
+          "answer": "• Xác định đúng các thành phần (Component) và API tương ứng, và thể hiện được các thành phần giao tiếp với nhau sẽ đạt điểm: o Component Login cung cấp API CurrentAccountLogin (0.1 điểm), o Component Authentication cung cấp API Authenticate (0.1 điểm), o Component BankService cung cấp 2 APIs: InternalTransfer và ExternalTransfer (0.1 điểm x 2), o Component NapasService cung cấp API InterbankTransfer (0.1 điểm), o Giao tiếp: Component CurrentAccountService sử dụng APIs: CurrentAccountLogin, Internal Transfer, External Transfer (0.1 điểm x 3), o Giao tiếp: Component Login sử dụng API: Authenticate (0.1 điểm), o Giao tiếp: Component BankService sử dụng API: InterbankTransfer (0.1 điểm),",
+          "answerMedia": [
+            {
+              "src": "/api/subjects/CNPM/media/83766a3fdcdf1cda4843cb4c32c4d57ee6ba6d6b3413e8eb0f5f55d37bdffaaa.webp",
+              "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20242.pdf",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "prompt": "Hãy vẽ sơ đồ lớp cho các class sau đây: User, CurrentAccount, SavingAccount, LoanAccount (1.5 điểm)",
+          "points": 1.5,
+          "answer": "• Xác định đúng các class và mối quan hệ, và biểu diễn đúng ký pháp UML sẽ đạt điểm: o Class User với các thuộc tính và thao tác phù hợp (0.25 điểm), o Class BankAccount là abstract class có phương thức: deposit(), withdraw(), queryBalance(), và interest() (để tính lãi) (0.25 điểm), o Class User có liên kết aggregation tới class BankAccount (0.25 điểm), o CurrentAccount, SavingAccount và LoanAccount là các subclass của BankAccount. Các class con cần implement lại phương thức interest() để tính lãi theo từng loại account, các thuộc tính và phương thức khác chỉ cần khai báo phù hợp (0.25 điểm x 3). ---/Hết/---"
+        }
+      ]
+    },
+    {
+      "id": "tl-15-001",
+      "source": {
+        "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đáp án và barem kíp 3",
+        "number": "1"
+      },
+      "title": "Câu 1 · Đáp án và barem kíp 3",
+      "prompt": "Vẽ biểu đồ use case của Module 1.",
+      "review": "prompt_from_rubric",
+      "answer": "Một actor: User / Người dùng (0,25). Các use case: Xem danh sách bài viết, Tìm kiếm bài viết, Đọc bài viết, Bình luận bài viết, Chia sẻ bài viết (0,1 × 5). Đọc bài viết có quan hệ «extend» với Bình luận bài viết và Chia sẻ bài viết (chia sẻ khi bài viết thịnh hành) (0,25 × 2).",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/fef6442857a1be141427f5c413d34bf2e6eda246a14879f794d18b43d7574f35.webp",
+          "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+          "page": 1
+        }
+      ],
+      "parts": [],
+      "points": 1.25
+    },
+    {
+      "id": "tl-15-002",
+      "source": {
+        "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đáp án và barem kíp 3",
+        "number": "2"
+      },
+      "title": "Câu 2 · Đáp án và barem kíp 3",
+      "prompt": "Đặc tả chi tiết use case Đọc bài viết.",
+      "review": "prompt_from_rubric",
+      "answer": "Tác nhân chính: Người dùng. Tiền điều kiện: không có.\n1. Người dùng chọn một bài viết để đọc.\n2. Ứng dụng hiển thị bài viết và các bình luận dưới bài viết.\n3. Người dùng đọc hết bài viết, có thể bình luận dưới bài viết.\n4. Nếu bài viết thuộc loại thịnh hành, người dùng có thể chia sẻ bài viết.\n5. Kết thúc use case.\nLuồng thay thế: ở bước 3, nếu người dùng bình luận thì gọi use case Bình luận bài viết. Ở bước 4, nếu chia sẻ thì gọi use case Chia sẻ bài viết. Quay lại luồng chính ở bước 5. Hậu điều kiện: không có.",
+      "parts": [],
+      "points": 0.5
+    },
+    {
+      "id": "tl-15-003",
+      "source": {
+        "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đáp án và barem kíp 3",
+        "number": "3"
+      },
+      "title": "Câu 3 · Đáp án và barem kíp 3",
+      "prompt": "Vẽ biểu đồ triển khai (deployment diagram).",
+      "review": "prompt_from_rubric",
+      "answer": "Hệ thống bao gồm ứng dụng mobile client (trên máy client), hệ CSDL chứa các bài viết đã xử lý (trên database server), ứng dụng crawl data và ứng dụng pre-processing data (trên server). Mỗi thành phần 0,25 điểm, biểu đồ 0,25 điểm.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/8b6a2e9984a8a3965ee635c805419e2ba39533c1772303192084eeef75c4a069.webp",
+          "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+          "page": 2
+        }
+      ],
+      "parts": [],
+      "points": 1.25
+    },
+    {
+      "id": "tl-15-004",
+      "source": {
+        "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Đáp án và barem kíp 3",
+        "number": "4"
+      },
+      "title": "Câu 4 · Đáp án và barem kíp 3",
+      "prompt": "Vẽ biểu đồ lớp có các lớp Article, Topic, Image và Category, thể hiện quan hệ giữa các lớp.",
+      "review": "prompt_from_rubric",
+      "answer": "Vẽ đúng ba quan hệ (0,25 điểm mỗi quan hệ) và đủ lớp (0,25 điểm). Ví dụ, giữa Category và Article là association. Dùng sai loại quan hệ sẽ mất điểm của quan hệ đó.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/1995858e7b0373ad9fd976670841f9984d5cd2d8bc1ca4beba250825b74d41fa.webp",
+          "file": "Công nghệ phần mềm - đáp án phần tự luận cuối kì 20251.pdf",
+          "page": 2
+        }
+      ],
+      "parts": [],
+      "points": 1
+    }
+  ],
+  "supportingMaterial": []
+}

@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "id": "tl-01-025",
+      "chapterId": "tai-lieu-01",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20181.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "section": "Chẵn",
+        "number": "1"
+      },
+      "title": "Chẵn · Câu 1",
+      "prompt": "(8 điểm).\nQuy trình nghiệp vụ quản lý hộ nghèo cho các cơ quan hành chính địa phương được mô tả như trong\nbiểu đồ hoạt động sau:\nĐể hỗ trợ việc thực hiện quy trình nghiệp vụ này, chính phủ quyết định xây dựng một hệ thống phần\nmềm với 3 phân hệ đặt tại các đơn vị hành chính: cấp tỉnh, cấp huyện, cấp xã. Ngoài ra để hỗ trợ cho ba\nphân hệ này, một hệ thống quản lý hộ tịch đã được phát triển và vận hành từ trước cung cấp những dịch\nvụ cơ bản như: liệt kê danh sách hộ gia đình trong một xã; tra cứu thông tin hộ gia đình.\n1-a) (2 điểm) Hãy vẽ biểu đồ bố trí (deployment diagram) mô tả kiến trúc triển khai của toàn bộ hệ thống\nnói trên.\n1-b) (2 điểm) Hãy vẽ biểu đồ ca sử dụng cho phân hệ quản lý hộ nghèo cấp xã, các phân hệ khác có liên\nquan được xem như là những đối tác cho phân hệ này.\n1-c) (4 điểm) Phân hệ quản lý hộ nghèo cấp xã có một ca sử dụng Đề xuất hộ nghèo. Với ca sử dụng\nnày, cán bộ cấp xã duyệt thông tin về các hộ gia đình trong xã (cung cấp bởi hệ thống quản lý hộ tịch)\nđể xây dựng một bản danh sách các hộ nghèo và gửi danh sách này lên phân hệ quản lý hộ nghèo cấp\ntỉnh. Hãy thực hiện các yêu cầu:\n- (2 điểm) Phác thảo các giao diện người sử dụng cần thiết cho ca sử dụng này này\n- (2 điểm) Hãy tiến hành phân tích cho ca sử dụng này bằng một biểu đồ trình tự",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/72eea084d32929b9c26e6f7473a30053c1df7dcb85d8af105db09e0ceeceb684.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ]
+    },
+    {
+      "id": "tl-01-026",
+      "chapterId": "tai-lieu-01",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20181.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Chẵn",
+        "number": "2"
+      },
+      "title": "Chẵn · Câu 2",
+      "prompt": "(2 điểm).\nCho biểu đồ lớp như sau:\nHãy viết các lớp tương ứng như trên bằng ngôn ngữ C/Java.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5e8f6ddfec4acdae0081093ddff42df4fa6063117ba1704f3d575156b0bcedcd.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ]
+    },
+    {
+      "id": "tl-01-027",
+      "chapterId": "tai-lieu-01",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20181.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Lẻ",
+        "number": "1"
+      },
+      "title": "Lẻ · Câu 1",
+      "prompt": "(8 điểm).\nQuy trình nghiệp vụ quản lý hộ nghèo cho các cơ quan hành chính địa phương được mô tả như trong\nbiểu đồ hoạt động sau:\n•\nĐể hỗ trợ việc thực hiện quy trình nghiệp vụ này, chính phủ quyết định xây dựng một hệ thống phần\nmềm với 3 phân hệ đặt tại các đơn vị hành chính: cấp tỉnh, cấp huyện, cấp xã. Ngoài ra để hỗ trợ cho ba\nphân hệ này, một hệ thống quản lý hộ tịch đã được phát triển và vận hành từ trước cung cấp những dịch\nvụ cơ bản như: liệt kê danh sách hộ gia đình trong một xã; tra cứu thông tin hộ gia đình.\n1-a) (2 điểm) Hãy vẽ biểu đồ bố trí (deployment diagram) mô tả kiến trúc triển khai của toàn bộ hệ thống\nnói trên.\n1-b) (2 điểm) Hãy vẽ biểu đồ ca sử dụng cho phân hệ quản lý hộ nghèo cấp huyện, các phân hệ khác có\nliên quan được xem như là những đối tác cho phân hệ này.\n1-c) (4 điểm) Phân hệ quản lý hộ nghèo cấp huyện có một ca sử dụng Phê duyệt hộ nghèo. Với ca sử\ndụng này, cán bộ cấp huyện đối chiếu thông tin danh sách hộ nghèo do Phân hệ quản lý hộ nghèo cấp\nxã gửi về với thông tin các hộ gia đình trong xã (cung cấp bởi hệ thống quản lý hộ tịch) để tiến hành\n- (2 điểm) Phác thảo các giao diện người sử dụng cần thiết cho ca sử dụng này này\n- (2 điểm) Hãy tiến hành phân tích cho ca sử dụng này bằng một biểu đồ trình tự",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9afed762490c6d6ff3462dfda66ff67b6532aa9cb79dda3b6a4020a86078dc1e.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ]
+    },
+    {
+      "id": "tl-01-028",
+      "chapterId": "tai-lieu-01",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20181.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Lẻ",
+        "number": "2"
+      },
+      "title": "Lẻ · Câu 2",
+      "prompt": "(2 điểm).\nCho biểu đồ lớp như sau:\nHãy viết các lớp tương ứng như trên bằng ngôn ngữ C/Java.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/4e7b335673dc2c978f703ee8682cdb001137b69d27e91505801ce88e7ff4e224.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ]
+    },
+    {
+      "id": "tl-02-029",
+      "chapterId": "tai-lieu-02",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20202.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Chẵn",
+        "number": "1"
+      },
+      "title": "Chẵn · Câu 1",
+      "prompt": "[1 đ]\nTheo em thì phát triển cùng một hệ thống theo mô hình chia pha hay mô hình thác nước có\nthể nhanh có hệ thống hoạt động thực tế hơn? Giải thích vì sao?"
+    },
+    {
+      "id": "tl-02-030",
+      "chapterId": "tai-lieu-02",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20202.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Chẵn",
+        "number": "2"
+      },
+      "title": "Chẵn · Câu 2",
+      "prompt": "[1 đ]\nHãy cho biết các dấu hiệu cơ bản để phân biệt một yêu cầu hệ thống là yêu cầu chức năng\nhay yêu cầu phi chức năng? Yêu cầu Hệ thống có giao diện đồ họa để thao tác thuộc\nnhóm yêu cầu nào và vì sao?"
+    },
+    {
+      "id": "tl-02-031",
+      "chapterId": "tai-lieu-02",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20202.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Chẵn",
+        "number": "3"
+      },
+      "title": "Chẵn · Câu 3",
+      "prompt": "[3 đ]\nXét một chuỗi thao tác sau được gắn với một người dùng Nguyễn Văn A (viết tắt là NVA)\ntrong không gian mạng và một trang Web bán hàng trực tuyến. (1) Trong ngày sinh nhật\ncủa mình NVA nhận được một khoản tiền chúc mừng sinh nhật từ bà. (2) NVA muốn mua\nmột máy tính bảng mới. (3) NVA tìm hiểu về các máy tính bảng đang được bán trên một\ntrang Web bán hàng trực tuyến. (4) NVA tìm hiểu thông tin về các linh kiện máy tính được\nbán trên cùng trang Web. (5) NVA đọc các bình luận về sản phẩm. (6) NVA đặt mua một\nchiếc máy tính bảng. (7) NVA thanh toán trực tuyến. (8) NVA nhận hàng từ người giao\nhàng. (9) NVA chuyển số tiền còn lại từ khoản tiền bà gửi vào một tài khoản tiết kiệm để\nsử dụng cho công việc sau này.\nYêu cầu: a) Hãy xác định các sự kiện mà người phân tích cần tìm hiểu cho hệ thống bán\nhàng trực tuyến? b) Hãy thử phác thảo một mô hình chức năng đơn giản cho hệ thống bao\ngồm: Định nghĩa các tác nhân của hệ thống và danh mục các ca sử dụng cùng với các mô\ntả ngắn gọn cho mỗi ca sử dụng bao gồm Id, tên, và giải thích vắn tắt về phạm vi nghiệp\nvụ của ca sử dụng? c) Vẽ một biểu đồ ca sử dụng tổng quan nhất quán với kết quả mục b."
+    },
+    {
+      "id": "tl-02-032",
+      "chapterId": "tai-lieu-02",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20202.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Chẵn",
+        "number": "4"
+      },
+      "title": "Chẵn · Câu 4",
+      "prompt": "(*) [3 đ]\nGiả sử một hệ thống trong một môi trường giả định cần lưu thông tin về Sinh Viên, Giảng\nViên, Học Phần, Lớp Học và Lớp Thi. Giả sử chúng ta đang tạo mô hình cấu trúc và nhóm\nphân tích đã xác định được các lớp SinhVien với các thuộc tính HoTen và MSSV -\nSinhVien(HoTen, MSSV), và GiangVien(HoTen), HocPhan(MaHP, TenHP),\nLopHoc(MaLop, ThoiGian, PhongHoc), LopThi(NgayThi, KipThi).\nYêu cầu: a) Hãy liệt kê/mô tả bằng lời các mối quan hệ giữa các khái niệm/các lớp đã cho;\nb) Hãy tạo mô hình cấu trúc bằng biểu đồ lớp với các lớp đã cho cùng với các quan hệ đã\nxác định được ở mục a cùng với các cơ số (được bổ xung thêm các thành phần và thực\nhiện các tái cấu trúc nếu cần). c) Hãy vẽ một biểu đồ đối tượng với đầy đủ các đối tượng\nthuộc các lớp và thỏa mãn các ràng buộc có trong biểu đồ lớp, đồng thời sử dụng thông tin\ncủa em cho một đối tượng sinh viên, tự chọn thông tin cho các đối tượng khác."
+    },
+    {
+      "id": "tl-02-033",
+      "chapterId": "tai-lieu-02",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20202.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Chẵn",
+        "number": "5"
+      },
+      "title": "Chẵn · Câu 5",
+      "prompt": "(*) [2 đ]\nCho mô hình cấu trúc được biểu diễn bằng một biểu đồ lớp như sau:\nYêu cầu: a ) T hực hiện các tái cấu trúc cần thiết và thiết kế CSDL quan hệ tương thích\nchuẩn 3NF. b) Bổ xung vào biểu đồ các lớp tầng DAM.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/01e6bdb3f69a4cfe9daddc4ad458d8e8c8710755927e3a9f9c5748697a0cc2de.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ]
+    },
+    {
+      "id": "tl-04-034",
+      "chapterId": "tai-lieu-04",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20212.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Chẵn",
+        "number": "1"
+      },
+      "title": "Chẵn · Câu 1",
+      "prompt": "(2 điểm). Để bổ sung các chức năng/trách nhiệm mới cho một lớp, người ta sử dụng một trong\nhai kỹ thuật thiết kế được mô tả trong các biểu đồ lớp dưới đây:\nHãy giải thích sự khác biệt và phân tích ưu nhược điểm của hai kỹ thuật này.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/b3118f72feab66358dbb44e4a09ef6b338ba622df8a991a4cc544c01e85f3714.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ]
+    },
+    {
+      "id": "tl-04-035",
+      "chapterId": "tai-lieu-04",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20212.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Chẵn",
+        "number": "2"
+      },
+      "title": "Chẵn · Câu 2",
+      "prompt": "(8 điểm).\nKết quả khảo sát yêu cầu nghiệp vụ của một hệ thống bán vé máy bay được mô tả như sau:\n- Hệ thống bao gồm một máy tính xử lý trung tâm, một máy phát số, một thiết bị thông báo và\nmột số (n) thiết bị hỗ trợ nhân viên tại quầy giao dịch\n- Mỗi thiết bị hỗ trợ nhân viên bao gồm một màn hình hiển thị mã số phiếu đang phục vụ, một bàn\nphím thực hiện các chức năng: tắt/bật chế độ phục vụ, thông báo hoàn thành nhiệm vụ, nhận số\nđặc cách, chuyển lại số đang phục vụ vào hàng đợi.\n- Các thiết bị được kết nối qua mạng với giao tiếp chuẩn Ethernet.\n- Khách hàng tới giao dịch với phòng bán vé sẽ tiến hành quy trình sau:\no Nhận phiếu xếp hàng từ máy phát số bằng cách nhấn một trong các nút lựa chọn loại giao\ndịch (mua vé, đổi vé/trả vé, khách hàng thường xuyên)\no Chờ đến khi hệ thống thông báo mã số của phiếu xếp hàng và số hiệu quầy giao dịch sẵn\nsàng phục vụ.\no Đến quầy giao dịch, xuất trình phiếu, và tiến hành giao dịch\no Nhân viên phục vụ sẽ thực hiện giao dịch được yêu cầu bằng cách kiểm tra mã số phiếu,\nhỏi các thông tin về chuyến bay dự kiến của khách hàng (điểm đi, điểm đến, thời gian,\nsố người), tìm kiếm vé phù hợp trên hệ thống phần mềm, nếu tìm thấy và khách hàng\nđồng ý mua thì tiến hành thanh toán. Cuối cùng nhân viên sẽ xác nhận với hệ thống về\nviệc hoàn thành giao dịch.\n- Một số trường hợp khác:\no Hệ thống được khởi động và tắt bởi một người quản trị;\no Nhân viên phục vụ có thể tạm thời nghỉ hoặc quay lại công việc bằng nút bật/tắt chế độ\nphục vụ;\no Nhân viên có thể gọi một khách hàng đặc biệt bằng chức năng nhận số đặc cách;\no Nhân viên có thể chuyển lại một số đang phục vụ vào hàng đợi.\nHãy thực hiện những yêu cầu sau:\n2-a) (2 điểm). Vẽ biểu đồ hoạt động mô tả toàn bộ quy trình nghiệp vụ mua vé trên hệ thống.\n2-b) (2 điểm). Giả sử Hệ thống thông báo, Máy phát số và các Thiết bị hỗ trợ nhân viên là những\nđối tác của hệ thống phần mềm tại máy tính trung tâm, hãy vẽ biểu đồ ca sử dụng cho hệ thống\nphần mềm này;\n2-c) (2 điểm). Hãy tiến hành phân tích cho ca sử dụng “Thực hiện giao dịch mua vé” của nhân\nviên phục vụ trên hệ thống phần mềm bằng một biểu đồ trình tự;\n2-d) (2 điểm). Vẽ biểu đồ triển khai (deployment diagram) mô tả kiến trúc triển khai của hệ thống\nnói trên."
+    },
+    {
+      "id": "tl-05-036",
+      "chapterId": "tai-lieu-05",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Lẻ",
+        "number": "1"
+      },
+      "title": "Lẻ · Câu 1",
+      "prompt": "Giả sử trong 1 dự án phát triển hệ thống quản lý thông tin về sách. Trong hệ thống\nđang được phát triển, để thêm 1 cuốn sách trước tiên người dùng mở 1 biểu mẫu nhập sách.\nSau đó điền đầy đủ các thông tin về cuốn sách cần thêm rồi bấm nút Lưu. Sau đó hệ thống sẽ\nkiểm tra thông tin về cuốn sách đang được thêm vào đã có trong CSDL hay chưa? Nếu đã có\nthì hệ thống hiển thị thông báo “Sách đã tồn tại” và quay lại biểu mẫu thêm sách; nếu ngược\nlại thì hệ thống lưu thông tin vào CSDL.\nGiả sử thông tin về sách được biểu diễn trong lớp Book như trong hình vẽ. Hãy phác thảo 1 biểu đồ lớp và 1 biểu đồ tuần tự để thực hiện hoạt động Thêm sách như đã mô tả theo kiến trúc MVC, bổ sung các lớp còn thiếu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7cbf7f0f21f2c1db920dcd2696a6a1744706d80faa9873a5653838cde4dab031.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ]
+    },
+    {
+      "id": "tl-05-037",
+      "chapterId": "tai-lieu-05",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Lẻ",
+        "number": "2"
+      },
+      "title": "Lẻ · Câu 2",
+      "prompt": "Hãy thực hiện ánh xạ mô hình cấu trúc như trong biểu đồ lớp sang RDBMS và thiết\nkế các lớp quản lý dữ liệu với tập thao tác CRUD cho tất cả các lớp. Được bổ xung và hiệu\nchỉnh biểu đồ nếu thực sự cần thiết.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/11b21e4bc847e54aa28f1428f9d0b0d0e3828c0aaab56b53a8c334beb716f042.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ]
+    },
+    {
+      "id": "tl-05-038",
+      "chapterId": "tai-lieu-05",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Chẵn",
+        "number": "1"
+      },
+      "title": "Chẵn · Câu 1",
+      "prompt": "Giả sử trong 1 dự án phát triển hệ thống quản lý thông tin về sách. Trong hệ thống\nđang được phát triển, để thêm 1 cuốn sách trước tiên người dùng mở 1 biểu mẫu nhập sách.\nSau đó điền đầy đủ các thông tin về cuốn sách cần thêm rồi bấm nút Lưu. Sau đó hệ thống sẽ\nkiểm tra thông tin về cuốn sách đang được thêm vào đã có trong CSDL hay chưa? Nếu đã có\nthì hệ thống hiển thị thông báo “Sách đã tồn tại” và quay lại biểu mẫu thêm sách; nếu ngược\nlại thì hệ thống lưu thông tin vào CSDL.\nGiả sử thông tin về sách được biểu diễn trong lớp Book như trong hình vẽ. Hãy phác thảo 1 biểu đồ lớp và 1 biểu đồ tuần tự để thực hiện hoạt động Thêm sách như đã mô tả theo kiến trúc MVC, bổ sung các lớp còn thiếu.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7cbf7f0f21f2c1db920dcd2696a6a1744706d80faa9873a5653838cde4dab031.webp",
+          "alt": "Trích đề gốc, trang 8"
+        }
+      ]
+    },
+    {
+      "id": "tl-05-039",
+      "chapterId": "tai-lieu-05",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Chẵn",
+        "number": "2"
+      },
+      "title": "Chẵn · Câu 2",
+      "prompt": "Hãy thực hiện ánh xạ mô hình cấu trúc như trong biểu đồ lớp sang RDBMS và thiết\nkế các lớp quản lý dữ liệu với tập thao tác CRUD cho tất cả các lớp. Được bổ xung và hiệu\nchỉnh biểu đồ nếu thực sự cần thiết.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ad2ce7460341170aef266968e6cfebe9d7af28ed147a49893c6df3e8024b0a16.webp",
+          "alt": "Trích đề gốc, trang 8"
+        }
+      ]
+    },
+    {
+      "id": "tl-06-061",
+      "chapterId": "tai-lieu-06",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Cuối kỳ 20222",
+        "number": "1"
+      },
+      "title": "Cuối kỳ 20222 · Bài tự luận 1",
+      "prompt": "Quy trình khám chữa bệnh đơn giản tại một bệnh viện được mô tả như sau:\nBước 1. Bệnh nhân đến quầy tiếp tân. Nhân viên tiếp tân hỏi thông tin bệnh nhân, tạo bệnh án cho bệnh nhân, thu tiền khám bệnh, đặt lịch khám bệnh cho bệnh nhân với bác sĩ khám và thông báo cho bệnh nhân số thứ tự và thời gian khám dự kiến.\nBước 2. Bệnh nhân đến phòng bác sĩ khám. Bệnh nhân chờ gặp bác sĩ theo số thứ tự và lịch khám. Bác sĩ tiến hành khám sơ bộ cho bệnh nhân, chỉ định các xét nghiệm cần thiết, cập nhật thông tin khám vào bệnh án, sau đó hướng dẫn bệnh nhân đi đăng ký và tiến hành xét nghiệm.\nBước 3. Bệnh nhân đăng ký xét nghiệm. Bệnh nhân ra quầy đăng ký xét nghiệm, tiến hành đăng ký các xét nghiệm cần thiết theo chỉ định của bác sĩ, thanh toán chi phí xét nghiệm. Nhân viên điều phối xét nghiệm đặt lịch xét nghiệm và hướng dẫn bệnh nhân đi xét nghiệm.\nBước 4. Bệnh nhân đi xét nghiệm. Bệnh nhân tới phòng xét nghiệm theo lịch xét nghiệm. Nhân viên tiếp tân đối chiếu hồ sơ bệnh án, tiến hành xét nghiệm theo chỉ định, sau đó cập nhật kết quả xét nghiệm vào bệnh án.\nBước 5. Bệnh nhân quay lại phòng bác sĩ khám. Sau khi đã thực hiện các xét nghiệm, bệnh nhân quay lại phòng bác sĩ khám. Bác sĩ khám tra cứu kết quả xét nghiệm, tiến hành chẩn đoán bệnh, tư vấn cho bệnh nhân về phương pháp điều trị và cấp đơn thuốc cho bệnh nhân. Bác sĩ cập nhật thông tin chẩn đoán, phác đồ điều trị, và đơn thuốc vào bệnh án.\nBước 6. Bệnh nhân đến quầy thuốc. Bệnh nhân đến quầy thuốc đề nghị mua thuốc. Nhân viên quầy thuốc đối chiếu đơn thuốc của bệnh nhân trong bệnh án để cấp thuốc cho bệnh nhân. Bệnh nhân thanh toán hóa đơn thuốc với nhân viên quầy thuốc.\nYêu cầu\n1. Hãy vẽ biểu đồ hoạt động biểu diễn cho quy trình nghiệp vụ nói trên.\n2. Hãy vẽ biểu đồ ca sử dụng cho một hệ thống thông tin bệnh viện hỗ trợ cho quy trình nghiệp vụ nói trên (tập trung vào các ca sử dụng được dùng trong quy trình).",
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/37befae5ec2d1f43e5f76121e3698ae4673531682a208ad24606094bad3208f0.webp",
+          "alt": "Trích đề gốc, trang 10"
+        }
+      ]
+    },
+    {
+      "id": "tl-06-062",
+      "chapterId": "tai-lieu-06",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Cuối kỳ 20222",
+        "number": "2"
+      },
+      "title": "Cuối kỳ 20222 · Bài tự luận 2",
+      "prompt": "Ca sử dụng Khám bệnh của một bệnh viện được đặc tả với các luồng sự kiện sau.\nLuồng chính\n1. Bác sĩ chọn chức năng Khám bệnh.\n2. Hệ thống hiển thị form Danh sách đăng ký khám với danh sách bệnh nhân đã đăng ký khám. Mỗi bệnh nhân có số thứ tự, tên, năm sinh.\n3. Bác sĩ chọn bệnh nhân vào khám.\n4. Hệ thống hiển thị form Khám bệnh với các thông tin: chẩn đoán, kết luận, chỉ định xét nghiệm, đơn thuốc, cùng với một danh sách kết quả xét nghiệm nếu có.\n5. Bác sĩ nhập các thông tin chẩn đoán, kết luận, chỉ định xét nghiệm, đơn thuốc tùy thuộc từng tình huống (khám sơ bộ: chẩn đoán sơ bộ, chỉ định xét nghiệm; khám chi tiết: chẩn đoán, kết luận, đơn thuốc).\n6. Bác sĩ đóng ca khám bệnh sau khi đã kết luận.\nLuồng thay thế 1\n2.1. Bác sĩ chọn xem lịch sử bệnh án.\n2.2. Hệ thống chuyển sang ca sử dụng Xem bệnh án.\nLuồng thay thế 2\n4.1. Bác sĩ chọn xem kết quả xét nghiệm.\n4.2. Hệ thống chuyển sang ca sử dụng Xem kết quả xét nghiệm.\nYêu cầu\n1. Hãy vẽ biểu đồ lớp để phân tích các lớp tham gia ca sử dụng nói trên.\n2. Hãy vẽ biểu đồ trình tự để phân tích tương tác giữa các đối tượng tham gia ca sử dụng nói trên.",
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5a7da28b8f14d29c09faf3d0c01a765413e230f0e20223e82841084e5031a6db.webp",
+          "alt": "Trích đề gốc, trang 11"
+        }
+      ]
+    },
+    {
+      "id": "tl-06-063",
+      "chapterId": "tai-lieu-06",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20222.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Cuối kỳ 20222",
+        "number": "3"
+      },
+      "title": "Cuối kỳ 20222 · Bài tự luận 3",
+      "prompt": "Quy trình tính tiền và thanh toán ở siêu thị diễn ra như sau: Đầu tiên khách hàng đặt các sản phẩm lên bàn thanh toán. Sau đó nhân viên tạo hóa đơn mua hàng và lần lượt thêm từng sản phẩm vào đơn hàng bằng cách quét mã vạch trên sản phẩm, đồng thời tiến hành đóng gói các sản phẩm cho khách hàng. Sau khi tất cả các sản phẩm đã được nhập, khách hàng vẫn có thể yêu cầu trả lại sản phẩm vì nhiều nguyên nhân khác nhau, như đổi ý không muốn mua nữa, không đủ tiền thanh toán, v.v. Trong trường hợp khách hàng yêu cầu trả hàng, nhân viên xóa sản phẩm khỏi đơn hàng, nhận lại sản phẩm, và thông báo nhân viên ngành hàng trong siêu thị đưa hàng trở về quầy.\nKhách hàng có thể thanh toán bằng tiền mặt, hoặc bằng thẻ ngân hàng, hoặc kết hợp cả 2 hình thức: thanh toán 1 phần bằng thẻ ngân hàng, phần còn lại thanh toán bằng tiền mặt. Thanh toán bằng thẻ được thực hiện thông qua máy POS đặt tại siêu thị.\nSau khi thanh toán thành công khách hàng nhận hàng và kết thúc phiên giao dịch.\nYêu cầu: Hãy mô hình hóa các hoạt động diễn ra trong phiên thanh toán sản phẩm trong siêu thị như mô tả, bằng 1 biểu đồ hoạt động.",
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/255d83c9ef5150ba8f3b469ccb867c2474c2f934df36d7bcce14ef0894417d03.webp",
+          "alt": "Trích đề gốc, trang 21"
+        }
+      ]
+    },
+    {
+      "id": "tl-07-065",
+      "chapterId": "tai-lieu-07",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "21",
+        "answerPages": [
+          6,
+          7
+        ]
+      },
+      "title": "Cuối kỳ 20232 · Câu 21",
+      "prompt": "Sử dụng kịch bản giả định như sau:\nĐể tạo điều kiện thuận lợi tối đa, tiết kiệm công sức và đồng thời đảm bảo an ninh khi\ngửi xe (xe máy) BGH đại học nhận thấy cần nghiên cứu phát triển 1 hệ thống thông tin hỗ\ntrợ vận hành việc gửi xe (gọi tắt là hệ thống). Một phần thông tin về giải pháp sơ bộ được\ncung cấp như sau:\nBố trí máy tính, camera và các thiết bị cần thiết khác ở các cổng vào-ra khu vực để xe\nmáy để hỗ trợ định danh người gửi và nhập biển số phương tiện, và hệ thống thanh chắn\nđể kiểm soát vào ra. Cổng vào-ra có nhiều làn, để tối ưu phân luồng phương tiện vào-ra\nkhi hoạt động mỗi làn được thiết lập đảm nhận 1 chức năng chuyên dụng, trong đó làn\nnhận để tiếp nhận xe vào gửi và làn trả để trả xe. Chức năng nhận-trả của mỗi làn được\nthiết lập trong hệ thống và có thể thay đổi, mỗi làn vật lý đều có thể đảm nhận chức năng\nnhận hoặc trả theo cấu hình trên hệ thống. Người gửi có thể sử dụng thẻ cá nhân hoặc thẻ 1\nlượt để ghi nhận khi đi vào và đi ra. Các thẻ cá nhân và thẻ 1 lượt đều là các thẻ từ và được\nsử dụng để thay thế vé giấy.\nĐể gửi xe người gửi cần đi vào làn nhận và dừng xe trước thanh chắn ở 1 cự ly an\ntoàn. Khi phát hiện thấy có xe đi vào làn nhận và dừng lại ở vị trí làm thủ tục gửi xe hệ\nthống tự động bắt đầu 1 phiên gửi xe mới. Sau đó hệ thống chụp hình ảnh gửi xe, chụp ảnh\nbiển số xe rồi sau đó nhận diện biển số xe, các hình ảnh và kết quả nhận diện được hiển thị\ntrên màn hình. Nếu người gửi có thẻ cá nhân thì có thể tự quẹt thẻ, hệ thống sẽ đọc các\nthông tin trong thẻ và sử dụng để điền dữ liệu về người gửi. Đối với trường hợp sử dụng\nthẻ cá nhân thì việc tính phí được thực hiện qua 1 hệ thống quản lý tài chính của Đại Học,\nđó là 1 hệ thống ngoại có tương tác với hệ thống vận hành gửi xe, trong trường hợp này hệ\nthống phải gửi 1 yêu cầu tính phí tới Hệ thống quản lý tài chính. Nếu hệ thống quản lý tài\nchính xác nhận cá nhân đủ điều kiện thì xe được tiếp nhận, nếu ngược lại thì nhân viên bảo\nvệ có thể đề nghị người gửi chuyển sang sử dụng thẻ 1 lượt. Trong trường hợp không có\nthẻ cá nhân hoặc không được xác nhận thanh toán bằng thẻ cá nhân thì người gửi xe được\ncấp thẻ 1 lượt. Trong trường hợp này nhân viên bảo vệ sẽ sử dụng thiết bị để nạp các thông\ntin gửi xe vào 1 thẻ tạm, người gửi xe được xác định là khách, không cần xuất trình giấy tờ\ntùy thân. Sau khi kiểm tra các thông tin, nhân viên xác nhận nhận xe, hệ thống gửi thông\ntin về Hệ thống dữ liệu của Đại học để lưu trữ và đảm bảo an toàn. Sau khi nhận được xác\nnhận thành công từ phía Hệ thống dữ liệu, hệ thống thực hiện mở thanh chắn để xe đi vào.\nSau khi xe đi qua thanh chắn và trạng thái an toàn được xác nhận, hệ thống đóng thanh\nchắn và kết thúc lượt gửi xe.\nĐể lấy xe thông thường người lấy xe cần đi vào làn trả và dừng xe phía trước thanh\nchắn ở 1 cự ly an toàn. Khi nhận thấy có xe đi vào làn trả và dừng ở vị trí làm thủ tục trả\nxe hệ thống tự động bắt đầu 1 lượt trả xe mới. Sau đó hệ thống chụp ảnh và nhận diện biển\nsố xe, rồi đưa các hình ảnh và kết quả nhận diện lên màn hình. Người lấy xe quẹt thẻ đã sử\ndụng để gửi xe, hệ thống đọc các thông tin và hiển thị lên màn hình, sau đó hệ thống sử\ndụng dữ liệu từ thẻ gửi xe để gửi yêu cầu tra cứu thông tin đến Hệ thống dữ liệu. Dữ liệu\nnhận về được đối chiếu với dữ liệu thực tế, nếu trùng khớp thì hệ thống hiển thị thông báo\nghi nhận thông tin hợp lệ. Đối với trường hợp sử dụng thẻ 1 lần thì nhân viên bảo vệ yêu\ncầu người gửi thanh toán khoản phí gửi xe bằng tiền mặt. Sau đó nhân viên xác nhận trả\nxe, rồi hệ thống gửi dữ liệu về Hệ thống dữ liệu để lưu trữ, sau khi được xác nhận lưu\nthành công hệ thống mở thanh chắn để người gửi lấy xe. Sau khi phương tiện đã đi qua\nthanh chắn, và đã xác nhận được trạng thái an toàn, hệ thống đóng thanh chắn và kết thúc\nphiên trả xe.\nTrong trường hợp người gửi làm mất vé gửi xe thì có thể xuất trình các giấy tờ tùy thân\nvà đăng ký xe để lập biên bản lấy xe. Nhân viên bảo vệ cung cấp cho người gửi mẫu biên\nbản giấy để điền các thông tin. Sau khi kiểm tra các thông tin hợp lệ nhân viên bảo vệ tạo\n1 phiên trả xe thủ công, nhập biển số xe và gửi yêu cầu đến Máy chủ dữ liệu để tra cứu\nthông tin xe gửi. Sau đó đối chiếu dữ liệu nhận được và dữ liệu thực tế nếu xác nhận được\nthông tin hợp lệ thì nhân viên bảo vệ xác nhận trả phương tiện cho người gửi. Hệ thống\ngửi hình ảnh trả xe về Trung tâm dữ liệu để lưu trữ.\nBên cạnh việc nâng cao hiệu quả trông giữ xe, dữ liệu về việc gửi xe cũng có thể được\nphân tích để nắm bắt thực trạng người ra-vào trường, trạng thái đến trường của sinh viên,\ngiảng viên, v.v.., hỗ trợ ban quản lý trích xuất báo cáo, thống kê.\nCâu 21. Hãy xác định các ca sử dụng và đặc tả khái quát các ca sử dụng với các mục sau:\nTên ca sử dụng, Danh sách cổ đông và mối quan tâm, Mô tả ngắn gọn và khái quát. Sau đó\nhãy vẽ 1 biểu đồ ca sử dụng tổng quan.",
+      "answer": "Tên ca sử dụng: Thiết lập chức năng làn xe\nDanh sách cổ đông và mối quan tâm: Nhân viên bảo vệ muốn sử dụng các làn vào ra\nphù hợp với thực trạng lưu lượng xe vào ra.\nNgười gửi xe muốn tiết kiệm thời gian khi gửi hoặc lấy xe .\nMô tả ngắn gọn và khái quát: Nhân viên bảo vệ lựa chọn làn xe sau đó thiết lập chế độ\nvào hoặc ra. Sau khi được thiết lập chế độ các thiết bị được gắn với làn xe cũng được tùy\nchỉnh theo. Khi có nhiều xe vào, ví dụ như sáng sớm, nhân viên bảo vệ có thể sử dụng\nnhiều làn vào hơn, và ngược lại, khi có nhiều xe ra như buổi chiều, nhân viên bảo vệ có\nthể sử dụng nhiều làn ra hơn.\nTên ca sử dụng: Nhận xe vào\nDanh sách cổ đông và mối quan tâm:\nNgười gửi xe muốn gửi xe an toàn và tiện lợi.\nNhân viên bảo vệ muốn ghi nhận các thông tin cần thiết để có thể xác nhận và trả xe.\nHệ thống quản lý tài chính muốn ghi nhận thông tin để tính tiền gửi xe.\nHệ thống dữ liệu muốn ghi nhận số liệu để khai thác hiện trạng người đến trường.\nMô tả ngắn gọn và khái quát: Người gửi xe đi vào làn gửi xe và làm các thủ tục gửi xe,\nhệ thống ghi lại các hình ảnh, trao đổi dữ liệu với các hệ thống quản lý tài chính và hệ\n6\nthống dữ liệu và hỗ trợ nhập các thông tin cần thiết về lượt gửi xe. Nhân viên bảo vệ kiểm\ntra, xác nhận và cho xe vào bãi gửi.\nTên ca sử dụng: Trả xe ra\nDanh sách cổ đông và mối quan tâm:\nNgười gửi xe muốn lấy xe từ bãi gửi ra để đi về.\nNhân viên bảo vệ muốn xác nhận đúng người, đúng phương tiện để trả xe và thu phí gửi\nxe đối với người sử dụng vé 1 lượt.\nHệ thống dữ liệu muốn ghi nhận số liệu để khai thác hiện trạng người đến trường.\nMô tả ngắn gọn và khái quát: Người lấy xe đi vào làn trả xe và quẹt thẻ để lấy xe, thanh\ntoán phí gửi xe nếu sử dụng thẻ 1 lượt. Hệ thống máy tính chụp các hình ảnh trả xe, hỗ trợ\nnhập dữ liệu về phiên trả xe và gửi về Hệ thống dữ liệu để lưu trữ. Nhân viên bảo vệ kiểm\ntra các thông tin và xác nhận trả xe. Trong trường hợp làm mất vé nhân viên bảo vệ hướng\ndẫn người lấy xe làm đơn và kiểm tra các giấy tờ cần thiết, sau đó có thể trả xe cho người\nlấy xe.\nTên ca sử dụng: Phân tích dữ liệu\nDanh sách cổ đông và mối quan tâm:\nBan quản lý muốn trích xuất báo cáo, thống kê.\nMô tả ngắn gọn và khái quát: Dữ liệu thô có thể được xử lý để tổng hợp thành các số\nliệu, có thể được biểu diễn bằng các biểu đồ trực quan về hiện trạng lưu lượng người đến\ntrường.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1c18eff9226dbd56e08d26b064038c591d273d3ac74c8d69088dc0dcff18ce71.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ]
+    },
+    {
+      "id": "tl-07-066",
+      "chapterId": "tai-lieu-07",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "22",
+        "answerPages": [
+          8
+        ]
+      },
+      "title": "Cuối kỳ 20232 · Câu 22",
+      "prompt": "Sử dụng kịch bản giả định như sau:\nĐể tạo điều kiện thuận lợi tối đa, tiết kiệm công sức và đồng thời đảm bảo an ninh khi\ngửi xe (xe máy) BGH đại học nhận thấy cần nghiên cứu phát triển 1 hệ thống thông tin hỗ\ntrợ vận hành việc gửi xe (gọi tắt là hệ thống). Một phần thông tin về giải pháp sơ bộ được\ncung cấp như sau:\nBố trí máy tính, camera và các thiết bị cần thiết khác ở các cổng vào-ra khu vực để xe\nmáy để hỗ trợ định danh người gửi và nhập biển số phương tiện, và hệ thống thanh chắn\nđể kiểm soát vào ra. Cổng vào-ra có nhiều làn, để tối ưu phân luồng phương tiện vào-ra\nkhi hoạt động mỗi làn được thiết lập đảm nhận 1 chức năng chuyên dụng, trong đó làn\nnhận để tiếp nhận xe vào gửi và làn trả để trả xe. Chức năng nhận-trả của mỗi làn được\nthiết lập trong hệ thống và có thể thay đổi, mỗi làn vật lý đều có thể đảm nhận chức năng\nnhận hoặc trả theo cấu hình trên hệ thống. Người gửi có thể sử dụng thẻ cá nhân hoặc thẻ 1\nlượt để ghi nhận khi đi vào và đi ra. Các thẻ cá nhân và thẻ 1 lượt đều là các thẻ từ và được\nsử dụng để thay thế vé giấy.\nĐể gửi xe người gửi cần đi vào làn nhận và dừng xe trước thanh chắn ở 1 cự ly an\ntoàn. Khi phát hiện thấy có xe đi vào làn nhận và dừng lại ở vị trí làm thủ tục gửi xe hệ\nthống tự động bắt đầu 1 phiên gửi xe mới. Sau đó hệ thống chụp hình ảnh gửi xe, chụp ảnh\nbiển số xe rồi sau đó nhận diện biển số xe, các hình ảnh và kết quả nhận diện được hiển thị\ntrên màn hình. Nếu người gửi có thẻ cá nhân thì có thể tự quẹt thẻ, hệ thống sẽ đọc các\nthông tin trong thẻ và sử dụng để điền dữ liệu về người gửi. Đối với trường hợp sử dụng\nthẻ cá nhân thì việc tính phí được thực hiện qua 1 hệ thống quản lý tài chính của Đại Học,\nđó là 1 hệ thống ngoại có tương tác với hệ thống vận hành gửi xe, trong trường hợp này hệ\nthống phải gửi 1 yêu cầu tính phí tới Hệ thống quản lý tài chính. Nếu hệ thống quản lý tài\nchính xác nhận cá nhân đủ điều kiện thì xe được tiếp nhận, nếu ngược lại thì nhân viên bảo\nvệ có thể đề nghị người gửi chuyển sang sử dụng thẻ 1 lượt. Trong trường hợp không có\nthẻ cá nhân hoặc không được xác nhận thanh toán bằng thẻ cá nhân thì người gửi xe được\ncấp thẻ 1 lượt. Trong trường hợp này nhân viên bảo vệ sẽ sử dụng thiết bị để nạp các thông\ntin gửi xe vào 1 thẻ tạm, người gửi xe được xác định là khách, không cần xuất trình giấy tờ\ntùy thân. Sau khi kiểm tra các thông tin, nhân viên xác nhận nhận xe, hệ thống gửi thông\ntin về Hệ thống dữ liệu của Đại học để lưu trữ và đảm bảo an toàn. Sau khi nhận được xác\nnhận thành công từ phía Hệ thống dữ liệu, hệ thống thực hiện mở thanh chắn để xe đi vào.\nSau khi xe đi qua thanh chắn và trạng thái an toàn được xác nhận, hệ thống đóng thanh\nchắn và kết thúc lượt gửi xe.\nĐể lấy xe thông thường người lấy xe cần đi vào làn trả và dừng xe phía trước thanh\nchắn ở 1 cự ly an toàn. Khi nhận thấy có xe đi vào làn trả và dừng ở vị trí làm thủ tục trả\nxe hệ thống tự động bắt đầu 1 lượt trả xe mới. Sau đó hệ thống chụp ảnh và nhận diện biển\nsố xe, rồi đưa các hình ảnh và kết quả nhận diện lên màn hình. Người lấy xe quẹt thẻ đã sử\ndụng để gửi xe, hệ thống đọc các thông tin và hiển thị lên màn hình, sau đó hệ thống sử\ndụng dữ liệu từ thẻ gửi xe để gửi yêu cầu tra cứu thông tin đến Hệ thống dữ liệu. Dữ liệu\nnhận về được đối chiếu với dữ liệu thực tế, nếu trùng khớp thì hệ thống hiển thị thông báo\nghi nhận thông tin hợp lệ. Đối với trường hợp sử dụng thẻ 1 lần thì nhân viên bảo vệ yêu\ncầu người gửi thanh toán khoản phí gửi xe bằng tiền mặt. Sau đó nhân viên xác nhận trả\nxe, rồi hệ thống gửi dữ liệu về Hệ thống dữ liệu để lưu trữ, sau khi được xác nhận lưu\nthành công hệ thống mở thanh chắn để người gửi lấy xe. Sau khi phương tiện đã đi qua\nthanh chắn, và đã xác nhận được trạng thái an toàn, hệ thống đóng thanh chắn và kết thúc\nphiên trả xe.\nTrong trường hợp người gửi làm mất vé gửi xe thì có thể xuất trình các giấy tờ tùy thân\nvà đăng ký xe để lập biên bản lấy xe. Nhân viên bảo vệ cung cấp cho người gửi mẫu biên\nbản giấy để điền các thông tin. Sau khi kiểm tra các thông tin hợp lệ nhân viên bảo vệ tạo\n1 phiên trả xe thủ công, nhập biển số xe và gửi yêu cầu đến Máy chủ dữ liệu để tra cứu\nthông tin xe gửi. Sau đó đối chiếu dữ liệu nhận được và dữ liệu thực tế nếu xác nhận được\nthông tin hợp lệ thì nhân viên bảo vệ xác nhận trả phương tiện cho người gửi. Hệ thống\ngửi hình ảnh trả xe về Trung tâm dữ liệu để lưu trữ.\nBên cạnh việc nâng cao hiệu quả trông giữ xe, dữ liệu về việc gửi xe cũng có thể được\nphân tích để nắm bắt thực trạng người ra-vào trường, trạng thái đến trường của sinh viên,\ngiảng viên, v.v.., hỗ trợ ban quản lý trích xuất báo cáo, thống kê.\nCâu 22. Vẽ sơ đồ lớp lĩnh vực biểu diễn mô hình lĩnh vực của hệ thống.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/bf45f9a3d298cc9d265cc338a040884d79bfc44837613fb1fd19b9a14f114ff7.webp",
+          "alt": "Trích đề gốc, trang 8"
+        }
+      ]
+    },
+    {
+      "id": "tl-07-067",
+      "chapterId": "tai-lieu-07",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20232.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "section": "Cuối kỳ 20232",
+        "number": "23",
+        "answerPages": [
+          8,
+          9
+        ]
+      },
+      "title": "Cuối kỳ 20232 · Câu 23",
+      "prompt": "Sử dụng kịch bản giả định như sau:\nĐể tạo điều kiện thuận lợi tối đa, tiết kiệm công sức và đồng thời đảm bảo an ninh khi\ngửi xe (xe máy) BGH đại học nhận thấy cần nghiên cứu phát triển 1 hệ thống thông tin hỗ\ntrợ vận hành việc gửi xe (gọi tắt là hệ thống). Một phần thông tin về giải pháp sơ bộ được\ncung cấp như sau:\nBố trí máy tính, camera và các thiết bị cần thiết khác ở các cổng vào-ra khu vực để xe\nmáy để hỗ trợ định danh người gửi và nhập biển số phương tiện, và hệ thống thanh chắn\nđể kiểm soát vào ra. Cổng vào-ra có nhiều làn, để tối ưu phân luồng phương tiện vào-ra\nkhi hoạt động mỗi làn được thiết lập đảm nhận 1 chức năng chuyên dụng, trong đó làn\nnhận để tiếp nhận xe vào gửi và làn trả để trả xe. Chức năng nhận-trả của mỗi làn được\nthiết lập trong hệ thống và có thể thay đổi, mỗi làn vật lý đều có thể đảm nhận chức năng\nnhận hoặc trả theo cấu hình trên hệ thống. Người gửi có thể sử dụng thẻ cá nhân hoặc thẻ 1\nlượt để ghi nhận khi đi vào và đi ra. Các thẻ cá nhân và thẻ 1 lượt đều là các thẻ từ và được\nsử dụng để thay thế vé giấy.\nĐể gửi xe người gửi cần đi vào làn nhận và dừng xe trước thanh chắn ở 1 cự ly an\ntoàn. Khi phát hiện thấy có xe đi vào làn nhận và dừng lại ở vị trí làm thủ tục gửi xe hệ\nthống tự động bắt đầu 1 phiên gửi xe mới. Sau đó hệ thống chụp hình ảnh gửi xe, chụp ảnh\nbiển số xe rồi sau đó nhận diện biển số xe, các hình ảnh và kết quả nhận diện được hiển thị\ntrên màn hình. Nếu người gửi có thẻ cá nhân thì có thể tự quẹt thẻ, hệ thống sẽ đọc các\nthông tin trong thẻ và sử dụng để điền dữ liệu về người gửi. Đối với trường hợp sử dụng\nthẻ cá nhân thì việc tính phí được thực hiện qua 1 hệ thống quản lý tài chính của Đại Học,\nđó là 1 hệ thống ngoại có tương tác với hệ thống vận hành gửi xe, trong trường hợp này hệ\nthống phải gửi 1 yêu cầu tính phí tới Hệ thống quản lý tài chính. Nếu hệ thống quản lý tài\nchính xác nhận cá nhân đủ điều kiện thì xe được tiếp nhận, nếu ngược lại thì nhân viên bảo\nvệ có thể đề nghị người gửi chuyển sang sử dụng thẻ 1 lượt. Trong trường hợp không có\nthẻ cá nhân hoặc không được xác nhận thanh toán bằng thẻ cá nhân thì người gửi xe được\ncấp thẻ 1 lượt. Trong trường hợp này nhân viên bảo vệ sẽ sử dụng thiết bị để nạp các thông\ntin gửi xe vào 1 thẻ tạm, người gửi xe được xác định là khách, không cần xuất trình giấy tờ\ntùy thân. Sau khi kiểm tra các thông tin, nhân viên xác nhận nhận xe, hệ thống gửi thông\ntin về Hệ thống dữ liệu của Đại học để lưu trữ và đảm bảo an toàn. Sau khi nhận được xác\nnhận thành công từ phía Hệ thống dữ liệu, hệ thống thực hiện mở thanh chắn để xe đi vào.\nSau khi xe đi qua thanh chắn và trạng thái an toàn được xác nhận, hệ thống đóng thanh\nchắn và kết thúc lượt gửi xe.\nĐể lấy xe thông thường người lấy xe cần đi vào làn trả và dừng xe phía trước thanh\nchắn ở 1 cự ly an toàn. Khi nhận thấy có xe đi vào làn trả và dừng ở vị trí làm thủ tục trả\nxe hệ thống tự động bắt đầu 1 lượt trả xe mới. Sau đó hệ thống chụp ảnh và nhận diện biển\nsố xe, rồi đưa các hình ảnh và kết quả nhận diện lên màn hình. Người lấy xe quẹt thẻ đã sử\ndụng để gửi xe, hệ thống đọc các thông tin và hiển thị lên màn hình, sau đó hệ thống sử\ndụng dữ liệu từ thẻ gửi xe để gửi yêu cầu tra cứu thông tin đến Hệ thống dữ liệu. Dữ liệu\nnhận về được đối chiếu với dữ liệu thực tế, nếu trùng khớp thì hệ thống hiển thị thông báo\nghi nhận thông tin hợp lệ. Đối với trường hợp sử dụng thẻ 1 lần thì nhân viên bảo vệ yêu\ncầu người gửi thanh toán khoản phí gửi xe bằng tiền mặt. Sau đó nhân viên xác nhận trả\nxe, rồi hệ thống gửi dữ liệu về Hệ thống dữ liệu để lưu trữ, sau khi được xác nhận lưu\nthành công hệ thống mở thanh chắn để người gửi lấy xe. Sau khi phương tiện đã đi qua\nthanh chắn, và đã xác nhận được trạng thái an toàn, hệ thống đóng thanh chắn và kết thúc\nphiên trả xe.\nTrong trường hợp người gửi làm mất vé gửi xe thì có thể xuất trình các giấy tờ tùy thân\nvà đăng ký xe để lập biên bản lấy xe. Nhân viên bảo vệ cung cấp cho người gửi mẫu biên\nbản giấy để điền các thông tin. Sau khi kiểm tra các thông tin hợp lệ nhân viên bảo vệ tạo\n1 phiên trả xe thủ công, nhập biển số xe và gửi yêu cầu đến Máy chủ dữ liệu để tra cứu\nthông tin xe gửi. Sau đó đối chiếu dữ liệu nhận được và dữ liệu thực tế nếu xác nhận được\nthông tin hợp lệ thì nhân viên bảo vệ xác nhận trả phương tiện cho người gửi. Hệ thống\ngửi hình ảnh trả xe về Trung tâm dữ liệu để lưu trữ.\nBên cạnh việc nâng cao hiệu quả trông giữ xe, dữ liệu về việc gửi xe cũng có thể được\nphân tích để nắm bắt thực trạng người ra-vào trường, trạng thái đến trường của sinh viên,\ngiảng viên, v.v.., hỗ trợ ban quản lý trích xuất báo cáo, thống kê.\nCâu 23. Vẽ SSD cho kịch bản thường khi gửi xe và lấy xe.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a392d38048a5bedeab52bdbb6a3bbb7801fcc284f8826b5bbed81a8443ebada6.webp",
+          "alt": "Trích đề gốc, trang 8"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/80f958743d49d5c755ecfd014d27bca0c36c69c9e8e9a28a370a2a5f5805597c.webp",
+          "alt": "Trích đề gốc, trang 9"
+        }
+      ]
+    },
+    {
+      "id": "tl-08-068",
+      "chapterId": "tai-lieu-08",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "1",
+        "answerPages": [
+          5,
+          6
+        ]
+      },
+      "title": "Cuối kỳ 20241 · Câu 1",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà\ntrọ, các cơ sở kinh doanh dịch vụ lưu trú với du khách, hỗ trợ du khách tìm nơi lưu trú phù\nhợp. Để tìm phòng trước tiên du khách mô tả phòng cần tìm bằng cách điền biểu mẫu tìm\nphòng, cung cấp các thông tin cơ bản như khu vực, số người, thời điểm nhận phòng, thời\nđiểm trả phòng. Dựa trên các thông tin được cung cấp hệ thống sẽ phản hồi 1 danh sách\ncác cơ sở có khả năng đáp ứng nhu cầu cùng với nội dung giới thiệu ngắn gọn và báo giá\ndịch vụ.\nSau đó du khách có thể lựa chọn khách sạn, nhà nghỉ, v.v.. để xem các phương án chi tiết\nhơn được cung cấp bởi cơ sở đó rồi cung cấp các thông tin định danh và thông tin liên lạc,\nvà lựa chọn phòng phù hợp nhất để tạo yêu cầu đặt phòng.\nĐể hoàn thành đặt phòng và đảm bảo phòng sẽ được giữ cho du khách thì du khách cần\nthanh toán trước 1 khoản tiền cọc theo yêu cầu của phía cung cấp dịch vụ.\nSau khi thanh toán hệ thống gửi phiếu xác nhận cho khách hàng với đầy đủ các nội dung\ngiao dịch. Du khách sử dụng phiếu xác nhận này để nhận phòng và trả phòng thực tế.\n1. Xác định các ca sử dụng của hệ thống. Đối với mỗi ca sử dụng hãy: Đặt tên và mô tả\nngắn gọn mục đích của ca sử dụng trong giới hạn 1-2 câu văn.",
+      "answer": "Ca sử dụng: Lựa chọn phòng\nMô tả ngắn gọn: Hỗ trợ du khách tìm kiếm phòng theo nhu cầu: Du khách mô tả phòng\ncần tìm, hệ thống trả về các cơ sở lưu trú có khả năng cung cấp phòng phù hợp với nhu\ncầu. Đối với ca sử dụng này du khách muốn tìm thấy phòng phù hợp, đồng thời cơ sở lưu\ntrú muốn có nhiều khách.\nCa sử dụng: Đặt phòng\nMô tả ngắn gọn: Du khách thực hiện đặt phòng với cơ sở lưu trú đã lựa chọn thông qua hệ\nthống. Du khách cần cung cấp các thông tin người đặt phòng, chọn phòng, và thanh khoán\ntiền cọc, cơ sở lưu trú đảm bảo cung cấp phòng cho du khách sau khi du khách thanh toán\ntiền cọc.\nCa sử dụng: Nhận phòng\nMô tả ngắn gọn: Du khách nhận phòng ở cơ sở lưu trú đã đặt trước. Tác nhân có thể là lễ\ntân của cơ sở lưu trú, các thông tin chưa được cung cấp trong phạm vi đề bài.\nCa sử dụng: Trả phòng\nMô tả ngắn gọn: Du khách trả phòng ở cơ sở lưu trú. Tác nhân có thể là lễ tân, thông tin\nchi tiết chưa được cung cấp trong phạm vi đề bài.\n* Lưu ý: Tạo quá nhiều ca sử dụng nhỏ (6-8) giống như danh sách chức năng rời rạc có thể\ngặp khó khăn đảm bảo tính nhất quán và kết nối, không thể hiện được ý tưởng chính của\nkhái niệm ca sử dụng. Theo chiều ngược lại tạo quá ít ca sử dụng lớn lại không thể hiện\nđược bố cục hệ thống, có thể khó quản lý, cũng không thể hiện được ý tưởng chính của ca\nsử dụng."
+    },
+    {
+      "id": "tl-08-069",
+      "chapterId": "tai-lieu-08",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "2",
+        "answerPages": [
+          6
+        ]
+      },
+      "title": "Cuối kỳ 20241 · Câu 2",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà\ntrọ, các cơ sở kinh doanh dịch vụ lưu trú với du khách, hỗ trợ du khách tìm nơi lưu trú phù\nhợp. Để tìm phòng trước tiên du khách mô tả phòng cần tìm bằng cách điền biểu mẫu tìm\nphòng, cung cấp các thông tin cơ bản như khu vực, số người, thời điểm nhận phòng, thời\nđiểm trả phòng. Dựa trên các thông tin được cung cấp hệ thống sẽ phản hồi 1 danh sách\ncác cơ sở có khả năng đáp ứng nhu cầu cùng với nội dung giới thiệu ngắn gọn và báo giá\ndịch vụ.\nSau đó du khách có thể lựa chọn khách sạn, nhà nghỉ, v.v.. để xem các phương án chi tiết\nhơn được cung cấp bởi cơ sở đó rồi cung cấp các thông tin định danh và thông tin liên lạc,\nvà lựa chọn phòng phù hợp nhất để tạo yêu cầu đặt phòng.\nĐể hoàn thành đặt phòng và đảm bảo phòng sẽ được giữ cho du khách thì du khách cần\nthanh toán trước 1 khoản tiền cọc theo yêu cầu của phía cung cấp dịch vụ.\nSau khi thanh toán hệ thống gửi phiếu xác nhận cho khách hàng với đầy đủ các nội dung\ngiao dịch. Du khách sử dụng phiếu xác nhận này để nhận phòng và trả phòng thực tế.\n2. Vẽ sơ đồ lớp biểu diễn mô hình lĩnh vực .",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/21168a1f5ae69409c935fb69b23a45c98f97bab388f2d798b0c5d750d7f6b353.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ]
+    },
+    {
+      "id": "tl-08-070",
+      "chapterId": "tai-lieu-08",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "3",
+        "answerPages": [
+          7,
+          8
+        ]
+      },
+      "title": "Cuối kỳ 20241 · Câu 3",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà\ntrọ, các cơ sở kinh doanh dịch vụ lưu trú với du khách, hỗ trợ du khách tìm nơi lưu trú phù\nhợp. Để tìm phòng trước tiên du khách mô tả phòng cần tìm bằng cách điền biểu mẫu tìm\nphòng, cung cấp các thông tin cơ bản như khu vực, số người, thời điểm nhận phòng, thời\nđiểm trả phòng. Dựa trên các thông tin được cung cấp hệ thống sẽ phản hồi 1 danh sách\ncác cơ sở có khả năng đáp ứng nhu cầu cùng với nội dung giới thiệu ngắn gọn và báo giá\ndịch vụ.\nSau đó du khách có thể lựa chọn khách sạn, nhà nghỉ, v.v.. để xem các phương án chi tiết\nhơn được cung cấp bởi cơ sở đó rồi cung cấp các thông tin định danh và thông tin liên lạc,\nvà lựa chọn phòng phù hợp nhất để tạo yêu cầu đặt phòng.\nĐể hoàn thành đặt phòng và đảm bảo phòng sẽ được giữ cho du khách thì du khách cần\nthanh toán trước 1 khoản tiền cọc theo yêu cầu của phía cung cấp dịch vụ.\nSau khi thanh toán hệ thống gửi phiếu xác nhận cho khách hàng với đầy đủ các nội dung\ngiao dịch. Du khách sử dụng phiếu xác nhận này để nhận phòng và trả phòng thực tế.\n3. Vẽ các sơ đồ tuần tự mức hệ thống cho các kịch bản chính của các ca sử dụng.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6d2949adbaac0049fd6d9718673fd91057f9ecae345bc5c78a50c5c7dabb3023.webp",
+          "alt": "Trích đề gốc, trang 7"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/81aa8abeb5085795a258d24814c0ad86dbd22b7233cf156714b5b6dd185b8b6f.webp",
+          "alt": "Trích đề gốc, trang 7"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/a6ba4e98b98e0b5cd827ce87dac93422cd74d2d91e0d78ee4452f9f26f387756.webp",
+          "alt": "Trích đề gốc, trang 8"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/109c8f0faf1dd47afebd51dbab4ea2536437e2eefa46dbd9d449b2b54cbfc7c3.webp",
+          "alt": "Trích đề gốc, trang 8"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-006",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          13,
+          14
+        ],
+        "section": "Kíp 3",
+        "number": "21"
+      },
+      "title": "Kíp 3 · Câu 21",
+      "prompt": "Sơ đồ thành phần mô phỏng hệ thống máy tính kết nối với các thiết bị ngoại vi đang có lỗi quy chuẩn UML, em hãy vẽ lại theo đúng quy\nchuẩn UML?",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ff42aa3b28f2d5230a4c2bd70674052c0b57b7a70fa8c832c37020a80bea4252.webp",
+          "alt": "Trích đề gốc, trang 13"
+        }
+      ],
+      "answer": "Lời giải tham khảo:\nCác thành phần điểm:\n+ Sửa được lỗi biểu diễn thành phần Ổ cứng di động: 0.5\n+ Sửa được lỗi kết nối giao diện USB: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5b58b87dd09bc692481a8e3c1e1b2366c95da300516c22f47abb13b30610517b.webp",
+          "alt": "Trích đề gốc, trang 14"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-007",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          15,
+          16
+        ],
+        "section": "Kíp 3",
+        "number": "22"
+      },
+      "title": "Kíp 3 · Câu 22",
+      "prompt": "Trong quá trình phát triển hệ thống quản lý đào tạo, ban quản lý cấp cao đã đưa ra luồng công việc để giảng viên thực hiện báo cáo các\ncấp trên về đề tài đồ án tốt nghiệp (ĐATN) đã giao cho sinh viên như sau:\n1. Giảng viên mở danh sách ĐATN.\n2. Hệ thống hiển thị danh sách sinh viên đã phân công, cùng với các mục thông tin về ĐATN.\n3. Giảng viên nhập tên đề tài của sinh viên.\n4. Giảng viên nhập mô tả ngắn gọn đề tài của sinh viên.\n5a. Giảng viên chọn lĩnh vực đề tài của sinh viên từ danh mục lĩnh vực.\n5b. Trong trường hợp lĩnh vực chuyên môn của đề tài chưa có trong danh mục thì giảng viên thêm lĩnh vực mới vào danh mục.\n6. Giảng viên tải tệp phiếu giao nhiệm vụ ĐATN lên hệ thống, định dạng pdf.\nTrong giới hạn các thông tin được cung cấp, em hãy mô hình hóa hoạt động báo cáo về đề tài ĐATN của giảng viên bằng 1 sơ đồ tuần tự mức\nhệ thống.",
+      "answer": "Lời giải tham chiếu:\nCác thành phần điểm:\n+ Biểu diễn được tương tác giảng viên yêu cầu xem DS ĐATN và hệ thống hiển thị DS ĐATN: 0.5\n+ Biểu diễn hoạt động nhập tên đề tài: 0.25\n+ Biểu diễn hoạt động nhập mô tả: 0.25\n+ Biểu diễn hoạt động chọn lĩnh vực trong trường hợp đã có: 0.25\n+ Biểu diễn hoạt động chọn lĩnh vực đối với lĩnh vực mới: 0.5\n+ Biểu diễn hoạt động giảng viên tải PGNV lên hệ thống: 0.25\n- Trừ tối đa 0.5 vì lỗi cú pháp UML.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/bc2ef83a4e5960b2bf8267ca16967ccdf99e293b3baaf734e1916e06443cc2de.webp",
+          "alt": "Trích đề gốc, trang 15"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/50e6d96826fe8f7bfb25fcb6bb39d9bd81dd428665dd4b8c0b3952cc9e517a9c.webp",
+          "alt": "Trích đề gốc, trang 16"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-008",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          17,
+          18
+        ],
+        "section": "Kíp 3",
+        "number": "23"
+      },
+      "title": "Kíp 3 · Câu 23",
+      "prompt": "Bài toán được đặt ra đối với việc tiếp tục phát triển hệ thống quản lý đào tạo là giản lược các công việc trùng lặp trong luồng công việc của\ngiảng viên. Trong bối cảnh công nghệ trí tuệ nhân tạo đã đạt được những thành tựu đáng ghi nhận và mở ra nhiều tiềm năng ứng dụng\nmới như hiện nay. Một trong những ý tưởng được đưa ra là sử dụng trí tuệ nhân tạo (TTNT) để trích rút các mục thông tin từ Phiếu giao\nnhiệm vụ ĐATN và trả về các mô tả cho hệ thống quản lý đào tạo. Như vậy giảng viên sẽ chỉ cần tải phiếu giao nhiệm vụ lên hệ thống, rồi\nsau đó với sự trợ giúp của TTNT Hệ thống quản lý đào tạo sẽ trích rút các thông tin cần thiết đáp ứng nhu cầu thông tin của các cấp trên.\nTổ công tác phát triển hệ thống lên kế hoạch phát triển hệ thống quản lý đào tạo như 1 hệ thống Web, cung cấp giao diện Web để giảng\nviên tiện sử dụng trên máy tính. Các xử lý nghiệp vụ quản lý đào tạo được triển khai như 1 dịch vụ Web trên 1 máy chủ được gọi là máy chủ\nnghiệp vụ. Dữ liệu phục vụ các hoạt động quản lý đào tạo được lưu trong cơ sở dữ liệu quản lý đào tạo, được quản lý bằng PostgreSql triển\nkhai trên 1 máy chủ chuyên dụng được gọi là máy chủ dữ liệu. Máy chủ dữ liệu được kết nối với máy chủ nghiệp vụ trong 1 mạng nội bộ\nbằng giao thức TCP/IP. Các dịch vụ TTNT được triển khai trên 1 hệ thống máy chủ riêng và tương tác với máy chủ nghiệp vụ bằng giao thức\nHTTP. Giảng viên sử dụng trình duyệt để truy cập hệ thống quản lý đào tạo bằng giao thức HTTPS.\nTrong giới hạn thông tin được cung cấp em hãy biểu diễn ý tưởng triển khai hệ thống quản lý đào tạo bằng 1 sơ đồ triển khai.",
+      "answer": "Lời giải tham khảo:\nCác thành phân điểm:\n+ Biểu diễn được triển khai giao diện Web cho giảng viên: 0.5 điểm\n+ Biểu diễn được triển khai CSDL quản lý đào tạo trong PostgreSql trong máy chủ dữ liệu: 0.5\n+ Biểu diễn được triển khai dịch vụ Xử lý nghiệp vụ và dịch vụ TTNT, kết nối HTTP: 0.5\n+ Biểu diễn được giao thức HTTPS và TCP/IP: 0.5\n- Trừ tối đa 0.5 vì lỗi cú pháp UML.\nĐề thi Kíp 4 ►",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/bc2ef83a4e5960b2bf8267ca16967ccdf99e293b3baaf734e1916e06443cc2de.webp",
+          "alt": "Trích đề gốc, trang 17"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/f436804e545433176c0f240b29501822485e8cc08fae8334e7445864ec519e2e.webp",
+          "alt": "Trích đề gốc, trang 18"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-009",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          31,
+          32
+        ],
+        "section": "Kíp 4",
+        "number": "21"
+      },
+      "title": "Kíp 4 · Câu 21",
+      "prompt": "Sơ đồ ca sử dụng tổng quan được cung cấp hiện đang có lỗi UML. Em hãy vẽ lại cho đúng cú pháp.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/78c1baa72d8ba890af66eef58104c585086ae3d7f94e51dc18be7f6c22420072.webp",
+          "alt": "Trích đề gốc, trang 31"
+        }
+      ],
+      "answer": "Lời giải tham khảo:\nhoặc\nCác thành phần điểm:\n+ Sửa được lỗi biểu diễn tác nhân hệ thống ngoại: 0.5\n+ Sửa được biểu diễn mở rộng: 0.5\nsử dụng extend và đảo chiều mũi tên\nhoặc chuyển sang sử dụng <<include>> - OK",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/885b4900d94ad777d97fb8a145956e677314c56b434eeccd6efeda516e12c036.webp",
+          "alt": "Trích đề gốc, trang 31"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/0ceb24a8f8eddea84d6c79fff3e3a6830b09fa8f6c477bb98c542e0207536a1c.webp",
+          "alt": "Trích đề gốc, trang 32"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/221cf37346cc52345eae62b64343a08f1dcde2fd88e8a208b8ce01baf6c6cb80.webp",
+          "alt": "Trích đề gốc, trang 32"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/dd7a234059b124913e69abc791e6288bc21144bab75e28462896e39390b60f5a.webp",
+          "alt": "Trích đề gốc, trang 32"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-010",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          33,
+          34
+        ],
+        "section": "Kíp 4",
+        "number": "22"
+      },
+      "title": "Kíp 4 · Câu 22",
+      "prompt": "Trong quá trình khảo sát về vấn đề hỗ trợ giảng dạy, nhóm thực hiện dự án đã ghi nhận những thông tin như sau về việc chuẩn bị bài kiểm\ntra.\nMỗi bài kiểm tra bao gồm nhiều trang bài tập, và tiếp đến mỗi trang bài tập bao gồm nhiều câu hỏi kiểm tra. Khi giảng viên tạo bài kiểm tra\nvà thêm câu hỏi, câu hỏi kiểm tra được sao chép từ câu hỏi gốc trong ngân hàng câu hỏi. Việc sao chép câu hỏi là cần thiết để có thể thay\nđổi câu hỏi trong ngân hàng mà không làm thay đổi nội dung bài kiểm tra đã có.\nBên cạnh đó trong hệ thống có nhiều sinh viên đang học nhiều lớp học khác nhau, vì vậy để tránh nhầm lẫn, chỉ những sinh viên được cấp\nquyền làm bài mới có thể mở xem bài kiểm tra.\nĐể hỗ trợ nhiều các kiểm tra đa dạng, hệ thống hỗ trợ các dạng câu hỏi cơ bản sau: Câu hỏi chọn đáp án đúng, câu hỏi điền nội dung ngắn,\nvà câu hỏi dạng kéo-thả trên hình vẽ. Các câu hỏi đều có thuộc tính điểm để ghi điểm nhận điểm tối đa cho câu trả lời.\nĐể định danh sinh viên làm bài kiểm tra, các thuộc tính sau là bắt buộc đối với hồ sơ sinh viên: Họ và tên, mã số sinh viên, và email. Bên\ncạnh đó đối với ngân hàng câu hỏi, hệ thống cũng cần phải ghi nhận thông tin giảng viên đã tạo câu hỏi.\nTrong giới hạn các thông tin đã được cung cấp, em hãy biểu diễn mô hình lĩnh vực bằng 1 sơ đồ lớp?",
+      "answer": "Lời giải tham khảo:\nCác thành phần điểm:\n+ Biểu diễn được các loại câu hỏi: 0.5\n+ Biểu diễn được ngân hàng câu hỏi được hợp thành từ nhiều câu hỏi: 0.25\n+ Ghi nhận Giảng Viên tạo câu hỏi: 0.25\n+ Biểu diễn quan hệ sao chép Câu Hỏi Kiểm Tra từ Câu Hỏi: 0.25\n+ Biểu diễn được cấu trúc bài kiểm tra: 0.5\n+ Ghi nhận việc cấp phép cho sinh viên làm bài kiểm tra: 0.25\n-- Trừ tối đa 0.5 vì lỗi cú pháp UML.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a0e6de65a61489e2add180ac5e7b2ef2ad16e6b45df73400ae12abf90cceb09b.webp",
+          "alt": "Trích đề gốc, trang 33"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/141f0583a45864c53e3bd3c84cd346c1bb40006226d0321c3b0ab26123fe46bf.webp",
+          "alt": "Trích đề gốc, trang 34"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-011",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          35,
+          36
+        ],
+        "section": "Kíp 4",
+        "number": "23"
+      },
+      "title": "Kíp 4 · Câu 23",
+      "prompt": "MVC là một mẫu kiến trúc được sử dụng phổ biến để xây dựng hệ thống với giao diện đồ họa. Bài toán được đặt ra là thiết kế tương tác\ncho hoạt động làm bài kiểm tra. Sử dụng luồng thông điệp theo quy luật như sau: Tác nhân thao tác trên khung nhìn giao diện, thông điệp\nđược tạo ra từ giao diện được gửi đến đối tượng điều khiển. Khi tiếp nhận thông điệp, đối tượng điều khiển sinh ra thông điệp tương ứng\ngửi đến đối tượng lĩnh vực ứng dụng. Đối tượng lĩnh vực ứng dụng thực hiện xử lý, sau khi hoàn thành sẽ gửi thông điệp đến đối tượng\nđiều khiển. Đối tượng điều khiển sau đó tiếp tục gửi thông điệp tương ứng đến khung nhìn giao diện để cập nhật.\nNhóm phát triển dự án đã xác định các thành phần như sau: QuestionView - Khung nhìn câu hỏi kiểm tra, NavigationView - Sơ đồ bài kiểm\ntra, QuizController - Điều khiển bài kiểm tra, Question - Câu hỏi, DB - Cơ sở dữ liệu.\nTrong giới hạn thông tin được cung cấp em hãy vẽ 1 sơ đồ tuần tự biểu diễn tương tác theo mô hình MVC, biểu diễn hoạt động: Sinh Viên gửi\ncâu trả lời cho câu hỏi, hệ thống lưu câu trả lời vào cơ sở dữ liệu và cập nhật trạng thái đã lưu câu hỏi trên sơ đồ bài kiểm tra.",
+      "answer": "Lời giải tham khảo:\nCác thành phần điểm:\n+ Biểu diễn được thông điệp sinh viên gửi câu trả lời và tương tác giữa khung nhìn câu hỏi với điều khiển: 0.5 điểm\n+ Biểu diễn được tương tác giữa điều khiển và thực thể: 0.5\n+ Biểu diễn được tương tác giữa thực thể và DB, giá trị trả về, và tương tác giữa thực thể với điều khiển: 0.5\n+ Biểu diễn được tương tác giữa điều khiển với khung nhìn sơ đồ (NavigationView): 0.5\n-- Trừ tối đa 0.5 vì lỗi cú pháp UML.\nĐề thi Kíp 5 ►",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/822b7029c40fc7ae041db92249208363d58556351a847d5d330c027a5a5d4fcc.webp",
+          "alt": "Trích đề gốc, trang 35"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/6e5de6d8d32b3fb52279374baa51e65fce6c86889de273fa14a93188fe10e469.webp",
+          "alt": "Trích đề gốc, trang 36"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-012",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          48,
+          49
+        ],
+        "section": "Kíp 5",
+        "number": "21"
+      },
+      "title": "Kíp 5 · Câu 21",
+      "prompt": "Trong tình huống được đặt ra sơ đồ gói biểu diễn kết quả mô-đun hóa 1 mô hình lĩnh vực, trong đó gói người dùng phụ thuộc vào gói học\nliệu. Sơ đồ được cung cấp có lỗi quy chuẩn UML. Em hãy vẽ lại sơ đồ theo đúng quy chuẩn.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/fa622a04414ac0648e5302dc7868501fd1521369f0ada2e867d2357e73936de0.webp",
+          "alt": "Trích đề gốc, trang 48"
+        }
+      ],
+      "answer": "Lời giải tham khảo:\nCác mục điểm thành phần:\n+ Sửa được ký hiệu gói: 0.5\n+ Sửa được quan hệ phụ thuộc: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5be7d667c65d6d15523a4801bb438271742c2a9bee0b87b01a3b5f59ee4eda3f.webp",
+          "alt": "Trích đề gốc, trang 48"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/28d9cb2718ad97140c429e8219479965e47f999407e11f5f6ddeae0396c5d243.webp",
+          "alt": "Trích đề gốc, trang 49"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-013",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          50,
+          51
+        ],
+        "section": "Kíp 5",
+        "number": "22"
+      },
+      "title": "Kíp 5 · Câu 22",
+      "prompt": "Tình huống đặt ra trong phạm vi thực hiện dự án xây dựng hệ thống quản lý nhà chung cư, sau khi khảo sát sơ bộ, nhóm đã ghi nhận được\nmột số thông tin tổng quan. Nghiệp vụ quản lý nhà chung cư bao gồm các mảng công việc như sau: Trước tiên hệ thống cần lưu thông tin\nvề tất cả các căn hộ trong nhà chung cư. Tuy nhiên do việc phân chia trách nhiệm quản lý chưa được làm rõ, vì vậy nhóm phát triển hệ\nthống tạm thời gán trách nhiệm quản lý thông tin căn hộ cho 1 tác nhân được đặt tên là Nhân Viên.\nĐịnh kỳ hàng tháng Lễ Tân của tòa nhà sẽ thu các loại phí của căn hộ 1 lượt và xuất 1 hóa đơn thanh toán, bao gồm tất cả các loại phí như\nphí gửi xe, phí vệ sinh, phí dịch vụ, phí bảo trì, v.v.., và cả tiền nước thu hộ cho công ty cấp nước sạch sinh hoạt. Để tính tiền sử dụng nước,\nhàng tháng nhân viên kỹ thuật của tòa nhà sẽ đi đọc số công tơ nước của từng căn hộ, rồi sử dụng 1 ứng dụng di động chuyên dụng để\ncập nhật số liệu lên hệ thống.\nBên cạnh đó hệ thống cũng hỗ trợ lễ tân trong việc quản lý gửi xe trong khu vực gửi xe của nhà chung cư, bao gồm việc xử lý các tình\nhuống như đăng ký gửi xe và cấp thẻ gửi xe, cấp lại thẻ gửi xe bị mất, hủy thẻ gửi xe.\nTrong phạm vi thông tin được cung cấp em hãy vẽ 1 sơ đồ ca sử dụng tổng quan cho hệ thống quản lý nhà chung cư?\n!Lưu ý: Được thiết lập ca sử dụng bao gồm nhiều kịch bản.",
+      "answer": "Lời giải tham khảo:\nCác mục điểm thành phần:\n+ Biểu diễn được đường biên và tên hệ thống: 0.5\n+ Biểu diễn được Nhân Viên thực hiện Quản lý thông tin Căn hộ: 0.5\n+ Biểu diễn được Kỹ thuật Viên thực hiện Đọc công tơ nước: 0.5\n+ Biểu diễn được Lễ Tân thực hiện Quản lý gửi xe: 0.5\n-- Trừ tối đa 0.5 vì lỗi cú pháp UML.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/04935169dab0ec57bdbbe39f9c2faf82e9af1670c7b6496c3e17d7df0d381522.webp",
+          "alt": "Trích đề gốc, trang 50"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/05255d21ecb2995c51cae14d81c3419fb0d2f958f307bc2e2adc792b8d46ee95.webp",
+          "alt": "Trích đề gốc, trang 51"
+        }
+      ]
+    },
+    {
+      "id": "tl-09-014",
+      "chapterId": "tai-lieu-09",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20242.pdf",
+        "pages": [
+          52,
+          53
+        ],
+        "section": "Kíp 5",
+        "number": "23"
+      },
+      "title": "Kíp 5 · Câu 23",
+      "prompt": "Tiếp tục vấn đề phát triển hệ thống quản lý nhà chung cư đã được đề cập trong câu Phân tích. Trong tình huống được đặt ra trong câu hỏi\nnày nhóm thực hiện dự án đã xây dựng mô hình lĩnh vực, một phần kết quả được cung cấp trong sơ đồ lớp như trong hình vẽ và nhóm đã\nquyết định sử dụng cơ sở dữ liệu quan hệ để lưu trữ dữ liệu.\nBài toán được đặt ra là em hãy thực hiện chuyển đổi sơ đồ lớp đã cho sang 1 sơ đồ thực thể - liên kết, trong đó làm phẳng cây kế thừa thành 1\nlớp.\n!Lưu ý: Bổ xung các khóa chính và khóa ngoại, chưa cần định kiểu các thuộc tính.",
+      "answer": "Lời giải tham khảo:\nCác mục điểm thành phần:\n+ Ánh xạ được các lớp Mục Đơn, Hóa Đơn: 0.5\n+ Ánh xạ được các lớp Căn Hộ, Cư Dân: 0.5\n+ Ánh xạ được liên kết lưu trú (nhiều - nhiều): 0.5\n+ Làm phẳng được cây kế thừa, ánh xạ được quan hệ Dịch Vụ - Mục Đơn: 0.5\n- Trừ tối đa 0.5 vì lỗi cú pháp UML.\nCâu hỏi & Thảo luận ►",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/14efa632d7721c06e223cb1ef43c84a76892d4106c74d092f1e9d104e4863b4d.webp",
+          "alt": "Trích đề gốc, trang 52"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/d9180d522610095e6a9884a3fd4836733c904add7a8895886a15a2fb9e13d3db.webp",
+          "alt": "Trích đề gốc, trang 53"
+        }
+      ]
+    },
+    {
+      "id": "tl-10-001",
+      "chapterId": "tai-lieu-10",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "3"
+      },
+      "title": "Cuối kỳ 20251 · Câu 3 (kéo thả)",
+      "prompt": "Hãy lựa chọn các thông điệp phù hợp cho ca sử dụng sinh viên mượn sách trong thư viện? Sơ đồ có ba đường sống: Sinh viên, Thủ thư và Hệ thống. Xác định chiều và vị trí của hai thông điệp cho Mượn(danh mục sách) và lưu Thông tin().",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a2ae56e84558ddb6a8a953740e2b7c85c13e381cf2fcf383b7153fd041a2ec1d.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ]
+    },
+    {
+      "id": "tl-10-002",
+      "chapterId": "tai-lieu-10",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "4"
+      },
+      "title": "Cuối kỳ 20251 · Câu 4 (kéo thả)",
+      "prompt": "Hãy kéo thả các thành phần vào đúng vị trí để hoàn thành sơ đồ? Tự dựng lại sơ đồ từ tình huống và đối chiếu bản xuất đã được chấm bên dưới.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/346710259fbf1d61ac05953144338bdf6e0cf71f277faba29ef173da86750cdc.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ]
+    },
+    {
+      "id": "tl-10-003",
+      "chapterId": "tai-lieu-10",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "7"
+      },
+      "title": "Cuối kỳ 20251 · Câu 7 (kéo thả)",
+      "prompt": "Hãy kéo thả các thành phần vào đúng vị trí để hoàn thành sơ đồ? Tự dựng lại sơ đồ từ tình huống và đối chiếu bản xuất đã được chấm bên dưới.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a1b3acb1a618d72687bb61702fb0152cc7afbcf89fd241c9503a1518f398cf02.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ]
+    },
+    {
+      "id": "tl-10-004",
+      "chapterId": "tai-lieu-10",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "8"
+      },
+      "title": "Cuối kỳ 20251 · Câu 8 (kéo thả)",
+      "prompt": "Được biết cá nhân và công ty đều có thể là khách hàng, em hãy điền các tên lớp vào đúng vị trí để hoàn thiện quan hệ kế thừa? Xác định lớp tổng quát và lớp chuyên biệt trong quan hệ giữa Công ty và Khách Hàng.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a639938fc7c02c2d0525746ae9f91f557e07e1fc3224ca16fcbc40a117093b44.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ]
+    },
+    {
+      "id": "tl-10-005",
+      "chapterId": "tai-lieu-10",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "12"
+      },
+      "title": "Cuối kỳ 20251 · Câu 12 (kéo thả)",
+      "prompt": "Kịch bản tương tác được thiết kế như sau: Người dùng gửi yêu cầu đặt lịch hẹn Hệ thống gửi mã OTP cho khách hàng Khách hàng nhập mã OTP Hệ thống kiểm tra mã OTP, nếu mã đúng thì ghi nhận và hiển thị chi tiết cuộc hẹn cho khách hàng. Nếu ngược lại thì yêu cầu khách hàng nhập lại. Em hãy kéo thả các thành phần vào vị trí phù hợp để hoàn thiện sơ đồ IFML? Tự dựng lại sơ đồ từ tình huống và đối chiếu bản xuất đã được chấm bên dưới.",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c607a26dd2ef7b2be82a35297f51c810a4ead91f32a5e6d2e133fa7e1f003c3d.webp",
+          "alt": "Trích đề gốc, trang 9"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-040",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "1a"
+      },
+      "title": "Cuối kỳ 20252 · Câu 1a",
+      "prompt": "Trong sơ đồ máy trạng thái của 1 đối tượng biểu diễn tiến trình tải về tệp qua luồng kết nối\nmạng có vài lỗi ký pháp. Em hãy sửa lại cho đúng với quy chuẩn UML?",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2c3573b39953e51495eae47f518ac7f8a0e66b5c28af7bbe0e17d1bf4da64f55.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "answer": "Đáp án:\nBarem điểm, tổng = 1.0:\n+ Sửa lỗi biểu diễn nút bắt đầu và kết thúc: 0.5\n+ Sửa biểu diễn nút trạng thái Đã Hoàn Thành: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c6cbb19f98571e3c174a77c3a34f6eb81f4a59f85c62c1e090455eada2ab5dfe.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-041",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "1b"
+      },
+      "title": "Cuối kỳ 20252 · Câu 1b",
+      "prompt": "Trong sơ đồ ca sử dụng tổng quan của 1 hệ thống quản lý dịch vụ thuê xe ô-tô mới ở giai\nđoạn phác thảo ban đầu, chưa hoàn thiện. Em hãy sửa các lỗi ký pháp - vẽ lại cho đúng quy\nchuẩn UML?",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8ae720c20dee6163b95d01cc2775874c830dae6fca9a200791781945d9ca567b.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "answer": "Đápán:\nBaremđiểm,tổng=1.0:\n+ Sửa lỗi biểu diễn quan hệ extend: 0.5\n+ Sửa lỗi biểu diễn quan hệ tương tác Nhân Viên - Cho Thuê Xe: 0.5\n+ -- đường nét liền:0.25\n+ -- Tên tác nhân không có dấu : ở phía trước: 0.25",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a0c285dfdb00f54a263316b7c7bd516a2309e02509d6fe9e76913e3fb300e882.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-042",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "2a"
+      },
+      "title": "Cuối kỳ 20252 · Câu 2a",
+      "prompt": "Trong 1 mạng lưới xe buýt như chúng ta đã biết 1 tuyến xe bao gồm nhiều điểm dừng, và 1\nđiểm dừng có thể thuộc nhiều tuyến xe. Để tiện cho việc tra cứu thông tin mỗi điểm dừng đều\ncó 1 tên duy nhất. Trong giới hạn thông tin được cung cấp em hãy vẽ 1 sơ đồ lớp biểu diễn\ncác khái niệm tuyến xe và điểm dừng, bao gồm cả ghi chú tính chất bất biến nếu có.",
+      "answer": "Đápán:\nBaremđiểm,tổng=1.5:\n+ Biểu diễn 2 lớp Điểm Dừng và Tuyến xe đúng phong cách, căn giữa tên lớp, vẽ trên\ngiấy bỏ qua yêu cầu in đậm: 0.5\n+ Biểu diễn đúng liên kết bao gồm cả các cơ số ở 2 đầu: 0.5\n+ Ghi nhận có thuộc tính tên: 0.25\n+ Ghi nhận ràng buộc bất biến, theo bất kỳ phong cách nào (hiện nay chúng ta chưa\nchuẩn hóa): 0.25",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1fac3639b82befce8151433a57dea16da6982789163e0b2c36f31f341885373a.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-043",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "2b"
+      },
+      "title": "Cuối kỳ 20252 · Câu 2b",
+      "prompt": "Trong một dự án phát triển hệ thống quản lý đào tạo được sử dụng cho bài tập này trước khi\nbắt đầu học kỳ mới sinh viên cần thực hiện đăng ký học tập trên hệ thống. Nếu đủ điều kiện\nđăng ký học phần thì sinh viên có thể đăng ký lớp được mở cho học phần đó. Sau khi xử lý hệ\nthống sẽ phản hồi xác nhận đăng ký. Ở giai đoạn đầu trong tiến trình thực hiện dự án có thể\ncoi toàn bộ hệ thống như 1 lớp và 1 thực bản của nó là 1 đối tượng cho đơn giản để tập trung\nhơn vào các hoạt động nghiệp vụ.\nTrong giới hạn thông tin được cung cấp em hãy vẽ 1 sơ đồ tuần tự (SSD) biểu diễn thông điệp\nđăng ký học tập của sinh viên gửi cho hệ thống cùng với thông điệp trả về.",
+      "answer": "Baremđiểm,tổng=1.5:\n+ Biểu diễn đúng các đối tượng tham gia tương tác (Sinh Viên và Hệ Thống), bao gồm\ncả dấu : trước tên để phân biệt với lớp: 0.5\n+ Biểu diễn đúng thông điệp đăng ký lớp (điều kiện bảo vệ, tên thông điệp, tham số):\n0.75\n+ --- Trừ 0.25 nếu cho gửi thông điệp khi chưa thỏa mãn điều kiện bảo vệ.\n+ Biểu diễn đúng thông điệp trả về/ghi nhận hệ thống phản hồi xác nhận đăng ký: 0.25",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/856ede432688773c4d5625c616761543511a2ec02d33e1794ff891f4fa0e2895.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-044",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "3a"
+      },
+      "title": "Cuối kỳ 20252 · Câu 3a",
+      "prompt": "Một hệ thống hỗ trợ chăm sóc sức khỏe được thiết kế bao gồm thiết bị đeo thông minh được\ntrang bị cho người cần được hỗ trợ và máy chủ trung tâm để tổng hợp và xử lý dữ liệu. Trên\ncác thiết bị đeo thông minh được cài phần mềm chăm sóc sức khỏe được phát triển riêng để\nthu thập các chỉ số sự sống như nhịp tim, nhiệt độ cơ thể, v.v.., và nhận các thông điệp từ\nmáy chủ trung tâm như các cảnh báo cần lưu ý. Các xử lý ở phía máy chủ được thực hiện\nbởi 1 dịch vụ Web được gọi là dịch vụ quản lý dữ liệu sức khỏe, được triển khai trong hệ điều\nhành Debian. Thiết bị thông minh và máy chủ trung tâm trao đổi dữ liệu qua Internet bằng\ngiao thức HTTPS.\nTrong giới hạn thông tin được cung cấp em hãy vẽ 1 sơ đồ biểu diễn lô-gic triển khai hệ\nthống.",
+      "answer": "Đápán:\nBaremđiểm,tổng=1.5:\n+ Biểu diễn đúng phía máy khách, có thể biểu diễn 1 hoặc nhiều thiết bị: 0.5\n+ Biểu diễn đúng phía máy chủ: 0.5\n+ Biểu diễn đúng liên kết và giao thức: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/90fc8cb566745e0093add38c5a072688e2ed447f93a81b1a61e1df4ea19e7c38.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-045",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "3b"
+      },
+      "title": "Cuối kỳ 20252 · Câu 3b",
+      "prompt": "Để thuận tiện cho việc tổ chức xây dựng hệ thống quản lý thư viện số nhóm thực hiện dự án\nđã phân hoạch mô hình lĩnh vực thành các gói. Trong đó có gói ấn phẩm chứa lớp sách và\nlớp truyện, và gói người chứa lớp tác giả. Như chúng ta biết thông tin về sách bao gồm thông\ntin về tác giả của sách đó. Trong giới hạn thông tin được cung cấp em hãy vẽ 1 sơ đồ gói,\nlưu ý biểu diễn cả các lớp trong gói và quan hệ giữa các gói.",
+      "answer": "Đápán:\nBaremđiểm,tổng=1.5:\n+ Biểu diễn đúng các gói Ấn Phẩm và gói Người: 0.5\n+ Biểu diễn đúng các lớp nằm trong các goi: 0.5\n+ Biểu diễn đúng quan hệ phụ thuộc: 0.5\n+ -- nhầm sang quan hệ khác như merge, import, trừ 0.25.\n+ -- Sử dụng đường nét liền hoặc sai chiều mũi tên - trừ 0.25",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d03945a1911bc4b67a5c06c13a2197ca155283a25484736f616a1bab61c37aa7.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-046",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "4a"
+      },
+      "title": "Cuối kỳ 20252 · Câu 4a",
+      "prompt": "Nhóm thực hiện dự án Hệ thống quản lý thư viện đã quyết định thiết kế luồng thông điệp với\ncác tầng đệm nhằm nới lỏng phụ thuộc giữa giao diện với biểu diễn lĩnh vực và biểu diễn lĩnh\nvực với cơ sở dữ liệu. Luồng thông điệp cho 1 tình huống nhập sách diễn ra như sau:\n1. Thủ thư nhập các thông tin về sách trên giao diện nhập sách sau đó nhấn nút thêm mới.\n2. Đối tượng giao diện trực tiếp kiểm tra các ràng buộc dữ liệu, nếu dữ liệu không hợp lệ thì\nbáo lỗi dữ liệu để thủ thư tiếp tục hoàn thiện dữ liệu nhập. Chỉ chuyển sang các bước tiếp\ntheo nếu dữ liệu hợp lệ.\n3. Đối tượng điều khiển quản lý sách gửi 1 thông điệp tới 1 đối tượng ghi nhật ký để ghi lịch\nsử xử lý thông điệp thêm sách.\n4. Tiếp đến đối tượng điều khiển quản lý sách gửi 1 thông điệp yêu cầu thêm sách vào cơ sở\ndữ liệu cho đối tượng quản lý truy cập dữ liệu về sách.\n5. Đối tượng quản lý truy cập dữ liệu về sách gửi câu truy vấn thêm sách đến cơ sở dữ liệu.\n6. Cuối cùng hệ thống cần hiển thị thông báo kết quả xử lý yêu cầu thêm sách mà thủ thư đã\ngửi.\nTrong giới hạn thông tin đã cung cấp em hãy xác định các đối tượng có tương tác (bao gồm\ncả giao diện và cơ sở dữ liệu) rồi vẽ 1 sơ đồ tuần tự biểu luồng thông điệp xử lý thao tác\nnhập sách trong giới hạn thông tin được cung cấp?",
+      "answer": "Đáp án:\nBarem điểm, tổng = 2.0:\n+ Xác định và biểu diễn được các đối tượng tham gia tương tác: 0.5\n+ Biểu diễn được vòng lặp nhập và sửa lỗi nhập dữ liệu: 0.5\n+ Biểu diễn được luồng thông điệp thêm sách đi từ giao diện đến CSDL: 0.5\n+ Biểu diễn được hành động hiển thị kết quả xử lý: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/41ae95bdab5009cd5b41e2871502cfb3cb941f570232d85e91abf6306dd84d07.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ]
+    },
+    {
+      "id": "tl-11-047",
+      "chapterId": "tai-lieu-11",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20252.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Cuối kỳ 20252",
+        "number": "4b"
+      },
+      "title": "Cuối kỳ 20252 · Câu 4b",
+      "prompt": "Sau một thời gian tìm hiểu về lĩnh vực kinh doanh chuyến du lịch, bước đầu đội phát triển dự\nán đã thu thập được một số thông tin như trong mô tả.\n+ Mỗi chuyến du lịch bao gồm nhiều hoạt động được sắp xếp theo trình tự thời gian. Các hoạt\nđộng có thể là di chuyển từ 1 nơi này tới 1 nơi khác, dùng bữa, thăm quan và lưu trú. Bên cạnh\nđó chuyến du lịch bắt buộc phải có danh sách du khách tham gia.\n+ Đối với hoạt động di chuyển hệ thống cần ghi nhận thông tin về phương tiện giao thông\nđược sử dụng cho mục đích đó.\n+ Đối với hoạt động dùng bữa hệ thống cần ghi nhận thông tin về nhà hàng và thực đơn bao\ngồm các món ăn được phục vụ cho bữa ăn đó.\n+ Đối với hoạt động thăm quan hệ thống cần ghi nhận thông tin về điểm thăm quan và hướng\ndẫn viên du lịch được giao nhiệm vụ dẫn đoàn.\n+ Đối với hoạt động lưu trú hệ thống cần ghi nhận thông tin về cơ sở lưu trú được sử dụng.\nDựa trên các thông tin được cung cấp em hãy vẽ 1 sơ đồ lớp biểu diễn mô hình lĩnh vực ứng\ndụng?\nLưu ý: Trong bài mô hình hóa cấu trúc này về mặt phong cách được phép sử dụng tiếng Việt có\ndấu và dấu cách cho các định danh (tên lớp, thuộc tính, v.v..), không yêu cầu định kiểu thuộc tính;\nchưa cần xác định các trách nhiệm xử lý và giới hạn truy cập để tập trung hơn vào dữ liệu; Chú ý\nđặt tên liên kết và các cơ số được đề cập tới trong mô tả.",
+      "answer": "Đáp án:\nBarem điểm, tổng = 2.0:\n+ Biểu diễn được Chuyến Du Lịch bao gồm nhiều du khách và các hoạt động du lịch: 0.5\n+ Biểu diễn được các loại hoạt động du lịch khác nhau: 0.5\n+ Biểu diễn được các chi tiết của các loại hoạt động: 0.5\n+ Tính hợp lý trong sử dụng các loại mũi tên, ghi chú quan hệ liên kết, các cơ số: 0.5",
+      "answerMedia": [
+        {
+          "src": "/api/subjects/SystemDesign/media/b1dfb6d833df11c03e48f4c5ad8b32ccefcd46beb265e67491dc4468af147d28.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ]
+    },
+    {
+      "id": "tl-13-048",
+      "chapterId": "tai-lieu-13",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20202.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề chẵn",
+        "number": "1"
+      },
+      "title": "Đề chẵn · Câu 1",
+      "prompt": "Giả sử các tài liệu báo cáo tình huống hỗ trợ khách hàng trong một hệ thống chăm sóc\nkhách hàng có cấu trúc tương tự như sau:\nMã số: S123 Ngày tạo: 5/9/2021\nNgười gửi: Nguyễn Văn A Nhân viên tiếp nhận: Trần Văn B\nSản phẩm: Phần mềm quản lý chi tiêu cá nhân\nPhân loại: Báo cáo lỗi\nChi tiết báo cáo:\nMôi trường: Windows Vita\nMô tả lỗi: Bấm kép vào biểu tượng nhưng chương trình không khởi động được\nNguyên nhân: Xung đột với một phần mềm khác trên máy người dùng\nTrạng thái: Đang xử lý\nHãy thử xác định các lớp, các thuộc tính và tạo một mô hình hướng đối tượng bằng biểu\nđồ lớp để lưu các thông tin trong tài liệu báo cáo."
+    },
+    {
+      "id": "tl-13-049",
+      "chapterId": "tai-lieu-13",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20202.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề thi thử ngày 04/09/2021",
+        "number": "1"
+      },
+      "title": "Đề thi thử ngày 04/09/2021 · Câu 1",
+      "prompt": "Hãy phân tích ngắn gọn các nguyên tắc Lặp và tăng trưởng, nguyên tắc Dẫn dắt theo ca sử\ndụng trong Phân tích và thiết kế hướng đối tượng?"
+    },
+    {
+      "id": "tl-13-050",
+      "chapterId": "tai-lieu-13",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20202.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề thi thử ngày 04/09/2021",
+        "number": "2"
+      },
+      "title": "Đề thi thử ngày 04/09/2021 · Câu 2",
+      "prompt": "Theo em thì giai đoạn nào có tính chất quyết định tiềm năng rút ngắn thời gian thực hiện\ndự án theo mô hình song song và vì sao?"
+    },
+    {
+      "id": "tl-13-051",
+      "chapterId": "tai-lieu-13",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20202.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề thi thử ngày 04/09/2021",
+        "number": "3"
+      },
+      "title": "Đề thi thử ngày 04/09/2021 · Câu 3",
+      "prompt": "Cho một biểu đồ tuần tự như trên hình vẽ\na) Hãy mô tả bằng lời trật tự gửi các thông điệp giữa các đối tượng, mô tả rõ đối tượng gửi\nvà đối tượng nhận, và các thông điệp được gửi trong thời gian thực hiện một thông điệp\nkhác?\nb) Được biết các thông điệp là đồng bộ, hãy cho biết thứ tự hoàn thành các thông điệp?\nc) Hãy vẽ thêm 1 thông điệp đồng bộ do đối tượng a gửi đối tượng c với tên thông điệp là\nF và có 2 tham số x và y.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/023c0d20b2121d8e7b8a8a37f480e01cc98797b599b5449f9c84dfe19a840367.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ]
+    },
+    {
+      "id": "tl-14-052",
+      "chapterId": "tai-lieu-14",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "1"
+      },
+      "title": "Đề mẫu 20212 · Câu 1",
+      "prompt": "Quy trình bán hàng tại một siêu thị điện máy được mô tả như sau:\n- Khách hàng bước vào siêu thị, nhân viên tiếp tân chào đón khách và hướng dẫn khách tới khu vực cần\nmua hàng.\n- Khách hàng tham quan các gian hàng. Nhân viên bán hàng có thể cung cấp thông tin sản phẩm hoặc tư\nvấn cho khách hàng về việc lựa chọn sản phẩm khi có yêu cầu.\n- Khách hàng lựa chọn các sản phẩm muốn mua, nhân viên bán hàng trợ giúp khách hàng điền thông tin\nvào phiếu mua hàng.\n- Khi khách hàng muốn thanh toán, nhân viên bán hàng hướng dẫn khách đến quầy thanh toán cùng với\nphiếu mua hàng.\n- Tại quầy thanh toán, nhân viên thu ngân lập hóa đơn cho phiếu mua hàng khách hàng đã chọn. Nhân\nviên thu ngân có thể thu tiền theo một trong các hình thức là chuyển tiền mặt, chuyển khoản, hoặc dùng\nthẻ tín dụng. Sau khi hoàn tất thanh toán, nhân viên thu ngân in hóa đơn cho khách hàng và hướng dẫn\nkhách hàng đến kho nhận hàng.\n- Tại kho hàng, khách hàng xuất trình hóa đơn mua hàng để thủ kho xuất sản phẩm. Sau khi đã kiểm tra\nsản phẩm, khách hàng có thể lựa chọn tự mang hàng về hoặc nhờ nhân viên giao hàng đưa hàng về\nnhà. Quy trình bán hàng hoàn tất khi khách hàng đã nhận được hàng hóa như mong muốn.\n- Trong quá trình lựa chọn hàng (trước khi lập hóa đơn và thanh toán), khách hàng có thể dừng việc mua\nhàng.\n- Sau khi khách hàng đã lập hóa đơn mua hàng và thanh toán, khách hàng có thể trả lại hàng (nếu đã\nnhận hàng) trong thời gian 3 ngày nếu không ưng ý với sản phẩm.\n(2 điểm). Hãy vẽ biểu đồ hoạt động mô tả quy trình bán hàng như trên. Lưu ý vẽ đầy đủ các bước hoạt\nđộng của quy trình, phân bổ các bước hoạt động theo các luồng bơi (swinlanes) phù hợp, mô tả các đối tượng\nnghiệp vụ (thông tin) gắn liền với các hoạt động nghiệp vụ nếu có."
+    },
+    {
+      "id": "tl-14-053",
+      "chapterId": "tai-lieu-14",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "2"
+      },
+      "title": "Đề mẫu 20212 · Câu 2",
+      "prompt": "Quy trình bán hàng tại một siêu thị điện máy được mô tả như sau:\n- Khách hàng bước vào siêu thị, nhân viên tiếp tân chào đón khách và hướng dẫn khách tới khu vực cần\nmua hàng.\n- Khách hàng tham quan các gian hàng. Nhân viên bán hàng có thể cung cấp thông tin sản phẩm hoặc tư\nvấn cho khách hàng về việc lựa chọn sản phẩm khi có yêu cầu.\n- Khách hàng lựa chọn các sản phẩm muốn mua, nhân viên bán hàng trợ giúp khách hàng điền thông tin\nvào phiếu mua hàng.\n- Khi khách hàng muốn thanh toán, nhân viên bán hàng hướng dẫn khách đến quầy thanh toán cùng với\nphiếu mua hàng.\n- Tại quầy thanh toán, nhân viên thu ngân lập hóa đơn cho phiếu mua hàng khách hàng đã chọn. Nhân\nviên thu ngân có thể thu tiền theo một trong các hình thức là chuyển tiền mặt, chuyển khoản, hoặc dùng\nthẻ tín dụng. Sau khi hoàn tất thanh toán, nhân viên thu ngân in hóa đơn cho khách hàng và hướng dẫn\nkhách hàng đến kho nhận hàng.\n- Tại kho hàng, khách hàng xuất trình hóa đơn mua hàng để thủ kho xuất sản phẩm. Sau khi đã kiểm tra\nsản phẩm, khách hàng có thể lựa chọn tự mang hàng về hoặc nhờ nhân viên giao hàng đưa hàng về\nnhà. Quy trình bán hàng hoàn tất khi khách hàng đã nhận được hàng hóa như mong muốn.\n- Trong quá trình lựa chọn hàng (trước khi lập hóa đơn và thanh toán), khách hàng có thể dừng việc mua\nhàng.\n- Sau khi khách hàng đã lập hóa đơn mua hàng và thanh toán, khách hàng có thể trả lại hàng (nếu đã\nnhận hàng) trong thời gian 3 ngày nếu không ưng ý với sản phẩm.\n(2 điểm). Giả sử siêu thị có nhu cầu xây dựng một hệ thống thông tin trợ giúp cho việc bán hàng tại siêu\nthị như trên. Hãy hình dung các chức năng mà hệ thống thông tin đó sẽ cung cấp nhằm phục vụ cho các hoạt\nđộng của quy trình bán hàng. Biểu diễn các chức năng này bằng một biểu đồ ca sử dụng."
+    },
+    {
+      "id": "tl-14-054",
+      "chapterId": "tai-lieu-14",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "3"
+      },
+      "title": "Đề mẫu 20212 · Câu 3",
+      "prompt": "Quy trình bán hàng tại một siêu thị điện máy được mô tả như sau:\n- Khách hàng bước vào siêu thị, nhân viên tiếp tân chào đón khách và hướng dẫn khách tới khu vực cần\nmua hàng.\n- Khách hàng tham quan các gian hàng. Nhân viên bán hàng có thể cung cấp thông tin sản phẩm hoặc tư\nvấn cho khách hàng về việc lựa chọn sản phẩm khi có yêu cầu.\n- Khách hàng lựa chọn các sản phẩm muốn mua, nhân viên bán hàng trợ giúp khách hàng điền thông tin\nvào phiếu mua hàng.\n- Khi khách hàng muốn thanh toán, nhân viên bán hàng hướng dẫn khách đến quầy thanh toán cùng với\nphiếu mua hàng.\n- Tại quầy thanh toán, nhân viên thu ngân lập hóa đơn cho phiếu mua hàng khách hàng đã chọn. Nhân\nviên thu ngân có thể thu tiền theo một trong các hình thức là chuyển tiền mặt, chuyển khoản, hoặc dùng\nthẻ tín dụng. Sau khi hoàn tất thanh toán, nhân viên thu ngân in hóa đơn cho khách hàng và hướng dẫn\nkhách hàng đến kho nhận hàng.\n- Tại kho hàng, khách hàng xuất trình hóa đơn mua hàng để thủ kho xuất sản phẩm. Sau khi đã kiểm tra\nsản phẩm, khách hàng có thể lựa chọn tự mang hàng về hoặc nhờ nhân viên giao hàng đưa hàng về\nnhà. Quy trình bán hàng hoàn tất khi khách hàng đã nhận được hàng hóa như mong muốn.\n- Trong quá trình lựa chọn hàng (trước khi lập hóa đơn và thanh toán), khách hàng có thể dừng việc mua\nhàng.\n- Sau khi khách hàng đã lập hóa đơn mua hàng và thanh toán, khách hàng có thể trả lại hàng (nếu đã\nnhận hàng) trong thời gian 3 ngày nếu không ưng ý với sản phẩm.\n(2 điểm). Giả sử tại quầy thanh toán, việc viết hóa đơn và thanh toán được thực hiện bởi nhân viên thu\nngân với việc sử dụng chức năng thanh toán của hệ thống phần mềm như sau:\n- Nhân viên thu ngân chọn chức năng Thanh toán (sau khi đã đăng nhập vào hệ thống)\n- Hệ thống hiển thị form Viết hóa đơn\n- Nhân viên thu ngân lần lượt nhập mã các sản phẩm trong phiếu mua hàng, hệ thống hiển thị giá cho\ntừng sản phẩm và tổng giá trị hóa đơn.\n- Nhân viên thu ngân yêu cầu thanh toán theo một trong các phương thức: tiền mặt, chuyển khoản. Nếu\nthực hiện thanh toán bằng phương thức chuyển khoản, nhân viên thu ngân yêu cầu khách hàng cung\ncấp tài khoản ngân hàng, hệ thống kết nối với ngân hàng và yêu cầu chuyển khoản. Sau khi ngân hàng\nxác nhận việc chuyển khoản thành công thì quá trình thanh toán hoàn tất.\n- Sau khi việc thanh toán thành công, hệ thống hiển thị và in hóa đơn mua hàng.\n- Nhân viên giao hóa đơn cho khách hàng và kết thúc chức năng Thanh toán.\n- Các ngoại lệ:\no Nếu khách hàng từ chối thanh toán, nhân viên có thể lựa chọn bỏ qua việc thanh toán đơn hàng.\no Nếu ngân hàng không xác thực được tài khoản hoặc số dư tài khoản không đủ, nhân viên có\nthể yêu cầu khách hàng thanh toán lại bằng tiền mặt hoặc chuyển khoản (lại).\nYêu cầu: Hãy vẽ biểu đồ trình tự thể hiện sự tương tác giữa các đối tượng thuộc mô hình phân tích cho chức\nnăng/ca sử dụng Thanh toán nêu trên."
+    },
+    {
+      "id": "tl-14-055",
+      "chapterId": "tai-lieu-14",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "4"
+      },
+      "title": "Đề mẫu 20212 · Câu 4",
+      "prompt": "Quy trình bán hàng tại một siêu thị điện máy được mô tả như sau:\n- Khách hàng bước vào siêu thị, nhân viên tiếp tân chào đón khách và hướng dẫn khách tới khu vực cần\nmua hàng.\n- Khách hàng tham quan các gian hàng. Nhân viên bán hàng có thể cung cấp thông tin sản phẩm hoặc tư\nvấn cho khách hàng về việc lựa chọn sản phẩm khi có yêu cầu.\n- Khách hàng lựa chọn các sản phẩm muốn mua, nhân viên bán hàng trợ giúp khách hàng điền thông tin\nvào phiếu mua hàng.\n- Khi khách hàng muốn thanh toán, nhân viên bán hàng hướng dẫn khách đến quầy thanh toán cùng với\nphiếu mua hàng.\n- Tại quầy thanh toán, nhân viên thu ngân lập hóa đơn cho phiếu mua hàng khách hàng đã chọn. Nhân\nviên thu ngân có thể thu tiền theo một trong các hình thức là chuyển tiền mặt, chuyển khoản, hoặc dùng\nthẻ tín dụng. Sau khi hoàn tất thanh toán, nhân viên thu ngân in hóa đơn cho khách hàng và hướng dẫn\nkhách hàng đến kho nhận hàng.\n- Tại kho hàng, khách hàng xuất trình hóa đơn mua hàng để thủ kho xuất sản phẩm. Sau khi đã kiểm tra\nsản phẩm, khách hàng có thể lựa chọn tự mang hàng về hoặc nhờ nhân viên giao hàng đưa hàng về\nnhà. Quy trình bán hàng hoàn tất khi khách hàng đã nhận được hàng hóa như mong muốn.\n- Trong quá trình lựa chọn hàng (trước khi lập hóa đơn và thanh toán), khách hàng có thể dừng việc mua\nhàng.\n- Sau khi khách hàng đã lập hóa đơn mua hàng và thanh toán, khách hàng có thể trả lại hàng (nếu đã\nnhận hàng) trong thời gian 3 ngày nếu không ưng ý với sản phẩm.\n(2 điểm). Giả sử có một đối tượng đơn hàng được tạo ra từ khi khách hàng lập phiếu mua hàng chơ tới\nkhi khách hàng hoàn tất việc mua hàng (3 ngày sau khi khách hàng đã nhận được hàng). Hãy vẽ biểu đồ máy\ntrạng thái thể hiện các trạng thái và chuyển trạng thái của đối tượng đơn hàng phù hợp với mô tả của quy trình\nbán hàng nêu trên."
+    },
+    {
+      "id": "tl-14-056",
+      "chapterId": "tai-lieu-14",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20212.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề mẫu 20212",
+        "number": "5"
+      },
+      "title": "Đề mẫu 20212 · Câu 5",
+      "prompt": "Quy trình bán hàng tại một siêu thị điện máy được mô tả như sau:\n- Khách hàng bước vào siêu thị, nhân viên tiếp tân chào đón khách và hướng dẫn khách tới khu vực cần\nmua hàng.\n- Khách hàng tham quan các gian hàng. Nhân viên bán hàng có thể cung cấp thông tin sản phẩm hoặc tư\nvấn cho khách hàng về việc lựa chọn sản phẩm khi có yêu cầu.\n- Khách hàng lựa chọn các sản phẩm muốn mua, nhân viên bán hàng trợ giúp khách hàng điền thông tin\nvào phiếu mua hàng.\n- Khi khách hàng muốn thanh toán, nhân viên bán hàng hướng dẫn khách đến quầy thanh toán cùng với\nphiếu mua hàng.\n- Tại quầy thanh toán, nhân viên thu ngân lập hóa đơn cho phiếu mua hàng khách hàng đã chọn. Nhân\nviên thu ngân có thể thu tiền theo một trong các hình thức là chuyển tiền mặt, chuyển khoản, hoặc dùng\nthẻ tín dụng. Sau khi hoàn tất thanh toán, nhân viên thu ngân in hóa đơn cho khách hàng và hướng dẫn\nkhách hàng đến kho nhận hàng.\n- Tại kho hàng, khách hàng xuất trình hóa đơn mua hàng để thủ kho xuất sản phẩm. Sau khi đã kiểm tra\nsản phẩm, khách hàng có thể lựa chọn tự mang hàng về hoặc nhờ nhân viên giao hàng đưa hàng về\nnhà. Quy trình bán hàng hoàn tất khi khách hàng đã nhận được hàng hóa như mong muốn.\n- Trong quá trình lựa chọn hàng (trước khi lập hóa đơn và thanh toán), khách hàng có thể dừng việc mua\nhàng.\n- Sau khi khách hàng đã lập hóa đơn mua hàng và thanh toán, khách hàng có thể trả lại hàng (nếu đã\nnhận hàng) trong thời gian 3 ngày nếu không ưng ý với sản phẩm.\n(2 điểm). Giả sử hệ thống được xây dựng với các thành phần chính:\n- Phân hệ bán hàng phục vụ cho nhân viên bán hàng cung cấp thông tin và tư vấn cho khách hàng\n- Phân hệ thanh toán phục vụ cho nhân viên thu ngân thanh toán và viết hóa đơn cho khách hàng\n- Phân hệ quản lý kho phục vụ cho nhân viên thủ kho thực hiện giao hàng cho các hóa đơn đã thanh toán\n- Phân hệ quản lý giao hàng phục vụ cho nhân viên giao hàng vận chuyển các đơn hàng\n- Phân hệ quản lý siêu thị phục vụ cho người quản lý siêu thị theo dõi tình hình kinh doanh của siêu thị\n- Hệ thống dịch vụ nghiệp vụ và cơ sở dữ liệu trung tâm cung cấp tất cả dịch vụ nghiệp vụ cho các phân\nhệ nói trên.\nHãy tưởng tượng và vẽ một biểu đồ triển khai (deployment diagram) cho hệ thống như mô tả."
+    },
+    {
+      "id": "tl-15-057",
+      "chapterId": "tai-lieu-15",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Thi thử 20221",
+        "number": "1"
+      },
+      "title": "Thi thử 20221 · Câu 1",
+      "prompt": "Quy trình tính tiền và thanh toán ở siêu thị diễn ra như sau: Đầu tiên khách hàng\nđặt các sản phẩm lên bàn thanh toán. Sau đó nhân viên tạo hóa đơn mua hàng và lần\nlượt thêm từng sản phẩm vào đơn hàng bằng cách quét mã vạch sản phẩm. Sau khi đơn\nhàng được lập khách hàng có thể yêu cầu trả lại sản phẩm, ví dụ vì không đủ tiền thanh\ntoán tất cả sản phẩm. Trong trường hợp đó nhân viên nhận lại sản phẩm và xóa sản\nphẩm khỏi đơn hàng.\nKhách hàng có thể thanh toán bằng tiền mặt, hoặc thanh toán bằng thẻ ngân hàng, hoặc\nkết hợp cả 2 hình thức: Thanh toán 1 phần bằng tiền mặt, 1 phần bằng thẻ ngân hàng.\nThanh toán thẻ được thực hiện thông quá máy POS được kết nối với cổng dịch vụ của\nngân hàng.\nSau khi thanh toán thành công khách hàng nhận hàng và kết thúc phiên giao dịch.\nYêu cầu: Hãy mô tả các tương tác giữa tác nhân và hệ thống trong quy trình tính tiền và\nthanh toán đã nêu bằng 1 biểu đồ SSD."
+    },
+    {
+      "id": "tl-15-058",
+      "chapterId": "tai-lieu-15",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Thi thử 20221",
+        "number": "2"
+      },
+      "title": "Thi thử 20221 · Câu 2",
+      "prompt": "Giả định kịch bản phát triển hệ thống quản lý học tập và nhiệm vụ hiện tại là xây\ndựng phiên bản điện tử cho bảng điểm thi trên giấy như trong hình.\nBảng Điểm Thi môn Phân tích thiết kế hệ thống hướng đối tượng\nMã môn học: IT4380Q Học kỳ: 20202\nMã lớp học: q1223 Mã Lớp thi: 133889\nDanh sách sinh viên\n\nYêu cầu:\na) Xác định các thành phần thông tin cần lưu và có thể lưu trong hệ thống, từ đó tạo các\nđối tượng và vẽ biểu đồ đối tượng biểu diễn các thông tin đã được cung cấp.\nb) Vẽ biểu đồ lớp đủ bao quát kết quả mục a, điền tối đa các chi tiết mô tả liên kết.",
+      "tables": [
+        {
+          "columns": [
+            "STT",
+            "Họ và tên",
+            "MSSV",
+            "Điểm",
+            "Chữ ký",
+            "Ghi chú"
+          ],
+          "rows": [
+            [
+              "1",
+              "Nguyễn Văn A",
+              "2020111",
+              "10.0",
+              "ANV",
+              ""
+            ],
+            [
+              "2",
+              "Bùi Thị B",
+              "2020222",
+              "9.0",
+              "BBT",
+              ""
+            ],
+            [
+              "3",
+              "Trần Thành C",
+              "2020333",
+              "9.5",
+              "CTT",
+              ""
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tl-17-059",
+      "chapterId": "tai-lieu-17",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20241",
+        "number": "1"
+      },
+      "title": "Thi thử 20241 · Câu 1",
+      "prompt": "MaxSoft là 1 công ty chuyên phát triển và cung cấp các sản phẩm phần mềm cho các cá\nnhân và các tổ chức. Mảng hỗ trợ khách hàng của MaxSoft có khoảng 80 nhân viên hỗ trợ\nkhách hàng đã mua phần mềm của MaxSoft. Bài toán đang được đặt ra là phân tích và thiết\nkế 1 hệ thống thông tin nhằm hỗ trợ các nhân viên tư vấn khách hàng của MaxSoft. Công\nviệc tư vấn khách hàng diễn ra như trong mô tả.\nKhi có 1 cuộc gọi tới yêu cầu hỗ trợ, nhân viên điều hướng cuộc gọi sẽ tìm hiểu sơ bộ về\nmục đích cuộc gọi. Đối với những cuộc gọi nằm ngoài phạm vi hỗ trợ của bộ phận hỗ trợ\nkhách hàng, nhân viên điều hướng sẽ chuyển tiếp cuộc gọi tới đơn vị khác trong công ty (xử\nlý hóa đơn hoặc đơn hàng, v.v..). Do câu hỏi của khách hàng thường yêu cầu các hiểu biết\nchuyên sâu về sản phẩm, các nhân viên tư vấn được chia nhóm theo sản phẩm và sau khi xác\nđịnh được sản phẩm liên quan, nhân viên điều hướng chuyển tiếp cuộc gọi tới tổ tư vấn có\nchuyên môn về phần mềm mà khách hàng cần được hỗ trợ. Trong trường hợp tất cả nhân viên\ntư vấn đều đang bận, cuộc gọi được chuyển vào hàng đợi cho tới khi có nhân viên tư vấn có\nthể tiếp nhận cuộc gọi. Khi bắt đầu trả lời cuộc gọi, trước tiên nhân viên tư vấn xác định liệu\nđây có phải là lần đầu khách hàng này gọi điện về 1 vấn đề cụ thể. Nếu đúng như vậy, nhân\nviên tư vấn tạo 1 báo cáo cuộc gọi mới để lưu thông tin về vấn đề đó. Nếu không phải là lần\ngọi đầu tiên, nhân viên tư vấn hỏi khách hàng cung cấp mã số báo cáo và mở báo cáo để kiểm\ntra trạng thái xử lý vấn đề. Nếu người gọi không biết mã số báo cáo, nhân viên tư vấn sẽ hỏi\nmột số thông tin khác như tên khách hàng, phần mềm liên quan, hoặc tên của nhân viên tư\nvấn đã tiếp nhận cuộc gọi về vấn đề này trước đó để có thể tìm được tài liệu báo cáo. Nếu đã\ntìm thấy giải pháp cho vấn đề của khách hàng, nhân viên tư vấn thông báo nội dung của giải\npháp cho khách hàng, đồng thời ghi chú trên bản báo cáo là đã thông báo với khách hàng, và\nđóng báo cáo vấn đề. Nếu vẫn chưa tìm thấy giải pháp, nhân viên tư vấn sẽ ghi lại bất kỳ\nthông tin chi tiết mới nào mà khách hàng mới phát hiện. Đối với những báo cáo mới và cả\nnhững vấn đề đang được tiếp tục xử lý, nhân viên tư vấn tìm cách giải quyết vấn đề với sự hỗ\ntrợ của 1 phần mềm chuyên dụng cho phép tra cứu tìm kiếm thông tin trong các hướng dẫn sử\ndụng sản phẩm. Nếu nhân viên tư vấn tìm ra giải pháp, thì nhân viên tư vấn sẽ thông báo nó\nvới khách hàng và lưu lại trong báo cáo và đóng bản báo cáo. Hoặc ngược lại, nhân viên tư\nvấn lưu báo cáo để tiếp tục nghiên cứu và thông báo với khách hàng rằng MaxSoft sẽ gọi lại\nkhi đã tìm ra giải pháp, và nếu khách hàng phát hiện thông tin mới về vấn đề thì hãy thông\nbáo với MaxSoft, và thông báo mã số báo cáo để khách hàng lưu và sử dụng cho lần gọi tiếp\ntheo.\nBạn được giao các nhiệm vụ sau:\nVẽ 1 sơ đồ tuần tự biểu diễn công việc của nhân viên tư vấn khách hàng?"
+    },
+    {
+      "id": "tl-17-060",
+      "chapterId": "tai-lieu-17",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20241.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20241",
+        "number": "2"
+      },
+      "title": "Thi thử 20241 · Câu 2",
+      "prompt": "MaxSoft là 1 công ty chuyên phát triển và cung cấp các sản phẩm phần mềm cho các cá\nnhân và các tổ chức. Mảng hỗ trợ khách hàng của MaxSoft có khoảng 80 nhân viên hỗ trợ\nkhách hàng đã mua phần mềm của MaxSoft. Bài toán đang được đặt ra là phân tích và thiết\nkế 1 hệ thống thông tin nhằm hỗ trợ các nhân viên tư vấn khách hàng của MaxSoft. Công\nviệc tư vấn khách hàng diễn ra như trong mô tả.\nKhi có 1 cuộc gọi tới yêu cầu hỗ trợ, nhân viên điều hướng cuộc gọi sẽ tìm hiểu sơ bộ về\nmục đích cuộc gọi. Đối với những cuộc gọi nằm ngoài phạm vi hỗ trợ của bộ phận hỗ trợ\nkhách hàng, nhân viên điều hướng sẽ chuyển tiếp cuộc gọi tới đơn vị khác trong công ty (xử\nlý hóa đơn hoặc đơn hàng, v.v..). Do câu hỏi của khách hàng thường yêu cầu các hiểu biết\nchuyên sâu về sản phẩm, các nhân viên tư vấn được chia nhóm theo sản phẩm và sau khi xác\nđịnh được sản phẩm liên quan, nhân viên điều hướng chuyển tiếp cuộc gọi tới tổ tư vấn có\nchuyên môn về phần mềm mà khách hàng cần được hỗ trợ. Trong trường hợp tất cả nhân viên\ntư vấn đều đang bận, cuộc gọi được chuyển vào hàng đợi cho tới khi có nhân viên tư vấn có\nthể tiếp nhận cuộc gọi. Khi bắt đầu trả lời cuộc gọi, trước tiên nhân viên tư vấn xác định liệu\nđây có phải là lần đầu khách hàng này gọi điện về 1 vấn đề cụ thể. Nếu đúng như vậy, nhân\nviên tư vấn tạo 1 báo cáo cuộc gọi mới để lưu thông tin về vấn đề đó. Nếu không phải là lần\ngọi đầu tiên, nhân viên tư vấn hỏi khách hàng cung cấp mã số báo cáo và mở báo cáo để kiểm\ntra trạng thái xử lý vấn đề. Nếu người gọi không biết mã số báo cáo, nhân viên tư vấn sẽ hỏi\nmột số thông tin khác như tên khách hàng, phần mềm liên quan, hoặc tên của nhân viên tư\nvấn đã tiếp nhận cuộc gọi về vấn đề này trước đó để có thể tìm được tài liệu báo cáo. Nếu đã\ntìm thấy giải pháp cho vấn đề của khách hàng, nhân viên tư vấn thông báo nội dung của giải\npháp cho khách hàng, đồng thời ghi chú trên bản báo cáo là đã thông báo với khách hàng, và\nđóng báo cáo vấn đề. Nếu vẫn chưa tìm thấy giải pháp, nhân viên tư vấn sẽ ghi lại bất kỳ\nthông tin chi tiết mới nào mà khách hàng mới phát hiện. Đối với những báo cáo mới và cả\nnhững vấn đề đang được tiếp tục xử lý, nhân viên tư vấn tìm cách giải quyết vấn đề với sự hỗ\ntrợ của 1 phần mềm chuyên dụng cho phép tra cứu tìm kiếm thông tin trong các hướng dẫn sử\ndụng sản phẩm. Nếu nhân viên tư vấn tìm ra giải pháp, thì nhân viên tư vấn sẽ thông báo nó\nvới khách hàng và lưu lại trong báo cáo và đóng bản báo cáo. Hoặc ngược lại, nhân viên tư\nvấn lưu báo cáo để tiếp tục nghiên cứu và thông báo với khách hàng rằng MaxSoft sẽ gọi lại\nkhi đã tìm ra giải pháp, và nếu khách hàng phát hiện thông tin mới về vấn đề thì hãy thông\nbáo với MaxSoft, và thông báo mã số báo cáo để khách hàng lưu và sử dụng cho lần gọi tiếp\ntheo.\nBạn được giao các nhiệm vụ sau:\nVẽ 1 sơ đồ lớp biểu diễn các khái niệm trong phạm vi công việc của nhân viên tư vấn\nkhách hàng?"
+    },
+    {
+      "id": "tl-18-019",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "4"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 4 (ghép đáp án)",
+      "prompt": "Chọn mô tả đúng cho các thuộc tính trong lớp. Xác định mức truy cập và thuộc tính dẫn xuất.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6562f0beccdfa67e8d8e2bf9bde66067fd2a588f569f783b622d0d8c9d910031.webp",
+          "alt": "Trích đề gốc, trang 4"
+        }
+      ],
+      "answer": "Khách hàng: được bảo vệ. Người tạo: công khai. Tổng tiền: thuộc tính dẫn xuất. Mã Số: riêng tư."
+    },
+    {
+      "id": "tl-18-020",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "5"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 5 (ghép đáp án)",
+      "prompt": "Hãy cho biết tên của các liên kết trong sơ đồ lớp?",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/bad9257afa3762e7a7a267d93621da7dc769929d507f2696825be273a85373c6.webp",
+          "alt": "Trích đề gốc, trang 5"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/5e97bdc3f5c1633aa681b61338d270e35c48fdb554f006ace4860758d04f16df.webp",
+          "alt": "Trích đề gốc, trang 5"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/4345a642144ace7be1b3defd3ee0e0d1eb8db98b8dce4a1bf5b23163219c9231.webp",
+          "alt": "Trích đề gốc, trang 5"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/2d3a4db49d8c1a615c3cff5218b5f6309885fcc8bc969ad1264df967f67785f4.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "answer": "Theo thứ tự từ trên xuống: kết tập, hợp thành, kế thừa, triển khai."
+    },
+    {
+      "id": "tl-18-021",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "10"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 10 (điền số)",
+      "prompt": "Trong ngữ cảnh lớp Airport và sơ đồ đối tượng như hình vẽ, hãy cho biết số lượng đối tượng được trả về cho biểu thức self.departingFlights->select(duration < 6).",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/363270eb10950c09ccf41ac9455151f82e8697016d5fa5264e5c0a615b3df549.webp",
+          "alt": "Trích đề gốc, trang 12"
+        }
+      ],
+      "answer": "1 đối tượng. Từ a2, f2 có duration = 5 nên thỏa điều kiện. f4 có duration = 6 nên bị loại."
+    },
+    {
+      "id": "tl-18-022",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "1"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 1",
+      "prompt": "Sơ đồ Ca sử dụng sau có 2 lỗi quy chuẩn, em hãy sửa 2 lỗi đó và vẽ lại cho đúng quy chuẩn UML",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/98f5535cd417829e4a37c80f000388e9797bfa3fd514f5476ec58a96e9ebc6e1.webp",
+          "alt": "Trích đề gốc, trang 24"
+        }
+      ]
+    },
+    {
+      "id": "tl-18-023",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "2"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 2",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà trọ, các cơ sở kinh doanh dịch\nvụ lưu trú với du khách, hỗ trợ du khách tìm nơi lưu trú. Từ phía khách hàng, để chuẩn bị sẵn sàng cho chuyến đi xa,\nkhách hàng có thể thông qua hệ thống để tìm nơi ở phù hợp.\nKhách hàng có thể tìm phòng bằng chức năng tìm kiếm. Để tìm phòng trước tiên khách hàng điền biểu mẫu tìm phòng.\nHệ thống cần biết các thông tin cơ bản như địa điểm, số người, thời gian nhận phòng, thời gian trả phòng. Dựa trên các\nthông tin được cung cấp hệ thống phản hồi 1 danh sách các lựa chọn phù hợp gồm giới thiệu ngắn gọn và báo giá.\nSau đó khách hàng có thể lựa chọn trong các đề xuất để xem thông tin chi tiết hơn để cân nhắc quyết định đặt phòng.\nKhi chọn được phòng ưng ý nhất khách hàng tạo yêu cầu đặt phòng.\nVề phía cơ sở kinh doanh, họ cần biết các thông tin cơ bản về khách hàng như Họ và tên, năm sinh, giới tính. Để hoàn\nthành đặt phòng và đảm bảo có phòng phía cung cấp phòng yêu cầu khách hàng phải thanh toán trước 1 khoản tiền\ncọc, và khoản thanh toán này phải được thực hiện thông qua hệ thống.\nSau khi khách hàng đặt phòng, cơ sở kinh doanh đã xác nhận tiếp nhận, và khách hàng đã thanh toán tiền cọc, hệ thống\nnhận phòng và trả phòng thực tế.\nSử dụng các thông tin được cung cấp trong mô tả, hãy thực hiện mô hình hóa lĩnh vực ứng dụng bằng 1 sơ đồ lớp?"
+    },
+    {
+      "id": "tl-18-024",
+      "chapterId": "tai-lieu-18",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "3"
+      },
+      "title": "Thi thử · Kíp 3 · Câu 3",
+      "prompt": "Vẫn là kịch bản Dự án phát triển Hệ thống đặt phòng khách sạn như đã mô tả 1 phần trong câu hỏi Phân tích.\nTrong câu hỏi này, tình huống là đội dự án cần thiết kế giao diện theo 1 kịch bản sử dụng như sau:\n1. Người dùng mở trang chủ của hệ thống.\n2. Người dùng mở trang tìm kiếm phòng để tìm kiếm phòng phù hợp.\n3. Người dùng nhập các thông tin địa điểm, số lượng người, thời gian nhận phòng và thời gian trả phòng.\n4. Sau đó người dùng gửi yêu cầu và hệ thống xử lý yêu cầu.\n5. Hệ thống trả về trang kết quả tìm kiếm bao gồm danh sách các phòng phù hợp tìm được.\n6. Người dùng đọc trang kết quả và bấm vào kết quả quan tâm để xem chi tiết.\n7. Hệ thống hiển thị các thông tin chi tiết về phòng ở được chọn.\n8. Sau khi đọc các thông tin chi tiết, người dùng thay đổi ý định và quay trở lại trang tìm kiếm để thực hiện 1 yêu cầu tìm\nkiếm khác.\nYêu cầu đặt ra là các em hãy vẽ sơ đồ cấu trúc và điều hướng giao diện cho kịch bản sử dụng đã nêu?"
+    },
+    {
+      "id": "tl-19-015",
+      "chapterId": "tai-lieu-19",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          18,
+          19
+        ],
+        "section": "Tổng ôn 1",
+        "number": "1"
+      },
+      "title": "Tổng ôn 1 · Câu 1",
+      "prompt": "Sơ đồ ca sử dụng sau có 2 lỗi quy chuẩn. Em hãy sửa 2 lỗi đó và vẽ lại cho đúng quy chuẩn UML.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/3caa16f609a02d776469aaf88f5e60f008a9cd3cf80a70aa32ea50ff8bb5f9fe.webp",
+          "alt": "Trích đề gốc, trang 18"
+        }
+      ],
+      "answer": "Đổi hình chữ nhật bo góc của ca sử dụng Đặt hàng thành hình elip. Dùng đường liên kết nét liền không có đầu tam giác giữa Người bán và Xử lý đơn hàng."
+    },
+    {
+      "id": "tl-19-016",
+      "chapterId": "tai-lieu-19",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          20,
+          21
+        ],
+        "section": "Tổng ôn 1",
+        "number": "2"
+      },
+      "title": "Tổng ôn 1 · Câu 2",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà trọ, các cơ sở kinh doanh dịch vụ lưu\ntrú với du khách, hỗ trợ du khách tìm nơi lưu trú. Từ phía khách hàng, để chuẩn bị sẵn sàng cho chuyến đi xa, khách hàng có\nthể thông qua hệ thống để tìm nơi ở phù hợp.\nKhách hàng có thể tìm phòng bằng chức năng tìm kiếm. Ðể tìm phòng trước tiên khách hàng điền biểu mẫu tìm phòng. Hệ\nthống cần biết các thông tin cơ bản như địa điểm, số người, thời gian nhận phòng, thời gian trả phòng. Dựa trên các thông tin\nđược cung cấp hệ thống phản hồi 1 danh sách các lựa chọn phù hợp gồm giới thiệu ngắn gọn và báo giá.\nSau đó khách hàng có thể lựa chọn trong các đề xuất để xem thông tin chi tiết hơn để cân nhắc quyết định đặt phòng. Khi\nchọn được phòng ưng ý nhất khách hàng tạo yêu cầu đặt phòng.\nVề phía cơ sở kinh doanh, họ cần biết các thông tin cơ bản về khách hàng như Họ và tên, năm sinh, giới tính. Ðể hoàn thành\nđặt phòng và đảm bảo có phòng phía cung cấp phòng yêu cầu khách hàng phải thanh toán trước 1 khoản tiền cọc, và khoản\nthanh toán này phải được thực hiện thông qua hệ thống.\nSau khi khách hàng đặt phòng, cơ sở kinh doanh đã xác nhận tiếp nhận, và khách hàng đã thanh toán tiền cọc, hệ thống gửi\nphiếu xác nhận cho khách hàng với các nội dung chi tiết về giao dịch. Khách hàng sử dụng các thông tin trong đó để nhận\nphòng và trả phòng thực tế.\nSử dụng các thông tin được cung cấp trong mô tả, hãy thực hiện mô hình hóa lĩnh vực ứng dụng bằng 1 sơ đồ lớp?"
+    },
+    {
+      "id": "tl-19-017",
+      "chapterId": "tai-lieu-19",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf",
+        "pages": [
+          22,
+          23
+        ],
+        "section": "Tổng ôn 1",
+        "number": "3"
+      },
+      "title": "Tổng ôn 1 · Câu 3",
+      "prompt": "Vẫn là kịch bản Dự án phát triển Hệ thống đặt phòng khách sạn như đã mô tả 1 phần trong câu hỏi Phân tích.\nTrong câu hỏi này, tình huống là đội dự án cần thiết kế giao diện theo 1 kịch bản sử dụng như sau:\n1. Người dùng mở trang chủ của hệ thống.\n2. Người dùng mở trang tìm kiếm phòng để tìm kiếm phòng phù hợp.\n3. Người dùng nhập các thông tin địa điểm, số lượng người, thời gian nhận phòng và thời gian trả phòng.\n4. Sau đó người dùng gửi yêu cầu và hệ thống xử lý yêu cầu.\n5. Hệ thống trả về trang kết quả tìm kiếm bao gồm danh sách các phòng phù hợp tìm được.\n6. Người dùng đọc trang kết quả và bấm vào kết quả quan tâm để xem chi tiết.\n7. Hệ thống hiển thị các thông tin chi tiết về phòng ở được chọn.\n8. Sau khi đọc các thông tin chi tiết, người dùng thay đổi ý định và quay trở lại trang tìm kiếm để thực hiện 1 yêu cầu tìm kiếm\nkhác.\nYêu cầu đặt ra là các em hãy vẽ sơ đồ cấu trúc và điều hướng giao diện cho kịch bản sử dụng đã nêu?"
+    },
+    {
+      "id": "tl-20-064",
+      "chapterId": "tai-lieu-20",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 2.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Tổng ôn 2",
+        "number": "17"
+      },
+      "title": "Tổng ôn 2 · Câu 17",
+      "prompt": "Hãy vẽ lại sơ đồ sau bằng ứng dụng phần mềm có trên máy tính.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/49e55334b4cb6823bf7c0abfc2d43eee3c32e06d839d22b81b3ac356f76da0f8.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ]
+    },
+    {
+      "id": "tl-20-018",
+      "chapterId": "tai-lieu-20",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - tổng ôn 2.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Tổng ôn 2",
+        "number": "18"
+      },
+      "title": "Tổng ôn 2 · Câu 18",
+      "prompt": "Hệ thống đặt phòng khách sạn được xây dựng nhằm kết nối các khách sạn, nhà nghỉ, nhà trọ, các cơ sở kinh doanh dịch vụ lưu trú với du khách,\nhỗ trợ du khách tìm nơi lưu trú phù hợp. Để tìm phòng trước tiên du khách mô tả nhu cầu bằng cách điền biểu mẫu tìm phòng, cung cấp các thông\ntin cơ bản như khu vực, số người, thời điểm nhận phòng, thời điểm trả phòng. Dựa trên các thông tin được cung cấp hệ thống sẽ phản hồi 1 danh\nsách các cơ sở có khả năng đáp ứng nhu cầu cùng với nội dung giới thiệu ngắn gọn và báo giá dịch vụ.\nSau đó du khách có thể lựa chọn trong các đề xuất, để xem thông tin chi tiết hơn về phương án được đề xuất với thông tin định danh và thông tin\nliên lạc, và lựa chọn phương án phù hợp nhất để tạo yêu cầu đặt phòng.\nĐể hoàn thành đặt phòng và đảm bảo phòng sẽ được giữ cho du khách thì du khách cần thanh toán trước 1 khoản tiền cọc theo yêu cầu của phía\ncung cấp dịch vụ.\nSau khi thanh toán hệ thống gửi phiếu xác nhận cho khách hàng với đầy đủ các nội dung giao dịch. Du khách sử dụng phiếu xác nhận này để\nnhận phòng và trả phòng thực tế.\nYêu cầu:\n1. Biểu diễn mô hình lĩnh vực bằng 1 sơ đồ lớp.\n2. Hãy xác định các thành phần giao diện cần thiết cho hoạt động đặt phòng và biểu diễn lô-gic di chuyển bằng sơ đồ điều hướng."
+    }
+  ],
+  "supportingMaterial": [
+    {
+      "title": "Phiếu xuất kho mẫu",
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20232.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20232",
+        "number": "Phụ lục"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/97683e5d135e4edfa1bf8950848a7a960f8f970c05db2b5a569ec6660080f828.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ]
+    }
+  ]
+}

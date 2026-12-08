@@ -1,0 +1,2645 @@
+{
+  "id": "14804888cef5e313cf2c2276df5c47a8",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-6",
+  "mode": "chapter",
+  "updatedAt": 1796701302,
+  "submittedAt": 1796701302,
+  "total": 65,
+  "answered": 0,
+  "score": 0,
+  "gradable": 64,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-196",
+      "chapterId": "chuong-6",
+      "prompt": "Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không lựa chọn nào đúng"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng bảo trì được"
+        },
+        {
+          "id": "C",
+          "text": "Tính đúng đắn của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tính khả chuyển của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          101
+        ],
+        "section": "Quiz 0601",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-197",
+      "chapterId": "chuong-6",
+      "prompt": "Yêu cầu phi chức năng nào phù hợp với quan điểm của đội phát triển về một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sử dụng được"
+        },
+        {
+          "id": "B",
+          "text": "Tính kiểm thử được"
+        },
+        {
+          "id": "C",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "D",
+          "text": "Tính linh hoạt"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          101
+        ],
+        "section": "Quiz 0601",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0e5f777b9f863413e9c2833d2f211aee6831c6f4cbbb096bf24f918d6e40f1b0.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 101
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-198",
+      "chapterId": "chuong-6",
+      "prompt": "Xác định yêu cầu phần mềm rõ ràng đóng vai trò quan trọng trong quá trình phát triển phần mềm. Phát biểu nào sau đây là đúng nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì xác định yêu cầu phần mềm phụ thuộc vào khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Vì khách hàng hay thay đổi yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Vì đáp ứng yêu cầu phần mềm quyết định sự thành công của dự án"
+        },
+        {
+          "id": "D",
+          "text": "Vì hiểu rõ yêu cầu của phần mềm giúp đội dự án dễ dàng xây dựng giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          102
+        ],
+        "section": "Quiz 0601",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-199",
+      "chapterId": "chuong-6",
+      "prompt": "Thế nào là yêu cầu chức năng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là yêu cầu về khả năng mã nguồn phải dễ đọc dễ hiểu"
+        },
+        {
+          "id": "B",
+          "text": "Là yêu cầu về giao diện và trải nghiệm người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Là yêu cầu về hiệu năng và độ tin cậy của một hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Là yêu cầu về các tính năng của hệ thống tương tác với người dùng và các tác nhân trong hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          102
+        ],
+        "section": "Quiz 0601",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/a03a87aab7e64adcee44649dfef2bfdc1ba20dd314c2025f729fd54801c252dc.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 102
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-200",
+      "chapterId": "chuong-6",
+      "prompt": "Yêu cầu phi chức năng nào sau đây là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính kiểm thử được"
+        },
+        {
+          "id": "B",
+          "text": "Tính dễ sử dụng được"
+        },
+        {
+          "id": "C",
+          "text": "Tính tái sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tính bảo trì được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          102
+        ],
+        "section": "Quiz 0601",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-201",
+      "chapterId": "chuong-6",
+      "prompt": "Việc tìm hiểu yêu cầu của phần mềm thông qua khảo sát các hệ thống đang tồn tại nhằm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tận dụng các yêu cầu của các hệ thống đó"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích các yêu cầu dư thừa mà các hệ thống đó thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "Hiểu rõ nghiệp vụ của các yêu cầu chung và tái sử dụng các thành phần sẵn có nếu có thể"
+        },
+        {
+          "id": "D",
+          "text": "Tìm hiểu các yêu cầu của khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          104
+        ],
+        "section": "Quiz 0602",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-202",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của việc phỏng vấn khách hàng khi phân tích yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để chưng cầu ý kiến của khách hàng về giao diện của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Để yêu cầu khách hàng lựa chọn những yêu cầu cụ thể do đội dự án đưa ra"
+        },
+        {
+          "id": "C",
+          "text": "Để làm rõ các mong đợi của khách hàng đối với dự án phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Để hiểu khách hàng muốn phát triển hệ thống dựa trên nền tảng kỹ thuật nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          104
+        ],
+        "section": "Quiz 0602",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0e5f777b9f863413e9c2833d2f211aee6831c6f4cbbb096bf24f918d6e40f1b0.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 104
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-203",
+      "chapterId": "chuong-6",
+      "prompt": "Lựa chọn nào sau đây không phải là một nội dung của kỹ nghệ yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đánh giá (Validation)"
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả (Specification)"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế (Design)"
+        },
+        {
+          "id": "D",
+          "text": "Khám phá (Elicitation)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          105
+        ],
+        "section": "Quiz 0602",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-204",
+      "chapterId": "chuong-6",
+      "prompt": "Một trong các đầu ra của bước phát hiện yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảng kê (statement) các đòi hỏi và chức năng khả thi của phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Kế hoạch thực hiện dự án phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Hướng dẫn triển khai cài đặt của phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế chi tiết của phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          105
+        ],
+        "section": "Quiz 0602",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/457d675a4b0f3f1879a54999e45186a94a134258b6836d6ec76ff2fcec82ac4e.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 105
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-205",
+      "chapterId": "chuong-6",
+      "prompt": "Tiêu chí đánh giá chất lượng của hồ sơ đặc tả yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính rõ ràng, chính xác"
+        },
+        {
+          "id": "B",
+          "text": "Tính đầy đủ, hoàn thiện"
+        },
+        {
+          "id": "C",
+          "text": "Tính phù hợp"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          105
+        ],
+        "section": "Quiz 0602",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-206",
+      "chapterId": "chuong-6",
+      "prompt": "Mô hình hoá các hệ thống phức tạp là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là việc đơn giản hoá một hệ thống phức tạp bằng nhiều mô hình khác nhau, mỗi mô hình thể hiện một khía cạnh của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Là việc thể hiện các yêu cầu của một hệ thống bằng các biểu đồ"
+        },
+        {
+          "id": "C",
+          "text": "Là trực quan hoá một hệ thống theo các chiều không gian"
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng bản thiết kế của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          107
+        ],
+        "section": "Quiz 0603",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-207",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của việc sử dụng ngôn ngữ mô hình hoá UML trong quá trình mô hình hoá hệ thống phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp tương tác giữa các đối tượng tham gia dự án"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "C",
+          "text": "Giúp xây dựng tài liệu hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Giúp mô hình hoá yêu cầu phần mềm và các thành phần của hệ thống bằng một hệ thống các biểu đồ trực quan ở nhiều mức độ chi tiết khác nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          107
+        ],
+        "section": "Quiz 0603",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-208",
+      "chapterId": "chuong-6",
+      "prompt": "Các biểu đồ nào của UML thể hiện góc nhìn động của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ cộng tác"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ gói"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ thành phần và biểu đồ triển khai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          108
+        ],
+        "section": "Quiz 0603",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-209",
+      "chapterId": "chuong-6",
+      "prompt": "Biểu đồ nào giúp mô hình hoá nghiệp vụ của hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ máy trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ tuần tự"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          108
+        ],
+        "section": "Quiz 0603",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/90843a1482db47d059625df039196357333cd3979d9f3e3bc53b9bdafaafabe1.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 108
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-210",
+      "chapterId": "chuong-6",
+      "prompt": "Các biểu đồ nào của UML thể hiện góc nhìn tĩnh (static view) của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp và biểu đồ triển khai"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ cộng tác"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ máy hữu hạn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          108
+        ],
+        "section": "Quiz 0603",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-211",
+      "chapterId": "chuong-6",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Tam giác"
+        },
+        {
+          "id": "D",
+          "text": "Hình chữ nhật"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          110
+        ],
+        "section": "Quiz 0604",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-212",
+      "chapterId": "chuong-6",
+      "prompt": "Biểu đồ máy hữu hạn trạng thái mô hình hoá khía cạnh nào của hệ thống phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình hoá các trạng thái khác nhau của một đối tượng dữ liệu cụ thể trong hệ thống và các sự kiện/bộ kích hoạt dẫn tới sự chuyển trạng thái đó"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hoá sự chuyển trạng thái của các đối tượng khác nhau trong hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình hoá các ràng buộc và điều kiện dẫn tới sự chuyển trạng thái của một đối tượng dữ liệu cụ thể"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình hoá các sự kiện dẫn tới một chức năng nào đó được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          110
+        ],
+        "section": "Quiz 0604",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-213",
+      "chapterId": "chuong-6",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng triển khai được"
+        },
+        {
+          "id": "B",
+          "text": "Tính khả thi về mặt ngân sách"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả thi về mặt kỹ thuật"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          111
+        ],
+        "section": "Quiz 0604",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-214",
+      "chapterId": "chuong-6",
+      "prompt": "Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Là 1 trong 5 thành phần của mô hình DFD"
+        },
+        {
+          "id": "C",
+          "text": "Là nơi lưu trữ dữ liệu cho Hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          111
+        ],
+        "section": "Quiz 0604",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b2e43a013f5007f63f518a58543693fa497bf453907b19f020afbab82d36cf98.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 111
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-215",
+      "chapterId": "chuong-6",
+      "prompt": "Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các mục trên"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri"
+        },
+        {
+          "id": "D",
+          "text": "Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          111
+        ],
+        "section": "Quiz 0604",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-216",
+      "chapterId": "chuong-6",
+      "prompt": "Trong hình vẽ dưới đây, đâu là phát biểu đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A kế thừa mọi quan hệ từ B"
+        },
+        {
+          "id": "B",
+          "text": "A không được là abstract"
+        },
+        {
+          "id": "C",
+          "text": "B kế thừa mọi quan hệ từ A"
+        },
+        {
+          "id": "D",
+          "text": "B được gọi là base-use-case"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          113
+        ],
+        "section": "Quiz 0605",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/72209e654a15e3a3779bb94510d478f1388a1d0c4c16b1e122367728b90dfc56.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 113
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-217",
+      "chapterId": "chuong-6",
+      "prompt": "Trong hình vẽ dưới đây, đâu là phát biểu đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B luôn luôn gọi tới A"
+        },
+        {
+          "id": "B",
+          "text": "Khi thực hiện B có thể hoặc không gọi tới A"
+        },
+        {
+          "id": "C",
+          "text": "A không thể thực hiện mà không có"
+        },
+        {
+          "id": "D",
+          "text": "B mở rộng A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          114
+        ],
+        "section": "Quiz 0605",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/36e9279de0375b7ccbec5ea6dca9a8e10e9d77a6f56fed800ed322d6c55dac05.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 114
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-218",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về quan hệ association giữa một actor và usecase trong biểu đồ UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ này có thể có chiều, thể hiện chiều phụ thuộc của actor vào usecase"
+        },
+        {
+          "id": "B",
+          "text": "Đôi khi được biểu diễn bằng một đường nét đứt"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ này có thể có định lượng (cardinalities) thể hiện số lượng actor có thể tham gia vào usecase - định lượng này được ghi chú ở phía đầu của actor"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          114
+        ],
+        "section": "Quiz 0605",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-219",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): The director or his secretary are allowed to make an appointment, but nobydy else - Chỉ giám đốc và thư ký của anh ta là có thể được phép đặt hẹn ngoài ra không có người nào khác có thể.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/1d1a67575be416ee0fd6d2fe1df18efedab09252cc5ade13f627f16873104cd3.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 115
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d6ed21af07f267e8d49eb13afc87704740419aeac43698b01fb3b0d5db4acfa7.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 115
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/7692fa6572872be53cc373152e1f531f6d81164c8ed5cc28863c623bd68c8bd9.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 115
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/a51048b1b0dea48284a34c7d61bfad39406ba05e4d3ce9194542aec917cf8841.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 115
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          115
+        ],
+        "section": "Quiz 0605",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-220",
+      "chapterId": "chuong-6",
+      "prompt": "∨ Lựa chọn các kết hợp có thể có của các actor có thể thực hiện use case B. Lưu ý: ký hiệu thể hiện toán tử logic {\\bf or} và ∧ ký hiệu thể hiện toán tử logic {\\bf and}.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X (Y Y)"
+        },
+        {
+          "id": "B",
+          "text": "Y ∧"
+        },
+        {
+          "id": "C",
+          "text": "X Y"
+        },
+        {
+          "id": "D",
+          "text": "X ∧"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          116
+        ],
+        "section": "Quiz 0605",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/de90151ab11e4d79a9841bef529123282256bd3a62cda9f3276cb4526fdc62f8.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 116
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-221",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về biểu đồ hoạt động trong UML? (1) Nút chia của sơ đồ hoạt động UML2 được sử dụng để mô hình hóa các luồng song song và tạo mã thông báo cho tất cả các cạnh đi ra. (2) Nút chia là một nút thay thế cho nút quyết định và chỉ hợp lệ khi được kết hợp với nút nối. (3) Một nút ghép giúp đồng bộ hóa nhiều luồng thay thế. (4) Nút ghép hợp nhất các mã thông báo ngay khi chúng có sẵn trên tất cả các cạnh đến (5) Nút cuối cùng của hoạt động chỉ có thể được mô hình hóa một lần trong mỗi mô hình (6) Các phân vùng không được có độ sâu phân cấp nhiều hơn một.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 4"
+        },
+        {
+          "id": "B",
+          "text": "1 và 2"
+        },
+        {
+          "id": "C",
+          "text": "5 và 6"
+        },
+        {
+          "id": "D",
+          "text": "2 và 3"
+        },
+        {
+          "id": "E",
+          "text": "1, 3 và 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          117
+        ],
+        "section": "Quiz 0606",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-222",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của biểu đồ hoạt động trong mô hình hoá phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn các tương tác giữa các thành phần khác nhau trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hoá thuật toán"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn khía cạnh động trong đó tác nhân tương tác với nhau và tương tác với hệ thống phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình hoá nghiệp vụ của hệ thống phần mềm và giúp đặc tả trực quan luồng sự kiện của các ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          118
+        ],
+        "section": "Quiz 0606",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-223",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về nút quyết định trong biểu đồ hoạt động UML2?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi nút quyết định chỉ có thể biểu diễn với 1 ràng buộc hoặc điều kiện để kiểm chứng"
+        },
+        {
+          "id": "B",
+          "text": "Một nút quyết định cũng chính là một nút hoạt động của biểu đồ hoạt động tại đó có điều kiện cần phải kiểm chứng"
+        },
+        {
+          "id": "C",
+          "text": "Giúp biểu diễn các luồng khác nhau của 1 sự kiện cụ thể"
+        },
+        {
+          "id": "D",
+          "text": "Giúp phân nhánh các luồng sự kiện tuỳ theo một giá trị cụ thể của các ràng buộc tại nút quyết định"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          118
+        ],
+        "section": "Quiz 0606",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-224",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của sự phân làn trong biểu đồ hoạt động là gì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp phân biệt một cách cụ thể sự tham gia của từng thành phần khác nhau của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Giúp phân định một cách rõ ràng giữa hệ thống và các tác nhân"
+        },
+        {
+          "id": "C",
+          "text": "Giúp cấu trúc hoá biểu đồ hoạt động thành các thành phần khác nhau"
+        },
+        {
+          "id": "D",
+          "text": "Giúp trực quan hoá từng đối tượng cụ thể với các hoạt động riêng biệt"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          119
+        ],
+        "section": "Quiz 0606",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-225",
+      "chapterId": "chuong-6",
+      "prompt": "Một biểu đồ hoạt động chỉ có thể có 1 nút bắt đầu và 1 nút kết thúc",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          119
+        ],
+        "section": "Quiz 0606",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/729652392eb445cbc0a7b511b730d703328c67d1201180dc31bbc68386698460.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 119
+        },
+        {
+          "src": "/api/subjects/CNPM/media/729652392eb445cbc0a7b511b730d703328c67d1201180dc31bbc68386698460.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 119
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-226",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu không phải là quan hệ đúng giữa các ca sử dụng trong biểu đồ ca sử dụng UML2?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ liên kết giữa ca sử dụng và ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ kế thừa giữa các ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ bao gồm giữa các ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ mở rộng giữa các ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          120
+        ],
+        "section": "Quiz 0607",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-227",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là quan hệ đúng trong biểu đồ ca sử dụng của UML2?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ bao gồm giữa tác nhân và ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ liên kết giữa các ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ liên kết giữa một hoặc nhiều tác nhân với ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ kế thừa giữa tác nhân và ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          120
+        ],
+        "section": "Quiz 0607",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0e5f777b9f863413e9c2833d2f211aee6831c6f4cbbb096bf24f918d6e40f1b0.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 120
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-228",
+      "chapterId": "chuong-6",
+      "prompt": "Mỗi ca sử dụng được đặt tên bằng một danh từ",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          121
+        ],
+        "section": "Quiz 0607",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-229",
+      "chapterId": "chuong-6",
+      "prompt": "Mỗi tác nhân thể hiện một vai trò cụ thể đối với hệ thống phần mềm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          121
+        ],
+        "section": "Quiz 0607",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/6b10b3f4344dbfefd047b2a3b34e2e61c5a193f1ef39ffb52ec9a107ddbf7a88.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 121
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-230",
+      "chapterId": "chuong-6",
+      "prompt": "Mỗi ca sử dụng trong biểu đồ ca sử dụng được đặc tả chi tiết bằng nhiều luồng sự kiện chính?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          121
+        ],
+        "section": "Quiz 0607",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-231",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B có thể thực hiện Y một cách riêng biệt nhưng không thể thực hiện Z"
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Z cùng nhau"
+        },
+        {
+          "id": "C",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "D",
+          "text": "Z kế thừa từ Y, do đó kế thừa cả quan hệ của Y và được coi là một trường hợp đặc biệt của Y, do vậy có thể được thực thi bởi bất kỳ một hậu duệ (con) của . A và B là hậu duệ của X, cho nên có thể thay thế X và thực hiện ."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          123
+        ],
+        "section": "Quiz 0608",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2a5aecf9915316733081f7cecafb586ed7161c7e8555c6c62d3073707f2d8417.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 123
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-232",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z"
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Z một cách riêng biệt"
+        },
+        {
+          "id": "C",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "D",
+          "text": "A và B thực hiện Z đồng thời"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          124
+        ],
+        "section": "Quiz 0608",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/45b99e4a9cbcd57a99397feff9944b093e34d3e3a9c05c72ff2fcda34f6e3c6a.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 124
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-233",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8d5046fb6862f16fd97d9fea0c815dfa37ee5b09c10dfc4e829df7b983ac0b5f.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 125
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d25c69f0c87a44e593fca0c62ae1cf7acc58f559bb7bf83829eb76cf80993459.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 125
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f8a1bc81ddc3df8f37e5aecb8419f8706a3b5fe373efc5fc9e2fca59b1345f77.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 125
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/516a6173954ea9d89cfc7a0115a7087ccaf9d374db1744b2b52cab32fb0e6f60.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 125
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          125
+        ],
+        "section": "Quiz 0608",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-234",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): Một giáo viên thực hiện cuộc phỏng vấn cùng với sinh viên của mình, trong quá trình thực hiện điều đó, người giáo viên luôn luôn là người phải cho điểm sinh viên.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c9b342cd737cfa40bd40b27a3a354c2b9a91023b865c5e52bdab9a997bf17f08.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 126
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f8e2e8fa267ee53b33eaff604a36caed92ebcdd7a0d80486fb64638c1e6be204.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 126
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c9b342cd737cfa40bd40b27a3a354c2b9a91023b865c5e52bdab9a997bf17f08.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 126
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/aa6622e6b07a756b7ecf9f6f7262cf5dbc034ab2c4dc498bea1d62cda3c61d1d.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 126
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          126
+        ],
+        "section": "Quiz 0608",
+        "number": "4"
+      },
+      "gradable": false,
+      "gradingNote": "LMS hiển thị hai sơ đồ A và C giống hệt nhau, đồng thời dùng cùng ảnh đó làm đáp án cho câu chỉ chọn một phương án."
+    },
+    {
+      "id": "tn-09-235",
+      "chapterId": "chuong-6",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là một ví dụ cụ thể về ca sử dụng trong hệ thống quản lý thư viện ?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trả sách"
+        },
+        {
+          "id": "B",
+          "text": "Xác nhận mượn sách"
+        },
+        {
+          "id": "C",
+          "text": "Mượn sách"
+        },
+        {
+          "id": "D",
+          "text": "Lựa chọn một quyển sách để xem thông tin chi tiết"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          127
+        ],
+        "section": "Quiz 0608",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-236",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về biểu đồ hoạt động trong UML? (1) Nút chia của sơ đồ hoạt động UML2 được sử dụng để mô hình hóa các luồng song song và tạo mã thông báo cho tất cả các cạnh đi ra. (2) Nút chia là một nút thay thế cho nút quyết định và chỉ hợp lệ khi được kết hợp với nút nối. (3) Một nút ghép giúp đồng bộ hóa nhiều luồng thay thế. (4) Nút ghép hợp nhất các mã thông báo ngay khi chúng có sẵn trên tất cả các cạnh đến (5) Nút cuối cùng của hoạt động chỉ có thể được mô hình hóa một lần trong mỗi mô hình (6) Các phân vùng không được có độ sâu phân cấp nhiều hơn một.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 2"
+        },
+        {
+          "id": "B",
+          "text": "1 và 4"
+        },
+        {
+          "id": "C",
+          "text": "2 và 3"
+        },
+        {
+          "id": "D",
+          "text": "1, 3 và 4"
+        },
+        {
+          "id": "E",
+          "text": "5 và 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          128
+        ],
+        "section": "Quiz 0609",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-237",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của biểu đồ hoạt động trong mô hình hoá phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn khía cạnh động trong đó tác nhân tương tác với nhau và tương tác với hệ thống phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình hoá thuật toán"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn các tương tác giữa các thành phần khác nhau trong hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình hoá nghiệp vụ của hệ thống phần mềm và giúp đặc tả trực quan luồng sự kiện của các ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          129
+        ],
+        "section": "Quiz 0609",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-238",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về nút quyết định trong biểu đồ hoạt động UML2?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi nút quyết định chỉ có thể biểu diễn với 1 ràng buộc hoặc điều kiện để kiểm chứng"
+        },
+        {
+          "id": "B",
+          "text": "Một nút quyết định cũng chính là một nút hoạt động của biểu đồ hoạt động tại đó có điều kiện cần phải kiểm chứng"
+        },
+        {
+          "id": "C",
+          "text": "Giúp biểu diễn các luồng khác nhau của 1 sự kiện cụ thể"
+        },
+        {
+          "id": "D",
+          "text": "Giúp phân nhánh các luồng sự kiện tuỳ theo một giá trị cụ thể của các ràng buộc tại nút quyết định"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          129
+        ],
+        "section": "Quiz 0609",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-239",
+      "chapterId": "chuong-6",
+      "prompt": "Mục đích của sự phân làn trong biểu đồ hoạt động là gì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp phân định một cách rõ ràng giữa hệ thống và các tác nhân"
+        },
+        {
+          "id": "B",
+          "text": "Giúp trực quan hoá từng đối tượng cụ thể với các hoạt động riêng biệt"
+        },
+        {
+          "id": "C",
+          "text": "Giúp cấu trúc hoá biểu đồ hoạt động thành các thành phần khác nhau"
+        },
+        {
+          "id": "D",
+          "text": "Giúp phân biệt một cách cụ thể sự tham gia của từng thành phần khác nhau của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          129
+        ],
+        "section": "Quiz 0609",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-240",
+      "chapterId": "chuong-6",
+      "prompt": "Một biểu đồ hoạt động chỉ có thể có 1 nút bắt đầu và 1 nút kết thúc",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          130
+        ],
+        "section": "Quiz 0609",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-241",
+      "chapterId": "chuong-6",
+      "prompt": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "C",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "D",
+          "text": "Tam giác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          131
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-242",
+      "chapterId": "chuong-6",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng triển khai được"
+        },
+        {
+          "id": "B",
+          "text": "Tính khả thi về mặt kỹ thuật"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các đáp án đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Tính khả thi về mặt ngân sách"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          131
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-243",
+      "chapterId": "chuong-6",
+      "prompt": "Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng bảo trì được"
+        },
+        {
+          "id": "B",
+          "text": "Không lựa chọn nào đúng"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả chuyển của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tính đúng đắn của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          132
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-244",
+      "chapterId": "chuong-6",
+      "prompt": "Yêu cầu phi chức năng nào phù hợp với quan điểm của đội phát triển về một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sử dụng được"
+        },
+        {
+          "id": "B",
+          "text": "Tính kiểm thử được"
+        },
+        {
+          "id": "C",
+          "text": "Tính linh hoạt"
+        },
+        {
+          "id": "D",
+          "text": "Tính sẵn có"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          132
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-245",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các bên liên quan trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "C",
+          "text": "Thu thập các yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Liệt kê các yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          132
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-246",
+      "chapterId": "chuong-6",
+      "prompt": "Một trong các đầu ra của bước phát hiện yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảng kê (statement) các đòi hỏi và chức năng khả thi của phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Kế hoạch thực hiện dự án phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Hướng dẫn triển khai cài đặt của phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế chi tiết của phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          133
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-247",
+      "chapterId": "chuong-6",
+      "prompt": "Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các mục trên"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          133
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-248",
+      "chapterId": "chuong-6",
+      "prompt": "Trong sơ đồ use-case của UML, một usecase A bao gồm (includes) một usecase B có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hành vi của A luôn phải được chèn vào hành vi của B"
+        },
+        {
+          "id": "B",
+          "text": "Hành vi của B luôn phải được chèn vào hành vi của A"
+        },
+        {
+          "id": "C",
+          "text": "B không thể được thực hiện mà không có A"
+        },
+        {
+          "id": "D",
+          "text": "B được thực hiện đầu tiên sau đó A sẽ được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          133
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-249",
+      "chapterId": "chuong-6",
+      "prompt": "Trong sơ đồ use-case của UML, mối quan hệ tổng quát hoá (generalization relationship) giữa usecase A và usecase B (được hiểu là B là một trường hợp đặc biệt của A) có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B kế thừa tất cả các mối quan hệ từ A"
+        },
+        {
+          "id": "B",
+          "text": "A không được trừu tượng"
+        },
+        {
+          "id": "C",
+          "text": "B có thể được thực thi thay vì A"
+        },
+        {
+          "id": "D",
+          "text": "A kế thừa tất cả các mối quan hệ từ B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          134
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-250",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d25c69f0c87a44e593fca0c62ae1cf7acc58f559bb7bf83829eb76cf80993459.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 135
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/52a3f50bbb2c8e40428a860f6291c80840a60e9b25abe876d5cdae3464bcc1e3.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 135
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f8a1bc81ddc3df8f37e5aecb8419f8706a3b5fe373efc5fc9e2fca59b1345f77.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 135
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8d5046fb6862f16fd97d9fea0c815dfa37ee5b09c10dfc4e829df7b983ac0b5f.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 135
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          135
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-251",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): A teacher is conducting the interview with her student, in the course of that the teacher always has to grade the student - Một giáo viên thực hiện cuộc phỏng vấn cùng với sinh viên của mình, trong quá trình thực hiện điều đó, người giáo viên luôn luôn là người phải cho điểm sinh viên.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/2f9f10545fe838dae909121db00e265ae2032b25924446a668563c99505c0e77.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 136
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c9b342cd737cfa40bd40b27a3a354c2b9a91023b865c5e52bdab9a997bf17f08.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 136
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d0ff06e99003b41d46bf83581935f424ffd3626dc1644ceb3ef4948d5ecaca94.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 136
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/0596a22531edbe984419a7a56f56cc7638695e8b3b793381d0458f54e6502869.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 136
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          136
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-252",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B thực hiện Z đồng thời"
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z"
+        },
+        {
+          "id": "C",
+          "text": "A và B có thể thực hiện Z một cách riêng biệt"
+        },
+        {
+          "id": "D",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          137
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/45b99e4a9cbcd57a99397feff9944b093e34d3e3a9c05c72ff2fcda34f6e3c6a.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 137
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-253",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Z kế thừa từ Y, do đó kế thừa cả quan hệ của Y và được coi là một trường hợp đặc biệt của Y, do vậy có thể được thực thi bởi bất kỳ một hậu duệ (con) của . A và B là hậu duệ của X, cho nên có thể thay thế X và thực hiện ."
+        },
+        {
+          "id": "B",
+          "text": "A và B có thể thực hiện Y một cách riêng biệt nhưng không thể thực hiện Z"
+        },
+        {
+          "id": "C",
+          "text": "A và B cùng thực hiện Y cùng nhau"
+        },
+        {
+          "id": "D",
+          "text": "A và B có thể thực hiện Z cùng nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          137
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "13"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2a5aecf9915316733081f7cecafb586ed7161c7e8555c6c62d3073707f2d8417.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 137
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-254",
+      "chapterId": "chuong-6",
+      "prompt": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): The director or his secretary are allowed to make an appointment, but nobydy else - Chỉ giám đốc và thư ký của anh ta là có thể được phép đặt hẹn ngoài ra không có người nào khác có thể.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/1d1a67575be416ee0fd6d2fe1df18efedab09252cc5ade13f627f16873104cd3.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 138
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/7bc8ae9f2f62eda2b88ecb444bba397e38e6f8e55f30507a15a3245ac75a82b3.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 138
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c05af1709de2943e8d9f70bea8f92490bf4447c053d15c1e459b93a6bdab2189.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 138
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d6ed21af07f267e8d49eb13afc87704740419aeac43698b01fb3b0d5db4acfa7.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 138
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          138
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-255",
+      "chapterId": "chuong-6",
+      "prompt": "∨ Lựa chọn các kết hợp có thể có của các actor có thể thực hiện use case B. Lưu ý: ký hiệu thể hiện toán tử logic {\\bf or} và ∧ ký hiệu thể hiện toán tử logic {\\bf and}.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X Y"
+        },
+        {
+          "id": "B",
+          "text": "X ∨ ∧"
+        },
+        {
+          "id": "C",
+          "text": "X (Y Y)"
+        },
+        {
+          "id": "D",
+          "text": "Y ∧"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          139
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "15"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/de90151ab11e4d79a9841bef529123282256bd3a62cda9f3276cb4526fdc62f8.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 139
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-256",
+      "chapterId": "chuong-6",
+      "prompt": "∨ Lựa chọn các kết hợp có thể có của các actor có thể thực hiện use case B. Lưu ý: ký hiệu thể hiện toán tử logic {\\bf or} và ∧ ký hiệu thể hiện toán tử logic {\\bf and}.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X ∨"
+        },
+        {
+          "id": "B",
+          "text": "X Y"
+        },
+        {
+          "id": "C",
+          "text": "Y ∧"
+        },
+        {
+          "id": "D",
+          "text": "X Y ∧"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          140
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "16"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b0d711a18fce1672918778a685821159aa030a6606b5f6c936985bdc388a8f16.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 140
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-257",
+      "chapterId": "chuong-6",
+      "prompt": "Actor T có thể thực hiện use-case nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "J"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          141
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "17"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/86c6e1dcc84ccf92f57eb8391be85eeb1758653e2e80e496144f825a70fafb6b.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 141
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-258",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B kế thừa mọi quan hệ từ A"
+        },
+        {
+          "id": "B",
+          "text": "B được gọi là base-use-case"
+        },
+        {
+          "id": "C",
+          "text": "A không được là abstract"
+        },
+        {
+          "id": "D",
+          "text": "A kế thừa mọi quan hệ từ B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          141
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/03263fc11e78ae431926ba4419e3d12aa17396a78b5cecd875b2e6a0655dd6bd.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 141
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-259",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B luôn luôn gọi tới A"
+        },
+        {
+          "id": "B",
+          "text": "Khi thực hiện B có thể hoặc không gọi tới A"
+        },
+        {
+          "id": "C",
+          "text": "A không thể thực hiện mà không có"
+        },
+        {
+          "id": "D",
+          "text": "B mở rộng A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          142
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/c763f0511d50c3150e0e857ba301eb17fd9f0c3d1312dc782480b2259a695bea.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 142
+        },
+        {
+          "src": "/api/subjects/CNPM/media/36e9279de0375b7ccbec5ea6dca9a8e10e9d77a6f56fed800ed322d6c55dac05.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 142
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-260",
+      "chapterId": "chuong-6",
+      "prompt": "Đâu là phát biểu đúng về quan hệ association giữa một actor và usecase trong biểu đồ UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ này có thể có chiều, thể hiện chiều phụ thuộc của actor vào usecase"
+        },
+        {
+          "id": "B",
+          "text": "Đôi khi được biểu diễn bằng một đường nét đứt"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ này có thể có định lượng (cardinalities) thể hiện số lượng actor có thể tham gia vào usecase - định lượng này được ghi chú ở phía đầu của actor"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          142
+        ],
+        "section": "Quiz Kết thúc chương 6",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-196": [
+      "A"
+    ],
+    "tn-09-197": [
+      "B"
+    ],
+    "tn-09-198": [
+      "C"
+    ],
+    "tn-09-199": [
+      "D"
+    ],
+    "tn-09-200": [
+      "B"
+    ],
+    "tn-09-201": [
+      "C"
+    ],
+    "tn-09-202": [
+      "C"
+    ],
+    "tn-09-203": [
+      "C"
+    ],
+    "tn-09-204": [
+      "A"
+    ],
+    "tn-09-205": [
+      "D"
+    ],
+    "tn-09-206": [
+      "A"
+    ],
+    "tn-09-207": [
+      "B"
+    ],
+    "tn-09-208": [
+      "B"
+    ],
+    "tn-09-209": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-09-210": [
+      "B"
+    ],
+    "tn-09-211": [
+      "A"
+    ],
+    "tn-09-212": [
+      "A"
+    ],
+    "tn-09-213": [
+      "D"
+    ],
+    "tn-09-214": [
+      "A"
+    ],
+    "tn-09-215": [
+      "C"
+    ],
+    "tn-09-216": [
+      "C"
+    ],
+    "tn-09-217": [
+      "B"
+    ],
+    "tn-09-218": [
+      "C"
+    ],
+    "tn-09-219": [
+      "A"
+    ],
+    "tn-09-220": [
+      "C"
+    ],
+    "tn-09-221": [
+      "A"
+    ],
+    "tn-09-222": [
+      "D"
+    ],
+    "tn-09-223": [
+      "B",
+      "D"
+    ],
+    "tn-09-224": [
+      "D"
+    ],
+    "tn-09-225": [
+      "B"
+    ],
+    "tn-09-226": [
+      "A"
+    ],
+    "tn-09-227": [
+      "C"
+    ],
+    "tn-09-228": [
+      "B"
+    ],
+    "tn-09-229": [
+      "A"
+    ],
+    "tn-09-230": [
+      "B"
+    ],
+    "tn-09-231": [
+      "D"
+    ],
+    "tn-09-232": [
+      "B"
+    ],
+    "tn-09-233": [
+      "C"
+    ],
+    "tn-09-235": [
+      "A",
+      "C"
+    ],
+    "tn-09-236": [
+      "B"
+    ],
+    "tn-09-237": [
+      "D"
+    ],
+    "tn-09-238": [
+      "B",
+      "D"
+    ],
+    "tn-09-239": [
+      "B"
+    ],
+    "tn-09-240": [
+      "B"
+    ],
+    "tn-09-241": [
+      "A"
+    ],
+    "tn-09-242": [
+      "C"
+    ],
+    "tn-09-243": [
+      "B"
+    ],
+    "tn-09-244": [
+      "B"
+    ],
+    "tn-09-245": [
+      "A"
+    ],
+    "tn-09-246": [
+      "A"
+    ],
+    "tn-09-247": [
+      "D"
+    ],
+    "tn-09-248": [
+      "C"
+    ],
+    "tn-09-249": [
+      "A"
+    ],
+    "tn-09-250": [
+      "C"
+    ],
+    "tn-09-251": [
+      "D"
+    ],
+    "tn-09-252": [
+      "C"
+    ],
+    "tn-09-253": [
+      "A"
+    ],
+    "tn-09-254": [
+      "A"
+    ],
+    "tn-09-255": [
+      "A"
+    ],
+    "tn-09-256": [
+      "B",
+      "D"
+    ],
+    "tn-09-257": [
+      "A"
+    ],
+    "tn-09-258": [
+      "A"
+    ],
+    "tn-09-259": [
+      "B"
+    ],
+    "tn-09-260": [
+      "C"
+    ]
+  }
+}

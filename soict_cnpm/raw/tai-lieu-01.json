@@ -1,0 +1,1461 @@
+{
+  "id": "0bed85378aaf0216fec501777a91f511",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-01",
+  "mode": "chapter",
+  "updatedAt": 1796701383,
+  "submittedAt": 1796701383,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-01-001",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia."
+        },
+        {
+          "id": "B",
+          "text": "Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình."
+        },
+        {
+          "id": "C",
+          "text": "Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm."
+        },
+        {
+          "id": "D",
+          "text": "Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-002",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hệ thống → Kiểm thử tích hợp → Kiểm thử đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử hệ thống → Kiểm thử đơn vị → Kiểm thử tích hợp"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử đơn vị → Kiểm thử tích hợp → Kiểm thử hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử đơn vị → Kiểm thử hệ thống → Kiểm thử tích hợp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-003",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng giải pháp cho vấn đề."
+        },
+        {
+          "id": "B",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng một hệ thống thực thi được dựa vào thiết kế."
+        },
+        {
+          "id": "D",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-004",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Mô tả nào phù hợp nhất với mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lâp trình, kiểm thử."
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào xây dựng các tài liệu trong tiến trình phát triển."
+        },
+        {
+          "id": "C",
+          "text": "Nhấn mạnh đặc điểm toán học của yêu cầu."
+        },
+        {
+          "id": "D",
+          "text": "Dễ dàng thích nghi với các thay đổi xảy ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-005",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm."
+        },
+        {
+          "id": "B",
+          "text": "Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này."
+        },
+        {
+          "id": "C",
+          "text": "Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Tấ t cả các phương án đều đúng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-006",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng liên lạc với nhau thông qua các biến dùng chung."
+        },
+        {
+          "id": "B",
+          "text": "Các đối tượng liên lạc với nhau thông qua trao đổi thông báo."
+        },
+        {
+          "id": "C",
+          "text": "Các đối tượng độc lập với nhau và không liên lạc."
+        },
+        {
+          "id": "D",
+          "text": "Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề 1",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-007",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Các dự án phần mềm có đặc trưng nào cơ bản nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người quản lý không cần chuyên môn."
+        },
+        {
+          "id": "B",
+          "text": "Các thành viên trong đội dự án phải có cùng ý tưởng."
+        },
+        {
+          "id": "C",
+          "text": "Rất khó tiêu tiền nên thường không giải ngân được."
+        },
+        {
+          "id": "D",
+          "text": "Phức tạp và sản phẩm ít hữu hình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-008",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào là phù hợp nhất cho usecases?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả sự biến đổi trạng thái của hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn."
+        },
+        {
+          "id": "C",
+          "text": "Tậ p hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân."
+        },
+        {
+          "id": "D",
+          "text": "Mô tả về môi trường kĩ thuật của hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-009",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kết thúc với việc xuất xưởng sản phẩm phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Nhiều hỗn độn hơn với mô hình gia tăng"
+        },
+        {
+          "id": "C",
+          "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ phù hợp cho thiết kế phần cứng máy tính"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-010",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi (Scope of Software)"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu tham chiếu (References)"
+        },
+        {
+          "id": "C",
+          "text": "Thành phần cấu hình (Configuration Item)"
+        },
+        {
+          "id": "D",
+          "text": "Cấ u hình cơ bản (Baseline)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-011",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các lớp con nên được thiết kế để thay thế được các lớp cha."
+        },
+        {
+          "id": "B",
+          "text": "Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau."
+        },
+        {
+          "id": "C",
+          "text": "Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát."
+        },
+        {
+          "id": "D",
+          "text": "Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-012",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý thay đổi (Change Control)"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản (Version Control)"
+        },
+        {
+          "id": "C",
+          "text": "SCIs"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-013",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các thành phần cấu hình"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý nhánh phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-014",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý cấu hình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-015",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục"
+        },
+        {
+          "id": "B",
+          "text": "Ưu điểm là biểu diễn được luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế cấu trúc tuân theo biểu đồ cấu trúc"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-016",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đâu là giải pháp cho thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình đặc tả theo sơ đồ luồng dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Các thủ tục được thể hiện dưới dạng các bubbles"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục"
+        },
+        {
+          "id": "D",
+          "text": "Nhấn mạnh vào phân rã các thủ tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-017",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Chương trình được xem như là một tập hợp các đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-018",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Thiết kế phần mềm là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một hoạt động phải chịu các ràng buộc"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ định bản chất và thành phần của sản phẩm phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Đáp ứng nhu cầu và mong đợi của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-019",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đâu là các loại yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "B",
+          "text": "Độ tin cậy"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-020",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả chuyển"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "D",
+          "text": "Cả tính khả chuyển và khả năng bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề 1",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-021",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Mô tả nào phù hợp nhất với mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào xây dựng các tài liệu trong tiến trình phát triển."
+        },
+        {
+          "id": "B",
+          "text": "Nhấn mạnh đặc điểm toán học của yêu cầu."
+        },
+        {
+          "id": "C",
+          "text": "Công việc được thực hiện theo trình tự: lập kế hoạch cơ bản, thiết kế ngoài, thiết kế trong, thiết kế chương trình, lâp trình, kiểm thử."
+        },
+        {
+          "id": "D",
+          "text": "Dễ dàng thích nghi với các thay đổi xảy ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-022",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đáp án nào sau đây không đại diện cho thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thủ tục trong thiết kế cấu trúc được phân rã dưới dạng các lớp và đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Chương trình được xem như là một tập hợp các đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn bằng các biểu đồ lớp cho biết một chương trình tạo ra từ những lớp nào và quan hệ giữa chúng"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp hướng đối tượng kết hợp cả phương pháp hướng cấu trúc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-023",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Thành phần của một kế hoạch quản lý cấu hình cho phép thiết lập phạm vi và hướng dẫn cho phiên bản hiện tại của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi (Scope of Software)"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu tham chiếu (References)"
+        },
+        {
+          "id": "C",
+          "text": "Thành phần cấu hình (Configuration Item)"
+        },
+        {
+          "id": "D",
+          "text": "Cấu hình cơ bản (Baseline)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-024",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đâu là các loại yêu cầu phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "B",
+          "text": "Độ tin cậy"
+        },
+        {
+          "id": "C",
+          "text": "Tính khả dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-025",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Điều gì kết hợp các thủ tục và công cụ để quản lý các phiên bản khác nhau của các đối tượng cấu hình được tạo ra trong quy trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý thay đổi (Change Control)"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản (Version Control)"
+        },
+        {
+          "id": "C",
+          "text": "SCIs"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-026",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Các dự án phần mềm có đặc trưng nào cơ bản nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thành viên trong đội dự án phải có cùng ý tưởng."
+        },
+        {
+          "id": "B",
+          "text": "Phức tạp và sản phẩm ít hữu hình."
+        },
+        {
+          "id": "C",
+          "text": "Rất khó tiêu tiền nên thường không giải ngân được."
+        },
+        {
+          "id": "D",
+          "text": "Người quản lý không cần chuyên môn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-027",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong quá trình phát triển phần mềm, giai đoạn thiết kế phần mềm có nghĩa là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng một hệ thống thực thi được dựa vào thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Thẩm định lại tính đúng đắn của giải pháp theo yêu cầu ban đầu đã đặt ra."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng giải pháp cho vấn đề."
+        },
+        {
+          "id": "D",
+          "text": "Nhận biết vấn đề, bài toán thực tế, các yêu cầu mà người dùng đặt ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-028",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Thiết kế phần mềm là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một hoạt động phải chịu các ràng buộc"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ định bản chất và thành phần của sản phẩm phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Đáp ứng nhu cầu và mong đợi của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những đáp án trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-029",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào phù hợp với mô hình phát triển phần mềm xoắn ốc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp"
+        },
+        {
+          "id": "B",
+          "text": "Nhiều hỗn độn hơn với mô hình gia tăng"
+        },
+        {
+          "id": "C",
+          "text": "Kết thúc với việc xuất xưởng sản phẩm phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ phù hợp cho thiết kế phần cứng máy tính"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề 2",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-030",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Các yêu cầu phần mềm nhìn từ quan điểm của người phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả chuyển"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Tính sẵn có"
+        },
+        {
+          "id": "D",
+          "text": "Cả tính khả chuyển và khả năng bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Đề 2",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-031",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào dưới đây mô tả phù hợp nhất cho nguyên lý mở-đóng (OCP) trong các nguyên lý thiết kế cơ bản ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiều giao diện con cụ thể thì tốt hơn một giao diện lớn tổng quát."
+        },
+        {
+          "id": "B",
+          "text": "Một mô-đun (thành phần) nên được thiết kế thuận tiện cho việc mở rộng nhưng nên đóng cho việc hiệu chỉnh."
+        },
+        {
+          "id": "C",
+          "text": "Các lớp không được tái sử dụng cùng nhau thì không nên nhóm lại với nhau."
+        },
+        {
+          "id": "D",
+          "text": "Các lớp con nên được thiết kế để thay thế được các lớp cha."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-032",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đáp án nào trong các đáp án sau không phải là một nhiệm cụ của quản lý cấu hình phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định các thành phần cấu hình"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý nhánh phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-033",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Việc kết hợp các mã nguồn chương trình, thư viện và dữ liệu, biên dịch sau đó liên kết để tạo ra một hệ thống thực thi được là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phiên bản bàn giao"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý cấu hình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-034",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Lựa chọn nào sau đây là giải thích phù hợp nhất với mô hình thác nước “WaterFall Model”?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một sản phẩm thực nghiệm được sinh ra, và việc kiểm tra các đặc tả yêu cầu và ước lượng được thực hiện trong giai đoạn sớm."
+        },
+        {
+          "id": "B",
+          "text": "Ứng dụng được chia ra thành các đơn vị nhỏ. Sau đó từng đơn vị trong chúng được thiết kế và lập trình tuần tự cái nọ tiếp cái kia."
+        },
+        {
+          "id": "C",
+          "text": "Thời gian phát triển được rút ngắn bởi sự tham gia của người dùng, bằng việc phát triển với ít kĩ sư hơn và bằng việc dùng có hiệu quả các công cụ phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Việc phát triển hệ thống sẽ được làm theo thứ tự các pha trong tiến trình phần mềm, không quay trở lại công việc ở pha trước của tiến trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-035",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Điều gì trong các điều sau là phát biểu không đúng về thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế cấu trúc tập trung vào việc phân rã các thủ tục"
+        },
+        {
+          "id": "B",
+          "text": "Ưu điểm là biểu diễn được luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế cấu trúc tuân theo biểu đồ cấu trúc"
+        },
+        {
+          "id": "D",
+          "text": "Không có đáp án nào sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-036",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Lý do khiến nhóm phát triển phần mềm nên tạo nguyên mẫu (prototype)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo nguyên mẫu dùng làm bản kiểm thử cho phần mềm sau này."
+        },
+        {
+          "id": "B",
+          "text": "Tạo nguyên mẫu làm sơ sở cho việc viết đặc tả cho sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "Tạo nguyên mẫu giúp hạ thấp chi phí sửa lỗi."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các phương án đều đúng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-037",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong các tính chất sau, tính chất nào là đặc trưng của thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các đối tượng liên lạc với nhau thông qua trao đổi thông báo."
+        },
+        {
+          "id": "B",
+          "text": "Các đối tượng độc lập với nhau và không liên lạc."
+        },
+        {
+          "id": "C",
+          "text": "Các đối tượng liên lạc với nhau thông qua các biến dùng chung."
+        },
+        {
+          "id": "D",
+          "text": "Các đối tượng chia sẻ với nhau thông qua trạng thái hệ thống tập trung."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-038",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Đâu là giải pháp cho thiết kế cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình đặc tả theo sơ đồ luồng dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Các thủ tục được thể hiện dưới dạng các bubbles"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình đặc tả là biểu đồ cấu trúc hiển thị phân cấp gọi và phân luồng dữ liệu đến và đi của các thủ tục"
+        },
+        {
+          "id": "D",
+          "text": "Nhấn mạnh vào phân rã các thủ tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-039",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Phát biểu nào là phù hợp nhất cho usecases?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu được phát triển để xác định yêu cầu tốt hơn."
+        },
+        {
+          "id": "B",
+          "text": "Tập hợp các kịch bản mô tả việc sử dụng hệ thống dưới góc nhìn của tác nhân."
+        },
+        {
+          "id": "C",
+          "text": "Mô tả sự biến đổi trạng thái của hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Mô tả về môi trường kĩ thuật của hệ thống."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-01-040",
+      "chapterId": "tai-lieu-01",
+      "prompt": "Trong các giai đoạn phát triển phần mềm, thứ tự kiểm thử nào sau đây phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hệ thống → Kiểm thử đơn vị → Kiểm thử tích hợp"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử đơn vị → Kiểm thử tích hợp → Kiểm thử hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hệ thống → Kiểm thử tích hợp → Kiểm thử đơn vị"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử đơn vị → Kiểm thử hệ thống → Kiểm thử tích hợp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20191.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề 2",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-01-001": [
+      "B"
+    ],
+    "tn-01-002": [
+      "C"
+    ],
+    "tn-01-003": [
+      "D"
+    ],
+    "tn-01-004": [
+      "D"
+    ],
+    "tn-01-005": [
+      "D"
+    ],
+    "tn-01-006": [
+      "B"
+    ],
+    "tn-01-007": [
+      "D"
+    ],
+    "tn-01-008": [
+      "C"
+    ],
+    "tn-01-009": [
+      "C"
+    ],
+    "tn-01-010": [
+      "D"
+    ],
+    "tn-01-011": [
+      "D"
+    ],
+    "tn-01-012": [
+      "B"
+    ],
+    "tn-01-013": [
+      "B"
+    ],
+    "tn-01-014": [
+      "A"
+    ],
+    "tn-01-015": [
+      "B"
+    ],
+    "tn-01-016": [
+      "C"
+    ],
+    "tn-01-017": [
+      "A"
+    ],
+    "tn-01-018": [
+      "D"
+    ],
+    "tn-01-019": [
+      "D"
+    ],
+    "tn-01-020": [
+      "D"
+    ],
+    "tn-01-021": [
+      "D"
+    ],
+    "tn-01-022": [
+      "A"
+    ],
+    "tn-01-023": [
+      "D"
+    ],
+    "tn-01-024": [
+      "D"
+    ],
+    "tn-01-025": [
+      "B"
+    ],
+    "tn-01-026": [
+      "B"
+    ],
+    "tn-01-027": [
+      "C"
+    ],
+    "tn-01-028": [
+      "D"
+    ],
+    "tn-01-029": [
+      "A"
+    ],
+    "tn-01-030": [
+      "D"
+    ],
+    "tn-01-031": [
+      "B"
+    ],
+    "tn-01-032": [
+      "B"
+    ],
+    "tn-01-033": [
+      "A"
+    ],
+    "tn-01-034": [
+      "D"
+    ],
+    "tn-01-035": [
+      "B"
+    ],
+    "tn-01-036": [
+      "D"
+    ],
+    "tn-01-037": [
+      "A"
+    ],
+    "tn-01-038": [
+      "C"
+    ],
+    "tn-01-039": [
+      "B"
+    ],
+    "tn-01-040": [
+      "B"
+    ]
+  }
+}

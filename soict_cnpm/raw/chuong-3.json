@@ -1,0 +1,1434 @@
+{
+  "id": "16e21f000f99c799bf2d292a1c2a8554",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-3",
+  "mode": "chapter",
+  "updatedAt": 1796701271,
+  "submittedAt": 1796701271,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-076",
+      "chapterId": "chuong-3",
+      "prompt": "Đâu là lý do để chuyển sang phương pháp Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có tính linh hoạt và khả năng thích ứng cao hơn"
+        },
+        {
+          "id": "B",
+          "text": "Trao quyền cho nhóm và ít trách nhiệm quản lý trách nhiệm"
+        },
+        {
+          "id": "C",
+          "text": "Có khả năng thích ứng và luân chuyển nhóm tốt hơn"
+        },
+        {
+          "id": "D",
+          "text": "Có sự linh hoạt hơn và luân chuyển nhóm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Quiz 0301",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-077",
+      "chapterId": "chuong-3",
+      "prompt": "Phương pháp Agile có bao nhiều ý trong tuyên ngôn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Quiz 0301",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-078",
+      "chapterId": "chuong-3",
+      "prompt": "Agile là được hiểu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã số"
+        },
+        {
+          "id": "B",
+          "text": "Framework"
+        },
+        {
+          "id": "C",
+          "text": "Phương pháp luận"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Quiz 0301",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-079",
+      "chapterId": "chuong-3",
+      "prompt": "Những ý nào sau đây là đúng về Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả những ý trên"
+        },
+        {
+          "id": "B",
+          "text": "Linh hoạt trong phân tích và viết mã chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Chu kỳ phản hồi ngắn"
+        },
+        {
+          "id": "D",
+          "text": "Rà soát/đánh giá theo các mốc thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Quiz 0301",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-080",
+      "chapterId": "chuong-3",
+      "prompt": "Ý tưởng phát triển lặp lại (iterative development) trong Agile là gì?.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm được phát triển với sự tiếp xúc hàng ngày với khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm được phát triển có tính đến phản hồi của khách hàng"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm được phát triển tại chỗ với khách hàng với đội ngũ phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm được phát triển có tính đến các quyết định quản lý"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Quiz 0301",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-081",
+      "chapterId": "chuong-3",
+      "prompt": "Điều nào sau đây là nhược điểm của mô hình Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu mới có thể xung đột với kiến trúc hiện tại"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm phát triển phải có tính chuyên nghiệp cao và hướng tới khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Tất cả những điều trên"
+        },
+        {
+          "id": "D",
+          "text": "Có thể khó ước tính được chi phí cuối cùng của dự án do sự lặp lại liên tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Quiz 0302",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-082",
+      "chapterId": "chuong-3",
+      "prompt": "Vòng lặp trong Agile thường kéo dài?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 đến 3 tuần"
+        },
+        {
+          "id": "B",
+          "text": "1 đến 4 ngày"
+        },
+        {
+          "id": "C",
+          "text": "4 đến 8 tuần"
+        },
+        {
+          "id": "D",
+          "text": "1 đến 4 tháng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Quiz 0302",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-083",
+      "chapterId": "chuong-3",
+      "prompt": "Agile hoan nghênh các yêu cầu thay đổi, thậm chí ở giai đoạn phát triển muộn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Quiz 0302",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-084",
+      "chapterId": "chuong-3",
+      "prompt": "Khách hàng và nhóm phát triển phải làm việc cùng nhau ...",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hàng ngày"
+        },
+        {
+          "id": "B",
+          "text": "Hàng tuần"
+        },
+        {
+          "id": "C",
+          "text": "Mã giờ"
+        },
+        {
+          "id": "D",
+          "text": "Hàng tháng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Quiz 0302",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-085",
+      "chapterId": "chuong-3",
+      "prompt": "Những kiến trúc, yêu cầu và thiết kế tốt nhất xuất hiện từ các nhóm tự tổ chức",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sai"
+        },
+        {
+          "id": "B",
+          "text": "Đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Quiz 0302",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-086",
+      "chapterId": "chuong-3",
+      "prompt": "Trong Agile, trách nhiệm chính của người kiểm thử là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có vai trò là Người kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Tìm lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Tạo tập lệnh tự động hóa"
+        },
+        {
+          "id": "D",
+          "text": "Tạo kịch bản thử nghiệm và trường hợp thử nghiệm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Quiz 0303",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-087",
+      "chapterId": "chuong-3",
+      "prompt": "Phát triển lặp đi lặp lại KHÔNG phải là một ý tưởng hay cho?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển back-end"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển phần mềm trung gian"
+        },
+        {
+          "id": "C",
+          "text": "Phát triển front-end"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Quiz 0303",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-088",
+      "chapterId": "chuong-3",
+      "prompt": "Khái niệm chính đằng sau Agile là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Định hướng theo kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Định hướng giá trị và chất lượng"
+        },
+        {
+          "id": "C",
+          "text": "Áp dụng theo lô lớn"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra vào cuối"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Quiz 0303",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-089",
+      "chapterId": "chuong-3",
+      "prompt": "Đâu KHÔNG phải là lợi thế của quản lý dự án theo Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuân thủ nghiêm ngặt các mốc thời gian"
+        },
+        {
+          "id": "B",
+          "text": "Tính linh hoạt để thích ứng với những thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu hạn chế"
+        },
+        {
+          "id": "D",
+          "text": "Giao tiếp và hợp tác rõ ràng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Quiz 0303",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-090",
+      "chapterId": "chuong-3",
+      "prompt": "Mục tiêu của sprint/lặp trong Agile là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tối đa hóa năng suất của nhóm"
+        },
+        {
+          "id": "B",
+          "text": "Hoàn thành mọi nhiệm vụ theo kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Đáp ứng mọi thời hạn của dự án"
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp sản phẩm có khả dụng sớm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Quiz 0303",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-091",
+      "chapterId": "chuong-3",
+      "prompt": "Scrum là một phương pháp phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Quiz 0304",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-092",
+      "chapterId": "chuong-3",
+      "prompt": "Khi nào một Sprint được coi là kết thúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi thời gian hết hạn"
+        },
+        {
+          "id": "B",
+          "text": "Khi Product Owner cho biết nó đã hoàn thành"
+        },
+        {
+          "id": "C",
+          "text": "Khi tất cả các nhiệm vụ được hoàn thành"
+        },
+        {
+          "id": "D",
+          "text": "Khi tất cả các hạng mục Product Backlog được định nghĩa đã hoàn thành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Quiz 0304",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-093",
+      "chapterId": "chuong-3",
+      "prompt": "Khung thời gian cho Daily Scrum là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 giờ."
+        },
+        {
+          "id": "B",
+          "text": "15 phút cho mỗi tuần trong sprint."
+        },
+        {
+          "id": "C",
+          "text": "15 phút."
+        },
+        {
+          "id": "D",
+          "text": "Hai phút mỗi người."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          48
+        ],
+        "section": "Quiz 0304",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-094",
+      "chapterId": "chuong-3",
+      "prompt": "Product Backlog là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Danh sách các thành viên trong nhóm"
+        },
+        {
+          "id": "B",
+          "text": "Danh sách các ý tưởng tiếp thị"
+        },
+        {
+          "id": "C",
+          "text": "Danh sách yêu cầu đối với sản phẩm"
+        },
+        {
+          "id": "D",
+          "text": "Danh sách các chuyên gia scrum tiềm năng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          48
+        ],
+        "section": "Quiz 0304",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-095",
+      "chapterId": "chuong-3",
+      "prompt": "Điều nào sau đây mô tả đúng nhất về Scrum?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp các phương pháp hay nhất cho dự án"
+        },
+        {
+          "id": "B",
+          "text": "Một framework để phát triển các sản phẩm phức tạp"
+        },
+        {
+          "id": "C",
+          "text": "Một tiêu chuẩn quản lý dự án thực tế và hiện đại"
+        },
+        {
+          "id": "D",
+          "text": "Một phương pháp phát triển phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          48
+        ],
+        "section": "Quiz 0304",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-096",
+      "chapterId": "chuong-3",
+      "prompt": "Agile là được hiểu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Mã số"
+        },
+        {
+          "id": "C",
+          "text": "Framework"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp luận"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          50
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-097",
+      "chapterId": "chuong-3",
+      "prompt": "Những ý nào sau đây là đúng về Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả những ý trên"
+        },
+        {
+          "id": "B",
+          "text": "Linh hoạt trong phân tích và viết mã chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Chu kỳ phản hồi ngắn"
+        },
+        {
+          "id": "D",
+          "text": "Rà soát/đánh giá theo các mốc thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          50
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-098",
+      "chapterId": "chuong-3",
+      "prompt": "Định nghĩa nào mô tả đúng nhất về vòng đời phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là khoảng thời gian phần mềm được vận hành và bảo trì"
+        },
+        {
+          "id": "B",
+          "text": "Là một quá trình phân tích và thiết kế phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Là khoảng thời gian phần mềm được phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Là một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          51
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-099",
+      "chapterId": "chuong-3",
+      "prompt": "Phát biểu nào sau đây đúng cho mô hình thác nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính , trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)"
+        },
+        {
+          "id": "B",
+          "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước"
+        },
+        {
+          "id": "D",
+          "text": "Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được taọ ra bởi sự tích hợp dần dần của các bộ phận này"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          51
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-100",
+      "chapterId": "chuong-3",
+      "prompt": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là đại diện từ phía khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Là người quản lý dự án (PM)"
+        },
+        {
+          "id": "D",
+          "text": "Là QA Leader"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          52
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-101",
+      "chapterId": "chuong-3",
+      "prompt": "Product Backlog là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biên bản của các cuộc họp đứng hàng ngày."
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ được cập nhật mỗi ngày, cho thấy công việc còn lại trong sprint."
+        },
+        {
+          "id": "C",
+          "text": "Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành"
+        },
+        {
+          "id": "D",
+          "text": "Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          52
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-102",
+      "chapterId": "chuong-3",
+      "prompt": "Đâu là điểm nổi bật nhất của mô hình xoắn ốc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hoạt động quản lý chất lượng."
+        },
+        {
+          "id": "B",
+          "text": "Hoạt động phân tích rủi ro."
+        },
+        {
+          "id": "C",
+          "text": "Hoạt động quản lý hiệu suất."
+        },
+        {
+          "id": "D",
+          "text": "Hoạt động lập kế hoạch."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          53
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-103",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "RAD"
+        },
+        {
+          "id": "B",
+          "text": "Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Waterfall"
+        },
+        {
+          "id": "D",
+          "text": "Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          53
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-104",
+      "chapterId": "chuong-3",
+      "prompt": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Incremental & Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Waterfall & Spiral"
+        },
+        {
+          "id": "C",
+          "text": "Waterfall & RAD"
+        },
+        {
+          "id": "D",
+          "text": "Spiral & Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          53
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-105",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình Tăng dần là kết quả của việc kết hợp các yếu tố của các mô hình nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Linear & Iterative"
+        },
+        {
+          "id": "B",
+          "text": "Prototype & Iterative"
+        },
+        {
+          "id": "C",
+          "text": "Linear & RAD"
+        },
+        {
+          "id": "D",
+          "text": "Linear & Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-106",
+      "chapterId": "chuong-3",
+      "prompt": "Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường"
+        },
+        {
+          "id": "B",
+          "text": "Dễ dàng kiểm thử và sửa lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng có thể phản hồi về từng phiên bản ”tăng dần”"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-107",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình xoáy ốc (Spiral) có hai chiều (dimensions) là .... và .....?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "radial và angular"
+        },
+        {
+          "id": "B",
+          "text": "đường chéo (diagonal) và góc (angular)"
+        },
+        {
+          "id": "C",
+          "text": "diagonal và perpendicular"
+        },
+        {
+          "id": "D",
+          "text": "tia xuất phát từ tâm (radial) và các đường vuông góc (perpendicular)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-108",
+      "chapterId": "chuong-3",
+      "prompt": "Nhược điểm lớn nhất của mô hình xoắn ốc là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Làm việc không tốt lắm với các dự án vừa và nhỏ"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp"
+        },
+        {
+          "id": "D",
+          "text": "Các chức năng mới có thể được thêm vào dự án ở các pha muộn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          55
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-109",
+      "chapterId": "chuong-3",
+      "prompt": "Định nghĩa về mô hình chế thử nhanh (rapid/throwable prototype).",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mẫu chế thử đầu tiên được tạo ra cho khách hàng xem xét càng sớm càng tốt, sau đó các quyết định sẽ được đưa ra dựa trên phản hồi của khách hàng để tạo ra một giải pháp cuối cùng."
+        },
+        {
+          "id": "B",
+          "text": "Mẫu chế thử đầu tiên được tạo ra, xem xét, cải tiến dựa trên phản hồi của khách hàng và quá trình cứ vậy tiếp diễn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          55
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-110",
+      "chapterId": "chuong-3",
+      "prompt": "Hình vẽ sau đây mô tả loại mô hình chế thử nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Throwaway Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Incremental Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Evolutionary Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Requirement Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          56
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "15"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/c1c175bdb13008ee68da2c4ad37dd51b79753c1ee691ca08573989c24a6386d9.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 56
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-111",
+      "chapterId": "chuong-3",
+      "prompt": "Hình vẽ sau mô tả loại mô hình chế thử nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Requirement Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Throwaway Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Incremental Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Evolutionary Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          57
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "16"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/7021a4145f8e75578137a7ac1c6ac94d203823bd41a2e5377b67dff398fdd66f.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 57
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-112",
+      "chapterId": "chuong-3",
+      "prompt": "Thế nào là một mẫu thử?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "được coi là một phần giả lập của một phần mềm hoặc một giải pháp cho một vấn đề nào đó"
+        },
+        {
+          "id": "B",
+          "text": "Là một phần mềm mới được tạo ra cho một mục đích đặc biệt nào đó"
+        },
+        {
+          "id": "C",
+          "text": "Một tác vụ trong dự án phải được hoàn thành trước khi tác vụ khác được bắt đầu"
+        },
+        {
+          "id": "D",
+          "text": "Các tác vụ cần được hoàn thành đúng hạn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          57
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-113",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình nào dưới đây cho phép người dùng tham gia vào mọi pha trong quá trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình nguyên mẫu"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình tăng dần (gia tăng)"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình nguyên mẫu và mô hình gia tăng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-114",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần"
+        },
+        {
+          "id": "B",
+          "text": "Tiến độ dự án có thể ước tính được với mô hình tăng dần"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-115",
+      "chapterId": "chuong-3",
+      "prompt": "Mô hình xoắn ốc có sự tham gia của khách hàng trong tất cả các pha của dự án.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Quiz Kết thúc chương 3",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-076": [
+      "A"
+    ],
+    "tn-09-077": [
+      "C"
+    ],
+    "tn-09-078": [
+      "C"
+    ],
+    "tn-09-079": [
+      "A"
+    ],
+    "tn-09-080": [
+      "B"
+    ],
+    "tn-09-081": [
+      "C"
+    ],
+    "tn-09-082": [
+      "A"
+    ],
+    "tn-09-083": [
+      "B"
+    ],
+    "tn-09-084": [
+      "A"
+    ],
+    "tn-09-085": [
+      "B"
+    ],
+    "tn-09-086": [
+      "A"
+    ],
+    "tn-09-087": [
+      "C"
+    ],
+    "tn-09-088": [
+      "B"
+    ],
+    "tn-09-089": [
+      "C"
+    ],
+    "tn-09-090": [
+      "D"
+    ],
+    "tn-09-091": [
+      "B"
+    ],
+    "tn-09-092": [
+      "A"
+    ],
+    "tn-09-093": [
+      "C"
+    ],
+    "tn-09-094": [
+      "C"
+    ],
+    "tn-09-095": [
+      "B"
+    ],
+    "tn-09-096": [
+      "D"
+    ],
+    "tn-09-097": [
+      "A"
+    ],
+    "tn-09-098": [
+      "D"
+    ],
+    "tn-09-099": [
+      "C"
+    ],
+    "tn-09-100": [
+      "B"
+    ],
+    "tn-09-101": [
+      "D"
+    ],
+    "tn-09-102": [
+      "B"
+    ],
+    "tn-09-103": [
+      "D"
+    ],
+    "tn-09-104": [
+      "D"
+    ],
+    "tn-09-105": [
+      "D"
+    ],
+    "tn-09-106": [
+      "A"
+    ],
+    "tn-09-107": [
+      "A"
+    ],
+    "tn-09-108": [
+      "B"
+    ],
+    "tn-09-109": [
+      "A"
+    ],
+    "tn-09-110": [
+      "C"
+    ],
+    "tn-09-111": [
+      "B"
+    ],
+    "tn-09-112": [
+      "A"
+    ],
+    "tn-09-113": [
+      "A"
+    ],
+    "tn-09-114": [
+      "B"
+    ],
+    "tn-09-115": [
+      "B"
+    ]
+  }
+}

@@ -1,0 +1,1460 @@
+{
+  "id": "c7ffc5b40154fd126a06031b58a03142",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-4",
+  "mode": "chapter",
+  "updatedAt": 1796701281,
+  "submittedAt": 1796701281,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-116",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện tính thời hạn của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án kết thúc khi đã đạt mục tiêu đề ra."
+        },
+        {
+          "id": "B",
+          "text": "Dự án có thời điểm bắt đầu, thời điểm kết thúc rõ ràng."
+        },
+        {
+          "id": "C",
+          "text": "Cơ quan chủ quản không muốn kết thúc dự án."
+        },
+        {
+          "id": "D",
+          "text": "Dự án kết thúc do các vấn đề pháp lý."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          60
+        ],
+        "section": "Quiz 0401",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-117",
+      "chapterId": "chuong-4",
+      "prompt": "Dự án nào sau đây không phải dự án phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án chuyển đổi nhà cung cấp dịch vụ công nghệ thông tin."
+        },
+        {
+          "id": "B",
+          "text": "Dự án chỉnh sửa một phần mềm có sẵn."
+        },
+        {
+          "id": "C",
+          "text": "Dự án tích hợp một tập hợp các thành phần phần mềm hiện có."
+        },
+        {
+          "id": "D",
+          "text": "Dự án xây dựng một phần mềm mới."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          60
+        ],
+        "section": "Quiz 0401",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-118",
+      "chapterId": "chuong-4",
+      "prompt": "Xét dự án phần mềm A. Dự án này bị chậm tiến độ 10 tháng, chi phí tăng gấp rưỡi so với dự kiến. Nhưng sản phẩm của dự án được khách hàng sử dụng liên tục trong vòng 15 năm vì nó rất hữu ích cho công việc của họ. Mức độ thành công của dự án này là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiềm năng cho tương lai"
+        },
+        {
+          "id": "B",
+          "text": "Thành công trong nghiệp vụ"
+        },
+        {
+          "id": "C",
+          "text": "Thành công trong quản lý dự án"
+        },
+        {
+          "id": "D",
+          "text": "Thành công trong dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Quiz 0401",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-119",
+      "chapterId": "chuong-4",
+      "prompt": "Thành phần nào sau đây không thuộc 4 thành phần của quản lý dự án (4Ps of project management) ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con người (People)"
+        },
+        {
+          "id": "B",
+          "text": "Quy trình (Process)"
+        },
+        {
+          "id": "C",
+          "text": "Hồ sơ (Porfolio)"
+        },
+        {
+          "id": "D",
+          "text": "Sản phẩm (Product)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Quiz 0401",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-120",
+      "chapterId": "chuong-4",
+      "prompt": "Ai không phải là thành viên của một đội phát triển dự án phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người dùng cuối (End user)"
+        },
+        {
+          "id": "B",
+          "text": "Kỹ sư phát triển / triển khai (DevOps Engineer)"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc sư phần mềm (Software architect)"
+        },
+        {
+          "id": "D",
+          "text": "Người phân tích nghiệp vụ (Business analyst)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Quiz 0401",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-121",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện tính thời hạn của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cơ quan chủ quản không muốn kết thúc dự án."
+        },
+        {
+          "id": "B",
+          "text": "Dự án kết thúc do các vấn đề pháp lý."
+        },
+        {
+          "id": "C",
+          "text": "Dự án có thời điểm bắt đầu, thời điểm kết thúc rõ ràng."
+        },
+        {
+          "id": "D",
+          "text": "Dự án kết thúc khi đã đạt mục tiêu đề ra."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          63
+        ],
+        "section": "Quiz 0402",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-122",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện các đầu vào đặc trưng của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiền bạc, thời gian, công nghệ"
+        },
+        {
+          "id": "B",
+          "text": "Các yêu cầu, chỉ dẫn thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "Con người, thiết bị, máy móc"
+        },
+        {
+          "id": "D",
+          "text": "Sản phẩm giao nộp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          63
+        ],
+        "section": "Quiz 0402",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-123",
+      "chapterId": "chuong-4",
+      "prompt": "Nhóm quy trình nào sau đây không phải là nhóm quy trình quản lý dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình tổ chức"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình khởi tạo"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình giám sát và kiểm soát"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          64
+        ],
+        "section": "Quiz 0402",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-124",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không phải là một phân mục kiến thức về quản lý dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý nguồn lực"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý chiến lược"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý phạm vi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          64
+        ],
+        "section": "Quiz 0402",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-125",
+      "chapterId": "chuong-4",
+      "prompt": "Thông tin về các công việc / hoạt động cần thực hiện trong khuôn khổ dự án là đầu ra của nhóm quy trình quản lý dự án nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình giám sát và kiểm soát"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình khởi tạo"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình lập kế hoạch"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          64
+        ],
+        "section": "Quiz 0402",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-126",
+      "chapterId": "chuong-4",
+      "prompt": "Hoạt động nào sau đây không thuộc về kế hoạch quản lý thời gian ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xâu chuỗi các hoạt động"
+        },
+        {
+          "id": "B",
+          "text": "Ước tính chi phí của từng hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Lập lịch thực hiện các hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          66
+        ],
+        "section": "Quiz 0403",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-127",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây đúng về phạm vi sản phẩm và phạm vi dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào."
+        },
+        {
+          "id": "B",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: cần tạo ra cái gì."
+        },
+        {
+          "id": "C",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào."
+        },
+        {
+          "id": "D",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: cần làm gì."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          66
+        ],
+        "section": "Quiz 0403",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-128",
+      "chapterId": "chuong-4",
+      "prompt": "Phần tử ở mức thấp nhất trong cấu trúc phân cấp công việc được gọi là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản phẩm bàn giao"
+        },
+        {
+          "id": "B",
+          "text": "Hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Gói công việc"
+        },
+        {
+          "id": "D",
+          "text": "Công việc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          67
+        ],
+        "section": "Quiz 0403",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-129",
+      "chapterId": "chuong-4",
+      "prompt": "Phát biểu nào sau đây là đúng về đường găng (critical path)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các hoạt động trên đường găng được phép trễ hạn"
+        },
+        {
+          "id": "B",
+          "text": "Các hoạt động trên đường găng không có quan hệ phụ thuộc về thứ tự thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "Các hoạt động trên đường găng có thể thực hiện song song"
+        },
+        {
+          "id": "D",
+          "text": "Các hoạt động trên đường găng không được phép trễ hạn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          67
+        ],
+        "section": "Quiz 0403",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-130",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải là một mục tiêu ước lượng dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thời gian"
+        },
+        {
+          "id": "B",
+          "text": "Số lượng lỗi"
+        },
+        {
+          "id": "C",
+          "text": "Chi phí"
+        },
+        {
+          "id": "D",
+          "text": "Số ngày công"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          67
+        ],
+        "section": "Quiz 0403",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-131",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải là một rủi ro kỹ thuật của dự án phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lựa chọn nền tảng phát triển, ngôn ngữ hoặc công cụ mới trong khi số lượng nhân sự hạn chế và thiếu kinh nghiệm"
+        },
+        {
+          "id": "B",
+          "text": "Mã nguồn chất lượng kém dẫn đến phần mềm không đáp ứng được yêu cầu về hiệu suất"
+        },
+        {
+          "id": "C",
+          "text": "Các module phần mềm được tích hợp trễ, dẫn tới việc kiểm thử trễ, khi phát hiện lỗi không có đủ thời gian sửa chữa"
+        },
+        {
+          "id": "D",
+          "text": "Lịch trình cơ sở không nhất quán với tốc độ thực hiện dự án thực tế"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          69
+        ],
+        "section": "Quiz 0404",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-132",
+      "chapterId": "chuong-4",
+      "prompt": "Một quá trình liên quan đến việc ưu tiên các rủi ro để có hành động hoặc phân tích tiếp theo bằng cách đánh giá tác động và xác suất xảy ra được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích rủi ro định tính"
+        },
+        {
+          "id": "B",
+          "text": "Đáp trả rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Xác định rủi ro"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích rủi ro định lượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          69
+        ],
+        "section": "Quiz 0404",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-133",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải một kiểu ứng phó rủi ro ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm thiểu (Mitigate)"
+        },
+        {
+          "id": "B",
+          "text": "Tránh (Avoid)"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển (Transfer)"
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua (Skip)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          70
+        ],
+        "section": "Quiz 0404",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-134",
+      "chapterId": "chuong-4",
+      "prompt": "Mức độ rủi ro tổng cộng (risk exposure) được tính toán dựa trên ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mức độ tác động và phân loại rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Xác suất xảy ra rủi ro và mức độ tác động của rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Xác suất xảy ra rủi ro và phân loại rủi ro"
+        },
+        {
+          "id": "D",
+          "text": "Mức độ tác động và thời điểm xảy ra rủi ro"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          70
+        ],
+        "section": "Quiz 0404",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-135",
+      "chapterId": "chuong-4",
+      "prompt": "Câu hỏi nào sau đây không cho phép xác định rủi ro về khách hàng / bên liên quan?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người quản lý phần mềm và khách hàng cấp cao có chính thức cam kết hỗ trợ dự án hay không?"
+        },
+        {
+          "id": "B",
+          "text": "Khách hàng có được tham gia hoàn toàn trong việc định ra các yêu cầu hay không?"
+        },
+        {
+          "id": "C",
+          "text": "Dự án có sử dụng các công nghệ mới không?"
+        },
+        {
+          "id": "D",
+          "text": "Người dùng cuối có những mong muốn mang tính thực tế hay không?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          70
+        ],
+        "section": "Quiz 0404",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-136",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện tính thời hạn của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án kết thúc khi đã đạt mục tiêu đề ra."
+        },
+        {
+          "id": "B",
+          "text": "Dự án kết thúc do các vấn đề pháp lý."
+        },
+        {
+          "id": "C",
+          "text": "Cơ quan chủ quản không muốn kết thúc dự án."
+        },
+        {
+          "id": "D",
+          "text": "Dự án có thời điểm bắt đầu, thời điểm kết thúc rõ ràng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          72
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-137",
+      "chapterId": "chuong-4",
+      "prompt": "Dự án nào sau đây không phải dự án phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án tích hợp một tập hợp các thành phần phần mềm hiện có."
+        },
+        {
+          "id": "B",
+          "text": "Dự án chuyển đổi nhà cung cấp dịch vụ công nghệ thông tin."
+        },
+        {
+          "id": "C",
+          "text": "Dự án xây dựng một phần mềm mới."
+        },
+        {
+          "id": "D",
+          "text": "Dự án chỉnh sửa một phần mềm có sẵn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          72
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-138",
+      "chapterId": "chuong-4",
+      "prompt": "Xét dự án phần mềm A. Dự án này bị chậm tiến độ 10 tháng, chi phí tăng gấp rưỡi so với dự kiến. Nhưng sản phẩm của dự án được khách hàng sử dụng liên tục trong vòng 15 năm vì nó rất hữu ích cho công việc của họ. Mức độ thành công của dự án này là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành công trong nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Thành công trong dự án"
+        },
+        {
+          "id": "C",
+          "text": "Tiềm năng cho tương lai"
+        },
+        {
+          "id": "D",
+          "text": "Thành công trong quản lý dự án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          73
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-139",
+      "chapterId": "chuong-4",
+      "prompt": "Thành phần nào sau đây không thuộc 4 thành phần của quản lý dự án (4Ps of project management) ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình (Process)"
+        },
+        {
+          "id": "B",
+          "text": "Sản phẩm (Product)"
+        },
+        {
+          "id": "C",
+          "text": "Con người (People)"
+        },
+        {
+          "id": "D",
+          "text": "Hồ sơ (Porfolio)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          73
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-140",
+      "chapterId": "chuong-4",
+      "prompt": "Hoạt động nào sau đây không thuộc về kế hoạch quản lý thời gian ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập lịch thực hiện các hoạt động"
+        },
+        {
+          "id": "B",
+          "text": "Ước tính chi phí của từng hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Xâu chuỗi các hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Xác định các hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          73
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-141",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây đúng về phạm vi sản phẩm và phạm vi dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào."
+        },
+        {
+          "id": "B",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: làm như thế nào."
+        },
+        {
+          "id": "C",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần tạo ra cái gì. Phạm vi dự án trả lời câu hỏi: cần làm gì."
+        },
+        {
+          "id": "D",
+          "text": "Phạm vi sản phẩm trả lời câu hỏi: cần làm gì. Phạm vi dự án trả lời câu hỏi: cần tạo ra cái gì."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          74
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-142",
+      "chapterId": "chuong-4",
+      "prompt": "Phần tử ở mức thấp nhất trong cấu trúc phân cấp công việc được gọi là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản phẩm bàn giao"
+        },
+        {
+          "id": "B",
+          "text": "Hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Gói công việc"
+        },
+        {
+          "id": "D",
+          "text": "Công việc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          74
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-143",
+      "chapterId": "chuong-4",
+      "prompt": "Phát biểu nào sau đây là đúng về đường găng (critical path)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các hoạt động trên đường găng không được phép trễ hạn"
+        },
+        {
+          "id": "B",
+          "text": "Các hoạt động trên đường găng được phép trễ hạn"
+        },
+        {
+          "id": "C",
+          "text": "Các hoạt động trên đường găng có thể thực hiện song song"
+        },
+        {
+          "id": "D",
+          "text": "Các hoạt động trên đường găng không có quan hệ phụ thuộc về thứ tự thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          74
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-144",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải là một mục tiêu ước lượng dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí"
+        },
+        {
+          "id": "B",
+          "text": "Thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Số ngày công"
+        },
+        {
+          "id": "D",
+          "text": "Số lượng lỗi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          75
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-145",
+      "chapterId": "chuong-4",
+      "prompt": "Chỉ đạo và quản lý các công việc của dự án là quy trình thuộc nhóm nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình thực thi"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình lập kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình khởi tạo"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình giám sát và kiểm soát"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          75
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-146",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện tính thời hạn của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án có thời điểm bắt đầu, thời điểm kết thúc rõ ràng."
+        },
+        {
+          "id": "B",
+          "text": "Dự án kết thúc khi đã đạt mục tiêu đề ra."
+        },
+        {
+          "id": "C",
+          "text": "Cơ quan chủ quản không muốn kết thúc dự án."
+        },
+        {
+          "id": "D",
+          "text": "Dự án kết thúc do các vấn đề pháp lý."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          75
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-147",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không thể hiện các đầu vào đặc trưng của dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các yêu cầu, chỉ dẫn thực hiện"
+        },
+        {
+          "id": "B",
+          "text": "Tiền bạc, thời gian, công nghệ"
+        },
+        {
+          "id": "C",
+          "text": "Con người, thiết bị, máy móc"
+        },
+        {
+          "id": "D",
+          "text": "Sản phẩm giao nộp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          76
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-148",
+      "chapterId": "chuong-4",
+      "prompt": "Nhóm quy trình nào sau đây không phải là nhóm quy trình quản lý dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình tổ chức"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình khởi tạo"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình giám sát và kiểm soát"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          76
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-149",
+      "chapterId": "chuong-4",
+      "prompt": "Mô tả nào sau đây không phải là một phân mục kiến thức về quản lý dự án ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý phạm vi"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý chiến lược"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý nguồn lực"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          76
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-150",
+      "chapterId": "chuong-4",
+      "prompt": "Thông tin về các công việc / hoạt động cần thực hiện trong khuôn khổ dự án là đầu ra của nhóm quy trình quản lý dự án nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình khởi tạo"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình giám sát và kiểm soát"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình lập kế hoạch"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          77
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-151",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải là một rủi ro kỹ thuật của dự án phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các module phần mềm được tích hợp trễ, dẫn tới việc kiểm thử trễ, khi phát hiện lỗi không có đủ thời gian sửa chữa"
+        },
+        {
+          "id": "B",
+          "text": "Lựa chọn nền tảng phát triển, ngôn ngữ hoặc công cụ mới trong khi số lượng nhân sự hạn chế và thiếu kinh nghiệm"
+        },
+        {
+          "id": "C",
+          "text": "Lịch trình cơ sở không nhất quán với tốc độ thực hiện dự án thực tế"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn chất lượng kém dẫn đến phần mềm không đáp ứng được yêu cầu về hiệu suất"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          77
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-152",
+      "chapterId": "chuong-4",
+      "prompt": "Một quá trình liên quan đến việc ưu tiên các rủi ro để có hành động hoặc phân tích tiếp theo bằng cách đánh giá tác động và xác suất xảy ra được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích rủi ro định lượng"
+        },
+        {
+          "id": "B",
+          "text": "Đáp trả rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Xác định rủi ro"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích rủi ro định tính"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          77
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-153",
+      "chapterId": "chuong-4",
+      "prompt": "Đâu không phải một kiểu ứng phó rủi ro ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bỏ qua (Skip)"
+        },
+        {
+          "id": "B",
+          "text": "Giảm thiểu (Mitigate)"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển (Transfer)"
+        },
+        {
+          "id": "D",
+          "text": "Tránh (Avoid)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          78
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-154",
+      "chapterId": "chuong-4",
+      "prompt": "Mức độ rủi ro tổng cộng (risk exposure) được tính toán dựa trên ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mức độ tác động và phân loại rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Xác suất xảy ra rủi ro và phân loại rủi ro"
+        },
+        {
+          "id": "C",
+          "text": "Mức độ tác động và thời điểm xảy ra rủi ro"
+        },
+        {
+          "id": "D",
+          "text": "Xác suất xảy ra rủi ro và mức độ tác động của rủi ro"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          78
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-155",
+      "chapterId": "chuong-4",
+      "prompt": "Câu hỏi nào sau đây không cho phép xác định rủi ro về khách hàng / bên liên quan?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người dùng cuối có những mong muốn mang tính thực tế hay không?"
+        },
+        {
+          "id": "B",
+          "text": "Dự án có sử dụng các công nghệ mới không?"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng có được tham gia hoàn toàn trong việc định ra các yêu cầu hay không?"
+        },
+        {
+          "id": "D",
+          "text": "Người quản lý phần mềm và khách hàng cấp cao có chính thức cam kết hỗ trợ dự án hay không?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          78
+        ],
+        "section": "Quiz Kết thúc chương 4",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-116": [
+      "C"
+    ],
+    "tn-09-117": [
+      "A"
+    ],
+    "tn-09-118": [
+      "D"
+    ],
+    "tn-09-119": [
+      "C"
+    ],
+    "tn-09-120": [
+      "A"
+    ],
+    "tn-09-121": [
+      "A"
+    ],
+    "tn-09-122": [
+      "D"
+    ],
+    "tn-09-123": [
+      "B"
+    ],
+    "tn-09-124": [
+      "C"
+    ],
+    "tn-09-125": [
+      "D"
+    ],
+    "tn-09-126": [
+      "B"
+    ],
+    "tn-09-127": [
+      "D"
+    ],
+    "tn-09-128": [
+      "C"
+    ],
+    "tn-09-129": [
+      "D"
+    ],
+    "tn-09-130": [
+      "B"
+    ],
+    "tn-09-131": [
+      "D"
+    ],
+    "tn-09-132": [
+      "A"
+    ],
+    "tn-09-133": [
+      "D"
+    ],
+    "tn-09-134": [
+      "B"
+    ],
+    "tn-09-135": [
+      "C"
+    ],
+    "tn-09-136": [
+      "C"
+    ],
+    "tn-09-137": [
+      "B"
+    ],
+    "tn-09-138": [
+      "B"
+    ],
+    "tn-09-139": [
+      "D"
+    ],
+    "tn-09-140": [
+      "B"
+    ],
+    "tn-09-141": [
+      "C"
+    ],
+    "tn-09-142": [
+      "C"
+    ],
+    "tn-09-143": [
+      "A"
+    ],
+    "tn-09-144": [
+      "D"
+    ],
+    "tn-09-145": [
+      "A"
+    ],
+    "tn-09-146": [
+      "C"
+    ],
+    "tn-09-147": [
+      "D"
+    ],
+    "tn-09-148": [
+      "B"
+    ],
+    "tn-09-149": [
+      "C"
+    ],
+    "tn-09-150": [
+      "D"
+    ],
+    "tn-09-151": [
+      "C"
+    ],
+    "tn-09-152": [
+      "D"
+    ],
+    "tn-09-153": [
+      "A"
+    ],
+    "tn-09-154": [
+      "D"
+    ],
+    "tn-09-155": [
+      "B"
+    ]
+  }
+}

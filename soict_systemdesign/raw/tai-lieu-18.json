@@ -1,0 +1,771 @@
+{
+  "id": "9b78db85e3d17263c2f157e20050314e",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-18",
+  "mode": "chapter",
+  "updatedAt": 1796702281,
+  "submittedAt": 1796702281,
+  "total": 17,
+  "answered": 0,
+  "score": 0,
+  "gradable": 10,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-18-thi-th-kip-3-1",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Chọn 1 biện pháp hiệu quả để hạn chế lỗi nhập liệu khi thiết kế giao diện nhập?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng mầu sắc rực rỡ."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra dữ liệu nhập, chỉ tiếp nhận dữ liệu nhập thỏa mãn ràng buộc."
+        },
+        {
+          "id": "C",
+          "text": "Cung cấp các phím tắt."
+        },
+        {
+          "id": "D",
+          "text": "Cung cấp các hướng dẫn chi tiết."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-2",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Trong UML hình khối nào được sử dụng để biểu diễn CSD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/9830ad40056e15776cbbcb2a2933d75d20c2eac52a786cfd668a4b058aacd22b.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/a1c398ad33596f3811b9b33c8238100b1de693fa70a6c23326ade23e2529beef.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/4b582c57427bfaa604aaad62ee91b1d722121b4440904957a72973efd7e9092e.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/b7f55b46bd09c3066e69b5f54ab7d051485fc4cf22b8c8a3240dd157cb28fabb.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "2"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-3",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Chọn sơ đồ đúng với mô tả khi thực hiện ca sử dụng Do A luôn kéo theo thực hiện ca sử dụng Do B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/d930a485416092f62764d179effc95df272c840d37d9d0ee9294360bb3de5f81.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/5b548a63f34730a456e41c6d8211dddd4805ef165e061576a570463fe01d2e80.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/15ecd827ddedfc6e40d910f8db0ea4befe13f5956db79d341528978a5fd29313.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/31e4f3c4dc6d8cf7ef0a6956f6b84cbb388768fb1a073f8f7b767de536b83132.webp",
+              "alt": "Trích đề gốc, trang 3"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "3"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-6",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Mô hình nào phù hợp với mô tả 1 đơn hàng bao gồm nhiều mục hàng và mỗi mục hàng phải thuộc đúng 1 đơn hàng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/1591a1c8c51088dd18d5691128099a848744c4855d7fa9ea925cc6585bd00442.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/4021879366b6dfa4e577d5feb16787507fc78ab951cbb7e797d117f403feafbc.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/fbf2696b20c06acb9e692b9f96277fa0d7efc2bbadd04b5bac9bcd82d9e79938.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/74284f0c2f996afd655f447ab09d1c8b8742030aa690b9cb1c91821fcbbd7ca1.webp",
+              "alt": "Trích đề gốc, trang 6"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "6"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-7",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Mô hình nào phù hợp với mô tả Khách hàng có thể là Cá nhân hoặc Tổ chức?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/da936528cd480a9d5586a6e4088e5c728e1356fb23364ad0d7d756d32e5332ba.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/1c28b4405c6be9580d6eaffb5acaffc25b04d15fd4c9c61874aa6bbed65b6dfa.webp",
+              "alt": "Trích đề gốc, trang 8"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/aa5071f73ed6f5c49807a3713daf1ab96b8966a3b66737b59ecd8df831e92a81.webp",
+              "alt": "Trích đề gốc, trang 9"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/cba9d8136a0fce5f5883eec9c247dfacafc046bd99c8fcfe7f5f41f2cfdada83.webp",
+              "alt": "Trích đề gốc, trang 9"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          8,
+          9
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "7"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-8",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Loại liên kết nào không phải 1 thành phần của sơ đồ lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/c5722696cad93666894c70c9c5517c4dbb4d6c7647bb0c9c2db8904933aeb980.webp",
+              "alt": "Trích đề gốc, trang 10"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/7fff70212afa601175d4bcb82febc08ac2b507906a00397392952590b80f8ff3.webp",
+              "alt": "Trích đề gốc, trang 10"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/ac9b8e6598331e933b87225d70154dde6ca984b713b361fda8a01cd14100a8a1.webp",
+              "alt": "Trích đề gốc, trang 10"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/48aae5eeada45759bbfe180031b09292f623ffe3230fe8ad085b407d09bef5bf.webp",
+              "alt": "Trích đề gốc, trang 10"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "8"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-9",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Sơ đồ lớp nào biểu diễn A là 1 phần của B?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/8536e3964ea6bc0294fb7ccf001249a4ad293b19314c772b7223bed31b888944.webp",
+              "alt": "Trích đề gốc, trang 11"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/cf254c5d4921a806b35c5b47a3f5ade342f484b4c1c634dd451885211928c12e.webp",
+              "alt": "Trích đề gốc, trang 11"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/2fec982e344a01037bd8c315d6fe3bec9c7cb009aef6649ef58d5d70cf74a9fa.webp",
+              "alt": "Trích đề gốc, trang 11"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/c9b8f78ea0c0e13e3e49419bcf741d236e39ea58631333861677f025f2f0b7fc.webp",
+              "alt": "Trích đề gốc, trang 11"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "9"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-11",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Chọn các nhận xét đúng cho mô tả hoạt động: Người dùng điền các thông tin vào trang mô tả sản phẩm sau đó nhấn nút Gửi yêu cầu (ở góc phải bên dưới màn hình).",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thường gặp ở gian đoạn phân tích"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn hộp đen của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Có sử dụng thành phần bên trong của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Thường gặp ở gian đoạn thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "11"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-12",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Ca sử dụng thuộc các phân loại nào thường được xác định và đặc tả trong giai đoạn phân tích?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực tế, Chi tiết"
+        },
+        {
+          "id": "B",
+          "text": "Thiết yếu, Chi tiết"
+        },
+        {
+          "id": "C",
+          "text": "Thực tế, Khái quát"
+        },
+        {
+          "id": "D",
+          "text": "Thiết yếu, Khái quát"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-13",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Chọn các mục là tên lớp lĩnh vực",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mã khách hàng"
+        },
+        {
+          "id": "B",
+          "text": "Hóa đơn"
+        },
+        {
+          "id": "C",
+          "text": "Mặt hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tên khách hàng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-14",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Trong các sơ đồ tương tác thông điệp thuộc phân loại nào không yêu cầu đối tượng tiếp nhận thực hiện 1 công việc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông điệp tìm thấy"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp không đồng bộ"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp đồng bộ"
+        },
+        {
+          "id": "D",
+          "text": "Thông điệp trả về"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-15",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Trên sơ đồ giao tiếp, thứ tự gửi thông điệp được xác định theo thành phần nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Số thứ tự thông điệp"
+        },
+        {
+          "id": "B",
+          "text": "Tên thông điệp"
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng nhận thông điệp"
+        },
+        {
+          "id": "D",
+          "text": "Tác nhân"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-16",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Tài liệu đặc tả hệ thống là đầu ra của pha nào trong SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng"
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-17",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Yêu cầu Hệ thống có thể đáp ứng 1000 yêu cầu ghi dữ liệu / s thuộc nhóm yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu chức năng."
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu bảo mật."
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu vận hành."
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu hiệu năng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-18",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Trong ngữ cảnh 1 hệ thống quản lý bán hàng sự kiện nào là sự kiện nội?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng yêu cầu trả hàng."
+        },
+        {
+          "id": "B",
+          "text": "Số lượng sản phẩm trong kho của 1 mặt hàng bán chạy đã sắp hết."
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng yêu cầu thanh toán."
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng muốn làm thẻ hội viên."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-19",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Mục nào là tên 1 pha của quy trình hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế."
+        },
+        {
+          "id": "C",
+          "text": "Chuyển giao."
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-18-thi-th-kip-3-20",
+      "chapterId": "tai-lieu-18",
+      "prompt": "Chọn mô tả đúng về sơ đồ bố cục giao diện như trong hình vẽ:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các khung nhìn View1 và View2 được hiển thị đồng thời."
+        },
+        {
+          "id": "B",
+          "text": "Ở 1 thời điểm chỉ có 1 khung nhìn View1 hoặc View2 được hiển thị."
+        },
+        {
+          "id": "C",
+          "text": "Người lập trình có thể tư lựa chọn triển khai View1 hoặc View2."
+        },
+        {
+          "id": "D",
+          "text": "Các khung nhìn View1 và View2 cùng được hiển thị hoặc cùng được ẩn đi."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20242.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Thi thử · Kíp 3",
+        "number": "20"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d987d14a508cae5828d8c137ce421f1614b3ae5380d31f9b450310e22de50770.webp",
+          "alt": "Trích đề gốc, trang 23"
+        }
+      ],
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-18-thi-th-kip-3-1": [
+      "B"
+    ],
+    "tn-18-thi-th-kip-3-12": [
+      "B",
+      "D"
+    ],
+    "tn-18-thi-th-kip-3-13": [
+      "B",
+      "C"
+    ],
+    "tn-18-thi-th-kip-3-14": [
+      "D"
+    ],
+    "tn-18-thi-th-kip-3-15": [
+      "A"
+    ],
+    "tn-18-thi-th-kip-3-16": [
+      "D"
+    ],
+    "tn-18-thi-th-kip-3-17": [
+      "D"
+    ],
+    "tn-18-thi-th-kip-3-18": [
+      "B"
+    ],
+    "tn-18-thi-th-kip-3-19": [
+      "C"
+    ],
+    "tn-18-thi-th-kip-3-20": [
+      "B"
+    ]
+  }
+}

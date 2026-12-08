@@ -1,0 +1,1959 @@
+{
+  "id": "072bc5b249d07a52521bf5fcadd0c976",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-05",
+  "mode": "chapter",
+  "updatedAt": 1796702173,
+  "submittedAt": 1796702173,
+  "total": 48,
+  "answered": 0,
+  "score": 0,
+  "gradable": 46,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-05-l-1",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Loại biểu đồ nào không thuộc nhóm mô hình hành vi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ triển khai"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ tuần tự"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-2",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Lập trình và kiểm thử là các hoạt động tiêu biểu trong pha nào trong SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Thực thi"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-3",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về khái niệm Hệ thống thông tin?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể bao gồm nhiều thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Có thể có thành phần là cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Hỗ trợ hoạt động nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Cả A, B, C đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-4",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Nút nào được sử dụng để biểu diễn đối tượng trong biểu đồ hoạt động?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "4"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/85491c12fcc7c0eef81c8efa138052bc558057423acb98065155ed087d9efabb.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-5",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Quan hệ nào không được sử dụng giữa các ca sử dụng trong biểu đồ ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ bao gồm"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ tương tác"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ mở rộng"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ kế thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-6",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Loại tác nhân nào trong các trường hợp được liệt kê có trọng số được đánh giá cao nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống ngoại với giao diện dựa trên API"
+        },
+        {
+          "id": "B",
+          "text": "Hệ quản trị CSDL"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống ngoại với giao diện dựa trên TCP/IP"
+        },
+        {
+          "id": "D",
+          "text": "Tác nhân là người"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-7",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Kịch bản phổ biến của 1 ca sử dụng được tập trung mô tả ở mục nào trong đặc tả ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả ngắn gọn"
+        },
+        {
+          "id": "B",
+          "text": "Luồng sự kiện thông thường"
+        },
+        {
+          "id": "C",
+          "text": "Luồng sự kiện ngoại lệ"
+        },
+        {
+          "id": "D",
+          "text": "Tác nhân chính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-8",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong biểu diễn đầy đủ của lớp các phương thức được liệt kê ở ngăn nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "8"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/62006b866ce211fb025cad37383ebca304729003aeccc764b74b50fccd96d776.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-9",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Liên kết nào không phải là thành phần của biểu đồ lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "9"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ed94fa691489dfe0740fdbc0b2df966942303c9598f31c334ca40751ef9fc9cf.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-10",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn cơ số hợp lệ cho vị trí x?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lẻ",
+        "number": "10"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/b563d9fbc025d5d87c8c7f81095f52c419009010f273c022b9edbf8ab1b52ba7.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-11",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về sự khác biệt của w so với các thuộc tính còn lại?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Lẻ",
+        "number": "11"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/905028864b6104fc29d104c67961e4d291bce854a248a771ab1c64545a9fc17f.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-12",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn biểu đồ lớp phù hợp nhất với mô tả 1 giáo sư có thể viết 1 hoặc rất nhiều cuốn sách và 1 cuốn sách có thể được viết bởi 1 hoặc nhiều giáo sư?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "12"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c6f62524fb952cc3e617f5abce810d1f023a96192c15b3c814f75ce232643197.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-13",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn hình là biểu diễn của đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "13"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d508829db42ecc7af081ec7c2e1493d15972075dd2facb5be053ae2eb4570899.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-14",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy cho biết trạng thái của đối tượng sau khi diễn ra các sự kiện EV1 và EV3?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "14"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5336dee07c49f0fa7bca383df4b6fe4ffbc619d37cbf8dd14ad00596c5d3466a.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-15",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy xác định thứ tự gửi các thông điệp trên biểu đồ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "15"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/da060b4afde51e3be0b168d4fb07d767abb5f4a9204bc0a66a81943ca3c66c9b.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-16",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy chọn biểu đồ tuần tự tương thích với biểu đồ lớp như trong hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "16"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9106f4f8ed9a3424e2d89a1861b864188d113601b961f35339801430bf1dde40.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-17",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy chọn nhận xét đúng nhất về vấn đề cân bằng 2 mô hình như trong hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lẻ",
+        "number": "17"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/f0db38cd786f62cce46ae4b41fd17ae6a1dddca1e904c003e6b87f19e8de261d.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-18",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về vấn đề cân bằng biểu đồ tuần tự và ma trận CRUD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Lẻ",
+        "number": "18"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c979b97ecdd455bdd67c43b2bf603eff8e677c25449af9b756cabecceebc305d.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-19",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Cho biết trường hợp ghép nối nào được đánh giá phức tạp nhất trong các trường hợp sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 đối tượng truy cập trực tiếp thuộc tính ẩn của 1 đối tượng thuộc 1 lớp khác"
+        },
+        {
+          "id": "B",
+          "text": "2 phương thức cùng sử dụng chung 1 đối tượng toàn cục"
+        },
+        {
+          "id": "C",
+          "text": "1 đối tượng gọi 1 phương thức công khai của 1 đối tượng khác"
+        },
+        {
+          "id": "D",
+          "text": "1 đối tượng thuộc lớp con gọi 1 phương thức được định nghĩa trong lớp cha"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-20",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Xét 1 phương thức tìm kiếm (TimKiem) của 1 lớp được thiết kế để lưu 1 danh sách người dùng. Giả sử TimKiem nhận 3 tham số đầu vào là tên, email, và số điện thoại, và trả về 1 danh sách đối tượng người dùng có tên hoặc email hoặc số điện thoại khớp với các tham số đầu vào. Như vậy tính thống nhất của phương thức TimKiem có khả năng cao nhất được đánh giá ở mức nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Tuần tự"
+        },
+        {
+          "id": "C",
+          "text": "Lô-gic"
+        },
+        {
+          "id": "D",
+          "text": "Ngẫu nhiên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-21",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Giả sử trong 1 hệ thống đang được phát triển khách hàng sử dụng dịch vụ có thể là người hoặc công ty. Giả sử thông tin về khách hàng được biểu diễn bằng 1 lớp KhachHang như trong hình vẽ (HoTen-Họ Tên, CCCD-Căn Cước Công Dân, TenCty-Tên công ty, MST-Mã Số Thuế). Hãy chọn mức thống nhất lớp phù hợp nhất cho lớp KhachHang như trong hình vẽ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "21"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8e54a728ce7000ae674f3b85e024b8a9fe3d7ece99cf56e5f9868f761c25fac8.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Hai phiên bản đề khoanh hai phương án khác nhau cho cùng tình huống."
+    },
+    {
+      "id": "tn-05-l-22",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn loại quan hệ đúng ở vị trí được đánh dấu X trên biểu đồ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "22"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/68d10aa5634ad1c4fcb0582d398e33d922101d3efda005a0f8d2698e3d352017.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-23",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Giả sử App và SqlService là các lớp cụ thể. Thiết kế sau có khả năng cao nhất vi phạm nguyên lý nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "23"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2d5e91018b67f67dfbf43ecfdbb154bc6b9219c572a0dada053af0fd83011494.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-l-24",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong số các phương pháp phát triển hệ thống được liệt kê phương pháp nào được cho là lựa chọn tốt nhất trong điều kiện Yêu cầu không chắc chắn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Song song"
+        },
+        {
+          "id": "C",
+          "text": "Chia pha"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên mẫu thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lẻ",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-1",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Loại biểu đồ nào không thuộc nhóm mô hình cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ gói"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ ca sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "1"
+      },
+      "note": "Đề khoanh B. Theo UML, biểu đồ gói thuộc nhóm cấu trúc, còn biểu đồ ca sử dụng thuộc nhóm hành vi. Đáp án dùng để chấm là D.",
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-2",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Tạo nguyên mẫu giao diện là hoạt động trong pha nào trong SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Thực thi"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-3",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về khái niệm Hệ thống thông tin?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể bao gồm nhiều thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Có thể có thành phần là cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Hỗ trợ hoạt động nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Cả A, B, C đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-4",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Quan hệ nào không được sử dụng giữa các ca sử dụng trong biểu đồ ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quan hệ bao gồm"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ tương tác"
+        },
+        {
+          "id": "C",
+          "text": "Quan hệ mở rộng"
+        },
+        {
+          "id": "D",
+          "text": "Quan hệ kế thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-5",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Loại tác nhân nào trong các trường hợp được liệt kê có trọng số được đánh giá cao nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hệ thống ngoại với giao diện dựa trên API"
+        },
+        {
+          "id": "B",
+          "text": "Hệ quản trị CSDL"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống ngoại với giao diện dựa trên TCP/IP"
+        },
+        {
+          "id": "D",
+          "text": "Tác nhân là người"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-6",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Kịch bản phổ biến của 1 ca sử dụng được tập trung mô tả ở mục nào trong đặc tả ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả ngắn gọn"
+        },
+        {
+          "id": "B",
+          "text": "Luồng sự kiện thông thường"
+        },
+        {
+          "id": "C",
+          "text": "Luồng sự kiện ngoại lệ"
+        },
+        {
+          "id": "D",
+          "text": "Tác nhân chính"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-7",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Nút nào được sử dụng để biểu diễn hoạt động trong biểu đồ hoạt động?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "7"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/e9649931501768659e309b3072fa94391ba1abcd58bd5376ebb3645d9baaa4de.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-8",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về sự khác biệt của w so với các thuộc tính còn lại?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "8"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c4b37f3ff2e847f4d80dffa371dde80e6011c5b7b22c76566c8cb7d902ef6a2e.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-9",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong biểu diễn đầy đủ của lớp các thuộc tính được liệt kê ở ngăn nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "9"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c66ae597e8762591106cc124e11c4e884cee08316ca9b99cd64cd10fa2bea573.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-10",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Liên kết nào không phải là thành phần của biểu đồ lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Chẵn",
+        "number": "10"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/0dd9b48f522dc2a5035cea50c751f986b26c19abe6085dffe21cf7c7f34e101a.webp",
+          "alt": "Trích đề gốc, trang 5"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-11",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn cơ số hợp lệ cho vị trí y?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "section": "Chẵn",
+        "number": "11"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6d1d63f25addb4cad60cc3e729d903bb395b961d92bf6968238913fbfaeec967.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-12",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn biểu đồ lớp phù hợp nhất với mô tả 1 giáo sư có thể viết 1 hoặc rất nhiều cuốn sách và 1 cuốn sách có thể được viết bởi 1 hoặc nhiều giáo sư?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "12"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7f9f430f3962b023aa305ca967bc89b4551d34bc5ac6f499d122fa17fc1fbae2.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-13",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn hình là biểu diễn của đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "13"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6eefb04d473a741bd04ac98bca0e28bffdee64c4999bec319481cbde04568b5c.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-14",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy cho biết trạng thái của đối tượng sau khi diễn ra các sự kiện EV1 và EV3?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "14"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8bc6f358b8714d3fe5e5ad3a4b2acabc61eae909853b9ef2160a610ce4bb6601.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-15",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy chọn biểu đồ tuần tự tương thích với biểu đồ lớp như trong hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "15"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/06fe257ff6586e8a73cd1dff6cb750c0660a70807201a17b972f00614a69c2cd.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-16",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy chọn nhận xét đúng nhất về vấn đề cân bằng 2 mô hình như trong hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "16"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/efa597f0d258872b4dd9ccdbaf425b924e9a50f4771cf62fd5bfba76ca832e09.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-17",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Hãy xác định thứ tự gửi các thông điệp trên biểu đồ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Chẵn",
+        "number": "17"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6c098cc5e027e3ccc972ee0ed350888deec3fa3317ab4c95f62a1349268b16e9.webp",
+          "alt": "Trích đề gốc, trang 6"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-18",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn nhận xét đúng nhất về vấn đề cân bằng biểu đồ tuần tự và ma trận CRUD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          6,
+          7
+        ],
+        "section": "Chẵn",
+        "number": "18"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/eaef4f42bbe4d99f700935409b9ad27c0fd5bad8c69c65816b4a02538b6f2d2d.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-19",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Giả sử trong 1 hệ thống đang được phát triển các khách hàng sử dụng dịch vụ có thể là người hoặc công ty. Giả sử thông tin về khách hàng được biểu diễn bằng 1 lớp KhachHang như trong hình vẽ (HoTen-Họ Tên, CCCD-Căn Cước Công Dân, TenCty-Tên công ty, MST-Mã Số Thuế). Hãy chọn mức thống nhất lớp phù hợp nhất cho lớp KhachHang như trong hình vẽ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "19"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8e9f98bae84686014d3286c87d14a644b0f59793c7f1d6e72f9bec6d4ce458dc.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Hai phiên bản đề khoanh hai phương án khác nhau cho cùng tình huống."
+    },
+    {
+      "id": "tn-05-ch-n-20",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Cho biết trường hợp ghép nối nào được đánh giá phức tạp nhất trong các trường hợp sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 đối tượng truy cập trực tiếp thuộc tính ẩn của 1 đối tượng thuộc 1 lớp khác"
+        },
+        {
+          "id": "B",
+          "text": "2 phương thức cùng sử dụng chung 1 đối tượng toàn cục"
+        },
+        {
+          "id": "C",
+          "text": "1 đối tượng gọi 1 phương thức công khai của 1 đối tượng khác"
+        },
+        {
+          "id": "D",
+          "text": "1 đối tượng thuộc lớp con gọi 1 phương thức được định nghĩa trong lớp cha"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-21",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Xét 1 phương thức tìm kiếm (TimKiem) của 1 lớp được thiết kế để lưu 1 danh sách người dùng. Giả sử TimKiem nhận 3 tham số đầu vào là tên, email, và số điện thoại, và trả về 1 danh sách đối tượng người dùng có tên hoặc email hoặc số điện thoại khớp với các tham số đầu vào. Như vậy tính thống nhất của phương thức TimKiem có khả năng cao nhất được đánh giá ở mức nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Tuần tự"
+        },
+        {
+          "id": "C",
+          "text": "Lô-gic"
+        },
+        {
+          "id": "D",
+          "text": "Ngẫu nhiên"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-22",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Chọn loại quan hệ đúng ở vị trí được đánh dấu X trên biểu đồ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "22"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/5040891abe13dfa2cd1eec4645056401c22c2cbbe9ad2a9f576534340ba79f82.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-23",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Giả sử App và MongoService là các lớp cụ thể. Thiết kế sau có khả năng cao nhất vi phạm nguyên lý nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "23"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a1bbd31f3863f1f15debbe9454f7d74cc45b1347299c06e88356d1a558563ee0.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-05-ch-n-24",
+      "chapterId": "tai-lieu-05",
+      "prompt": "Trong số các phương pháp phát triển hệ thống được liệt kê phương pháp nào được cho là lựa chọn tốt nhất trong điều kiện Đảm bảo đúng thời hạn có vai trò rất quan trọng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Song song"
+        },
+        {
+          "id": "C",
+          "text": "Chia pha"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên mẫu thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Chẵn",
+        "number": "24"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-05-l-1": [
+      "A"
+    ],
+    "tn-05-l-2": [
+      "D"
+    ],
+    "tn-05-l-3": [
+      "D"
+    ],
+    "tn-05-l-4": [
+      "A"
+    ],
+    "tn-05-l-5": [
+      "B"
+    ],
+    "tn-05-l-6": [
+      "D"
+    ],
+    "tn-05-l-7": [
+      "B"
+    ],
+    "tn-05-l-8": [
+      "C"
+    ],
+    "tn-05-l-9": [
+      "D"
+    ],
+    "tn-05-l-10": [
+      "C"
+    ],
+    "tn-05-l-11": [
+      "C"
+    ],
+    "tn-05-l-12": [
+      "D"
+    ],
+    "tn-05-l-13": [
+      "C"
+    ],
+    "tn-05-l-14": [
+      "B"
+    ],
+    "tn-05-l-15": [
+      "B"
+    ],
+    "tn-05-l-16": [
+      "C"
+    ],
+    "tn-05-l-17": [
+      "B"
+    ],
+    "tn-05-l-18": [
+      "C"
+    ],
+    "tn-05-l-19": [
+      "A"
+    ],
+    "tn-05-l-20": [
+      "A"
+    ],
+    "tn-05-l-22": [
+      "A"
+    ],
+    "tn-05-l-23": [
+      "D"
+    ],
+    "tn-05-l-24": [
+      "D"
+    ],
+    "tn-05-ch-n-1": [
+      "D"
+    ],
+    "tn-05-ch-n-2": [
+      "C"
+    ],
+    "tn-05-ch-n-3": [
+      "D"
+    ],
+    "tn-05-ch-n-4": [
+      "B"
+    ],
+    "tn-05-ch-n-5": [
+      "D"
+    ],
+    "tn-05-ch-n-6": [
+      "B"
+    ],
+    "tn-05-ch-n-7": [
+      "B"
+    ],
+    "tn-05-ch-n-8": [
+      "C"
+    ],
+    "tn-05-ch-n-9": [
+      "B"
+    ],
+    "tn-05-ch-n-10": [
+      "C"
+    ],
+    "tn-05-ch-n-11": [
+      "D"
+    ],
+    "tn-05-ch-n-12": [
+      "C"
+    ],
+    "tn-05-ch-n-13": [
+      "C"
+    ],
+    "tn-05-ch-n-14": [
+      "A"
+    ],
+    "tn-05-ch-n-15": [
+      "C"
+    ],
+    "tn-05-ch-n-16": [
+      "B"
+    ],
+    "tn-05-ch-n-17": [
+      "B"
+    ],
+    "tn-05-ch-n-18": [
+      "C"
+    ],
+    "tn-05-ch-n-20": [
+      "A"
+    ],
+    "tn-05-ch-n-21": [
+      "A"
+    ],
+    "tn-05-ch-n-22": [
+      "B"
+    ],
+    "tn-05-ch-n-23": [
+      "B"
+    ],
+    "tn-05-ch-n-24": [
+      "C"
+    ]
+  }
+}

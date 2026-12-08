@@ -1,0 +1,43 @@
+{
+  "sourceUrl": "https://soict-revision-app.vercel.app",
+  "downloadedAt": "2026-12-08T03:44:51.898893+00:00",
+  "chapters": 21,
+  "questions": 1312,
+  "questionsWithAnswers": 1294,
+  "questionsWithoutAnswers": [
+    "tn-09-234",
+    "tn-02-001",
+    "tn-02-003",
+    "tn-02-007",
+    "tn-02-008",
+    "tn-02-016",
+    "tn-03-006",
+    "tn-03-034",
+    "tn-07-059",
+    "tn-08-058",
+    "tn-08-064",
+    "tn-08-068",
+    "tn-08-073",
+    "tn-08-078",
+    "tn-11-060",
+    "tn-11-112",
+    "tn-11-167",
+    "tn-11-192"
+  ],
+  "essays": 23,
+  "supportingMaterial": 0,
+  "mediaFiles": 544,
+  "mediaBytes": 14246628,
+  "validation": {
+    "catalogQuestionCountMatches": true,
+    "catalogEssayCountMatches": true,
+    "uniqueQuestionIds": true,
+    "allReferencedMediaDownloaded": true,
+    "catalogGradedCountMatches": true,
+    "answerOptionsValid": true,
+    "mediaChecksumsValid": true,
+    "webpHeadersValid": true,
+    "htmlQuestionCountMatches": true,
+    "htmlLocalImagesExist": true
+  }
+}

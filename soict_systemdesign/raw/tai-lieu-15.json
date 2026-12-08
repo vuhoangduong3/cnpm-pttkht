@@ -1,0 +1,946 @@
+{
+  "id": "83374b98b422f7f16e200d502612fb87",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-15",
+  "mode": "chapter",
+  "updatedAt": 1796702253,
+  "submittedAt": 1796702253,
+  "total": 24,
+  "answered": 0,
+  "score": 0,
+  "gradable": 23,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-15-thi-th-20221-1",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Mục nào không phải là 1 đặc điểm cơ bản của OOSAD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dẫn dắt bởi ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc khung"
+        },
+        {
+          "id": "C",
+          "text": "Dựa trên MVC"
+        },
+        {
+          "id": "D",
+          "text": "Lặp và tăng dần"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "1"
+      },
+      "note": "Đề gốc ghi nhãn C cho cả hai phương án cuối. Nhãn phương án cuối được chuẩn hóa thành D.",
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-2",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Mục nào không phải là 1 khung nhìn kiến trúc hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khung nhìn chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Khung nhìn cấu trúc"
+        },
+        {
+          "id": "C",
+          "text": "Khung nhìn hành vi"
+        },
+        {
+          "id": "D",
+          "text": "Khung nhìn biểu đồ"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-3",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Mục nào không phải tên 1 loại biểu đồ UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ luồng dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-4",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Những công việc mà hệ thống phải làm được quy định trong nhóm yêu cầu nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu vận hành"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu hiệu năng"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu bảo mật"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-5",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Đặc tả chi tiết ca sử dụng có thể được xếp vào nhóm mô hình nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn bản"
+        },
+        {
+          "id": "B",
+          "text": "Hình vẽ"
+        },
+        {
+          "id": "C",
+          "text": "Toán học"
+        },
+        {
+          "id": "D",
+          "text": "A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-6",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Trong biểu đồ hoạt động, nút nào được sử dụng để biểu diễn rẽ nhánh song song",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "6"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/b3800f732fd4be779b0bcee5a0858b3299e6241d123a8ee3b9a63e40f7f91ca9.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-7",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Loại quan hệ nào gắn kết tác nhân và ca sử dụng trong biểu đồ ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao gồm"
+        },
+        {
+          "id": "B",
+          "text": "Mở rộng"
+        },
+        {
+          "id": "C",
+          "text": "Tương tác"
+        },
+        {
+          "id": "D",
+          "text": "Kế thừa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-8",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Chọn biểu diễn phù hợp nhất với mô tả Ca sử dụng A được mở rộng bằng ca sử dụng B, B có thể được kích hoạt hoặc không trong thời gian thực hiện A?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "8"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/cf35dd07e3295ae47c7899d39692d4e84fd651eed311f40d8492a62d4c8cf82b.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-9",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Sự kiện Số lượng hàng trong kho đã giảm xuống dưới ngưỡng thuộc nhóm sự kiện nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự kiện ngoại"
+        },
+        {
+          "id": "B",
+          "text": "Sự kiện thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Sự kiện trạng thái"
+        },
+        {
+          "id": "D",
+          "text": "A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-10",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Luồng sự kiện cùng với các phương tiện cụ thể được sử dụng để thực hiện các hoạt động được tập trung mô tả trong ca sử dụng thuộc loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết yếu, Khái quát"
+        },
+        {
+          "id": "B",
+          "text": "Thiết yếu, Chi tiết"
+        },
+        {
+          "id": "C",
+          "text": "Thực tế, Khái quát"
+        },
+        {
+          "id": "D",
+          "text": "Thực tế, Chi tiết"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Thi thử 20221",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-11",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Thuộc tính nào là 1 thuộc tính riêng tư trong lớp C?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "11"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a5614c73ce41fb494ca62e295fa31a48ac1d674ec8bdcf8c7dd8482dc06d7e3b.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-12",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Chọn biểu diễn phù hợp nhất với mô tả lớp C kế thừa lớp D?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "12"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ce1ca578bcdfdd2b0fc4697767b29c6323117a66e323299a2d15e6524723f9cb.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-13",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Chọn biểu diễn phù hợp nhất với mô tả lớp C là thành phần của lớp D?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "13"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/c0bb53a5c49d366e3fe5ab4c47cebf72b6b0e11159b74c85aa0819958d330e9c.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-14",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Biểu đồ đối tượng nào tương thích với biểu đồ lớp được cung cấp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "14"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a6c59181faeb2abec3bf0ca85a2fcd26c89f57511e5773f87fbd47ec0b42036a.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-15",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Thành phần nào trong mô tả thông điệp được đặt trong cặp dấu []?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên thông điệp"
+        },
+        {
+          "id": "B",
+          "text": "Điều kiện bảo vệ"
+        },
+        {
+          "id": "C",
+          "text": "Danh sách tham số"
+        },
+        {
+          "id": "D",
+          "text": "A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-16",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Chọn nhận xét phù hợp nhất với biểu đồ tuần tự được cung cấp",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Thi thử 20221",
+        "number": "16"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/2a983491567b9325e0b0ca93d579e9a3afe7f02f5bdc26305f6862b18483c2af.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-17",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Hãy cho biết thứ tự kết thúc thực hiện các thông điệp theo sơ đồ sau:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "17"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/791cec79d0a4b5f8fc58388acadb735c183f8b3139b1fcee87f49de3b87a880a.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Dấu khoanh trên bản nguồn cần đối chiếu với cách đọc thời điểm kết thúc thông điệp."
+    },
+    {
+      "id": "tn-15-thi-th-20221-18",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Mục nào không phải là tên 1 thao tác trong thao tác CRUD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo"
+        },
+        {
+          "id": "B",
+          "text": "Đọc"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Xóa"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-19",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Trong chiến lược thiết kế nào đội thực hiện dự án tự lập trình hệ thống mới?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển riêng"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng gói phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Tích hợp hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Gia công phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-20",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Trường hợp tương tác mà trong đó phương thức gọi truyền cho phương thức được gọi 1 đối tượng bao gồm nhiều thuộc tính, đồng thời phương thức được gọi sử dụng hết các thuộc tính của tham số thuộc mức ghép nối nào trong các mức sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dấu ấn"
+        },
+        {
+          "id": "B",
+          "text": "Toàn cục"
+        },
+        {
+          "id": "C",
+          "text": "Nội dung"
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-21",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Khối nào được sử dụng để biểu diễn gói?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "21"
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/9f813ba9882ee870aa3714ac436ab8eaa431a17348e19a26290416839bc886d1.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-22",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Tạo cho lớp con 1 bảng để lưu các thuộc tính riêng đồng thời thiết lập quan hệ 1-1 với bảng tương ứng với cha là kỹ thuật xử lý quan hệ kế thừa nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp con đầy đủ"
+        },
+        {
+          "id": "B",
+          "text": "Làm phẳng cây kế thừa"
+        },
+        {
+          "id": "C",
+          "text": "Mô phỏng kế thừa"
+        },
+        {
+          "id": "D",
+          "text": "A, B, C đều sai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-23",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Trong thiết kế giao diện quy chuẩn giao diện giữ vai trò nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo yêu cầu hiệu năng"
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo hiệu quả sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo tính nhất quán"
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo tính bảo mật"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-15-thi-th-20221-24",
+      "chapterId": "tai-lieu-15",
+      "prompt": "Mô hình SDLC nào thuộc nhóm phát triển có cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình chia pha"
+        },
+        {
+          "id": "B",
+          "text": "Nguyên mẫu hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển song song"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - thi thử kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Thi thử 20221",
+        "number": "24"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-15-thi-th-20221-1": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-2": [
+      "D"
+    ],
+    "tn-15-thi-th-20221-3": [
+      "D"
+    ],
+    "tn-15-thi-th-20221-4": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-5": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-6": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-7": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-8": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-9": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-10": [
+      "D"
+    ],
+    "tn-15-thi-th-20221-11": [
+      "B"
+    ],
+    "tn-15-thi-th-20221-12": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-13": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-14": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-15": [
+      "B"
+    ],
+    "tn-15-thi-th-20221-16": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-18": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-19": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-20": [
+      "D"
+    ],
+    "tn-15-thi-th-20221-21": [
+      "A"
+    ],
+    "tn-15-thi-th-20221-22": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-23": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-24": [
+      "D"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+DỮ LIỆU MÔN SystemDesign
+
+Nguồn: https://soict-revision-app.vercel.app
+Thời điểm tải (UTC): 2026-12-08T03:58:21.796595+00:00
+503 câu trắc nghiệm, 458 câu có đáp án tham khảo, 45 câu nguồn chưa có đáp án.
+70 câu tự luận, 278 tệp hình minh họa/bản gốc/đáp án.
+
+Mở SystemDesign_offline.html bằng trình duyệt để đọc offline (giữ thư mục assets bên cạnh).
+SystemDesign.json: dữ liệu có cấu trúc đầy đủ, giữ nguyên trường nội dung từ nguồn.
+SystemDesign_cau_hoi.txt: văn bản câu hỏi và đáp án, đường dẫn hình nằm trong assets.
+subject.json: danh mục chương/đề và số lượng do trang công bố.
+raw/: phản hồi API theo từng chương/đề và phần tự luận.
+media_manifest.json: URL gốc, tệp cục bộ, dung lượng và SHA-256 của hình.
+crawl_summary.json: thống kê và kết quả kiểm tra đủ dữ liệu.
+../crawl_soict.py: mã tải lại; chạy python data/crawl_soict.py --subject SystemDesign.
+
+Phạm vi: dữ liệu SystemDesign mà giao diện trang cung cấp; tên PDF trong trường source là thông tin trích dẫn, không có nghĩa tệp PDF gốc đã được tải.
+Đáp án là đáp án tham khảo của trang, chưa được kiểm chứng độc lập. Không tự suy luận đáp án cho câu mà nguồn không cung cấp.
+Tác vụ dùng username riêng, tạo/nộp bài rỗng theo từng chương để xem đáp án qua luồng bình thường của trang; không dùng lịch sử bài làm của người khác.

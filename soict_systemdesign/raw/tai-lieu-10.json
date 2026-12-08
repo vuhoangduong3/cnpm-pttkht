@@ -1,0 +1,450 @@
+{
+  "id": "3ab07a0152ed168714b5376bf38159da",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-10",
+  "mode": "chapter",
+  "updatedAt": 1796702222,
+  "submittedAt": 1796702222,
+  "total": 11,
+  "answered": 0,
+  "score": 0,
+  "gradable": 10,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-10-cu-i-k-20251-1",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mục tiêu thiết kế để dễ mở rộng và thay đổi hệ thống thường mâu thuẫn với mục tiêu nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi lớp biểu diễn đúng 1 thứ, không tích hợp nhiều vai trò trong 1 lớp."
+        },
+        {
+          "id": "B",
+          "text": "Tiết kiệm bộ nhớ, tối ưu hóa các xử lý tính toán."
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế các lớp nhỏ chỉ có 1 lý do để thay đổi."
+        },
+        {
+          "id": "D",
+          "text": "Duy trì tính ổn định và tương thích của các khái niệm trong các lớp trong cùng 1 cây kế thừa."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-2",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Với mô hình lĩnh vực như trong sơ đồ thì đối tượng nào ở trạng thái không hợp lệ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/b6f74efbe59f443b42c67c5a67c9eaf5a6e5c84d7321fc5695a287a7b48cbb8f.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/afbc72c1639a632252233644f262c42f3cd968cdf63783bb92deb779f0b9ca7c.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/32143ae62d4ed508ee65b98ce47373deb81703aae885c9507236fa000eacd16f.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": [
+            {
+              "src": "/api/subjects/SystemDesign/media/e5e77dd85770d49179733f744e816b02a437743b998bbdb4ecddb902d0dd1faa.webp",
+              "alt": "Trích đề gốc, trang 2"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/e8fbcdfb701dff4f39497e449d533f31b3307d665edeaef68bdf82f2eaaf45a7.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-5",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong thiết kế phương thức cho lớp trong trường hợp nào đối tượng có thể từ chối thực hiện 1 thông điệp nhận được?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hậu điều kiện không được đáp ứng"
+        },
+        {
+          "id": "B",
+          "text": "Tiền điều kiện không được đáp ứng"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp chứa nhiều tham số"
+        },
+        {
+          "id": "D",
+          "text": "Có nhiều điều kiện ràng buộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-6",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Mục nào không phải 1 đặc trưng của phân tích và thiết kế hướng đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển hệ thống theo nguyên tắc lặp và tăng dần, hệ thống ngày càng hoàn thiện sau mỗi vòng lặp."
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn các mục đích sử dụng và các giá trị nghiệp vụ tương ứng bằng các ca sử dụng, có thể tập trung vào từng ca sử dụng cụ thể."
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn hệ thống như một tập các đối tượng tương tác dựa trên thông điệp để hoàn thành các hoạt động nghiệp vụ."
+        },
+        {
+          "id": "D",
+          "text": "Phân rã hệ thống thành các mô-đun và cứ tiếp tục phân rã các mô-đun thành các mô-đun nhỏ hơn cho tới khi thu được các chức năng đủ nhỏ và cụ thể."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-9",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong mô hình hóa hướng đối tượng thứ gì không được biểu diễn như 1 đối tượng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tác nhân"
+        },
+        {
+          "id": "B",
+          "text": "Thông điệp"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-10",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Cho biết nhận xét nào sai về sơ đồ sau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ở 1 thời điểm chỉ có 1 trong số các phân vùng One, Two, Three, Four được hiển thị."
+        },
+        {
+          "id": "B",
+          "text": "Các phân vùng One, Two, Three, Four được hiển thị đồng thời trong 4 góc phần tư của màn hình, trong đó phân vùng One là chính."
+        },
+        {
+          "id": "C",
+          "text": "Có thể di chuyển tới phân vùng Three từ các phân vùng còn lại."
+        },
+        {
+          "id": "D",
+          "text": "One là phân vùng mặc định"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "10"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/36b404f64fec0a38621ee93e60a7df10df821d51c15ee6309a1d1e717c823fe5.webp",
+          "alt": "Trích đề gốc, trang 7"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-11",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong một hệ thống bán hàng trực tuyến hoạt động nào quá nhỏ để coi như 1 ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tìm kiếm sản phẩm - Hỗ trợ khách hàng tìm kiếm sản phẩm cần mua trong hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Nhập số lượng sản phẩm - cho phép khách hàng nhập số lượng muốn mua."
+        },
+        {
+          "id": "C",
+          "text": "Quản lý giỏ hàng - Hỗ trợ khách hàng lựa chọn sản phẩm cần mua, cho phép xem, thêm, xóa, tùy chỉnh sản phẩm đã chọn."
+        },
+        {
+          "id": "D",
+          "text": "Tạo đơn hàng - Hỗ trợ khách hàng tạo đơn hàng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-13",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Trong điều kiện không xác định chính xác được các yêu cầu ngay từ đầu và có nhiều công nghệ mới thì không nên áp dụng mô hình quy trình nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình phát triển chia pha"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình phát triển linh hoạt"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình nguyên mẫu thiết kế"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-14",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Theo phương pháp UCP điều nào làm tăng thời gian phát triển hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng kinh nghiệm về hệ thống tương tự"
+        },
+        {
+          "id": "B",
+          "text": "Tăng nhân sự bán thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Tăng động lực làm việc"
+        },
+        {
+          "id": "D",
+          "text": "Giữ yêu cầu ổn định"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-15",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Chọn nhận xét đúng về sơ đồ tuần tự mức hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ghi nhận các yêu cầu phi chức năng đối với hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Cho biết các bảng của CSDL được sử dụng trong ca sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Qui định cách chia nhỏ hệ thống thành các mô-đun"
+        },
+        {
+          "id": "D",
+          "text": "Ghi chép các hoạt động sử dụng hệ thống của tác nhân"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-10-cu-i-k-20251-16",
+      "chapterId": "tai-lieu-10",
+      "prompt": "Vì sao thành phần lưu trữ cố định quan trọng đối với hệ thống thông tin?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dung lượng lưu trữ cố định rẻ hơn dung lượng RAM, sử dụng lưu trữ cố định giúp cắt giảm chi phí phát triển hệ thống."
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị lưu trữ cố định thường có tốc độ đọc và ghi nhanh hơn RAM, giúp tăng hiệu năng của hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng CSDL lưu trữ cố định dễ hơn các mô hình dữ liệu trong RAM, giúp giảm thời gian phát triển hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu trong RAM sẽ mất đi sau khi tắt máy, tuy nhiên dữ liệu nghiệp vụ cần được bảo toàn và duy trì theo thời gian."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20251.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Cuối kỳ 20251",
+        "number": "16"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-10-cu-i-k-20251-1": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-5": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-6": [
+      "D"
+    ],
+    "tn-10-cu-i-k-20251-9": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-10": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-11": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-13": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-14": [
+      "B"
+    ],
+    "tn-10-cu-i-k-20251-15": [
+      "D"
+    ],
+    "tn-10-cu-i-k-20251-16": [
+      "D"
+    ]
+  }
+}

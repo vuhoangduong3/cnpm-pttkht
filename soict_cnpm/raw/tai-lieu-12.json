@@ -1,0 +1,3502 @@
+{
+  "id": "40167a84780d81303befbd827478c227",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-12",
+  "mode": "chapter",
+  "updatedAt": 1796701479,
+  "submittedAt": 1796701479,
+  "total": 94,
+  "answered": 0,
+  "score": 0,
+  "gradable": 94,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-12-001",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Ba thành phần chính của công nghệ phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình, công cụ, con người"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm, phần cứng, cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Mã nguồn, hệ điều hành, giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế, lập trình, kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-002",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is the primary goal of software engineering?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Developing software with a user-friendly and intuitive interface"
+        },
+        {
+          "id": "B",
+          "text": "Designing software that aligns with technology trends and market demands"
+        },
+        {
+          "id": "C",
+          "text": "Building high-quality software on time and within the allocated budget"
+        },
+        {
+          "id": "D",
+          "text": "Creating high-performance software that is scalable for future needs"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-003",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một trong những vấn đề lớn nhất trong công nghệ phần mềm hiện nay là gì? What is one of the biggest challenges in modern software engineering?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm soát chi phí phần cứng trong quá trình phát triển sản phẩm phần mềm (Controlling hardware costs during software product development)"
+        },
+        {
+          "id": "B",
+          "text": "Đảm bảo phần mềm tương thích với nhiều nền tảng và thiết bị khác nhau (Ensuring software compatibility across various platforms and devices)"
+        },
+        {
+          "id": "C",
+          "text": "Duy trì chất lượng phần mềm trong khi rút ngắn thời gian phát triển và tối ưu ngân sách (Maintaining software quality while reducing development time and optimizing budget)"
+        },
+        {
+          "id": "D",
+          "text": "Tối ưu hóa hiệu suất xử lý của phần mềm trên các vi xử lý đời mới (Optimizing software performance on next-generation processors)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-004",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mô hình nào trong vòng đời phần mềm cho phép phát triển và kiểm thử đồng thời?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "V-Model"
+        },
+        {
+          "id": "B",
+          "text": "Spiral"
+        },
+        {
+          "id": "C",
+          "text": "Agile"
+        },
+        {
+          "id": "D",
+          "text": "Waterfall"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-005",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Giai đoạn nào trong mô hình Spiral bao gồm việc thu thập phản hồi từ người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đánh giá rủi ro"
+        },
+        {
+          "id": "B",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích yêu cầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-006",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một dự án phần mềm cần được phát triển và kiểm thử từng phần một cách tuần tự, với mỗi phần được tích hợp vào hệ thống tổng thể sau khi hoàn thành. Mô hình nào là phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall"
+        },
+        {
+          "id": "B",
+          "text": "Incremental"
+        },
+        {
+          "id": "C",
+          "text": "Spiral"
+        },
+        {
+          "id": "D",
+          "text": "RAD"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-007",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which type of project is the Waterfall model typically used for?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Projects with clear and fixed requirements"
+        },
+        {
+          "id": "B",
+          "text": "Small and simple projects"
+        },
+        {
+          "id": "C",
+          "text": "Projects with constantly changing requirements"
+        },
+        {
+          "id": "D",
+          "text": "Large and complex projects"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-008",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is the biggest disadvantage of the Waterfall model?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Difficulty in risk assessment"
+        },
+        {
+          "id": "B",
+          "text": "Difficulty in long-term planning"
+        },
+        {
+          "id": "C",
+          "text": "Difficulty in estimating time and cost"
+        },
+        {
+          "id": "D",
+          "text": "Difficulty in handling requirement changes"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-009",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is the main disadvantage of the RAD model when applied to large and complex projects?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "High cost"
+        },
+        {
+          "id": "B",
+          "text": "Insufficient testing"
+        },
+        {
+          "id": "C",
+          "text": "Lack of detailed documentation"
+        },
+        {
+          "id": "D",
+          "text": "Slow processing time"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề ôn tập",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-010",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mô hình phát triển ứng dụng nhanh (RAD) có ưu điểm gì nổi bật so với các mô hình phát triển phần mềm truyền thống? What is the main advantage of the Rapid Application Development (RAD) model compared to traditional software development models?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí thấp (Low cost)"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý rủi ro tốt (Good risk management)"
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu chi tiết (Detailed documentation)"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển nhanh chóng và linh hoạt (Fast and flexible development)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-011",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong mô hình Spiral, yếu tố nào quyết định số lượng vòng xoắn cần thiết? In the Spiral model, which factor determines the number of iterations (spiral loops) required?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mức độ rủi ro (Level of risk)"
+        },
+        {
+          "id": "B",
+          "text": "Số lượng yêu cầu (Number of requirements)"
+        },
+        {
+          "id": "C",
+          "text": "Số lượng kiểm thử(Number of tests)"
+        },
+        {
+          "id": "D",
+          "text": "Thời gian dự án (Project duration)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-012",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mô hình nào trong vòng đời phần mềm chia dự án thành các phần nhỏ hơn và phát triển từng phần một cách tuần tự? Which software lifecycle model divides the project into smaller parts and develops each part sequentially?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall"
+        },
+        {
+          "id": "B",
+          "text": "Agile"
+        },
+        {
+          "id": "C",
+          "text": "Incremental"
+        },
+        {
+          "id": "D",
+          "text": "Spiral 3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-013",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Agile là gì:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một loại ngôn ngữ lập trình mới"
+        },
+        {
+          "id": "B",
+          "text": "Phương pháp phát triển phần mềm linh hoạt và thích ứng"
+        },
+        {
+          "id": "C",
+          "text": "Hệ điều hành mã nguồn mở"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp quản lý theo mô hình thác nước"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-014",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Giá trị nào sau đây KHÔNG nằm trong 4 giá trị cốt lõi của Agile Manifesto?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế hoạch chi tiết hơn khả năng phản hồi thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm hoạt động hơn tài liệu đầy đủ"
+        },
+        {
+          "id": "C",
+          "text": "Hợp tác với khách hàng hơn đàm phán hợp đồng"
+        },
+        {
+          "id": "D",
+          "text": "Cá nhân và sự tương tác hơn quy trình và công cụ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-015",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Vai trò nào sau đây KHÔNG thuộc Scrum Team?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Product Owner"
+        },
+        {
+          "id": "B",
+          "text": "Project Manager"
+        },
+        {
+          "id": "C",
+          "text": "Scrum Master"
+        },
+        {
+          "id": "D",
+          "text": "Development Team"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-016",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi nào nên sử dụng mô hình Waterfall thay vì Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi cần phản hồi nhanh với người dùng cuối"
+        },
+        {
+          "id": "B",
+          "text": "Khi khách hàng muốn kiểm thử liên tục"
+        },
+        {
+          "id": "C",
+          "text": "Khi yêu cầu phần mềm thường xuyên thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Khi dự án có yêu cầu rõ ràng, ít thay đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-017",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is a “Sprint” in Scrum?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A phase for documentation"
+        },
+        {
+          "id": "B",
+          "text": "A single release cycle"
+        },
+        {
+          "id": "C",
+          "text": "A testing stage after development"
+        },
+        {
+          "id": "D",
+          "text": "A short, time-boxed iteration of work"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-018",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following best describes incremental development?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delivering software in small, usable pieces"
+        },
+        {
+          "id": "B",
+          "text": "Building the entire system before testing"
+        },
+        {
+          "id": "C",
+          "text": "Designing the architecture all at once"
+        },
+        {
+          "id": "D",
+          "text": "Rewriting code from scratch every time"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-019",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is the role of the Scrum Master?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "To write technical specifications"
+        },
+        {
+          "id": "B",
+          "text": "To facilitate the Scrum process and remove impediments"
+        },
+        {
+          "id": "C",
+          "text": "To assign tasks to team members"
+        },
+        {
+          "id": "D",
+          "text": "To manage the client directly"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-020",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which practice is used in Agile to handle changing requirements?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iterative development and continuous feedback"
+        },
+        {
+          "id": "B",
+          "text": "Weekly status reports"
+        },
+        {
+          "id": "C",
+          "text": "Adding more developers mid-project"
+        },
+        {
+          "id": "D",
+          "text": "Locking all requirements at the start"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề ôn tập",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-021",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What does “Definition of Done” mean in Scrum? Định nghĩa “Hoàn thành” trong Scrum là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một yêu cầu tính năng từ khách hàng (A feature request from the client)"
+        },
+        {
+          "id": "B",
+          "text": "Một danh sách các bài kiểm thử cần thực hiện (A checklist of tests to be run)"
+        },
+        {
+          "id": "C",
+          "text": "Tiêu chí đã thống nhất để đánh dấu một nhiệm vụ là hoàn thành (Criteria agreed upon to mark a task as complete)"
+        },
+        {
+          "id": "D",
+          "text": "Hạn hoàn thành của sprint (The deadline of the sprint)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-022",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following is NOT part of the Agile lifecycle? Điều nào sau đây KHÔNG thuộc vòng đời Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch (Planning)"
+        },
+        {
+          "id": "B",
+          "text": "Contract negotiation"
+        },
+        {
+          "id": "C",
+          "text": "Lặp (Iteration)"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế(Designing)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-023",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Agile is best suited for which kind of project? Agile phù hợp nhất với loại dự án nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án phần mềm có yêu cầu thường xuyên thay đổi (Software projects with frequently changing requirements)"
+        },
+        {
+          "id": "B",
+          "text": "Dự án cần nhiều tài liệu pháp lý (Projects requiring extensive legal documentation)"
+        },
+        {
+          "id": "C",
+          "text": "Dự án xây dựng đường cao tốc (Highway construction projects)"
+        },
+        {
+          "id": "D",
+          "text": "Dự án có yêu cầu cố định, không thay đổi (Projects with fixed, unchanging requirements)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-024",
+      "chapterId": "tai-lieu-12",
+      "prompt": "What is a common tool used for managing Agile tasks? Công cụphổbiến để quản lý công việc Agile là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jira"
+        },
+        {
+          "id": "B",
+          "text": "Adobe Photoshop"
+        },
+        {
+          "id": "C",
+          "text": "Notepad"
+        },
+        {
+          "id": "D",
+          "text": "MS Paint 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-025",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cấp độ chi tiết nhất của cấu trúc phân cấp công việc (WBS) được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành phần WBS"
+        },
+        {
+          "id": "B",
+          "text": "Gói công việc"
+        },
+        {
+          "id": "C",
+          "text": "Phạm vi dự án"
+        },
+        {
+          "id": "D",
+          "text": "Sản phẩm bàn giao"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-026",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following should you NOT use as an input into creating the WBS structure?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Project scope statement"
+        },
+        {
+          "id": "B",
+          "text": "Requirements documentation"
+        },
+        {
+          "id": "C",
+          "text": "Bill of Material (BOM)"
+        },
+        {
+          "id": "D",
+          "text": "Organizational process assets"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-027",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Quy trình tạo lập cấu trúc phân cấp công việc xác định các sản phẩm bàn giao ởcấp độ nào trong WBS? At what level does the Create WBS process identify the deliverables in the Work Breakdown Structure (WBS)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cao nhất (Highest)"
+        },
+        {
+          "id": "B",
+          "text": "Cấp 10 (Tenth)"
+        },
+        {
+          "id": "C",
+          "text": "Thấp nhất (Lowest)"
+        },
+        {
+          "id": "D",
+          "text": "Bất kỳ(Any)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-028",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Quan sát hình sau đây. Nếu hoạt động D bị trì hoãn 3 ngày, điều gì xảy ra với thời gian hoàn thành dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án bị chậm 3 ngày"
+        },
+        {
+          "id": "B",
+          "text": "Dự án hoàn thành sớm hơn 3 ngày"
+        },
+        {
+          "id": "C",
+          "text": "Không ảnh hưởng"
+        },
+        {
+          "id": "D",
+          "text": "Dự án bị chậm 1 ngày"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề ôn tập",
+        "number": "28"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/029eab67529eea5b872bd38e47959be4c7b2e2bb30bc4fbfcbf297e8444253ac.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-029",
+      "chapterId": "tai-lieu-12",
+      "prompt": "You are a project manager for Picture Shades, Inc. It manufactures window shades that have replicas of Renaissance-era paintings on the inside for hotel chains. Picture Shades is taking its product to the home market, and you’re managing the new project. It will offer its products at retail stores as well as on its website. You’re developing the project schedule for this undertaking. Looking at the following graph, which path is the critical path?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-D-E-H"
+        },
+        {
+          "id": "B",
+          "text": "A-F-G-H"
+        },
+        {
+          "id": "C",
+          "text": "A-F-G-E-H"
+        },
+        {
+          "id": "D",
+          "text": "A-B-C-E-H"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề ôn tập",
+        "number": "29"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ff4a3fbe1925c3fc819d774c62dfde44dd55593bd8ff5d32af337b73cab1d59b.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-030",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sử dụng sơ đồ dưới đây để trả lời câu hỏi sau: Nếu thời lượng của hoạt động B thay đổi thành 10 ngày và thời lượng của hoạt động G thay đổi thành 9 ngày, thì đường găng của dự án là đường nào? Use the following graphic to answer this question. If the duration of activity B was changed to 10 days and the duration of activity G was changed to 9 days, which path is the critical path?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-F-G-H"
+        },
+        {
+          "id": "B",
+          "text": "A-F-G-E-H"
+        },
+        {
+          "id": "C",
+          "text": "A-B-C-E-H"
+        },
+        {
+          "id": "D",
+          "text": "A-D-E-H"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề ôn tập",
+        "number": "30"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/029eab67529eea5b872bd38e47959be4c7b2e2bb30bc4fbfcbf297e8444253ac.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-031",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một dự án có khách hàng yêu cầu rất nhiều tính năng nhưng không tham gia vào quá trình làm rõ yêu cầu. Dự án lại sử dụng công nghệ mới chưa được kiểm chứng. Hành động nào dưới đây là ít phù hợp nhất trong giai đoạn xác định rủi ro?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng dữ liệu từ các dự án tương tự trong quá khứ"
+        },
+        {
+          "id": "B",
+          "text": "Phỏng vấn khách hàng để hiểu thêm nhu cầu thực tế"
+        },
+        {
+          "id": "C",
+          "text": "Tổ chức họp chuyên gia để nhận diện rủi ro kỹ thuật và nghiệp vụ"
+        },
+        {
+          "id": "D",
+          "text": "Ưu tiên xây dựng sản phẩm mẫu sớm và bỏ qua phân tích định lượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề ôn tập",
+        "number": "31"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-032",
+      "chapterId": "tai-lieu-12",
+      "prompt": "In a software development project, the team has identified that integrating an external library may lead to critical failures if the vendor changes the API without prior notice. The probability of this risk occurring is 0.75, and the estimated financial loss is 100 million VND. What is the total risk exposure (RE)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "RE = (1 + 0.75) × 100 = 175 million VND"
+        },
+        {
+          "id": "B",
+          "text": "RE = 0.75 × 100 = 75 million VND"
+        },
+        {
+          "id": "C",
+          "text": "RE = (1 - 0.75) × 100 = 25 million VND"
+        },
+        {
+          "id": "D",
+          "text": "RE = 100 ÷ 0.75 = 133.3 million VND"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề ôn tập",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-033",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Dự án của bạn có sự tham gia của một nhóm kỹ sư phần mềm mới, ít kinh nghiệm và chưa từng làm việc chung trước đó. Trong giai đoạn xác định rủi ro, hành động nào sau đây là phù hợp nhất? Your project team includes newly recruited software engineers with little experience who have never worked together before. During the risk identification phase, which of the following actions is the most appropriate?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ghi rủi ro đã biết vào nhật ký rủi ro và mô tả nguyên nhân có thể"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế các chiến lược giảm thiểu rủi ro liên quan đến chất lượng đầu ra"
+        },
+        {
+          "id": "C",
+          "text": "Thiết lập ma trận xác suất–tác động để lượng hóa mức độ rủi ro (Establish a probability–impact matrix)"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích các đặc điểm của đội ngũ như kinh nghiệm, số lượng, tính phối hợp để nhận diện rủi ro tiềm ẩn 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "33"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-034",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phương án nào có thể được xác định là mục cấu hình phần mềm (Software Configuration Item)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu thiết kế phần mềm, tài liệu hướng dẫn sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Trình điều khiển cho các trường hợp kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Tài liệu đặc tả yêu cầu phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "34"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-035",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong dự án phát triển ứng dụng mobile banking, nhóm phần mềm đã tạo ra nhiều sản phẩm khác nhau. Lựa chọn nào sau đây không nên được coi là mục cấu hình (configuration item) chính thức trong dự án này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automated test suite cho module thanh toán"
+        },
+        {
+          "id": "B",
+          "text": "Configuration files cho các môi trường khác nhau"
+        },
+        {
+          "id": "C",
+          "text": "Email thảo luận hàng ngày giữa các nhà phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Database schema version 2.1"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "35"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-036",
+      "chapterId": "tai-lieu-12",
+      "prompt": "The hospital management software project has completed the API design phase. All components of the specification have been reviewed, revised, and formally approved. What is the appropriate term used to describe this state?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Checkpoint"
+        },
+        {
+          "id": "B",
+          "text": "Milestone"
+        },
+        {
+          "id": "C",
+          "text": "Baseline"
+        },
+        {
+          "id": "D",
+          "text": "Release"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "36"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-037",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Dự án phát triển hệ phần mềm đã hoàn thành giai đoạn phân tích và chuẩn bị chuyển sang thiết kế. Product Owner yêu cầu thiết lập một baseline trước khi bắt đầu giai đoạn mới. Baseline được thiết lập ởđây phục vụ mục đích nào? The software system development project has completed the analysis phase and is preparing to transition into the design phase. What is the primary purpose of establishing this baseline?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết lập điểm kiểm soát chính thức cho việc thay đổi (Establish an official control point for managing changes)"
+        },
+        {
+          "id": "B",
+          "text": "Tạo bản sao lưu cho mã nguồn (Create a backup of the source code)"
+        },
+        {
+          "id": "C",
+          "text": "Đánh dấu thời điểm phát hành sản phẩm (Mark the product release date)"
+        },
+        {
+          "id": "D",
+          "text": "Tối ưu hóa hiệu năng của repository (Optimize repository performance)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "37"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-038",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một công ty sử dụng hệ thống kiểm soát phiên bản tập trung. Khi lập trình viên An và Bình cùng muốn làm việc trên thành phần phần mềm C1.0, điều gì sẽ xảy ra?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả hai đều có thể check-out đồng thời và tạo ra cùng một phiên bản C1.1"
+        },
+        {
+          "id": "B",
+          "text": "Hệ thống sẽ tự động gộp thay đổi của cả hai lập trình viên"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống sẽ cảnh báo người check-out sau rằng thành phần đã được check-out bởi người khác"
+        },
+        {
+          "id": "D",
+          "text": "Cả hai sẽ làm việc trên các bản sao riêng biệt mà không có cảnh báo"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "38"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-039",
+      "chapterId": "tai-lieu-12",
+      "prompt": "The hotel management software is currently at version 2.5.3.1 (format: major.minor.build.revision). If the team adds a new online booking feature while maintaining backward compatibility, what should the next version number be?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.5.3.2"
+        },
+        {
+          "id": "B",
+          "text": "3.0.0.0"
+        },
+        {
+          "id": "C",
+          "text": "2.6.0.0"
+        },
+        {
+          "id": "D",
+          "text": "2.5.4.0"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "39"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-040",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong một baseline, khi một thành viên muốn thực hiện sửa đổi đối với mục cấu hình, điều gì sẽ được thực hiện tiếp theo? Within a baseline, what happens when a team member intends to modify a configuration item?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cần xin phép từ tất cả thành viên trong nhóm"
+        },
+        {
+          "id": "B",
+          "text": "Có thể sửa đổi trực tiếp trên baseline"
+        },
+        {
+          "id": "C",
+          "text": "Mục cấu hình được sao chép vào không gian làm việc riêng và sửa đổi theo quy trình kiểm soát SCM"
+        },
+        {
+          "id": "D",
+          "text": "Phải tạo baseline mới trước khi sửa đổi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề ôn tập",
+        "number": "40"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-041",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Nhóm phát triển gồm 5 lập trình viên làm việc song song trên các tính năng khác nhau. Phiên bản hiện tại là 1.5.0, đang phát triển 1.6.0 với các tính năng mới, đồng thời cần sửa lỗi cho bản 1.5.0. Chiến lược phân nhánh repository nào phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả lập trình viên commit trực tiếp vào main branch"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ sử dụng 2 branches: main và development"
+        },
+        {
+          "id": "C",
+          "text": "Git Flow với master, develop, feature branches và hotfix branches"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi lập trình viên tạo một repository riêng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "41"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-042",
+      "chapterId": "tai-lieu-12",
+      "prompt": "A startup with four co-founders working remotely from different countries needs offline work capability and full local control. What is the primary advantage of using a distributed version control system such as Git?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automatic conflict resolution"
+        },
+        {
+          "id": "B",
+          "text": "Centralized backup to prevent data loss"
+        },
+        {
+          "id": "C",
+          "text": "Local repository independence and offline capability"
+        },
+        {
+          "id": "D",
+          "text": "Simplified workflow with a single master repository"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "42"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-043",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong dự án e-commerce, lập trình viên Bình đã sửa đổi 3 files: product.js, cart.js, và payment.js. Bình muốn commit chỉ product.js và cart.js. Chuỗi lệnh Git nào Bình nên thực hiện? Which sequence of Git commands should Binh use?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git add . => git commit -m \"Update product and cart\""
+        },
+        {
+          "id": "B",
+          "text": "git add product.js cart.js => git commit -m \"Update product and cart\""
+        },
+        {
+          "id": "C",
+          "text": "git add product.js => git add cart.js => git push"
+        },
+        {
+          "id": "D",
+          "text": "git commit -a -m \"Update product and cart\" 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "43"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-044",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Điều nào sau đây là thách thức của kỹ thuật yêu cầu phần mềm trong các hệ thống lớn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài liệu là không cần thiết"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi nhanh chóng các yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu luôn đơn giản"
+        },
+        {
+          "id": "D",
+          "text": "Quá ít bên liên quan"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "44"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-045",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following is an example of a functional requirement?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The interface must be user-friendly and intuitive."
+        },
+        {
+          "id": "B",
+          "text": "The system should perform well up to 99.99% of working time."
+        },
+        {
+          "id": "C",
+          "text": "The system must process 1,000 transactions per second."
+        },
+        {
+          "id": "D",
+          "text": "Users must log in with a highly secure password."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "45"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-046",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Sự khác biệt chính giữa xác minh (verification) và xác nhận (validation) các yêu cầu là gì? (What is the key difference between verification and validation of requirements?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có sự khác biệt."
+        },
+        {
+          "id": "B",
+          "text": "Việc xác minh được thực hiện sau khi triển khai; xác nhận được thực hiện trước."
+        },
+        {
+          "id": "C",
+          "text": "Xác minh kiểm tra xem chúng ta có đang xây dựng đúng sản phẩm hay không; xác nhận kiểm tra xem sản phẩm có hoạt động hay không."
+        },
+        {
+          "id": "D",
+          "text": "Xác minh đảm bảo các yêu cầu là chính xác; xác nhận đảm bảo chúng đáp ứng nhu cầu của người dùng."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "46"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-047",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi tiến hành phân tích yêu cầu cho ứng dụng ngân hàng trên các thiết bịmobile, tài liệu nào thường được sử dụng để ánh xạ nhu cầu của từng bên liên quan sang các tính năng của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ma trận truy xuất nguồn gốc yêu cầu (traceability matrix)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ trường hợp sử dụng (use case)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ luồng dữ liệu (data flow)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ thực thể liên kết (ER)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-048",
+      "chapterId": "tai-lieu-12",
+      "prompt": "In a case study of a disaster management system, one of the key lessons learned was the failure to consider non-functional requirements. Which of the following best reflects this failure?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The user interface used the wrong colors"
+        },
+        {
+          "id": "B",
+          "text": "The reports contained inaccurate data"
+        },
+        {
+          "id": "C",
+          "text": "The system crashed under heavy load during a crisis"
+        },
+        {
+          "id": "D",
+          "text": "Users couldn’t log in"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "48"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-049",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một tình huống cho thấy mộtaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa ứng dụng ngân hàng không thành công vì nhóm đã đánh giá thấp các yêu cầu về hiệu suất trong giờ cao điểm. Hoạt động yêu cầu nào nên thực hiện để ngăn chặn điều này? (A case study shows a banking application failed because the team underestimated performance requirements during peak hours. What requirement activity should have prevented this?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gợi mở yêu cầu (Requirement elicitation)"
+        },
+        {
+          "id": "B",
+          "text": "Theo vết yêu cầu (Requirement traceability)"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích rủi ro (Risk analysis)"
+        },
+        {
+          "id": "D",
+          "text": "Xác thực yêu cầu (Requirement validation)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề ôn tập",
+        "number": "49"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-050",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong sơ đồ hoạt động, xử lý các hành động đồng thời được mô hình hóa như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sử dụng các luồng song song"
+        },
+        {
+          "id": "B",
+          "text": "Sử dụng fork và join"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng các node quyết định"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng các biểu tượng luồng hành động bằng các đường thẳng có hướng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề ôn tập",
+        "number": "50"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-051",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following statements correctly describes the meaning of the «include» relationship in UML Use Case? (1) . . . B can be executed instead of A. (2) . . . A might or might not invoke B. (3) . . . behavior of B is always inserted into the behavior of A. (4) . . . behavior of A can be inserted into the behavior of B. (5) . . . behavior of B can not be inserted into the behavior of A. (6) . . . A cannot be executed without invoking B. (7) . . . B cannot be executed without invoking A. (8) . . . behavior of A is always inserted into the behavior of B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 and 6"
+        },
+        {
+          "id": "B",
+          "text": "1 and 6"
+        },
+        {
+          "id": "C",
+          "text": "3 and 6"
+        },
+        {
+          "id": "D",
+          "text": "5 and 6"
+        },
+        {
+          "id": "E",
+          "text": "2 and 5"
+        },
+        {
+          "id": "F",
+          "text": "3 and 4"
+        },
+        {
+          "id": "G",
+          "text": "2 and 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề ôn tập",
+        "number": "51"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/d031c8c6b8e6461ec0a54e4377e7d1dab12c9727be9502ca0f85dcb7371c5af7.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 7
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-052",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Các phát biểu nào sau đây thể hiện chính xác ý nghĩa của quan hệ kế thừa giữa hai ca sử dụng trong UML UC? (Which statements accurately express the inheritance relationship between two use cases in UML UC?) [1] B được gọi là “ca sử dụng cơ sở” (B is called base usecase) [2] B được gọi là “ca sử dụng phụ” kế thừa hành vi của A và có thể ghi đè và mở rộng nó (B is extended usecase, inherits behaviors from A, can extend these behaviors) [3] B không nên là trừu tượng ( B should not be abstract) [4] A kế thừa tất cả các mối quan hệtừB (A inherits every relationship from B) [5] A không được trừu tượng (A cannot be abtract) [6] B thừa hưởng tất cả các mối quan hệtừA (B inherits every relationshop from B)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2, 3 và 6"
+        },
+        {
+          "id": "B",
+          "text": "1 và 3"
+        },
+        {
+          "id": "C",
+          "text": "2 và 6"
+        },
+        {
+          "id": "D",
+          "text": "3 và 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề ôn tập",
+        "number": "52"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/8a72109ef201824c4d2d5fb0f6714e6daa715de8b9d89c1edd33d825ffbfdd85.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 7
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-053",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cho biểu đồ UML dưới đây, phát biểu nào sau đây là đúng? [1] A và B có thể thực hiện Y [2] A hoặc B có thể thực hiện Y, trong quá trình thực hiện Y, A hoặc B sẽ thực hiện Z [3] Để thực hiện Y cần 1 vai trò A hoặc 1 vai trò B [4] Để thực hiện Z cần 2 vai trò C tham gia [5] Để thực hiện W cần 2 vai trò C tham gia [6] Trong quá trình thực hiện Z, 1 vai trò C sẽ tham gia thực hiện các tác vụ liên quan đến W và sau đó sẽ thực hiện các tác vụ của riêng Z",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 và 4"
+        },
+        {
+          "id": "B",
+          "text": "1 và 4"
+        },
+        {
+          "id": "C",
+          "text": "2 và 6"
+        },
+        {
+          "id": "D",
+          "text": "1 và 6"
+        },
+        {
+          "id": "E",
+          "text": "2 và 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề ôn tập",
+        "number": "53"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/450f9a830deb1279562192ce10c07be91e0d5d2284455c6b08f56f199a9ea2ab.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 8
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-054",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Given the UML Use Case diagram below, which statements correctly describe the diagram? [1] A and C inherit B so A can do X or Y, C can do X or Y [2] C and A communicate with Z because Z extends X, X communicates with A [3] There can be 2 roles A participates in communication with Y [4] Only one role A participates in communication with Y [5] B can communicate with X because B communicates with Y, Y inherits from X",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 and 5"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3"
+        },
+        {
+          "id": "C",
+          "text": "1 and 4"
+        },
+        {
+          "id": "D",
+          "text": "2 and 3"
+        },
+        {
+          "id": "E",
+          "text": "1 and 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề ôn tập",
+        "number": "54"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f3a37cf85b4862885f21240b34711d5b367c52ea7711fab2f3cedf6547993bfd.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 8
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-055",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cho biểu đồ UML dưới đây, C giao tiếp với các use case nào? (Given the UML diagram below, C can communicate with which use cases?) [1] X [2] Y [3] Z",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1 và 2"
+        },
+        {
+          "id": "E",
+          "text": "2"
+        },
+        {
+          "id": "F",
+          "text": "2 và 3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Đề ôn tập",
+        "number": "55"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/02cb624c56ab62899207e9a22bb3be8cbac72755ea24143252b7b5b7a9b51b80.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 9
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-056",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một mẫu thử được vẽ ta y trên giấy với nhiều phiên bản màn hình như minh họa trong hình sau. Mẫu thử này thuộc loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mẫu thử tương tác độ tin cậy thấp"
+        },
+        {
+          "id": "B",
+          "text": "Mẫu thử giao diện độ tin cậy cao"
+        },
+        {
+          "id": "C",
+          "text": "Mẫu thử tương tác độ tin cậy cao"
+        },
+        {
+          "id": "D",
+          "text": "Mẫu thử giao diện độ tin cậy thấp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Đề ôn tập",
+        "number": "56"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e223ea4b8085d2283c651160c2d6cf3546ef46923374ae1afeb68462be6c7a8b.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 9
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-057",
+      "chapterId": "tai-lieu-12",
+      "prompt": "A design team working on a mobile banking app creates a prototype that replicates the final product’s visual language. Screens can be navigated manually, but no buttons or inputs respond to user actions. What type of prototype does this represent?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Low-fidelity interactive prototype"
+        },
+        {
+          "id": "B",
+          "text": "Low-fidelity interface prototype"
+        },
+        {
+          "id": "C",
+          "text": "High-fidelity interface prototype"
+        },
+        {
+          "id": "D",
+          "text": "High-fidelity interactive prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Đề ôn tập",
+        "number": "57"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e29d3562b2d9597d8289bf61682e1c9361a0be8e318a6517e13f7954d687fbb1.webp",
+          "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+          "page": 9
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-12-058",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một nhóm phát triển ứng dụng ngân hàng trên thiết bị di động tạo ra phiên bản thử nghiệm có thể thao tác được bằng chuột và bàn phím, với đầy đủ luồng chức năng nhưng chưa kết nối với hệ thống thực tế. A mobile banking app team creates a test version with full user interaction but no real backend connection. Mẫu thử này được phân loại là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mẫu thử tương tác độ tin cậy thấp (Low-fidelity interactive prototype)"
+        },
+        {
+          "id": "B",
+          "text": "Mẫu thử tương tác độ tin cậy cao (High-fidelity interactive prototype)"
+        },
+        {
+          "id": "C",
+          "text": "Mẫu thử giao diện độ tin cậy thấp (Low-fidelity interface prototype)"
+        },
+        {
+          "id": "D",
+          "text": "Mẫu thử giao diện độ tin cậy cao (High-fidelity interface prototype)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "58"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-059",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Người dùng muốn áp dụng cùng một logic thao tác ởmàn hình Chuyển khoản khi thực hiện Thanh toán hóa đơn. Tình huống nào sau đây là ví dụđiển hình nhất về vi phạm nguyên tắc nhất quán (consistency)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nút “Gửi” và “Hủy” nằm sát nhau và có cùng màu sắc trong màn hình Chuyển khoản"
+        },
+        {
+          "id": "B",
+          "text": "Người dùng nhấn “Gửi” nhiều lần do không rõ trạng thái giao dịch"
+        },
+        {
+          "id": "C",
+          "text": "Biểu tượng “+” dùng để thêm người thụhưởng ởChuyển khoản nhưng lại dùng để giải thích quy trình ởThanh toán hóa đơn"
+        },
+        {
+          "id": "D",
+          "text": "Biểu tượng “Máy bay giấy” thay cho nút “Gửi” nhưng không có nhãn hay gợi ý"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "59"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-060",
+      "chapterId": "tai-lieu-12",
+      "prompt": "A web-based language learning app provides pronunciation, grammar explanation, and voice recording features. Which of the following best violates the principle of least surprise?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The speaker icon is used for grammar explanation instead of pronunciation"
+        },
+        {
+          "id": "B",
+          "text": "The book icon has no label or hover effect"
+        },
+        {
+          "id": "C",
+          "text": "Microphone and speaker icons look similar and are close together"
+        },
+        {
+          "id": "D",
+          "text": "No feedback is shown after pronunciation practice"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "60"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-061",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Khi người dùng nhấn biểu tượng thùng rác và dữ liệu bị xóa ngay lập tức mà không có xác nhận hay hoàn tác, nguyên tắc thiết kế nào bị vi phạm? Which design principle is being violated?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khôi phục được (Recoverability)"
+        },
+        {
+          "id": "B",
+          "text": "Gợi ý hành động (Affordance)"
+        },
+        {
+          "id": "C",
+          "text": "Phản hồi (Feedback)"
+        },
+        {
+          "id": "D",
+          "text": "Ngạc nhiên tối thiểu (Least surprise)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "61"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-062",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Nguyên tắc thiết kế phần mềm “không nên phát minh lại bánh xe” có nghĩa là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nên sử dụng các mẫu thiết kế đã tồn tại"
+        },
+        {
+          "id": "B",
+          "text": "Không được sử dụng framework có sẵn"
+        },
+        {
+          "id": "C",
+          "text": "Phải copy code từ các dự án khác"
+        },
+        {
+          "id": "D",
+          "text": "Phải tự thiết kế tất cả các thành phần từ đầu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "62"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-063",
+      "chapterId": "tai-lieu-12",
+      "prompt": "An ERP system is required to be maintainable and scalable. What design characteristics should its components exhibit?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Low cohesion and loose coupling"
+        },
+        {
+          "id": "B",
+          "text": "High cohesion and loose coupling"
+        },
+        {
+          "id": "C",
+          "text": "Low cohesion and tight coupling"
+        },
+        {
+          "id": "D",
+          "text": "High cohesion and tight coupling"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "63"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-064",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Giai đoạn Thiết kế kiến trúc phần mềm có nhiệm vụ chính là gì? What is the primary purpose of Software Architecture Design?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định cấu trúc tổng thể và các thành phần chính của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế giao diện người dùng chi tiết"
+        },
+        {
+          "id": "C",
+          "text": "Viết code cho các module"
+        },
+        {
+          "id": "D",
+          "text": "Mô tả chi tiết từng thành phần để lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "64"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-065",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Hệ thống xử lý ảnh y tế theo chuỗi xử lý tuần tự từ ảnh thô đến báo cáo. Kiến trúc nào phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc ống và bộ lọc"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc phân lớp"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc kho dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc bảng đen"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "65"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-066",
+      "chapterId": "tai-lieu-12",
+      "prompt": "A Core Banking system restricts each component to interact only with its immediate neighboring layer. Which architectural style does this exemplify?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call and Return Architecture"
+        },
+        {
+          "id": "B",
+          "text": "Strict Layered Architecture"
+        },
+        {
+          "id": "C",
+          "text": "Data-Flow Architecture"
+        },
+        {
+          "id": "D",
+          "text": "Data-Centered Architecture"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "66"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-067",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Các module ERP chia sẻ một cơ sở dữ liệu tập trung và được thông báo khi dữ liệu thay đổi. Đây là đặc trưng của kiến trúc nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pipe and Filter"
+        },
+        {
+          "id": "B",
+          "text": "Call and Return"
+        },
+        {
+          "id": "C",
+          "text": "Repository with notification"
+        },
+        {
+          "id": "D",
+          "text": "Layered"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Đề ôn tập",
+        "number": "67"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-068",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phương thức xử lý thanh toán có quá nhiều tham số đầu vào. Giải pháp thiết kế phù hợp nhất là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo nhiều phương thức khác nhau"
+        },
+        {
+          "id": "B",
+          "text": "Giảm số tham số bằng cách loại bỏ"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng biến toàn cục"
+        },
+        {
+          "id": "D",
+          "text": "Gói các tham số vào đối tượng PaymentRequest"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "68"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-069",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Một module phần mềm đảm nhiệm quá nhiều trách nhiệm, khó kiểm thử và bảo trì. Giải pháp phù hợp nhất là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tái cấu trúc thành các module nhỏ theo trách nhiệm"
+        },
+        {
+          "id": "B",
+          "text": "Tối ưu thuật toán"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển logic sang stored procedures"
+        },
+        {
+          "id": "D",
+          "text": "Thêm chú thích"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "69"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-070",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Lớp DatabaseManager công khai các trường trạng thái gây lỗi đồng thời. Nguyên tắc thiết kế nào bị vi phạm và giải pháp phù hợp là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vi phạm kế thừa – tạo lớp con"
+        },
+        {
+          "id": "B",
+          "text": "Vi phạm đa hình – dùng nhiều interface"
+        },
+        {
+          "id": "C",
+          "text": "Vi phạm đóng gói – chuyển thành private và kiểm soát truy cập"
+        },
+        {
+          "id": "D",
+          "text": "Vi phạm trừu tượng – tạo lớp cha trừu tượng 8"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "70"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-071",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của việc áp dụng một phong cách lập trình tốt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để tăng cường khả năng đọc, hiểu, bảo trì và gỡ lỗi mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Để giảm thiểu số lượng dòng mã trong một chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Để tự động sửa lỗi cú pháp trong quá trình biên dịch"
+        },
+        {
+          "id": "D",
+          "text": "Để làm cho chương trình chạy nhanh hơn và sử dụng ít tài nguyên hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "71"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-072",
+      "chapterId": "tai-lieu-12",
+      "prompt": "A source code considered to have good programming style typically possesses which characteristic?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The program structure is clear, concise, and easy to understand"
+        },
+        {
+          "id": "B",
+          "text": "Uses as few comments as possible"
+        },
+        {
+          "id": "C",
+          "text": "Can be compiled without any warnings"
+        },
+        {
+          "id": "D",
+          "text": "Variable and function names are short"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "72"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-073",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Định nghĩa nào sau đây mô tả đúng nhất về“Phong cách lập trình”? (Which statement best describes Programming Style?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quá trình tối ưu hóa bộ nhớ"
+        },
+        {
+          "id": "B",
+          "text": "Tập hợp các quy tắc cú pháp của ngôn ngữ lập trình"
+        },
+        {
+          "id": "C",
+          "text": "Cách viết mã để biên dịch nhanh nhất"
+        },
+        {
+          "id": "D",
+          "text": "Tập hợp các quy tắc/hướng dẫn giúp mã dễ đọc, dễ hiểu và dễ bảo trì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "73"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-074",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phát biểu nào sau đây định nghĩa chính xác “Tái cấu trúc mã nguồn” (Code Refactoring)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thêm các tính năng mới vào hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Gỡ lỗi và sửa tất cả lỗi trong chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển đổi mã nguồn sang ngôn ngữ khác"
+        },
+        {
+          "id": "D",
+          "text": "Cải thiện cấu trúc bên trong mã nguồn mà không thay đổi hành vi bên ngoài"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "74"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-075",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Which of the following activities is NOT a purpose of code refactoring?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Making code easier to read and understand"
+        },
+        {
+          "id": "B",
+          "text": "Simplifying complex designs"
+        },
+        {
+          "id": "C",
+          "text": "Helping detect potential bugs"
+        },
+        {
+          "id": "D",
+          "text": "Changing the external behavior or adding new features"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "75"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-076",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục tiêu chính của tái cấu trúc mã nguồn là gì? (What is the primary goal of code refactoring?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi hành vi chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Tối ưu hiệu năng một cách đáng kể"
+        },
+        {
+          "id": "C",
+          "text": "Thêm nhanh các tính năng mới"
+        },
+        {
+          "id": "D",
+          "text": "Tạo mã sạch, dễ bảo trì và giảm lỗi tiềm ẩn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "76"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-077",
+      "chapterId": "tai-lieu-12",
+      "prompt": "“Rà soát mã nguồn” (Code review) là quá trình gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xem xét mã nguồn bởi người hoặc nhóm khác ngoài tác giả"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử thủ công"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử tự động"
+        },
+        {
+          "id": "D",
+          "text": "Phát triển chức năng mới"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "77"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-078",
+      "chapterId": "tai-lieu-12",
+      "prompt": "“Inspection/Formal technical review” và “walkthrough” là hai kỹ thuật chính của quá trình nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Code review"
+        },
+        {
+          "id": "B",
+          "text": "Solution testing"
+        },
+        {
+          "id": "C",
+          "text": "Validate design"
+        },
+        {
+          "id": "D",
+          "text": "Code refactoring"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Đề ôn tập",
+        "number": "78"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-079",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Đâu là lợi ích của rà soát mã nguồn? (Which is the benefit of code review?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chia sẻ tri thức và phát hiện lỗi sớm"
+        },
+        {
+          "id": "B",
+          "text": "Loại bỏ hoàn toàn lỗi phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Giảm thời gian chạy chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Tăng hiệu năng phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "79"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-080",
+      "chapterId": "tai-lieu-12",
+      "prompt": "ROI trong bước Phân tích yêu cầu là viết tắt của?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Return of Income"
+        },
+        {
+          "id": "B",
+          "text": "Return-on-Investment"
+        },
+        {
+          "id": "C",
+          "text": "Revenue on Innovation"
+        },
+        {
+          "id": "D",
+          "text": "Risk of Investment"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "80"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-081",
+      "chapterId": "tai-lieu-12",
+      "prompt": "In which step of the software construction process is Return-on-Investment (ROI) estimation performed?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Design solution"
+        },
+        {
+          "id": "B",
+          "text": "Implement design"
+        },
+        {
+          "id": "C",
+          "text": "Validate design"
+        },
+        {
+          "id": "D",
+          "text": "Analyze requirements"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "81"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-082",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Mục đích chính của việc ước tính ROI trong quy trình xây dựng phần mềm là gì? (What is the primary purpose of ROI estimation?)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử từng module độc lập"
+        },
+        {
+          "id": "B",
+          "text": "Thu thập phản hồi từ khách hàng"
+        },
+        {
+          "id": "C",
+          "text": "Thu thập yêu cầu chi tiết"
+        },
+        {
+          "id": "D",
+          "text": "Quyết định có nên tiếp tục bước phát triển tiếp theo hay không 9"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "82"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-083",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kỹ thuật kiểm thử hộp đen (Black-box testing) tập trung vào:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấu trúc bên trong của mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý dự án phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Dữ liệu đầu vào và đầu ra mong đợi"
+        },
+        {
+          "id": "D",
+          "text": "Quy trình phát triển phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "83"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-084",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kỹ thuật kiểm thử hộp trắng (White-box testing) giúp kiểm tra:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các yêu cầu chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Logic bên trong của chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Phản hồi từ người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "84"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-085",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Phân vùng tương đương (Equivalence Partitioning) là một kỹ thuật kiểm thử giúp:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra các kết nối mạng"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra toàn bộ hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Giảm số lượng trường hợp kiểm thử cần thiết"
+        },
+        {
+          "id": "D",
+          "text": "Xác minh giao diện người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "85"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-086",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kỹ thuật phân tích giá trị biên (Boundary Value Analysis) được sử dụng để:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo tính toàn vẹn dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra giá trị trung bình"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử các giá trị tại ranh giới của dữ liệu hợp lệ"
+        },
+        {
+          "id": "D",
+          "text": "Xác minh điều kiện logic"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "86"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-087",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Decision Table Testing is useful when:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "There’s no requirement document"
+        },
+        {
+          "id": "B",
+          "text": "There are many complex conditions and choices"
+        },
+        {
+          "id": "C",
+          "text": "The software has no clear rule"
+        },
+        {
+          "id": "D",
+          "text": "The source code is unavailable"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "87"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-088",
+      "chapterId": "tai-lieu-12",
+      "prompt": "State Transition Testing is effective for:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Static web applications"
+        },
+        {
+          "id": "B",
+          "text": "Accounting software"
+        },
+        {
+          "id": "C",
+          "text": "Systems with behavior that changes by state"
+        },
+        {
+          "id": "D",
+          "text": "Database applications"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "88"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-089",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Control Flow Testing aims to:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Analyze user requirements"
+        },
+        {
+          "id": "B",
+          "text": "Test the user interface"
+        },
+        {
+          "id": "C",
+          "text": "Cover logical paths in the code"
+        },
+        {
+          "id": "D",
+          "text": "Ensure system performance"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Đề ôn tập",
+        "number": "89"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-090",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Cause–effect graph is used to:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identify cause–effect relationships"
+        },
+        {
+          "id": "B",
+          "text": "Decision table testing"
+        },
+        {
+          "id": "C",
+          "text": "State testing"
+        },
+        {
+          "id": "D",
+          "text": "Regression testing"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Đề ôn tập",
+        "number": "90"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-091",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong kỹ thuật kiểm thử tất cả các đường đi (Path Testing), mục tiêu là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bao phủ mọi đường đi có thể trong chương trình"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra hiệu năng"
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo tất cả các node được kiểm thử"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử tất cả các nhánh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Đề ôn tập",
+        "number": "91"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-092",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kiểm thử hộp xám (Gray-box testing) kết hợp:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử chức năng và phi chức năng"
+        },
+        {
+          "id": "B",
+          "text": "Kiến thức một phần về cấu trúc nội bộ và hành vi bên ngoài"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử thủ công và tự động"
+        },
+        {
+          "id": "D",
+          "text": "Người phát triển và người dùng cùng kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Đề ôn tập",
+        "number": "92"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-093",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Kiểm thử hồi quy (Regression Testing) được sử dụng để:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra hiệu suất hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra tính năng mới"
+        },
+        {
+          "id": "C",
+          "text": "Đánh giá trải nghiệm người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Phát hiện lỗi sau khi thay đổi phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Đề ôn tập",
+        "number": "93"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-12-094",
+      "chapterId": "tai-lieu-12",
+      "prompt": "Trong kỹ thuật phân vùng tương đương, mỗi nhóm dữ liệu đại diện cho:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một nhóm kiểm thử độc lập"
+        },
+        {
+          "id": "B",
+          "text": "Một chức năng cụ thể của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Một đoạn mã cần tối ưu"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp đầu vào có cùng hành vi xử lý"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - ôn tập trắc nghiệm.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Đề ôn tập",
+        "number": "94"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-12-001": [
+      "A"
+    ],
+    "tn-12-002": [
+      "C"
+    ],
+    "tn-12-003": [
+      "C"
+    ],
+    "tn-12-004": [
+      "C"
+    ],
+    "tn-12-005": [
+      "C"
+    ],
+    "tn-12-006": [
+      "B"
+    ],
+    "tn-12-007": [
+      "A"
+    ],
+    "tn-12-008": [
+      "D"
+    ],
+    "tn-12-009": [
+      "C"
+    ],
+    "tn-12-010": [
+      "D"
+    ],
+    "tn-12-011": [
+      "A"
+    ],
+    "tn-12-012": [
+      "C"
+    ],
+    "tn-12-013": [
+      "B"
+    ],
+    "tn-12-014": [
+      "A"
+    ],
+    "tn-12-015": [
+      "B"
+    ],
+    "tn-12-016": [
+      "D"
+    ],
+    "tn-12-017": [
+      "D"
+    ],
+    "tn-12-018": [
+      "A"
+    ],
+    "tn-12-019": [
+      "B"
+    ],
+    "tn-12-020": [
+      "A"
+    ],
+    "tn-12-021": [
+      "C"
+    ],
+    "tn-12-022": [
+      "B"
+    ],
+    "tn-12-023": [
+      "A"
+    ],
+    "tn-12-024": [
+      "A"
+    ],
+    "tn-12-025": [
+      "B"
+    ],
+    "tn-12-026": [
+      "C"
+    ],
+    "tn-12-027": [
+      "C"
+    ],
+    "tn-12-028": [
+      "A"
+    ],
+    "tn-12-029": [
+      "A"
+    ],
+    "tn-12-030": [
+      "B"
+    ],
+    "tn-12-031": [
+      "D"
+    ],
+    "tn-12-032": [
+      "B"
+    ],
+    "tn-12-033": [
+      "D"
+    ],
+    "tn-12-034": [
+      "A"
+    ],
+    "tn-12-035": [
+      "C"
+    ],
+    "tn-12-036": [
+      "C"
+    ],
+    "tn-12-037": [
+      "A"
+    ],
+    "tn-12-038": [
+      "C"
+    ],
+    "tn-12-039": [
+      "C"
+    ],
+    "tn-12-040": [
+      "C"
+    ],
+    "tn-12-041": [
+      "C"
+    ],
+    "tn-12-042": [
+      "C"
+    ],
+    "tn-12-043": [
+      "B"
+    ],
+    "tn-12-044": [
+      "B"
+    ],
+    "tn-12-045": [
+      "C"
+    ],
+    "tn-12-046": [
+      "D"
+    ],
+    "tn-12-047": [
+      "A"
+    ],
+    "tn-12-048": [
+      "C"
+    ],
+    "tn-12-049": [
+      "C"
+    ],
+    "tn-12-050": [
+      "B"
+    ],
+    "tn-12-051": [
+      "C"
+    ],
+    "tn-12-052": [
+      "A"
+    ],
+    "tn-12-053": [
+      "A"
+    ],
+    "tn-12-054": [
+      "B"
+    ],
+    "tn-12-055": [
+      "B"
+    ],
+    "tn-12-056": [
+      "D"
+    ],
+    "tn-12-057": [
+      "C"
+    ],
+    "tn-12-058": [
+      "A"
+    ],
+    "tn-12-059": [
+      "C"
+    ],
+    "tn-12-060": [
+      "A"
+    ],
+    "tn-12-061": [
+      "A"
+    ],
+    "tn-12-062": [
+      "A"
+    ],
+    "tn-12-063": [
+      "B"
+    ],
+    "tn-12-064": [
+      "A"
+    ],
+    "tn-12-065": [
+      "A"
+    ],
+    "tn-12-066": [
+      "B"
+    ],
+    "tn-12-067": [
+      "C"
+    ],
+    "tn-12-068": [
+      "D"
+    ],
+    "tn-12-069": [
+      "A"
+    ],
+    "tn-12-070": [
+      "C"
+    ],
+    "tn-12-071": [
+      "A"
+    ],
+    "tn-12-072": [
+      "A"
+    ],
+    "tn-12-073": [
+      "D"
+    ],
+    "tn-12-074": [
+      "D"
+    ],
+    "tn-12-075": [
+      "D"
+    ],
+    "tn-12-076": [
+      "D"
+    ],
+    "tn-12-077": [
+      "A"
+    ],
+    "tn-12-078": [
+      "A"
+    ],
+    "tn-12-079": [
+      "A"
+    ],
+    "tn-12-080": [
+      "B"
+    ],
+    "tn-12-081": [
+      "D"
+    ],
+    "tn-12-082": [
+      "D"
+    ],
+    "tn-12-083": [
+      "C"
+    ],
+    "tn-12-084": [
+      "B"
+    ],
+    "tn-12-085": [
+      "C"
+    ],
+    "tn-12-086": [
+      "C"
+    ],
+    "tn-12-087": [
+      "B"
+    ],
+    "tn-12-088": [
+      "C"
+    ],
+    "tn-12-089": [
+      "C"
+    ],
+    "tn-12-090": [
+      "A"
+    ],
+    "tn-12-091": [
+      "A"
+    ],
+    "tn-12-092": [
+      "B"
+    ],
+    "tn-12-093": [
+      "D"
+    ],
+    "tn-12-094": [
+      "D"
+    ]
+  }
+}

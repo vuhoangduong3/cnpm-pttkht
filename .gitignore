@@ -1,0 +1,11 @@
+# Personal learning history stays on each machine.
+on-tap/data/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.venv/
+node_modules/
+.env
+on-tap-backup*.json
+goc-on-tap-*.json

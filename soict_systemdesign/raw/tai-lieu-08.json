@@ -1,0 +1,723 @@
+{
+  "id": "ea322fb6f06a73eccca7830dc4413d42",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-08",
+  "mode": "chapter",
+  "updatedAt": 1796702202,
+  "submittedAt": 1796702202,
+  "total": 16,
+  "answered": 0,
+  "score": 0,
+  "gradable": 16,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-08-cu-i-k-20241-1",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Loại sơ đồ nào là sản phẩm đầu ra của mô hình hóa cấu trúc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "1",
+        "answerPages": [
+          5
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-2",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Loại sơ đồ nào là sản phẩm đầu ra của mô hình hóa hành vi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ lớp"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ tuần tự"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ triển khai"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "2",
+        "answerPages": [
+          5
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-3",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Ký hiệu nào được sử dụng để biểu diễn lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "3",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/1ffd457535db7e9239cf75c9b25e7d3e82810208bc333be2b431a444b0cbdff2.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-4",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Ký hiệu nào được sử dụng để biểu diễn ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "4",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7c0819e3c1415eb9e444d1d83834f54705d186832e94baeecc3b442ff7bed0df.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-5",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Ký hiệu nào được sử dụng để biểu diễn đối tượng/bản thực?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "5",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/468904762c0c18ffd0463c40ea2f023d433db0d699eb24b68c24fdc849ab7ef0.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-6",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Loại mũi tên nào được sử dụng để biểu diễn quan hệ kế thừa?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "6",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/dedf3c917dfa5fb2b939c1f7b8785b3b28eb7f30f1984f72ce60530e5470ccc3.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-7",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Loại mũi tên nào được sử dụng để biểu diễn quan hệ bộ phận-tổng thể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "7",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/dedf3c917dfa5fb2b939c1f7b8785b3b28eb7f30f1984f72ce60530e5470ccc3.webp",
+          "alt": "Trích đề gốc, trang 1"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-8",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Loại liên kết nào được sử dụng để biểu diễn quan hệ phụ thuộc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "8",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/09bcb3357f7f09999892fdb65b35d110a4e6cb0a54f38982633a334c8dc04bc6.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-9",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình nào phù hợp với mô tả 1 khách hàng có thể tạo nhiều đơn hàng, và 1 đơn hàng được tạo bởi đúng 1 khách hàng.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "9",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/ae7cc32b701ac9b226bc5429f7d6cfc2d550e0959bd09471e0d55a674a7c68b3.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-10",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình nào phù hợp với mô tả khách hàng có thể là cá nhân hoặc tổ chức?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "10",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/442a179f0d83b389472b12166151e59ee7ac3fe4f7baac1594d3d3083dff97d9.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-11",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình nào phù hợp với mô tả một đơn hàng bao gồm nhiều mục hàng và mỗi mục hàng phải thuộc đúng 1 đơn hàng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "11",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d82fc147c35c3d9556f040aef09425853b13263807c8264be97efdea26144b30.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-12",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Thành phần nào không phải 1 phần tử của sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tác nhân thực"
+        },
+        {
+          "id": "B",
+          "text": "Bản thực hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Thông điệp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "12",
+        "answerPages": [
+          5
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-13",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Hãy cho biết thành phần nằm ngoài phạm vi biểu diễn thông điệp trên sơ đồ tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối tượng gửi"
+        },
+        {
+          "id": "B",
+          "text": "Đối tượng nhận"
+        },
+        {
+          "id": "C",
+          "text": "Dung lượng bộ nhớ"
+        },
+        {
+          "id": "D",
+          "text": "Các tham số"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "13",
+        "answerPages": [
+          5
+        ]
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-14",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Sơ đồ nào đúng cú pháp và phù hợp với mô tả tương tác “Người dùng gửi yêu cầu tìm kiếm theo tên sản phẩm. Hệ thống xử lý yêu cầu và trả về danh sách sản phẩm.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "14",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/a9bddc3134cacf79a4bbe89dae5a8c157ae08cf562408fdabe783616f39633a7.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-15",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Ký hiệu nào được sử dụng để biểu diễn gói trong sơ đồ gói?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phương án A trong hình"
+        },
+        {
+          "id": "B",
+          "text": "Phương án B trong hình"
+        },
+        {
+          "id": "C",
+          "text": "Phương án C trong hình"
+        },
+        {
+          "id": "D",
+          "text": "Phương án D trong hình"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "15",
+        "answerPages": [
+          5
+        ]
+      },
+      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/48a88d8210857ffda08538fc09c6f0a698acb9a6b1b3ca40e0c7ae8928aa7bc7.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-cu-i-k-20241-16",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong kiến trúc phân tầng đã đề cập trong học phần tầng kiến trúc hệ thống nào không phụ thuộc vào tầng lĩnh vực nghiệp vụ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tương tác người-máy"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc vật lý"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Nền tảng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20241.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20241",
+        "number": "16",
+        "answerPages": [
+          5
+        ]
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-08-cu-i-k-20241-1": [
+      "B"
+    ],
+    "tn-08-cu-i-k-20241-2": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-3": [
+      "A"
+    ],
+    "tn-08-cu-i-k-20241-4": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-5": [
+      "A"
+    ],
+    "tn-08-cu-i-k-20241-6": [
+      "A"
+    ],
+    "tn-08-cu-i-k-20241-7": [
+      "B"
+    ],
+    "tn-08-cu-i-k-20241-8": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-9": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-10": [
+      "A"
+    ],
+    "tn-08-cu-i-k-20241-11": [
+      "D"
+    ],
+    "tn-08-cu-i-k-20241-12": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-13": [
+      "C"
+    ],
+    "tn-08-cu-i-k-20241-14": [
+      "B"
+    ],
+    "tn-08-cu-i-k-20241-15": [
+      "D"
+    ],
+    "tn-08-cu-i-k-20241-16": [
+      "D"
+    ]
+  }
+}

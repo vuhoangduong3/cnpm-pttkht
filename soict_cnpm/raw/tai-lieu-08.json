@@ -1,0 +1,4002 @@
+{
+  "id": "2ff0cbe50a0ce923e8324e3bc3a4f9f4",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-08",
+  "mode": "chapter",
+  "updatedAt": 1796701445,
+  "submittedAt": 1796701445,
+  "total": 80,
+  "answered": 0,
+  "score": 0,
+  "gradable": 75,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-08-001",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng nhất về Kỹ nghệ phần mềm (Software engineering)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm thế nào để viết mã chính xác"
+        },
+        {
+          "id": "B",
+          "text": "Làm thế nào để phát triển phần mềm thông qua cách tiếp cận có hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Làm thế nào để giải quyết các yêu cầu của khách hàng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các tùy chọn trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-002",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Đâu là câu hỏi quan trọng nhất mà Kỹ nghệ phần mềm hướng tới trả lời?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm thế nào để đảm bảo chất lượng của phần mềm mà chúng ta phát triển?"
+        },
+        {
+          "id": "B",
+          "text": "Làm thế nào để đáp ứng nhu cầu ngày càng tăng trong khi vẫn duy trì kiểm soát ngân sách?"
+        },
+        {
+          "id": "C",
+          "text": "Làm thế nào để tránh được sự chậm trễ về thời gian kê biên? (How do we avoid distrasous time delays?)"
+        },
+        {
+          "id": "D",
+          "text": "Làm thế nào để đảm bảo độ tin cậy của phần mềm mà chúng ta phát triển?"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-003",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống (system application)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows, Office, Unikey"
+        },
+        {
+          "id": "B",
+          "text": "Windows, Partion Magic, BK Antivirus"
+        },
+        {
+          "id": "C",
+          "text": "MySQL, Access, Python"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các câu trả lời đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-004",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Câu nào không phải là đặc trưng cho một sản phẩm phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một phần mềm không bị hao mòn"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển một sản phẩm phần mềm rất tốn kém"
+        },
+        {
+          "id": "C",
+          "text": "Một phần mềm nên được hỗ trợ trong suốt toàn bộ vòng đời của nó"
+        },
+        {
+          "id": "D",
+          "text": "Các thay đổi yêu cầu không được xem xét sau khi phát hành sản phẩm phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-005",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Câu nào giải thích đúng về mô hình thác nước? Việc phát triển phần mềm được thực hiện tuần tự. Kết quả của",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "giai đoạn trước được sử dụng làm đầu vào của giai đoạn tiếp theo và không thể quay lại các giai đoạn trước. Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính,"
+        },
+        {
+          "id": "B",
+          "text": "trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)."
+        },
+        {
+          "id": "C",
+          "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi. Một ứng dụng được chia thành nhiều phần khác nhau, mỗi"
+        },
+        {
+          "id": "D",
+          "text": "phần được phát triển độc lập với nhau. Các bản phát hành của sản phẩm được tạo ra bởi sự tích hợp dần dần của các bộ phận này"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-006",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Định nghĩa nào mô tả đúng nhất về vòng đời của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một quá trình phân tích và thiết kế phần mềm Một giai đoạn bắt đầu từ ý tưởng ban đầu về sản phẩm phần"
+        },
+        {
+          "id": "B",
+          "text": "mềm đến việc vận hành và bảo trì phần mềm và kết thúc nếu phần mềm không được hỗ trợ."
+        },
+        {
+          "id": "C",
+          "text": "Khoảng thời gian phần mềm được vận hành và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Khoảng thời gian phần mềm được phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-007",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Cái nào trong số này không phải là một trong những ràng buộc của một dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phạm vi"
+        },
+        {
+          "id": "B",
+          "text": "Tài nguyên"
+        },
+        {
+          "id": "C",
+          "text": "Đội nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Ngân sách"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-008",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Điều nào sau đây không đúng về giai đoạn đầu của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chi phí liên quan khi bắt đầu dự án là cao nhất"
+        },
+        {
+          "id": "B",
+          "text": "Các bên liên quan có ảnh hưởng tối đa trong giai đoạn này"
+        },
+        {
+          "id": "C",
+          "text": "Sự không chắc chắn cao nhất là ở giai đoạn này của dự án"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-009",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Điều nào sau đây là một yêu cầu chức năng (functional requirement)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng bảo trì."
+        },
+        {
+          "id": "B",
+          "text": "Tính di động."
+        },
+        {
+          "id": "C",
+          "text": "Độ bền."
+        },
+        {
+          "id": "D",
+          "text": "Không yêu cầu nào trong số được đề cập trên."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-010",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Yêu cầu nào sau đây là yêu cầu phù hợp với mô-đun của phần mềm từ quan điểm của kỹ sư phát triển (developers)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính sẵn sàng (available)"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng kiểm tra (Testability)"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng sử dụng (Usablity)"
+        },
+        {
+          "id": "D",
+          "text": "Tính linh hoạt (Flexibility )"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-011",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Bước đầu tiên của phân tích yêu cầu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định bên liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Liệt kê các yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Thu thập yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những điều đã đề cập"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-012",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong Sơ đồ Usecase của UML, một usecase A bao gồm (includes) một usecase B có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B không thể được thực hiện mà không có A"
+        },
+        {
+          "id": "B",
+          "text": "Hành vi của B luôn phải được chèn vào hành vi của A"
+        },
+        {
+          "id": "C",
+          "text": "Hành vi của A luôn phải được chèn vào hành vi của B"
+        },
+        {
+          "id": "D",
+          "text": "B được thực hiện đầu tiên sau đó A được thực hiện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-013",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong Sơ đồ Use case của UML, mối quan hệ tổng quát hóa (generalization relationship) giữa usecase A và usecase B (B is a specialization of A) có nghĩa là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B kế thừa tất cả các mối quan hệ từ A"
+        },
+        {
+          "id": "B",
+          "text": "A không được trừu tượng"
+        },
+        {
+          "id": "C",
+          "text": "B có thể được thực thi thay vì A"
+        },
+        {
+          "id": "D",
+          "text": "A kế thừa tất cả các mối quan hệ từ B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-014",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoanh tròn"
+        },
+        {
+          "id": "B",
+          "text": "Mũi tên"
+        },
+        {
+          "id": "C",
+          "text": "Hình chữ nhật"
+        },
+        {
+          "id": "D",
+          "text": "Tam giác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-015",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong các lựa chọn dưới đây, đâu là các phần trong báo cáo khả thi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính khả thi về kỹ thuật"
+        },
+        {
+          "id": "B",
+          "text": "Nền kinh tế khả thi"
+        },
+        {
+          "id": "C",
+          "text": "Khả năng hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những thứ ở đây"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-016",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Có thể chọn mô hình nào nếu người dùng tham gia vào tất cả các giai đoạn của SDLC?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình nguyên mẫu"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình gia tăng"
+        },
+        {
+          "id": "D",
+          "text": "Cả b và c"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-017",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình phát triển phần mềm gia tăng (incremental model) là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng"
+        },
+        {
+          "id": "B",
+          "text": "Một cách tiếp cận tốt khi một sản phẩm cốt lõi hoạt động được yêu cầu nhanh chóng"
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn"
+        },
+        {
+          "id": "D",
+          "text": "Một mô hình tiến hóa không được sử dụng cho các sản phẩm thương mại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-018",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây ko liên quan đến việc áp dụng phương pháp phát triển phần mềm nhanh (agile methodology) trong quy trình phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loại bỏ việc sử dụng lập kế hoạch và kiểm tra dự án"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ những thành phần chủ chốt, quan trọng của hệ thống được phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Quy trình cho phép nhóm sắp xếp các nhiệm vụ"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng chiến lược phát triển sản phẩm theo mô hình tăng dần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-019",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình vòng đời nào sau đây có thể được chọn nếu nhóm phát triển có ít kinh nghiệm hơn về các dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xoắn ốc (Spiral)"
+        },
+        {
+          "id": "B",
+          "text": "Thác nước (Waterfall)"
+        },
+        {
+          "id": "C",
+          "text": "RAD"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình tăng cường lặp đi lặp lại (Iterative Enhancement Model)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-020",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Hai mô hình nào không cho phép xác định các yêu cầu ở giai đoạn sớm trong chu trình phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thác nước & RAD"
+        },
+        {
+          "id": "B",
+          "text": "Prototyping & Spiral"
+        },
+        {
+          "id": "C",
+          "text": "Prototyping & RAD"
+        },
+        {
+          "id": "D",
+          "text": "Thác nước & Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-021",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Lựa chọn một mô hình phù hợp cho 1 dự án phần mềm cần dựa trên:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm phát triển và người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Loại dự án và rủi ro liên quan"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả những điều đã đề cập"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-022",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Bước nào sau đây không phải là một bước của yêu cầu kỹ thuật phần mềm ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "phân tích"
+        },
+        {
+          "id": "C",
+          "text": "tài liệu"
+        },
+        {
+          "id": "D",
+          "text": "khơi gợi yêu cầu (elicitation)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "22"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-023",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát triển phần mềm Agile dựa trên",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển gia tăng"
+        },
+        {
+          "id": "B",
+          "text": "Phát triển lặp đi lặp lại"
+        },
+        {
+          "id": "C",
+          "text": "Phát triển tuyến tính"
+        },
+        {
+          "id": "D",
+          "text": "Cả phát triển tăng dần và lặp đi lặp lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-024",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình nguyên mẫu (prototyping model) của phát triển phần mềm là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một cách tiếp cận hợp lý khi các yêu cầu được xác định rõ ràng"
+        },
+        {
+          "id": "B",
+          "text": "Một cách tiếp cận hữu ích khi khách hàng không thể xác định các yêu cầu một cách rõ ràng"
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận tốt nhất để sử dụng cho các dự án có nhóm phát triển lớn"
+        },
+        {
+          "id": "D",
+          "text": "Một mô hình rủi ro hiếm khi tạo ra một sản phẩm có ý nghĩa"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-025",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Để tinh chỉnh các yêu cầu đối với phần mềm, mô hình nguyên mẫu sử dụng",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhận xét (feedback)"
+        },
+        {
+          "id": "B",
+          "text": "Kế hoạch nhanh chóng (quick plan)"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu ném (throwaway prototype)"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế nhanh (quick design)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-026",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mô hình quy trình phần mềm tiến hóa kết hợp tính chất lặp đi lặp lại của nguyên mẫu với khía cạnh có kiểm soát và có hệ thống của mô hình thác nước là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình tạo mẫu tiến hóa"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình xoắn ốc"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình gia tăng"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình Agile"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-027",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Ưu điểm chính của việc sử dụng Mô hình tăng dần (Incremental Model) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng có thể phản hồi trên từng bản gia tăng phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Được sử dụng khi có nhu cầu muốn đưa sản phẩm ra thị trường một cách nhanh chóng"
+        },
+        {
+          "id": "C",
+          "text": "Các yêu cầu có thể được thay đổi ở bất kỳ giai đoạn phát triển nào"
+        },
+        {
+          "id": "D",
+          "text": "Dễ bảo trì hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-028",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Làm thế nào để bạn mô hình hóa tình huống sau với sơ đồ use case UML 2: Giám đốc (director) hoặc thư ký (secretary) của ông ta được phép tạo cuộc hẹn nhưng không ai khác có thể làm điều đó",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/9f7cd38cf58b5d299d739e0ef007f9f01333a00ec3429e921208215bc0c980d8.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Hình 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f4aba0aab421c5f94237a32414122fbef6fad12b3a45b9a658c404c9c97f39b3.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Hình 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/afd38928eb547c43295ff2ab968d0a1dacfe5b5b61e54f33fbbfa581c4ff73fa.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Hình 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8fa18c8c4a347808eab5e78729a13cc5b1c22a65d5c32ebe5dff5783c5cd86f0.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "28"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-029",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. Những tổ hợp tác nhân nào giao tiếp với Use case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X"
+        },
+        {
+          "id": "B",
+          "text": "Y ^ Y ^ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ^ X ^ X"
+        },
+        {
+          "id": "D",
+          "text": "X ^ Y"
+        },
+        {
+          "id": "E",
+          "text": "Y ^ Y"
+        },
+        {
+          "id": "F",
+          "text": "X v (Y ^ Y)"
+        },
+        {
+          "id": "G",
+          "text": "(X v Y) ^ Y"
+        },
+        {
+          "id": "H",
+          "text": "X ^ X"
+        },
+        {
+          "id": "I",
+          "text": "X ^ (X v Y)"
+        },
+        {
+          "id": "J",
+          "text": "Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "29"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/4fbe4c904b9ab6c44c4a293c3c51ba21f579a13293571cd6b81a41f6459eb0ba.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 11
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-030",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Use case dưới đây được mô hình hóa theo Tiêu chuẩn UML 2. tổ hợp tác nhân nào giao tiếp với Use case C?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "R"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "U"
+        },
+        {
+          "id": "D",
+          "text": "S ^ U"
+        },
+        {
+          "id": "E",
+          "text": "U ^ T"
+        },
+        {
+          "id": "F",
+          "text": "U ^ R ^ S"
+        },
+        {
+          "id": "G",
+          "text": "T"
+        },
+        {
+          "id": "H",
+          "text": "U ^ R"
+        },
+        {
+          "id": "I",
+          "text": "T ^ T"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Quiz tiếng Việt",
+        "number": "30"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/267af071c03ce2e97539ed14d021bc663a53e26515f45807066c4d2a1b993d6f.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 12
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-031",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Trong thiết kế hướng đối tượng, phát biểu nào sau đây không thể hiện sự liên kết (coupling) giữa hai class A và B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A là lớp con của B"
+        },
+        {
+          "id": "B",
+          "text": "Phương thức của A có tham số tham chiếu tới B"
+        },
+        {
+          "id": "C",
+          "text": "A có một thuộc tính tham chiếu tới B"
+        },
+        {
+          "id": "D",
+          "text": "A có gọi tới một phương thức của B thông qua một biến cục bộ tham chiếu tới B"
+        },
+        {
+          "id": "E",
+          "text": "Không lựa chọn nào đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Google Forms",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-032",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Mối quan hệ thường thấy giữa độ kết dính (cohesion) và tính liên kết (coupling) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi độ kết dính tăng, độ liên kết cũng tăng"
+        },
+        {
+          "id": "B",
+          "text": "Không có mối liên quan cụ thể nào giữa độ kết dính và tính liên kết"
+        },
+        {
+          "id": "C",
+          "text": "Khi độ kết dính tăng, độ liên kết sẽ giảm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Google Forms",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-033",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Một node trên biểu đồ deployment có thể là những lựa chọn nào sau đây?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết bị (device)"
+        },
+        {
+          "id": "B",
+          "text": "Môi trường thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Máy tính"
+        },
+        {
+          "id": "D",
+          "text": "Các tệp mã máy (binary files)"
+        },
+        {
+          "id": "E",
+          "text": "Không lựa chọn nào đúng cả"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Google Forms",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-034",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây về biểu đồ class sau là đúng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "hưởng"
+        },
+        {
+          "id": "B",
+          "text": "Một chuỗi các liên kết kết tập tạo thành một đồ thị có hướng không có chu trình"
+        },
+        {
+          "id": "C",
+          "text": "A là một phần của B Nếu một thể hiện của A bị xoá, thể hiện của B liên kết với A qua quan hệ này cũng bị xoá"
+        },
+        {
+          "id": "D",
+          "text": "theo Nếu một thể hiện của B bị xoá, thể hiện của A liên kết với B qua quan hệ này cũng bị xoá"
+        },
+        {
+          "id": "E",
+          "text": "theo"
+        },
+        {
+          "id": "F",
+          "text": "Cấu trúc các object tạo từ các quan hệ này tạo ra một cấu trúc cây"
+        },
+        {
+          "id": "G",
+          "text": "B là một phần của A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Google Forms",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2cf87ac9e430c45a104e49d3d0300d5b8c6f5134667157b6867ee0fbb7c4a031.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 15
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/6f99391dcc502ce42b89b69b843ea81d50fe77c6abed2fce0b935a6f7e72e54b.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "tn-08-035",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Thông tin nào sau đây có thể thêm vào các quan hệ associations trong class diagram",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên của quan hệ có thể có thêm các kí hiệu chỉ phạm vi truy cập"
+        },
+        {
+          "id": "B",
+          "text": "Multiplicity ở hai đầu của association"
+        },
+        {
+          "id": "C",
+          "text": "Mũi tên ở một đầu để chỉ chiều của quan hệ"
+        },
+        {
+          "id": "D",
+          "text": "Tên của quan hệ có thể có ở cả hai đầu của association"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Google Forms",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-036",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Quan hệ kết tập (aggregation) trong biểu đồ class là một trường hợp đặc biệt của",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "association"
+        },
+        {
+          "id": "B",
+          "text": "realization"
+        },
+        {
+          "id": "C",
+          "text": "generalization"
+        },
+        {
+          "id": "D",
+          "text": "composition"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Google Forms",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-037",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Tình huống sau đây được mô hình hoá như thế nào bằng biểu đồ class diagram? Mỗi một nhà hàng có ít nhất 1 nhà bếp, một nhà bếp là một phần của chính xác một nhà hàng",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/83a78e045860606b51ed4074786b0239552243609366bbed5c8ee42229603513.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Option 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4829f25a8c7efe9ce7323d8cc82ff1c7ab983e25583b0b451b733a02e548569a.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Option 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/9f19ebe257fef3dd6d3b68139f0a085bbef1b5c1c69424105403820b6ae5b1dd.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Option 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/cae5575d21a2b5a7a8f6de1dc70869744ac746b30a3b0e69ec6c8f61bcfa54cf.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 17
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Google Forms",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-038",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Quan hệ Association",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn mối quan hệ giữa các thể hiện của lớp"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn mối quan hệ về mặt cấu trúc giữa các lớp"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi association cần phải có một tên duy nhất"
+        },
+        {
+          "id": "D",
+          "text": "Có thể có thêm các kí hiệu biểu diễn multiplicity ở hai đầu của quan hệ"
+        },
+        {
+          "id": "E",
+          "text": "Có thể có hướng hoặc vô hướng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Google Forms",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-039",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Quan hệ tổng quát hoá giữa một lớp cha và lớp con thể hiện:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp con kế thừa toàn bộ thuộc tính của lớp cha"
+        },
+        {
+          "id": "B",
+          "text": "Một lớp con chỉ được kế thừa từ một lớp cha duy nhất để tránh hiệu ứng kim cương"
+        },
+        {
+          "id": "C",
+          "text": "Lớp cha không được là abstract"
+        },
+        {
+          "id": "D",
+          "text": "Lớp con không được là abstract"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Google Forms",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-040",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng cho biểu đồ dưới đây?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract"
+        },
+        {
+          "id": "B",
+          "text": "Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        },
+        {
+          "id": "C",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau"
+        },
+        {
+          "id": "D",
+          "text": "Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Google Forms",
+        "number": "10"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/87542876de7fb4186f845f7a1b7b90165de7418403c5d5a5f89af74eefa0f8ac.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 19
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/a6c9bcb312d25a96f888e5f210b280ae21f20fc4e1fcdadecb58d663baaa6f20.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "tn-08-041",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Tình huống sau đây được mô phỏng như thế nào? Một Team có thể bao gồm nhiều Team khác (các team nhỏ hơn trong một team)",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/a1caf93ec906cb834d942fa683a301c75cbff863ac23808dbb317029c7d21f4b.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Option 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/7925f42e32765a653a8b63c29843eca7af5efb9be103fec8ff712e9a44e6d703.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Option 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/73c753d248203b9e2a3a8dd94d8c2048c5a091d215f692e159f4f806eaebffe8.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Option 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8942092c19d5af18f9be2ef46b155ed1673c1850deec49fcfa2e3404d7347717.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Google Forms",
+        "number": "11"
+      },
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/903ac3b81996e5a411d0009d14dae460360399b26763217cbab7a160bfa37c11.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "tn-08-042",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng cho biểu đồ class dưới đây",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1"
+        },
+        {
+          "id": "B",
+          "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2"
+        },
+        {
+          "id": "C",
+          "text": "Tồn tại các thể hiện của lớp B liên kết với cả thể hiện của lớp A1 và A2"
+        },
+        {
+          "id": "D",
+          "text": "Một thể hiện của lớp A1 có thể trực tiếp liên kết với một thể hiện của lớp B"
+        },
+        {
+          "id": "E",
+          "text": "Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2"
+        },
+        {
+          "id": "F",
+          "text": "Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ \"là-một\""
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Google Forms",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e91458b9f49b32b362482f0cc4c48b91984cf24cb99ac1c76fe57ce0d147fa09.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 21
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/68885619b2caf8ece886ea780d3ac9fe02903ceeb45bd1228b24a1aebe4d1492.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "id": "tn-08-043",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng về biểu đồ lớp trong UML?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi lớp đều cần phải có các thuộc tính và các phương thức Mỗi lớp trong biểu đồ lớp đều có một phần mô tả thông tin chung về class, vai trò và trách"
+        },
+        {
+          "id": "B",
+          "text": "nhiệm"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi thuộc tính của lớp đều phải có kiểu giá trị"
+        },
+        {
+          "id": "D",
+          "text": "Các phương thức có thể có tham số và kiểu giá trị trả về"
+        },
+        {
+          "id": "E",
+          "text": "Một lớp có thể là lớp trừu tượng nhưng không có một phương thức trừu tượng nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Google Forms",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-044",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp dưới đây?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai thể hiện của lớp D liên kết với 0 hoặc nhiều thể hiện của lớp A"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi thể hiện của lớp B sẽ liên kết với chính xác 2 thể hiện của lớp D"
+        },
+        {
+          "id": "C",
+          "text": "Không có thể hiện trực tiếp từ lớp A"
+        },
+        {
+          "id": "D",
+          "text": "Nhiều thể hiện của lớp C có thể liên kết với 1 thể hiện của lớp D"
+        },
+        {
+          "id": "E",
+          "text": "Lớp B và lớp C có thể có nhiều thuộc tính giống nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Google Forms",
+        "number": "14"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/172f95d79bb30b730a0a334c3672ddd3febd4fa042ac2e590179463eb0d455f9.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 23
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/5fdca79744a0931b03425d30ea8348df1c38018fee812a52039e077372a28152.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "tn-08-045",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây đúng về một lớp trừu tượng?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp trừu tượng được tạo ra để thể hiện tính đa hình của hướng đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Một lớp trừu tượng cần phải có ít nhất một phương thức trừu tượng"
+        },
+        {
+          "id": "C",
+          "text": "Một lớp trừu tượng cần phải có ít nhất một phương thức cụ thể"
+        },
+        {
+          "id": "D",
+          "text": "Một lớp trừu tượng cần phải có ít nhất một lớp con của nó Một lớp trừu tượng không thể có thể hiện trực tiếp và chỉ hữu dụng khi có ít nhất một lớp"
+        },
+        {
+          "id": "E",
+          "text": "con"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Google Forms",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-046",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng về quan hệ composition giữa hai lớp A và B",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "hơn của quan hệ kết tập aggregation"
+        },
+        {
+          "id": "B",
+          "text": "A là một phần của B"
+        },
+        {
+          "id": "C",
+          "text": "B là một phần của A Nếu thể hiện của A bị xoá thì thể hiện của B liên kết với A thông qua quan hệ composition"
+        },
+        {
+          "id": "D",
+          "text": "cũng bị xoá theo Nếu thể hiện của A bị xoá thì các thể hiện của B liên kết với A thông qua quan hệ"
+        },
+        {
+          "id": "E",
+          "text": "composition không bị ảnh hưởng Các composite object (thể hiện của các lớp composite, có quan hệ composition với các lớp"
+        },
+        {
+          "id": "F",
+          "text": "khác) giúp tạo ra một cấu trúc cây Quan hệ composition của A và B có thể được cài đặt trong mã nguồn bằng các phương"
+        },
+        {
+          "id": "G",
+          "text": "thức của A có tham số tham chiếu tới B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Google Forms",
+        "number": "16"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/a703f29e9329655574c92ea1445afcec935ebcfd11abef38b3895f2cd37730cc.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 25
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/8d168020048442f572cc59727115b1a7e0df93ff75ee3b0999bc394a0acfcb8f.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "tn-08-047",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Tình huống sau đây có thể được biểu diễn như thế nào? Mỗi một Talk chỉ được phép thực hiện bởi 1 Professor hoặc 1 trợ giảng",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 1"
+        },
+        {
+          "id": "B",
+          "text": "Option 2"
+        },
+        {
+          "id": "C",
+          "text": "Option 3"
+        },
+        {
+          "id": "D",
+          "text": "quan hệ hoặc là ... hoặc là"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Google Forms",
+        "number": "17"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0a54084075e6bb9764f20d6950bd42873354c93442bb9d1207cf4dc0e43acfd5.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 26
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/aa890ec266940d8c07f253ecfdc0751cfd743a7ca4dbc4e38795f905ae1aa141.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "id": "tn-08-048",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một thể hiện của lớp A liên kết với * thể hiện của lớp C"
+        },
+        {
+          "id": "B",
+          "text": "Một thể hiện của lớp C có thể không liên kết với bất kỳ thể hiện nào của lớp B"
+        },
+        {
+          "id": "C",
+          "text": "Nhiều thể hiện của lớp B có thể liên kết với cùng một thể hiện của lớp C"
+        },
+        {
+          "id": "D",
+          "text": "Thể hiện của lớp B cũng là thể hiện của lớp A"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Google Forms",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/7bb0badac76a42b3ec665316b972aed9c51f2fccddcf0c84c264cf37789c1a08.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 27
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/ba9cd9ac7d41a96e992c48821968212cc97979d2b23e0f07c43a63c02779a1b4.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "id": "tn-08-049",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "hiện của lớp C"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi một thể hiện của lớp A chỉ liên kết với duy nhất một thể hiện của lớp E Tồn tại thể hiện của lớp E có thể liên kết với 1 thể hiện của lớp A và không thể hiện nào của"
+        },
+        {
+          "id": "C",
+          "text": "lớp C"
+        },
+        {
+          "id": "D",
+          "text": "Các thể hiện khác nhau của lớp C có thể liên kết với cùng một thể hiện của lớp D"
+        },
+        {
+          "id": "E",
+          "text": "Một thể hiện của lớp D có thể liên kết với các thể hiện không trực tiếp của lớp B"
+        },
+        {
+          "id": "F",
+          "text": "Một thể hiện không trực tiếp của lớp B có thể liên kết với duy nhất 1 thể hiện của lớp E"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Google Forms",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/a5b9376a88d060ab3d632c9c87864fa0aafa05d45c0d3fb405d37c78c00973f7.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 28
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/7e812620eae8ed05adaff2e0c70eff15027915e3a2347c8265eb40913f514dd1.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "id": "tn-08-050",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Tình huống sau đây được mô phỏng như thế nào đối bằng biểu đồ lớp? Trong một cuộc hẹn (Date), chỉ có duy nhất hai người tham gia, một người có thể tham gia nhiều cuộc hẹn khác nhau. Từ một thể hiện cụ thể lớp Person, không thể truy xuất ra toàn bộ cuộc hẹn của người đó. Ghi chú: Các dấu x ở một đầu của quan hệ association thể hiện không cho phép liên kết đối với đầu đó.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/90dd016f038ec1d9291bf3e49281ddaed85620fa59312321361e325408786b72.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Option 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/96f48e66605022d95197fe29b487f7f13fbaedbe1d9f6603bc0f7e0192370e19.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Option 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6d72132d1db99547fd5b822d4368863fa0eebd716c9a28182e80aee54a7aeeff.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Option 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/9e241422087ff1db1673481b88976add01812f959fdaba742226c893b4ef5f13.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 29
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          29
+        ],
+        "section": "Google Forms",
+        "number": "20"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-051",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "B",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "D",
+          "text": "Y"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "I",
+          "text": "Y ∧ Y ∧ Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Slide UML2",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/9cec99304829b6eb2da2406c851a35c2c3927c598331f4f8fac2c08777578911.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 37
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/848b3da44fbe6d6f774b688b30c9fb3563d9056d2f76b4cbee94c7dc83094e09.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "id": "tn-08-052",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? A mother cooks dinner together with her daughter. In the course of that, the mother also always has to mix the cocktails.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/e1b735ec05244f46aab8aa917ab099c9a89fdb2a825a99e80fc0b91f0b86cc30.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 33
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f544f323d9a8dd37f238240ce38649d7e286166555db2be77f1f429ff0f944ff.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 33
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8c27043f5eb0fd6444d60d6fa818db320b46cfdc1744d20c73341c19534425dc.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 33
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/2a3682f26dc836467ee604cc85c87ca7c159db8559a8b04154c6633107cbe3a3.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 33
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Slide UML2",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-053",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "S ∧ S"
+        },
+        {
+          "id": "B",
+          "text": "U"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "U ∧ R"
+        },
+        {
+          "id": "E",
+          "text": "S ∧ S ∧ S"
+        },
+        {
+          "id": "F",
+          "text": "S ∧ U"
+        },
+        {
+          "id": "G",
+          "text": "U ∧ R ∧ S"
+        },
+        {
+          "id": "H",
+          "text": "R ∧ S"
+        },
+        {
+          "id": "I",
+          "text": "S"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Slide UML2",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/63ddf13a34aa0701d719691ec65b09e8c506930c464476d735ab0f99f13d5994.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 34
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-054",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? A teacher is conducting an interview with a student. In the course of that, the teacher always has to grade the student.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/266a51e3bb735995b5ef8e38e739eb1334b0bfaa91e9cb05c88964d20fe4f262.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 35
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/edd20fee9e66c82bd2e88f53ddf0467c29093d48c03206829d9f886e3072e232.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 35
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4ee118f2a2875a7ba3e0b7b319da7513ec20bd3110dafaa6f1cbcb28a8444894.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 35
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/915b3bc494bced59f24dd71ae6f6db192afe3d4d252b8d7e9cfc0da49689e21d.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 35
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Slide UML2",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-055",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case H?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "U ∧ R"
+        },
+        {
+          "id": "B",
+          "text": "R ∧ U ∧ U"
+        },
+        {
+          "id": "C",
+          "text": "S ∧ U ∧ U"
+        },
+        {
+          "id": "D",
+          "text": "U ∧ U"
+        },
+        {
+          "id": "E",
+          "text": "S"
+        },
+        {
+          "id": "F",
+          "text": "U"
+        },
+        {
+          "id": "G",
+          "text": "R"
+        },
+        {
+          "id": "H",
+          "text": "U ∧ S"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Slide UML2",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/824e044855fc3596d9ee6cd8d0641182593313c75c8ff94e244e73c9d2d6d7f2.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 36
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-056",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "B",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "D",
+          "text": "Y"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "I",
+          "text": "Y ∧ Y ∧ Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          37
+        ],
+        "section": "Slide UML2",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/9cec99304829b6eb2da2406c851a35c2c3927c598331f4f8fac2c08777578911.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 37
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-057",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Which of the following statements about the given diagram clipping are true?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A and B execute Y together."
+        },
+        {
+          "id": "B",
+          "text": "A and B can execute Z separately."
+        },
+        {
+          "id": "C",
+          "text": "A and B execute Z together."
+        },
+        {
+          "id": "D",
+          "text": "A and B can execute Y separately."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Slide UML2",
+        "number": "7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/8aa8e2494f94f7931ecc9eabce61e212de63403931a2a1cd3c84b587525a6965.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 38
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-058",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Actors in a use case diagram …",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "… might use the described system."
+        },
+        {
+          "id": "B",
+          "text": "… interact with the described system."
+        },
+        {
+          "id": "C",
+          "text": "… represent roles of the users of the described system."
+        },
+        {
+          "id": "D",
+          "text": "… can be linked to abstract and non-abstract use cases via associations."
+        },
+        {
+          "id": "E",
+          "text": "… interact with the system in the form of <<include>> relationships."
+        },
+        {
+          "id": "F",
+          "text": "… might be used by the described system."
+        },
+        {
+          "id": "G",
+          "text": "… are always located within the described system."
+        },
+        {
+          "id": "H",
+          "text": "… can be linked to each other by inheritance."
+        },
+        {
+          "id": "I",
+          "text": "… communicate with use cases and other actors."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Slide UML2",
+        "number": "8"
+      },
+      "gradable": false,
+      "gradingNote": "Một số mệnh đề diễn đạt quá rộng hoặc mơ hồ, ví dụ quan hệ giữa các actor và việc actor được hệ thống sử dụng."
+    },
+    {
+      "id": "tn-08-059",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? The directors or his secretary are allowed to make an appointment, but nobody else.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4027fc1c68398675a5b850fdac5f27cbd09c5a50cd1ea2406ad7a7db9749bb6b.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 40
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/af1a8863be873b6fd28c8ac5d53d97e13318b11713cf3ec4096e33b17ec99216.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 40
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/c7de681b1c36750f22b08a17bb8effd123634d22f3a16c7d196c3d14d47858bb.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 40
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8ac057b911470396f915f9c8ff2483ef259f684abd33d961ca9616d0dd764388.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 40
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          40
+        ],
+        "section": "Slide UML2",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-060",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? A person goes for lunch. In the course of that it might be necessary that the person withdraws cash from an ATM.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d12055a6e2f28b80b3a34abc104da166e2db3607c217af06035df3938421c58b.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/26feec5e6ee59c6340b5a1327a7efee3004688cbc95b8253bb8708e7d32db762.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/6a8ff15c66f4ce5287d0910d27e6fc12ba45b4bd71f24cf3c1c3611ce0563c3a.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/3b51e11626834c4bc6912cdedd28b9201d2511a2e510849625c35d3c662e0a41.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "text": "Sơ đồ 5",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/94e9edbea00ff2b428cb606dcfe79a6f6b35a1f7808a40b2d38ebf585715153e.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "text": "Sơ đồ 6",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/d3c39d28908ca2cd5a98a72a03a48348904d3fb501d8d7f3bf3551af40149b78.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 41
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Slide UML2",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-061",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "B",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "D",
+          "text": "X"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "Y"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "I",
+          "text": "Y ∧ Y ∧ Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Slide UML2",
+        "number": "11"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/04854ea5a2a238b42fd05bd8d2a373b07094c260e23622d83886cffbfa54b59a.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 42
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-062",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case C?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "R"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "U"
+        },
+        {
+          "id": "D",
+          "text": "S ∧ U"
+        },
+        {
+          "id": "E",
+          "text": "U ∧ T"
+        },
+        {
+          "id": "F",
+          "text": "U ∧ R ∧ S"
+        },
+        {
+          "id": "G",
+          "text": "T"
+        },
+        {
+          "id": "H",
+          "text": "U ∧ R"
+        },
+        {
+          "id": "I",
+          "text": "T ∧ T"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          43
+        ],
+        "section": "Slide UML2",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/29add81d8772ffc31087b62ed7bd869b182d0a87a8924d9507a51d57f09ca4e7.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 43
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-063",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X"
+        },
+        {
+          "id": "B",
+          "text": "Y ∧ Y ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "D",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "E",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X ∨ (Y ∧ Y)"
+        },
+        {
+          "id": "G",
+          "text": "(X ∨ Y) ∧ Y"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "I",
+          "text": "X ∧ (X ∨ Y)"
+        },
+        {
+          "id": "J",
+          "text": "Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          44
+        ],
+        "section": "Slide UML2",
+        "number": "13"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ca64158a3299ca02e31003f17f4e2b1e7e29446dfc792c79ed47b09d10a716ba.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 44
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-064",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case E?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "T ∧ T"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "T ∧ S"
+        },
+        {
+          "id": "D",
+          "text": "S ∧ S"
+        },
+        {
+          "id": "E",
+          "text": "R ∧ T"
+        },
+        {
+          "id": "F",
+          "text": "R"
+        },
+        {
+          "id": "G",
+          "text": "R ∧ R"
+        },
+        {
+          "id": "H",
+          "text": "R ∧ S"
+        },
+        {
+          "id": "I",
+          "text": "T"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Slide UML2",
+        "number": "14"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/44e3a42fee68c4d0e94b736f9edd6ff1b9c5ea64efd246966e4f0238f29fc838.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 45
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Đề chưa nói rõ một đối tượng actor có thể đồng thời đảm nhận hai vai trò trong quan hệ được kế thừa hay không."
+    },
+    {
+      "id": "tn-08-065",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Which of the following statements about the given diagram clipping are true?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A and B execute Y together."
+        },
+        {
+          "id": "B",
+          "text": "A or B can execute Z."
+        },
+        {
+          "id": "C",
+          "text": "A and B can execute Y separately."
+        },
+        {
+          "id": "D",
+          "text": "Z inherits from Y, it is a specialised Y and can be executed by sub actors (descendants) of X. A and B inherit the behavior of X, they are specialised X and can execute Y."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          46
+        ],
+        "section": "Slide UML2",
+        "number": "15"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/55bb23b73ac65b38569139bcac7a86102e438a526f5144d49f03cb23905c7a19.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 46
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-066",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following <<include>> relationship means that …",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "… B cannot be executed without A."
+        },
+        {
+          "id": "B",
+          "text": "… the behavior of A might or might not be inserted into the behavior of B."
+        },
+        {
+          "id": "C",
+          "text": "… the behavior of B always has to be inserted into the behavior of A."
+        },
+        {
+          "id": "D",
+          "text": "… the behavior of A always has to be inserted into the behavior of B."
+        },
+        {
+          "id": "E",
+          "text": "… A cannot be executed without B."
+        },
+        {
+          "id": "F",
+          "text": "… A might or might not invoke use case B."
+        },
+        {
+          "id": "G",
+          "text": "… B can be executed instead of A."
+        },
+        {
+          "id": "H",
+          "text": "… the behavior of B might or might not be inserted into the behavior of A."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          47
+        ],
+        "section": "Slide UML2",
+        "number": "16"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/eea6f2dbd83ee016bf6eac56c568662db612b7577562e27721436cb3f264c33a.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 47
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-067",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? A travel booking is cancelled by a staff member or by the department head (who also is a staff member).",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/813094b7ef6d751e35bfb6abbad8fbe3ce6b917c71a970e8095061450ae4c068.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/f29c868667256792eed8c89bdfcee29bca72ab864da0f245bfd9688e89f0db3b.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4f6fa260cb83db6408d60211e2af1d37ae6db928a87e4d388b3498f9755289a2.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8964255592756c8f479ddf036265f6d46f750048ac791d2daadb98c80ae8a38c.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 48
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          48
+        ],
+        "section": "Slide UML2",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-068",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case B?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y ∧ Y ∧ Y"
+        },
+        {
+          "id": "B",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "D",
+          "text": "X"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "F",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "H",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "I",
+          "text": "Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          49
+        ],
+        "section": "Slide UML2",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b162ef41291c001d5dbd93303b1af55e15e6fa76ba2552a2fedb775d3eb75750.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 49
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Cách kết hợp vai trò khi use case kế thừa quan hệ actor còn phụ thuộc cách đọc các bội số trong sơ đồ."
+    },
+    {
+      "id": "tn-08-069",
+      "chapterId": "tai-lieu-08",
+      "prompt": "With which use cases does actor T communicate, no matter if other actors are also involved?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "J"
+        },
+        {
+          "id": "B",
+          "text": "C"
+        },
+        {
+          "id": "C",
+          "text": "B"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          50
+        ],
+        "section": "Slide UML2",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/83896b4457dfc7eadf05b93103247255908b2ac8de4767b32b9548472ecf901a.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 50
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-070",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Which of the following statements about the given diagram clipping are true?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B inherits the behavior of A and can override and expand it."
+        },
+        {
+          "id": "B",
+          "text": "B should not be abstract."
+        },
+        {
+          "id": "C",
+          "text": "B is called “sub use case”."
+        },
+        {
+          "id": "D",
+          "text": "A inherits all relationships from B."
+        },
+        {
+          "id": "E",
+          "text": "B is called “base use case”."
+        },
+        {
+          "id": "F",
+          "text": "A must not be abstract."
+        },
+        {
+          "id": "G",
+          "text": "B inherits all relationships from A."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          51
+        ],
+        "section": "Slide UML2",
+        "number": "20"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/5e115c8e69fd970b28a5cbb1e21f009ca5547324105a8554dd3221d677a9255e.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 51
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-071",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? A mechanic does a car service. During that service, it might be necessary to change the break unit.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/4ecd78763f03eed5feb5ed795ae09302b8aec16d0f3be41549cc92aa5e873c08.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/2bf3c7c446f667990725ec543230505a9ae8acad230bbed157004fc488a83d80.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/316c402ce2b104669afa55583812f59395ee6262b0053aaa10de550ab65eaa02.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/5db5c3f26dc9c56b6c1daedcf3a470c1a68754238bf1a2f1fa6b065e108d01e2.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 52
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "text": "Sơ đồ 5",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/21702dc2f42f5878d13b087be79268a0b19c3aa5436ebc6f0a450aa5f1e349bf.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 52
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          52
+        ],
+        "section": "Slide UML2",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-072",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following <<extend>> relationship means that …",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "… B can extend A."
+        },
+        {
+          "id": "B",
+          "text": "… A might or might not invoke B."
+        },
+        {
+          "id": "C",
+          "text": "… B might or might not invoke A."
+        },
+        {
+          "id": "D",
+          "text": "… A can extend B."
+        },
+        {
+          "id": "E",
+          "text": "… A cannot be executed without B."
+        },
+        {
+          "id": "F",
+          "text": "… B always has to invoke A."
+        },
+        {
+          "id": "G",
+          "text": "… B can be executed instead of A."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          53
+        ],
+        "section": "Slide UML2",
+        "number": "22"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/0619e458ef81e622b16d408003aa97a3ff1e65a27e871f11a6eb3212d6c62815.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 53
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-073",
+      "chapterId": "tai-lieu-08",
+      "prompt": "Which of the following use cases are correct use cases when you want to design a use case diagram for an online book shop?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enter credit card details"
+        },
+        {
+          "id": "B",
+          "text": "Do not order a book"
+        },
+        {
+          "id": "C",
+          "text": "Enter book title"
+        },
+        {
+          "id": "D",
+          "text": "Cancel order"
+        },
+        {
+          "id": "E",
+          "text": "Look for a book"
+        },
+        {
+          "id": "F",
+          "text": "Order a book"
+        },
+        {
+          "id": "G",
+          "text": "Login"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          54
+        ],
+        "section": "Slide UML2",
+        "number": "23"
+      },
+      "gradable": false,
+      "gradingNote": "Phạm vi và mức chi tiết use case chưa được xác định; nhập thông tin thẻ và đăng nhập có thể được mô hình hóa khác nhau."
+    },
+    {
+      "id": "tn-08-074",
+      "chapterId": "tai-lieu-08",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? The lab director does a lab test together with his assistant. The assistant always has to write a protocol during the lab test.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/aacdb8f438a43cfd2df2c285518aa49625b1f95bc222d8d493c97935541996f4.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 55
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/bd9764b5b0e4fd3e5bebde3439d7a4adbf2dd844e089a785b5dc37f65f28dbb0.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 55
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/32abe30a380e016df6b1742b2c1e1c7773c0a55b5261cc277af1744618120a43.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 55
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/13aca970f91f9dcbefb40ec51ff79dbea1adc821faf007cc9be8e7c7fd838477.webp",
+              "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+              "page": 55
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          55
+        ],
+        "section": "Slide UML2",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-075",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case K?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "U ∧ U ∧ U"
+        },
+        {
+          "id": "B",
+          "text": "S ∧ R ∧ U"
+        },
+        {
+          "id": "C",
+          "text": "U"
+        },
+        {
+          "id": "D",
+          "text": "R ∧ U ∧ U"
+        },
+        {
+          "id": "E",
+          "text": "U ∧ U"
+        },
+        {
+          "id": "F",
+          "text": "U ∧ R"
+        },
+        {
+          "id": "G",
+          "text": "R"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          56
+        ],
+        "section": "Slide UML2",
+        "number": "25"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/33ddd216493c1c802f85e92fe5a2b93ea2547589a7c3dbcb5092a28fa90eeb8c.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 56
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-076",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "R ∧ S"
+        },
+        {
+          "id": "B",
+          "text": "R ∧ U"
+        },
+        {
+          "id": "C",
+          "text": "S ∧ S"
+        },
+        {
+          "id": "D",
+          "text": "R ∧ R"
+        },
+        {
+          "id": "E",
+          "text": "R"
+        },
+        {
+          "id": "F",
+          "text": "U"
+        },
+        {
+          "id": "G",
+          "text": "S"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          57
+        ],
+        "section": "Slide UML2",
+        "number": "26"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/5099e82f431b0111f26139fc0dc4b83e31bbdcb3007c0472ba4cfe1f5d36a2c7.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 57
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-077",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "B",
+          "text": "X"
+        },
+        {
+          "id": "C",
+          "text": "Y ∧ Y ∧ Y"
+        },
+        {
+          "id": "D",
+          "text": "Y"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "H",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "I",
+          "text": "X ∧ Y"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          58
+        ],
+        "section": "Slide UML2",
+        "number": "27"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/aac537b2ba79c9e80cfbd7c4091c9c42f31a6b7c67e3499466b7408017b71677.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 58
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-08-078",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case J?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "T ∧ U ∧ U"
+        },
+        {
+          "id": "B",
+          "text": "T ∧ T"
+        },
+        {
+          "id": "C",
+          "text": "U ∧ T"
+        },
+        {
+          "id": "D",
+          "text": "T"
+        },
+        {
+          "id": "E",
+          "text": "(T ∨ U) ∧ U"
+        },
+        {
+          "id": "F",
+          "text": "T ∧ T ∧ U"
+        },
+        {
+          "id": "G",
+          "text": "U"
+        },
+        {
+          "id": "H",
+          "text": "U ∧ U"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          59
+        ],
+        "section": "Slide UML2",
+        "number": "28"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/51de6735857bc0a483bc99c5c5cb096648790ddebb2862c89e0705d704d5defc.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 59
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Một số phương án biểu diễn cùng tổ hợp theo ký hiệu logic và đề thiếu quy ước về việc một actor đảm nhận nhiều vai trò."
+    },
+    {
+      "id": "tn-08-079",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The association between an actor and a use case …",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "… is modeled with a directed edge with the arrowhead pointing to the use case."
+        },
+        {
+          "id": "B",
+          "text": "… is modeled with a dashed line."
+        },
+        {
+          "id": "C",
+          "text": "… might have multiplicities."
+        },
+        {
+          "id": "D",
+          "text": "… is binary."
+        },
+        {
+          "id": "E",
+          "text": "… might be ternary."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          60
+        ],
+        "section": "Slide UML2",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-08-080",
+      "chapterId": "tai-lieu-08",
+      "prompt": "The following Use Case Diagram was modeled according to UML2 standard. Which combinations of actors communicate with Use Case A?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y ∧ Y"
+        },
+        {
+          "id": "B",
+          "text": "X ∧ Y"
+        },
+        {
+          "id": "C",
+          "text": "Y ∧ Y ∧ Y"
+        },
+        {
+          "id": "D",
+          "text": "X ∧ Y ∧ Y"
+        },
+        {
+          "id": "E",
+          "text": "X ∧ X ∧ Y"
+        },
+        {
+          "id": "F",
+          "text": "X ∧ X"
+        },
+        {
+          "id": "G",
+          "text": "X ∧ X ∧ X"
+        },
+        {
+          "id": "H",
+          "text": "Y"
+        },
+        {
+          "id": "I",
+          "text": "X"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+        "pages": [
+          61
+        ],
+        "section": "Slide UML2",
+        "number": "30"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/3adc205189fad0cf217fcf69d2164a16ed7628ac618330d0edffe9694f61fee4.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 61
+        }
+      ],
+      "gradable": true,
+      "referenceMedia": [
+        {
+          "src": "/api/subjects/CNPM/media/cfa291d8d9c36bf6ef09dc427ad1a3d9a72990e920018b562471e3ff9fffaa02.webp",
+          "file": "Công nghệ phần mềm - quiz cô Mai Anh.pdf",
+          "page": 61
+        }
+      ]
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-08-001": [
+      "B"
+    ],
+    "tn-08-002": [
+      "B"
+    ],
+    "tn-08-003": [
+      "B"
+    ],
+    "tn-08-004": [
+      "D"
+    ],
+    "tn-08-005": [
+      "A"
+    ],
+    "tn-08-006": [
+      "B"
+    ],
+    "tn-08-007": [
+      "C"
+    ],
+    "tn-08-008": [
+      "A"
+    ],
+    "tn-08-009": [
+      "D"
+    ],
+    "tn-08-010": [
+      "B"
+    ],
+    "tn-08-011": [
+      "A"
+    ],
+    "tn-08-012": [
+      "B"
+    ],
+    "tn-08-013": [
+      "A"
+    ],
+    "tn-08-014": [
+      "A"
+    ],
+    "tn-08-015": [
+      "D"
+    ],
+    "tn-08-016": [
+      "B"
+    ],
+    "tn-08-017": [
+      "B"
+    ],
+    "tn-08-018": [
+      "A"
+    ],
+    "tn-08-019": [
+      "A"
+    ],
+    "tn-08-020": [
+      "B"
+    ],
+    "tn-08-021": [
+      "D"
+    ],
+    "tn-08-022": [
+      "A"
+    ],
+    "tn-08-023": [
+      "D"
+    ],
+    "tn-08-024": [
+      "B"
+    ],
+    "tn-08-025": [
+      "A"
+    ],
+    "tn-08-026": [
+      "B"
+    ],
+    "tn-08-027": [
+      "B"
+    ],
+    "tn-08-028": [
+      "B"
+    ],
+    "tn-08-029": [
+      "D",
+      "E",
+      "G"
+    ],
+    "tn-08-030": [
+      "C"
+    ],
+    "tn-08-031": [
+      "E"
+    ],
+    "tn-08-032": [
+      "C"
+    ],
+    "tn-08-033": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-08-034": [
+      "B",
+      "G"
+    ],
+    "tn-08-035": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-08-036": [
+      "A"
+    ],
+    "tn-08-037": [
+      "A",
+      "B"
+    ],
+    "tn-08-038": [
+      "A",
+      "E"
+    ],
+    "tn-08-039": [
+      "A",
+      "B"
+    ],
+    "tn-08-040": [
+      "A",
+      "E"
+    ],
+    "tn-08-041": [
+      "A"
+    ],
+    "tn-08-042": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "tn-08-043": [
+      "C",
+      "D"
+    ],
+    "tn-08-044": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tn-08-045": [
+      "B"
+    ],
+    "tn-08-046": [
+      "C",
+      "D",
+      "F",
+      "G"
+    ],
+    "tn-08-047": [
+      "C",
+      "D"
+    ],
+    "tn-08-048": [
+      "B",
+      "C"
+    ],
+    "tn-08-049": [
+      "B",
+      "F"
+    ],
+    "tn-08-050": [
+      "D"
+    ],
+    "tn-08-051": [
+      "B",
+      "E"
+    ],
+    "tn-08-052": [
+      "D"
+    ],
+    "tn-08-053": [
+      "C",
+      "I"
+    ],
+    "tn-08-054": [
+      "C"
+    ],
+    "tn-08-055": [
+      "F"
+    ],
+    "tn-08-056": [
+      "B",
+      "E"
+    ],
+    "tn-08-057": [
+      "B",
+      "D"
+    ],
+    "tn-08-059": [
+      "B"
+    ],
+    "tn-08-060": [
+      "A"
+    ],
+    "tn-08-061": [
+      "F"
+    ],
+    "tn-08-062": [
+      "C"
+    ],
+    "tn-08-063": [
+      "D",
+      "E",
+      "G"
+    ],
+    "tn-08-065": [
+      "B",
+      "C",
+      "D"
+    ],
+    "tn-08-066": [
+      "C",
+      "E"
+    ],
+    "tn-08-067": [
+      "C"
+    ],
+    "tn-08-069": [
+      "A"
+    ],
+    "tn-08-070": [
+      "A",
+      "C",
+      "G"
+    ],
+    "tn-08-071": [
+      "A"
+    ],
+    "tn-08-072": [
+      "C",
+      "D"
+    ],
+    "tn-08-074": [
+      "C"
+    ],
+    "tn-08-075": [
+      "C",
+      "E"
+    ],
+    "tn-08-076": [
+      "E",
+      "G"
+    ],
+    "tn-08-077": [
+      "A",
+      "H",
+      "I"
+    ],
+    "tn-08-079": [
+      "C",
+      "D"
+    ],
+    "tn-08-080": [
+      "B",
+      "E",
+      "H"
+    ]
+  }
+}

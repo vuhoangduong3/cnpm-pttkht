@@ -1,0 +1,2041 @@
+{
+  "id": "7cc0b6f61e087791b59407ba87f6662e",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-16",
+  "mode": "chapter",
+  "updatedAt": 1796701490,
+  "submittedAt": 1796701490,
+  "total": 54,
+  "answered": 0,
+  "score": 0,
+  "gradable": 54,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-16-001",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Khi nào nên sử dụng mô hình Waterfall thay vì Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi dự án có yêu cầu rõ ràng, ít thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Khi yêu cầu phần mềm thường xuyên thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Khi cần phản hồi nhanh với người dùng cuối"
+        },
+        {
+          "id": "D",
+          "text": "Khi khách hàng muốn kiểm thử liên tục"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-002",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Cho sơ đồ use case sau đây được xây dựng theo chuẩn UML2. Những phát biểu nào dưới đây là đúng?\n1. Vì Z mở rộng X, nên trong quá trình thực hiện X, Z có thể được gọi hoặc cũng có thể không được gọi. Do Z có quan hệ giao tiếp với C, nên C có thể hoặc không thể giao tiếp với X.\n2. B có quan hệ giao tiếp với Y, C kế thừa từB nên C cũng có thể giao tiếp với Y. B hoặc C có thể giao tiếp với Y một cách độc lập.\n3. Y kế thừa từX và X có quan hệ giao tiếp với A, nên A có thể giao tiếp với Y.\n4. A và B có thể cùng lúc giao tiếp với Y.\n5. C kế thừa từB, B có quan hệ giao tiếp với Y nên C có thể giao tiếp với Y.\n6. A có quan hệ giao tiếp với X, Y kế thừa từX nên A thể giao tiếp với Y.\n7. A và C có thể cùng lúc giao tiếp với Y.\n8. C hoặc B có thể giao tiếp với Z.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 và 3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1 và 4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f289ddcab5744c63dbc2f44d9672e17bb83f5210b458272170c5d77608edf97f.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 1
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-003",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Lệnh git log -p trong Git có chức năng:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ hiển thị danh sách commit với thông tin tóm tắt"
+        },
+        {
+          "id": "B",
+          "text": "Tạo một branch mới dựa trên patch history của các commit đã chọn để tách riêng tính năng"
+        },
+        {
+          "id": "C",
+          "text": "Hiển thị chi tiết từng lần commit kèm theo các thay đổi cụ thể trong nội dung code"
+        },
+        {
+          "id": "D",
+          "text": "Xóa lịch sử commit cũ và tối ưu kích thước repository bằng cách loại bỏ các patch files không cần thiết"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-004",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Nhận định nào sau đây về mô hình RAD là ĐÚNG?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "RAD chỉ phù hợp với dự án rất nhỏ"
+        },
+        {
+          "id": "B",
+          "text": "RAD không cho phép phát triển song song"
+        },
+        {
+          "id": "C",
+          "text": "RAD phát triển nhanh nhưng có thể thiếu tài liệu chi tiết"
+        },
+        {
+          "id": "D",
+          "text": "RAD không bao gồm hoạt động kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-005",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Nhóm thiết kế tạo một bộ màn hình tĩnh thể hiện bố cục, nhãn, nút bấm, trường nhập liệu và cách sắp xếp thông tin; mục tiêu là để các bên duyệt phương án trình bày trước khi làm bản có thể thao tác. Tài liệu/sản phẩm này phù hợp nhất với loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Báo cáo kiểm thử tính dùng được"
+        },
+        {
+          "id": "B",
+          "text": "Mẫu thử giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Mô tả bối cảnh sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Đặc tả yêu cầu người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-006",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Cho biểu đồ UML dưới đây, phát biểu nào sau đây là đúng?\n1. A và C kế thừa B nên A có thể thực hiện X hoặc Y, C có thể thực hiện X hoặc Y\n2. C và A tham gia giao tiếp với Z do Z mở rộng X, X giao tiếp với A\n3. Có thể có hai đối tượng actor đóng vai trò A tham gia giao tiếp với Y\n4. Chỉ một vai trò A tham gia giao tiếp với Y\n5. B có thể giao tiếp với X do B giao tiếp với Y, Y kế thừa từX",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 và 5"
+        },
+        {
+          "id": "B",
+          "text": "1 và 5"
+        },
+        {
+          "id": "C",
+          "text": "1 và 3"
+        },
+        {
+          "id": "D",
+          "text": "1 và 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Đề A-32",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ba881f572c3a605a900b8d4c27182a8325aa52cde0476db6d1a77ce8e9abdd61.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 1
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-007",
+      "chapterId": "tai-lieu-16",
+      "prompt": "File .gitignore trong một dự án Git có vai trò gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chứa mật khẩu bắt buộc để truy cập remote repository"
+        },
+        {
+          "id": "B",
+          "text": "Khai báo các file hoặc thư mục không nên được Git theo dõi, ví dụ file build, file tạm, log hoặc cấu hình cục bộ"
+        },
+        {
+          "id": "C",
+          "text": "Lưu toàn bộ danh sách commit đã bị xóa khỏi repository"
+        },
+        {
+          "id": "D",
+          "text": "Tự động sửa lỗi cú pháp trong mã nguồn trước khi commit"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-008",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Các phát biểu nào sau đây mô tả đúng ý nghĩa của quan hệ “include” trong UML use case?\n1. B có thể được thực thi thay thế cho A.\n2. A có thể hoặc không gọi tới B.\n3. Hành vi của B luôn luôn được chèn vào hành vi của A.\n4. Hành vi của A có thể được chèn vào hành vi của B.\n5. Hành vi của B không thể được chèn vào hành vi của A.\n6. A không thể được thực thi nếu không gọi tới B.\n7. B không thể được thực thi nếu không gọi tới A.\n8. Hành vi của A luôn luôn được chèn vào hành vi của B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 và 5"
+        },
+        {
+          "id": "B",
+          "text": "5 và 6"
+        },
+        {
+          "id": "C",
+          "text": "3 và 6"
+        },
+        {
+          "id": "D",
+          "text": "2 và 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "8"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/c17d8e337a311fdbeb7b75560b4eb8d022e8cf60fc7e3001c64fb56c133bee38.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 2
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-009",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong phát triển phần mềm hiện đại, CI/CD giúp ích chủ yếu ởđiểm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loại bỏ hoàn toàn nhu cầu viết tài liệu yêu cầu phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Tự động hóa việc tích hợp, kiểm thử và triển khai phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Thay thế hoàn toàn vai trò của kiểm thử viên và người dùng cuối"
+        },
+        {
+          "id": "D",
+          "text": "Đảm bảo phần mềm không bao giờ có lỗi logic trong quá trình vận hành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-010",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Phân loại nào sau đây phản ánh chính xác nhất bản chất của các hệ thống phần mềm hiện đại, xét đến môi trường thực thi, mô hình tương tác và sự tiến hóa theo thời gian của chúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần mềm độc lập, phần mềm xử lý theo lô và phần mềm thời gian thực"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm nhúng, phần mềm dựa trên web và phần mềm hướng dịch vụ đám mây"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm mã nguồn mở, phần mềm sở hữu độc quyền và phần mềm miễn phí"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm hệ thống, phần mềm ứng dụng và phần mềm tiện ích"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-011",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong hệ thống BlueMoon, nếu việc thay đổi cách tính phí điện nước làm phát sinh lỗi ởmodule quản lý cư dân, thiết kế đang gặp vấn đề nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coupling quá thấp khiến các module thiếu sự liên kết cần thiết để đảm bảo tính nhất quán dữ liệu giữa các nghiệp vụ"
+        },
+        {
+          "id": "B",
+          "text": "Tính dễvỡ, thiết kế khiến thay đổi ởmột nơi gây ra lỗi không mong muốn ở những nơi không liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Cohesion quá cao dẫn đến các chức năng không liên quan bịgom chung vào cùng một module làm tăng độ phức tạp"
+        },
+        {
+          "id": "D",
+          "text": "Tính bất động, các module phụ thuộc chặt chẽ khiến không thể tái sử dụng mã ởdựán hoặc ngữ cảnh khác"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-012",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Các phát biểu nào sau đây thể hiện chính xác ý nghĩa của quan hệ kế thừa giữa hai ca sử dụng trong UML use case?\n1. B được gọi là “ca sử dụng cơ sở”\n2. B được gọi là “ca sử dụng phụ” kế thừa hành vi của A và có thể ghi đè và mở rộng nó\n3. B không nên là trừu tượng\n4. A kế thừa tất cả các mối quan hệtừB\n5. A không được trừu tượng\n6. B thừa hưởng tất cả các mối quan hệtừA",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 và 6"
+        },
+        {
+          "id": "B",
+          "text": "1 và 3"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 và 6"
+        },
+        {
+          "id": "D",
+          "text": "3 và 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/c65bc848c84e05e9b61a92887405ba3e7945b0a58018229ab70326415f751319.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 2
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-013",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong quản lý dự án, nhóm quy trình nào tập trung vào việc theo dõi hiệu suất, so sánh với baseline và xử lý thay đổi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm quy trình Khởi tạo"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm quy trình Lập kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Nhóm quy trình Kết thúc"
+        },
+        {
+          "id": "D",
+          "text": "Nhóm quy trình giám sát & kiểm soát"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-014",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong quy ước đánh số phiên bản major.minor.build.revision, thay đổi nào làm tăng số“major”:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi lớn về chức năng hoặc cấu trúc API làm mất tương thích ngược với phiên bản trước"
+        },
+        {
+          "id": "B",
+          "text": "Tối ưu hiệu năng đáng kểcho vận hành nhưng vẫn giữ nguyên API công khai"
+        },
+        {
+          "id": "C",
+          "text": "Sửa lỗi nhỏ ảnh hưởng đến trải nghiệm người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Cập nhật tài liệu hướng dẫn và thêm các ví dụ mã nguồn mới"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Đề A-32",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-015",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Tại sao việc quản lý thay đổi yêu cầu lại quan trọng trong dự án phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để tối ưu chi phí và thời gian phát triển dự án."
+        },
+        {
+          "id": "B",
+          "text": "Để hạn chế sự tham gia của khách hàng vào quá trình phát triển."
+        },
+        {
+          "id": "C",
+          "text": "Vì thay đổi và vấn đề phát sinh là hai lý do phổbiến dẫn đến thất bại dự án."
+        },
+        {
+          "id": "D",
+          "text": "Vì khách hàng thường không bao giờ thay đổi ý định."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-016",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Mô hình thác nước thường phù hợp nhất với loại dự án nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự án nghiên cứu thử nghiệm"
+        },
+        {
+          "id": "B",
+          "text": "Dự án có yêu cầu thay đổi liên tục"
+        },
+        {
+          "id": "C",
+          "text": "Dự án có yêu cầu rõ ràng và ổn định"
+        },
+        {
+          "id": "D",
+          "text": "Dự án nhỏ, không có kế hoạch rõ ràng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-017",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong UML, Sequence Diagram chủ yếu được sử dụng để mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấu trúc kế thừa giữa các lớp trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Luồng dữ liệu giữa các tiến trình xử lý và kho dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Thứ tự trao đổi thông điệp giữa các đối tượng hoặc thành phần theo thời gian"
+        },
+        {
+          "id": "D",
+          "text": "Cấu trúc bảng, khóa chính và khóa ngoại trong cơ sở dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-018",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Cho sơ đồ use case sau đây được xây dựng theo chuẩn UML2. Những phát biểu nào dưới đây là đúng?\n1. Vì A có quan hệ giao tiếp với X, và B kế thừa từA, nên B cũng có thể giao tiếp với X.\n2. Vì Y kế thừa từX, nên Y có thể giao tiếp với A thông qua mối quan hệ giao tiếp của X. Hơn nữa, Y bao gồm Z, do đó A hoặc B có thể giao tiếp với Z.\n3. Vì Z kế thừa từW, nên Z có thể giao tiếp với C thông qua mối quan hệ giao tiếp của W. Hệ quả là Z có thể có sự tham gia của actor C thông qua quan hệ kế thừa từW.\n4. A và B có thể cùng lúc giao tiếp với X hoặc Y.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1 và 2"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1 và 3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "18"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/564d5a413440ff272686178154cf4d0456d526561a914fc20eaa3edeb9c26cad.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-019",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Câu nào sau đây cho phép mô tả chính xác về ca sử dụng UML?\n1. Ca sử dụng mô tả chức năng của hệ thống từ quan điểm của các nhà phát triển.\n2. Ca sử dụng đại diện cho chức năng của hệ thống giao tiếp với các đối tượng bên ngoài hệ thống.\n3. Ca sử dụng chủ yếu mô tả chi tiết cấu trúc dữ liệu và thuật toán xử lý bên trong hệ thống.\n4. Chức năng mong muốn của hệ thống được mô tả như một số ca sử dụng, đôi khi có sự hỗ trợ từ sơ đồ hoạt động.\n5. Các yêu cầu chức năng của hệ thống được thể hiện bởi các ca sử dụng và hành vi động thông qua biểu đồ trình tự.\n6. Các ca sử dụng của hệ thống chỉ cần được xác định độc lập, không cần liên quan đến các góc nhìn khác của hệ thống.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 và 5"
+        },
+        {
+          "id": "B",
+          "text": "2 và 3"
+        },
+        {
+          "id": "C",
+          "text": "1 và 4"
+        },
+        {
+          "id": "D",
+          "text": "2 và 4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-020",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Hãy diễn giải mối quan hệ giữa Author và Computer trong sơ đồ lớp sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0..1 Author có thể sử dụng 1..* Computer."
+        },
+        {
+          "id": "B",
+          "text": "Không hoặc một Author có thể sử dụng một hoặc nhiều Computer."
+        },
+        {
+          "id": "C",
+          "text": "Tối đa một Author có thể sử dụng ít nhất một Computer"
+        },
+        {
+          "id": "D",
+          "text": "Một Author có thể sử dụng ít nhất một Computer, một Computer có thể được sử dụng bởi nhiều nhất một Author."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "20"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/d88e9bc2262be23c679cf1f6d711950d7069db48e848754a576a0d1de9e11a09.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-021",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong mô hình xoắn ốc, yếu tố nào quyết định số lượng vòng xoắn cần thiết?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Số lượng yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Thời gian dự án"
+        },
+        {
+          "id": "C",
+          "text": "Mức độ rủi ro"
+        },
+        {
+          "id": "D",
+          "text": "Số lượng kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Đề A-32",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-022",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Cho sơ đồ use case sau đây được xây dựng theo chuẩn UML2. Actor C giao tiếp với những use case nào, bất kể có hay không sự tham gia của các actor khác? 1 - X 2 - Y 3 - Z",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 3"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 và 3"
+        },
+        {
+          "id": "C",
+          "text": "1 và 2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "22"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/cdfa0151b6e0769557df1da38dda0b8f5854db1c8e74148857316b92a2a57f7b.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-023",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong quá trình rà soát tài liệu thiết kế, người kiểm thử đã phát hiện một lỗi logic mà không cần phải chạy hệ thống. Đây là một ví dụ của",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dynamic testing"
+        },
+        {
+          "id": "B",
+          "text": "Structural testing"
+        },
+        {
+          "id": "C",
+          "text": "Verification"
+        },
+        {
+          "id": "D",
+          "text": "Validation"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "23"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-024",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một dự án phần mềm được phát triển theo từng chức năng, mỗi phiên bản mới bổ sung thêm tính năng vào hệ thống đã có. Mô hình nào là phù hợp nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình mẫu thử"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình tăng trưởng"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "D",
+          "text": "RAD"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "24"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-025",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một ứng dụng học ngôn ngữ trên nền web cung cấp ba chức năng chính: phát âm từvựng (biểu tượng: loa), giải thích ngữ pháp (biểu tượng: sách) và ghi âm giọng nói (biểu tượng: micro). Lựa chọn nào sau đây vi phạm rõ nhất nguyên tắc ít gây bất ngờ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu tượng micro và loa trông giống nhau và được đặt gần nhau, khiến người dùng dễ bấm nhầm"
+        },
+        {
+          "id": "B",
+          "text": "Biểu tượng sách dùng để truy cập phần giải thích ngữ pháp không có nhãn hoặc hiệu ứng khi rê chuột, khiến người dùng không rõ có thể bấm vào hay không"
+        },
+        {
+          "id": "C",
+          "text": "Sau khi hoàn thành bài luyện phát âm, hệ thống không đưa ra phản hồi về kết quả ghi âm và không hiển thị điểm ngay lập tức"
+        },
+        {
+          "id": "D",
+          "text": "Biểu tượng loa được dùng cho chức năng giải thích ngữ pháp thay vì phát âm, trái với kỳvọng thông thường của người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "25"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-026",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Cho biểu đồ UML dưới đây, phát biểu nào sau đây là đúng?\n1. A và B bắt buộc phải cùng tham gia đồng thời để thực hiện Y\n2. A hoặc B có thể thực hiện Y, trong quá trình thực hiện Y, A hoặc B sẽ thực hiện Z\n3. Để thực hiện Y cần 1 vai trò A hoặc 1 vai trò B\n4. Để thực hiện Z cần 2 vai trò C tham gia\n5. Để thực hiện W cần 2 vai trò C tham gia\n6. Trong quá trình thực hiện Z, 1 vai trò C sẽ tham gia thực hiện các tác vụ liên quan đến W và sau đó sẽ thực hiện các tác vụ của riêng Z",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 6"
+        },
+        {
+          "id": "B",
+          "text": "1 và 4"
+        },
+        {
+          "id": "C",
+          "text": "3 và 4"
+        },
+        {
+          "id": "D",
+          "text": "2 và 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "26"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/6b91fa699c31727bc20bf55485a34a1a5d91678cea481b03a57d5cb7bd410275.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-027",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong một dự án thiết kế giao diện, nhóm thiết kế đến hiện trường quan sát người dùng làm việc, ghi lại thông tin về môi trường sử dụng (thiết bị, không gian, điều kiện ánh sáng/ồn), các ràng buộc và thói quen thao tác; sau đó tổng hợp thành tài liệu mô tả cách sản phẩm sẽ được dùng trong thực tế. Nhóm hoạt động này thuộc phân mục nào trong quy trình thiết kế giao diện?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giải pháp thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Bối cảnh sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-028",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một công ty phát triển hệ thống quản lý thư viện với các module độc lập: quản lý sách, quản lý độc giả, quản lý mượn trả và báo cáo thống kê. Các module này đều cần truy cập vào cùng một nguồn dữ liệu. Kiểu kiến trúc nào phù hợp nhất cho hệ thống này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc gọi và trả về"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc luồng dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc lấy dữ liệu làm trung tâm"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc phân lớp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Đề A-32",
+        "number": "28"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/db3c6d8d885887e2e7e8f2e6c90f487249c5724aa6329240440c6c2981ba0b0d.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-029",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Phương pháp nào trong Agile tổ chức công việc theo các Sprint, có các vai trò như Product Owner, Scrum Master và các sự kiện như Sprint Review, Sprint Retrospective?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scrum"
+        },
+        {
+          "id": "B",
+          "text": "Feature-Driven Development (FDD)"
+        },
+        {
+          "id": "C",
+          "text": "Kanban"
+        },
+        {
+          "id": "D",
+          "text": "Extreme Programming (XP)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-030",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Phát biểu nào sau đây phản ánh đúng nhất tinh thần của Agile trong phát triển phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tập trung vào viết tài liệu đầy đủ trước khi bắt đầu lập trình"
+        },
+        {
+          "id": "B",
+          "text": "Cố định toàn bộ yêu cầu ngay từ đầu và hạn chế tối đa mọi thay đổi trong quá trình phát triển"
+        },
+        {
+          "id": "C",
+          "text": "Ưu tiên phản hồi thường xuyên, thích ứng với thay đổi và bàn giao phần mềm hoạt động theo từng phần nhỏ"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ phù hợp với các dự án không cần khách hàng tham gia trong quá trình phát triển"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "30"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-031",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong các hệ thống phần mềm quy mô lớn, phát biểu nào sau đây phản ánh đúng nhất bản chất của “khủng hoảng phần mềm” và lý do vì sao nó vẫn tồn tại dù công nghệ và công cụ phát triển đã tiến bộđáng kể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khủng hoảng phần mềm chủ yếu do phần cứng không theo kịp yêu cầu của phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Độ phức tạp gia tăng, yêu cầu thay đổi liên tục và yếu tố con người vượt quá khả năng kiểm soát chỉ bằng công nghệ"
+        },
+        {
+          "id": "C",
+          "text": "Công cụ phát triển hiện đại đã không giải quyết hầu hết các vấn đề về độ phức tạp phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Khủng hoảng phần mềm chỉ xảy ra trong các dự án không áp dụng Agile hoặc DevOps"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "31"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-032",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong Git, branch thường được sử dụng với mục đích chính nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu như không quan tâm đến nguyên tắc làm việc nhóm, mỗi người dùng của cùng một repo bắt buộc phải tạo một branch riêng để làm việc trên đó"
+        },
+        {
+          "id": "B",
+          "text": "Tách riêng một nhánh phát triển để làm tính năng, sửa lỗi hoặc thử nghiệm mà không ảnh hưởng đến nhánh chính"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý những thay đổi ởcác nhánh cục bộ trên các máy tính khác nhau của các thành viên khác nhau trong nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Chia mỗi thư mục trong mã nguồn thành các nhánh khác nhau để dễ quản lý hơn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-033",
+      "chapterId": "tai-lieu-16",
+      "prompt": "“Separation of Concerns” (Phân tách mối quan tâm) có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tách biệt nhóm phát triển thành nhiều team nhỏ"
+        },
+        {
+          "id": "B",
+          "text": "Chia vấn đề phức tạp thành các phần nhỏ hơn, mỗi phần có thể được giải quyết độc lập"
+        },
+        {
+          "id": "C",
+          "text": "Tách biệt hoàn toàn giữa phân tích và thiết kế"
+        },
+        {
+          "id": "D",
+          "text": "Phân tách giai đoạn thiết kế và giai đoạn lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "33"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-034",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Đường găng là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chuỗi công việc có tổng chi phí trực tiếp lớn nhất, thường được ưu tiên kiểm soát vì ảnh hưởng mạnh đến ngân sách"
+        },
+        {
+          "id": "B",
+          "text": "Chuỗi công việc có tổng thời lượng dài nhất trong mạng công việc, quyết định thời gian hoàn thành sớm nhất của dự án"
+        },
+        {
+          "id": "C",
+          "text": "Chuỗi công việc có số lượng nguồn lực tham gia nhiều nhất, thường gây quá tải và cần cân bằng nguồn lực trước"
+        },
+        {
+          "id": "D",
+          "text": "Chuỗi công việc có mức độ rủi ro cao nhất, thường được đưa vào danh sách theo dõi đặc biệt và báo cáo riêng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "34"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-035",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Chúng ta đang phát triển một hệ thống đặt hàng được sử dụng để đặt hàng qua thư và mua sắm qua điện thoại. Quan hệ nào sau đây là mối quan hệ thích hợp nhất nên được chèn vào chỗ trống từA đến D để hoàn thành sơ đồ lớp dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-Kết tập B-Khả điều hướng C-Tổng quát hóa D-Thành phần"
+        },
+        {
+          "id": "B",
+          "text": "A-Kết tập B-Tổng quát hóa C-Khả điều hướng D-Khả điều hướng"
+        },
+        {
+          "id": "C",
+          "text": "A-Tổng quát hóa B-Khả điều hướng C-Tổng quát hóa D-Kết tập"
+        },
+        {
+          "id": "D",
+          "text": "A-Khả điều hướng B-Khả điều hướng C-Kết tập D-Thành phần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Đề A-32",
+        "number": "35"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/21382281b767a1684961a7307ad4736f997618506c7cc8f65bf8e069ac75ed94.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 5
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-036",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Sự khác biệt giữa hai quan hệ Aggregation và Composition trong sơ đồ lớp là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggregation thể hiện mối quan hệ toàn phần - bộ phận với mức độ sở hữu yếu hơn thành phần."
+        },
+        {
+          "id": "B",
+          "text": "Aggregation đại diện cho quan hệ“has-a”, trong khi Composition đại diện cho quan hệ“is-a”."
+        },
+        {
+          "id": "C",
+          "text": "Aggregation sử dụng kế thừa, trong khi Composition sử dụng các lớp giao diện."
+        },
+        {
+          "id": "D",
+          "text": "Aggregation liên quan đến các lớp trừu tượng, trong khi Composition liên quan đến các lớp cụ thể."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "36"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-037",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Tại sao cần có một phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đểcompiler không báo lỗi cú pháp."
+        },
+        {
+          "id": "B",
+          "text": "Để mã nguồn dễ đọc, dễ de bug, nâng cấp và bảo trì."
+        },
+        {
+          "id": "C",
+          "text": "Để làm cho mã nguồn chạy nhanh hơn."
+        },
+        {
+          "id": "D",
+          "text": "Để máy tính tiêu thụít tài nguyên hơn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "37"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-038",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Với tình huống sau: Một bức tranh bao gồm nhiều hình. Các hình có thểlà hình tròn, đường thẳng, đa giác hoặc nhóm các hình. Một nhóm bao gồm nhiều hình trong nó. Khi khách hàng yêu cầu canvas tự vẽ, canvas sẽ yêu cầu các thành phần liên quan của nó tự vẽ. Mỗi hình (hình tròn, đường thẳng, đa giác hoặc nhóm) chịu trách nhiệm tự vẽ theo cách thích hợp. Nhóm tự vẽ thông qua việc gọi các phép toán vẽ trong các hình thành phần tạo nên nhóm. Lưu ý rằng canvas không cần phải hỏi mỗi hình đó là loại hình nào; nó chỉ cần gọi thao tác vẽ và mọi thứ khác hoạt động tự động. Làm thế nào để bạn mô hình hóa tình huống này bằng cách sử dụng sơ đồ lớp UML2?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-Kết tập B-Thành phần C-Tổng quát hóa D-Tổng quát hóa E-Tổng quát hóa F-Tổng quát hóa"
+        },
+        {
+          "id": "B",
+          "text": "A-Thành phần B-Kết tập C-Kết tập D-Tổng quát hóa E-Tổng quát hóa F-Tổng quát hóa"
+        },
+        {
+          "id": "C",
+          "text": "A-Kết tập B-Thành phần C-Kết tập D-Kết tập E-Kết tập F-Kết tập"
+        },
+        {
+          "id": "D",
+          "text": "A-Kết tập B-Kết tập C-Thành phần D-Thành phần E-Thành phần F-Thành phần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "38"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ea08ccdaac09a7e11628fb34f41e54888ac80bf1a47879f47998d865f06fb1b2.webp",
+          "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+          "page": 6
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-16-039",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Nhóm dự án tổng hợp từ phỏng vấn/quan sát để xác định người dùng cần thực hiện những việc gì, mục tiêu của từng việc, các bước chính và tiêu chí hoàn tất; kết quả dùng để làm cơ sở cho cả thiết kế và đánh giá sau này. Nhóm hoạt động này tương ứng với nội dung nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đánh giá sơ kết"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử tính dùng được"
+        },
+        {
+          "id": "C",
+          "text": "Trải nghiệm người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích nhiệm vụ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "39"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-040",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một công ty đã có sẵn hệ thống web thương mại điện tử đang hoạt động ổn định. Công ty muốn phát triển thêm một ứng dụng di động với các chức năng gần giống hệ thống web hiện tại. Các yêu cầu đã được xác định rõ và ít thay đổi trong quá trình phát triển. Mô hình phát triển phần mềm nào là phù hợp nhất cho dự án này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "RAD"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình tăng trưởng"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình thác nước cải tiến"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình xoắn ốc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "40"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-041",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong quy trình làm việc cơ bản với Git, thứ tự lệnh nào sau đây là phù hợp để đưa thay đổi từ máy cá nhân lên remote repository?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git commit → git add → git push"
+        },
+        {
+          "id": "B",
+          "text": "git add → git commit → git push"
+        },
+        {
+          "id": "C",
+          "text": "git push → git add → git commit"
+        },
+        {
+          "id": "D",
+          "text": "git add → git push → git commit"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "41"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-042",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong mô hình ERD (Entity-Relationship Diagram), mối quan hệ giữa hai thực thể thường được dùng để mô tả điều gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấu trúc kế thừa giữa các lớp trong lập trình hướng đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Luồng dữ liệu đi qua các tiến trình xử lý trong hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Thứ tự thực thi các hàm trong chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Sự liên kết nghiệp vụ giữa các thực thể trong miền bài toán, ví dụ Khách hàng đặt Đơn hàng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Đề A-32",
+        "number": "42"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-043",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Thứ tự các bước để giải quyết bài toán kiểm thử hộp trắng với luồng điều khiển là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế các test case. Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh)."
+        },
+        {
+          "id": "B",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Xác định các test case."
+        },
+        {
+          "id": "C",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Thiết kế các test case. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh)."
+        },
+        {
+          "id": "D",
+          "text": "Vẽ đồ thị CFG tương ứng với đoạn chương trình đã cho. Xác định các đường đi (nhánh rẽ/câu lệnh) tương ứng theo yêu cầu. Xác định các giá trị đầu vào tương ứng theo các đường đi (nhánh rẽ/câu lệnh). Thực hiện các test case."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "43"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-044",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Rà soát mã nguồn là quá trình: code lỗi.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khách hàng kiểm tra xem phần mềm đã chạy chưa."
+        },
+        {
+          "id": "B",
+          "text": "Lập trình viên tự đọc lại mã của mình hoặc một nhóm khác thay vì chính tác để tìm lỗi. giả."
+        },
+        {
+          "id": "C",
+          "text": "Máy tính tự động rà soát và xóa các"
+        },
+        {
+          "id": "D",
+          "text": "Mã nguồn được xem xét bởi một người"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "44"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-045",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Hoạt động nào sau đây KHÔNG phải là mục đích của tái cấu trúc mã nguồn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi hành vi chức năng bên ngoài của chương trình hoặc bổ sung tính năng mới."
+        },
+        {
+          "id": "B",
+          "text": "Đơn giản hóa các thiết kế phức tạp và khó hiểu."
+        },
+        {
+          "id": "C",
+          "text": "Giúp loại bỏ các lỗi tiềm ẩn và phát hiện lỗi dễ dàng hơn."
+        },
+        {
+          "id": "D",
+          "text": "Làm cho mã nguồn dễ đọc, dễ hiểu và dễ bảo trì hơn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "45"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-046",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Điều gì không phải là mô tả chính xác cho mối quan hệ giữa các lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các liên kết phản ánh mối quan hệvĩnh viễn trong khi các phụ thuộc thể hiện các mối quan hệtạm thời."
+        },
+        {
+          "id": "B",
+          "text": "Kết tập là một hình thức liên kết đặc biệt mô hình hóa mối quan hệ toàn phần bộ phận giữa một tập hợp (tổng thể) và các bộ phận của nó với thời gian sống trùng hợp của tổng thể."
+        },
+        {
+          "id": "C",
+          "text": "Mối quan hệ phụ thuộc biểu thị mối quan hệ ngữ nghĩa giữa các phần tử mô hình, trong đó sự phụ thuộc thể hiện sự tham gia của một thành phần này trong bối cảnh của một thành phần khác"
+        },
+        {
+          "id": "D",
+          "text": "Thành phần là một hình thức liên kết đặc biệt mô hình hóa mối quan hệ toàn phần giữa một tổng thể và các bộ phận của nó. Đối tượng được bao gồm không thể được chia sẻ với các đối tượng khác và bịhuỷcùng với đối tượng chứa nó."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "46"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-047",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một hệ thống xử lý đơn hàng được mô hình hóa bằng DFD. Trong vận hành, chức năng A xử lý dữ liệu và chức năng B nhận kết quảtừA để tiếp tục xử lý, nhưng thỉnh thoảng B nhận dữ liệu “trễ/thiếu”, dẫn đến mất dữ liệu và nhóm phải bổ sung cơ chếđệm ởtriển khai. Hạn chế nào của DFD đã góp phần trực tiếp dẫn đến vấn đề này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "DFD không chỉ rõ đầu vào/đầu ra để thực hiện một chức năng (ví dụ chức năng B)"
+        },
+        {
+          "id": "B",
+          "text": "DFD không xác định rõ các hướng thực hiện"
+        },
+        {
+          "id": "C",
+          "text": "DFD bắt buộc phải thể hiện các thủ tục logic nên khó mô hình hóa hệ thống thực tế"
+        },
+        {
+          "id": "D",
+          "text": "DFD không xác định sự đồng bộ giữa các chức năng/mô-đun xử lý và nhận dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "47"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-048",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Hoàn chỉnh phát biểu sau: “... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ giao tiếp"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ trình tự"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "48"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-049",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Trong mô hình Waterfall, giai đoạn nào sau đây bắt đầu muộn nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế chương trình"
+        },
+        {
+          "id": "D",
+          "text": "Lập trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Đề A-32",
+        "number": "49"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-050",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Lệnh git status trong Git thường được dùng để làm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra trạng thái hiện tại của working directory"
+        },
+        {
+          "id": "B",
+          "text": "Cập nhật trạng thái từremote repository vềlocal"
+        },
+        {
+          "id": "C",
+          "text": "Hiển thị toàn bộ trạng thái của một commit cụ thể"
+        },
+        {
+          "id": "D",
+          "text": "Gộp hai nhánh cùng trạng thái lại với nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề A-32",
+        "number": "50"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-051",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Ba thành phần chính của công nghệ phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con người, quy trình, công cụ"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm, phần cứng, cơ sở dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Mã nguồn, hệ điều hành, giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế, lập trình, kiểm thử"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề A-32",
+        "number": "51"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-052",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Mô hình nào trong vòng đời phần mềm chia dự án thành các phần nhỏ hơn và phát triển từng phần một cách tuần tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình Agile"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình xoắn ốc"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình tăng trưởng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề A-32",
+        "number": "52"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-053",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Một công ty phát triển một ứng dụng cho tài xếvà khách hàng. Hệ thống phải đảm bảo việc phân công tài xếtối ưu dựa trên khoảng cách và thời gian. Tuy nhiên, khi số lượng người dùng tăng lên, việc phân công trở nên không ổn định: một số khách hàng không được ghép chuyến dù có tài xếởgần. Yêu cầu phi chức năng nào là quan trọng nhất khi kiểm thử hiệu năng và khả năng chịu tải của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ trễ và thông lượng của hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Sựhài lòng của tài xế"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tính khả dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề A-32",
+        "number": "53"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-16-054",
+      "chapterId": "tai-lieu-16",
+      "prompt": "Tài liệu nội bộ trong mã nguồn bao gồm thành phần nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các chú thích trực tiếp trong mã"
+        },
+        {
+          "id": "B",
+          "text": "Sách hướng dẫn sử dụng vận hành in riêng cho khách hàng. quản lý dự án."
+        },
+        {
+          "id": "C",
+          "text": "Hợp đồng pháp lý giữa công ty và lập trình viên."
+        },
+        {
+          "id": "D",
+          "text": "Báo cáo tiến độ hàng tuần gửi cho"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - đề mẫu kì 20252.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Đề A-32",
+        "number": "54"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-16-001": [
+      "A"
+    ],
+    "tn-16-002": [
+      "A"
+    ],
+    "tn-16-003": [
+      "C"
+    ],
+    "tn-16-004": [
+      "C"
+    ],
+    "tn-16-005": [
+      "B"
+    ],
+    "tn-16-006": [
+      "C"
+    ],
+    "tn-16-007": [
+      "B"
+    ],
+    "tn-16-008": [
+      "C"
+    ],
+    "tn-16-009": [
+      "B"
+    ],
+    "tn-16-010": [
+      "B"
+    ],
+    "tn-16-011": [
+      "B"
+    ],
+    "tn-16-012": [
+      "C"
+    ],
+    "tn-16-013": [
+      "D"
+    ],
+    "tn-16-014": [
+      "A"
+    ],
+    "tn-16-015": [
+      "C"
+    ],
+    "tn-16-016": [
+      "C"
+    ],
+    "tn-16-017": [
+      "C"
+    ],
+    "tn-16-018": [
+      "D"
+    ],
+    "tn-16-019": [
+      "D"
+    ],
+    "tn-16-020": [
+      "D"
+    ],
+    "tn-16-021": [
+      "C"
+    ],
+    "tn-16-022": [
+      "D"
+    ],
+    "tn-16-023": [
+      "C"
+    ],
+    "tn-16-024": [
+      "B"
+    ],
+    "tn-16-025": [
+      "D"
+    ],
+    "tn-16-026": [
+      "C"
+    ],
+    "tn-16-027": [
+      "D"
+    ],
+    "tn-16-028": [
+      "C"
+    ],
+    "tn-16-029": [
+      "A"
+    ],
+    "tn-16-030": [
+      "C"
+    ],
+    "tn-16-031": [
+      "B"
+    ],
+    "tn-16-032": [
+      "B"
+    ],
+    "tn-16-033": [
+      "B"
+    ],
+    "tn-16-034": [
+      "B"
+    ],
+    "tn-16-035": [
+      "C"
+    ],
+    "tn-16-036": [
+      "A"
+    ],
+    "tn-16-037": [
+      "B"
+    ],
+    "tn-16-038": [
+      "A"
+    ],
+    "tn-16-039": [
+      "D"
+    ],
+    "tn-16-040": [
+      "C"
+    ],
+    "tn-16-041": [
+      "B"
+    ],
+    "tn-16-042": [
+      "D"
+    ],
+    "tn-16-043": [
+      "D"
+    ],
+    "tn-16-044": [
+      "D"
+    ],
+    "tn-16-045": [
+      "A"
+    ],
+    "tn-16-046": [
+      "B"
+    ],
+    "tn-16-047": [
+      "D"
+    ],
+    "tn-16-048": [
+      "B"
+    ],
+    "tn-16-049": [
+      "B"
+    ],
+    "tn-16-050": [
+      "A"
+    ],
+    "tn-16-051": [
+      "A"
+    ],
+    "tn-16-052": [
+      "D"
+    ],
+    "tn-16-053": [
+      "A"
+    ],
+    "tn-16-054": [
+      "A"
+    ]
+  }
+}

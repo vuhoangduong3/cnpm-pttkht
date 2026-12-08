@@ -1,0 +1,1484 @@
+{
+  "id": "309501a604c7ca5b1d426bbdf4302938",
+  "subjectId": "SystemDesign",
+  "chapterId": "tai-lieu-03",
+  "mode": "chapter",
+  "updatedAt": 1796702163,
+  "submittedAt": 1796702163,
+  "total": 39,
+  "answered": 0,
+  "score": 0,
+  "gradable": 32,
+  "answerLabel": "Đáp án trong nguồn và đáp án tham khảo",
+  "answerVersion": "cuoi-ky-1",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-03-cu-i-k-20211-1",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Với mối quan hệ nào một thành phần thuộc về duy nhất một tổng thể, thành phần này luôn tồn tại và mất đi cùng với tổng thể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phụ thuộc (dependency)"
+        },
+        {
+          "id": "B",
+          "text": "Khái quát hóa (generalization)"
+        },
+        {
+          "id": "C",
+          "text": "Kết nhập (aggregation)"
+        },
+        {
+          "id": "D",
+          "text": "Hợp thành (composition)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-2",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Một đối tượng Foobar …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có quan hệ với chỉ 1 đối tượng Barfoo"
+        },
+        {
+          "id": "B",
+          "text": "Có quan hệ với 1 hoặc nhiều hơn 1 đối tượng Barfoo"
+        },
+        {
+          "id": "C",
+          "text": "Không có quan hệ với đối tượng Barfoo nào cả"
+        },
+        {
+          "id": "D",
+          "text": "Có thể có quan hệ với nhiều đối tượng Barfoo"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/6c27b9776aa20f4a055a8b6595a1c3a791c949ef56e9108728735e26e1488ded.webp",
+          "alt": "Trích đề gốc, trang 2"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-3",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong hình vẽ sau, lớp “Category” thuộc loại nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện (Interface)"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối (Link)"
+        },
+        {
+          "id": "C",
+          "text": "Trừu tượng (Abstract)"
+        },
+        {
+          "id": "D",
+          "text": "Liên kết (Association)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/d9331a95d4360999bf6d6d74bb611ffa4c3892c076b364746c883b1846b21e22.webp",
+          "alt": "Trích đề gốc, trang 3"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-4",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mục đích của quá trình khảo sát hiện trạng nhằm để? A. Tìm hiểu nghiệp vụ chuyên môn, môi trường hoạt động của hệ thống. B. Tìm hiểu các chức năng, nhiệm vụ của hệ thống.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "A và B"
+        },
+        {
+          "id": "C",
+          "text": "B"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-5",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong sơ đồ trình tự thì ký hiệu “*” biểu diễn …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lặp"
+        },
+        {
+          "id": "B",
+          "text": "Hủy đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Thông điệp"
+        },
+        {
+          "id": "D",
+          "text": "Điều kiện"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-6",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây không đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể có nhiều lớp biên gắn với một tác nhân."
+        },
+        {
+          "id": "B",
+          "text": "Có ít nhất một lớp biên cho mỗi cặp tác nhân và ca sử dụng có liên quan."
+        },
+        {
+          "id": "C",
+          "text": "Có ít nhất một lớp điều khiển cho mỗi ca sử dụng."
+        },
+        {
+          "id": "D",
+          "text": "Có ít nhất một lớp thực thể cho mỗi ca sử dụng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-7",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Để biểu diễn các quan hệ vật lý giữa các thành phần phần mềm và các thành phần phần cứng trong một hệ thống, bạn sẽ sử dụng sơ đồ nào của UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ triển khai (Deployment Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ gói (Package Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-8",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong (một phần của) sơ đồ hoạt động sau đây, những hoạt động nào xảy ra đồng thời?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Process order, Pull materials, Ship order"
+        },
+        {
+          "id": "B",
+          "text": "Process order, Pull materials, Ship order, Receive order, Bill customer"
+        },
+        {
+          "id": "C",
+          "text": "Request product, Receive order, Bill customer, Pay bill"
+        },
+        {
+          "id": "D",
+          "text": "Receive order, Bill customer"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          8,
+          9
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "8"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/7b257ffda084947d5bce3192a3172067ca5c7229cfcefb3a3ec26143c87e2fe7.webp",
+          "alt": "Trích đề gốc, trang 8"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/3b0cd885c2fb261f64b198523423558d45c6e2830524f3e83a1bd890083945e0.webp",
+          "alt": "Trích đề gốc, trang 9"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-9",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Việc thiết kế cơ sở dữ liệu được thực hiện dựa trên biểu đồ nào trong UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ tuần tự"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ lớp"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ trạng thái"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          10,
+          11
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-10",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Cái nào dưới đây không phải là biểu diễn hợp lệ của cơ số (multiplicity) của 1 liên kết giữa 2 lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0..4"
+        },
+        {
+          "id": "C",
+          "text": "3..*"
+        },
+        {
+          "id": "D",
+          "text": "i..j"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-11",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong một dự án phát triển phần mềm sử dụng quy trình thác nước (waterfall), giả sử đang ở pha thiết kế, thì chúng ta có thể bổ sung thêm hay sửa đổi một yêu cầu phần mềm được không?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ được sửa đổi yêu cầu phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Không thể bổ sung hoặc sửa đổi yêu cầu phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Có thể bổ sung hoặc sửa đổi yêu cầu phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ được bổ sung thêm yêu cầu phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "11"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-12",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong hình vẽ sau đây, mối quan hệ giữa Class1 và Class2 là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên kết (association)"
+        },
+        {
+          "id": "B",
+          "text": "Hợp thành (composition)"
+        },
+        {
+          "id": "C",
+          "text": "Kết nhập (aggregation)"
+        },
+        {
+          "id": "D",
+          "text": "Khái quát hóa (generalization)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "12"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/f7ec3102c58b03ff09ff4167f3f6257f4f3e6216f680fe5228d9f10e2d4d5d61.webp",
+          "alt": "Trích đề gốc, trang 14"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-13",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đối với sơ đồ ca sử dụng sau, phát biểu nào là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A sử dụng B, bắt buộc"
+        },
+        {
+          "id": "B",
+          "text": "B sử dụng A, bắt buộc"
+        },
+        {
+          "id": "C",
+          "text": "B sử dụng A, không bắt buộc"
+        },
+        {
+          "id": "D",
+          "text": "A sử dụng B, không bắt buộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          15
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "13"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8781673b561c1ad09ace0200134e50710124c9c6af47f9a81f3feb1653b73fff.webp",
+          "alt": "Trích đề gốc, trang 15"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-14",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây không đúng về mối liên kết trong sơ đồ lớp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi liên kết biểu diễn quan hệ giữa các lớp."
+        },
+        {
+          "id": "B",
+          "text": "Mỗi liên kết có thể có cả 2 hướng."
+        },
+        {
+          "id": "C",
+          "text": "Mỗi liên kết biểu diễn quy trình mà một lớp sẽ thực hiện."
+        },
+        {
+          "id": "D",
+          "text": "Mỗi liên kết có thể chỉ theo 1 hướng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-15",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đối tượng nào sau đây không thể là 1 tác nhân đối với hệ thống đang xây dựng? A. Con người. B. Thiết bị. C. Hệ thống khác. D. A, B và C đều sai.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "D"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "A"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-16",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữa 2 lớp, không cho phép biểu diễn nhiều liên kết."
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các liên kết giữa 2 lớp phải được tập hợp lại thành 1 lớp liên kết."
+        },
+        {
+          "id": "C",
+          "text": "Có thể có nhiều liên kết giữa cùng 2 lớp, nhưng chúng phải mang các ý nghĩa khác nhau."
+        },
+        {
+          "id": "D",
+          "text": "Không có sự hạn chế nào đối với các liên kết giữa cùng 2 lớp."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-17",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Pha đánh giá rủi ro trong mô hình xoáy ốc (spiral) được hiểu như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tìm ra các rủi ro để xác định được mức độ thành công của dự án."
+        },
+        {
+          "id": "B",
+          "text": "Tìm ra các rủi ro để loại bỏ chúng, không cho chúng tồn tại trong hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Tìm ra những vấn đề sẽ xảy ra trong hệ thống trong tương lai."
+        },
+        {
+          "id": "D",
+          "text": "Tìm ra các rủi ro để tránh, khắc phục hoặc điều khiển chúng theo một mục đích tốt hơn."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-18",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sử dụng quan hệ nào khi chúng ta muốn tránh các bước trùng lặp giữa các ca sử dụng, lấy những bước chung (trùng lặp) đó để tạo nên ca sử dụng phụ?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Composition"
+        },
+        {
+          "id": "B",
+          "text": "Include"
+        },
+        {
+          "id": "C",
+          "text": "Generalization"
+        },
+        {
+          "id": "D",
+          "text": "Extend"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          20
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-19",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đặc tả ca sử dụng được dùng để …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả các yêu cầu chức năng."
+        },
+        {
+          "id": "B",
+          "text": "Cung cấp góc nhìn tĩnh (static view) của hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu hóa các kết quả phân tích và thiết kế hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Mô tả các yêu cầu chức năng và phi chức năng."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-20",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Các thông điệp messageB và messageC được gửi …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "Đồng thời"
+        },
+        {
+          "id": "C",
+          "text": "Theo nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Đến đối tượng không xác định"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          22,
+          24
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "20"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8c1a02a566ea8bd5435a91efd096debd986818a0448d7256639c7459ca87b297.webp",
+          "alt": "Trích đề gốc, trang 24"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-21",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hệ thống thông tin được hiểu là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp gồm nhiều phần tử có quan hệ với nhau và kết hợp với nhau tùy theo từng mục đích."
+        },
+        {
+          "id": "B",
+          "text": "Là các phần tử rời rạc có thể có hoặc không có quan hệ với nhau tùy theo từng mục đích."
+        },
+        {
+          "id": "C",
+          "text": "Một tập hợp gồm nhiều phần tử có quan hệ với nhau và cùng hoạt động hướng tới một mục đích chung."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          23
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "21"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-22",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Khi ánh xạ các liên kết từ biểu đồ lớp sang cơ sở dữ liệu, liên kết 1-1 có thể gây ra vấn đề nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dư thừa dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Không có bất kỳ vấn đề nào"
+        },
+        {
+          "id": "C",
+          "text": "Suy giảm hiệu năng của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Mất mát dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "22"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-23",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sử dụng quan hệ nào khi chúng ta muốn tạo một ca sử dụng mới bằng cách thêm một số bước vào một ca sử dụng có sẵn?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Composition"
+        },
+        {
+          "id": "B",
+          "text": "Extend"
+        },
+        {
+          "id": "C",
+          "text": "Include"
+        },
+        {
+          "id": "D",
+          "text": "Generalization"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          26
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "23"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-24",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đoạn mã nguồn sau đây được sinh ra từ sơ đồ nào ở trên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình B"
+        },
+        {
+          "id": "B",
+          "text": "Hình A"
+        },
+        {
+          "id": "C",
+          "text": "Hình D"
+        },
+        {
+          "id": "D",
+          "text": "Hình C"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          27,
+          28,
+          29
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "24"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/8171e268ab4996ac14813d3069628127d3af6886aa7f51b5557746880e9c9992.webp",
+          "alt": "Trích đề gốc, trang 27"
+        },
+        {
+          "src": "/api/subjects/SystemDesign/media/8e6744b7f63bdbe3e3ce6a4e1c2f637b3329c3a17c9946e316c222f0a9d963cd.webp",
+          "alt": "Trích đề gốc, trang 28"
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-25",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đối với sơ đồ ca sử dụng sau, phát biểu nào là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B sử dụng A, không bắt buộc"
+        },
+        {
+          "id": "B",
+          "text": "A sử dụng B, không bắt buộc"
+        },
+        {
+          "id": "C",
+          "text": "B sử dụng A, bắt buộc"
+        },
+        {
+          "id": "D",
+          "text": "A sử dụng B, bắt buộc"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "25"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/cffd52af31cd0b93bf3f30a2e98e27150195ac28eb6d2c6bf2de896a6f07acc5.webp",
+          "alt": "Trích đề gốc, trang 30"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-26",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sơ đồ nào mô tả các kiểu của các đối tượng và các mối quan hệ tĩnh khác nhau giữa chúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ trình tự"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ lớp"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          31
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "26"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-27",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Một lớp con thừa kế từ lớp cha …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các thuộc tính, các thao tác và các kết nối (links)."
+        },
+        {
+          "id": "B",
+          "text": "Các thuộc tính và các thao tác."
+        },
+        {
+          "id": "C",
+          "text": "Các thuộc tính, các thao tác và các liên kết (associations)."
+        },
+        {
+          "id": "D",
+          "text": "Các thuộc tính và các kết nối (links)."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "27"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-28",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Thể hiện nào dưới đây tuân thủ đúng quy tắc về khai báo thuộc tính?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "username"
+        },
+        {
+          "id": "B",
+          "text": "#balance Double"
+        },
+        {
+          "id": "C",
+          "text": "pointer"
+        },
+        {
+          "id": "D",
+          "text": "initialBalance: 0.0"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "28"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-29",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Những biểu đồ nào trong UML diễn tả các yếu tố cấu trúc của hệ thống?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ gói"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ triển khai"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ lớp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "29"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-30",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Ưu điểm quan trọng của sơ đồ tuần tự (Sequence diagram) so với sơ đồ cộng tác (Collaboration diagram) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhấn mạnh tập hợp các đối tượng cộng tác."
+        },
+        {
+          "id": "B",
+          "text": "Nhấn mạnh vai trò tác nhân tương tác với hệ thống."
+        },
+        {
+          "id": "C",
+          "text": "Nhấn mạnh việc thực thi bởi một người cụ thể khi người đó tương tác với hệ thống."
+        },
+        {
+          "id": "D",
+          "text": "Nhấn mạnh thứ tự các thông điệp."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "30"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-32",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sơ đồ nào sau đây phù hợp nhất để biểu diễn hành vi của nhiều đối tượng trong một ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ trạng thái (State Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ cộng tác (Collaboration Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          37
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "32"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-33",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mục đích chính của phát triển một hệ thống thông tin là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giải quyết vấn đề của người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Có thêm lợi nhuận"
+        },
+        {
+          "id": "C",
+          "text": "Giảm chi phí"
+        },
+        {
+          "id": "D",
+          "text": "Tiết kiệm năng lượng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          38
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "33"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-34",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Giai đoạn nào trong chu kỳ phát triển hệ thống có kết quả là biểu đồ ca sử dụng và đặc tả các ca sử dụng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          39
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "34"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-35",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Một ca sử dụng …",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên kết đến 1 hay nhiều tác nhân."
+        },
+        {
+          "id": "B",
+          "text": "Có thể không liên kết đến bất kỳ tác nhân nào cả."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ liên kết đến 1 tác nhân."
+        },
+        {
+          "id": "D",
+          "text": "Liên kết đến 0 hay nhiều tác nhân."
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          40
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "35"
+      },
+      "gradable": false,
+      "gradingNote": "Tài liệu chưa có đáp án xác nhận cho câu này."
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-36",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sơ đồ nào biểu diễn các thể hiện trong một hệ thống tại một thời điểm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ triển khai (Deployment Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ thành phần (Component Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ đối tượng (Object Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          41
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "36"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-37",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đối tượng participant1 gửi bao nhiêu thông điệp khác nhau đến đối tượng participant2?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          42
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "37"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/deec53eff0ca6f675a03cf2d28aee36a9c37ebc29f1be4a7aa44fb703464756e.webp",
+          "alt": "Trích đề gốc, trang 42"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-38",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sơ đồ trong hình sau là sơ đồ nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ tuần tự"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ hoạt động"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ ca sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ lớp"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          43,
+          44
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "38"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/e87672e73b42b2b43b330d3392753953272762cc61553bef7ccb31803dff36cd.webp",
+          "alt": "Trích đề gốc, trang 43"
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-39",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Thông tin nào sau đây không được thể hiện trong một biểu đồ ca sử dụng (use case diagram)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy trình"
+        },
+        {
+          "id": "B",
+          "text": "Tác nhân"
+        },
+        {
+          "id": "C",
+          "text": "Mối quan hệ phụ thuộc giữa các chức năng"
+        },
+        {
+          "id": "D",
+          "text": "Chức năng"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          45
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "39"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-cu-i-k-20211-40",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sơ đồ sau đây là sơ đồ gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ đối tượng"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ cộng tác"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ lớp"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ hoạt động"
+        }
+      ],
+      "source": {
+        "file": "Phân tích thiết kế hệ thống - cuối kì 20211.pdf",
+        "pages": [
+          46
+        ],
+        "section": "Cuối kỳ 20211",
+        "number": "40"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/SystemDesign/media/fc843fbcf67e8fb696dc6d01308dc1540dc35c74c01b35f8d4c99bc416e01a9a.webp",
+          "alt": "Trích đề gốc, trang 46"
+        }
+      ],
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-03-cu-i-k-20211-1": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-2": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-3": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-4": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-5": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-6": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-7": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-8": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-9": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-10": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-12": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-13": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-14": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-15": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-16": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-17": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-18": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-19": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-20": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-21": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-25": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-26": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-27": [
+      "C"
+    ],
+    "tn-03-cu-i-k-20211-29": [
+      "A",
+      "B",
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-30": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-32": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-33": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-36": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-37": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-38": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-39": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-40": [
+      "C"
+    ]
+  }
+}

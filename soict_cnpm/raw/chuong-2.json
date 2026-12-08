@@ -1,0 +1,1444 @@
+{
+  "id": "43b6e1faa39cbea6ff67562a65480859",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-2",
+  "mode": "chapter",
+  "updatedAt": 1796701261,
+  "submittedAt": 1796701261,
+  "total": 40,
+  "answered": 0,
+  "score": 0,
+  "gradable": 40,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-036",
+      "chapterId": "chuong-2",
+      "prompt": "Pha đầu tiên trong vòng đời phát triển phần mềm là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Triển khai (deployment)."
+        },
+        {
+          "id": "B",
+          "text": "Phát triển (implemention)."
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch (planning)."
+        },
+        {
+          "id": "D",
+          "text": "Phân tích (analysis)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Quiz 0201",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-037",
+      "chapterId": "chuong-2",
+      "prompt": "Pha thứ 3 trong vòng đời phát triển phần mềm là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử và tích hợp (Testing and integration)."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế (design)."
+        },
+        {
+          "id": "C",
+          "text": "Triển khai (deployment)."
+        },
+        {
+          "id": "D",
+          "text": "Phát triển (implemention)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Quiz 0201",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-038",
+      "chapterId": "chuong-2",
+      "prompt": "Trong bài học SDLC viết tắt của từ gì ? Pha thứ 3 trong vòng đời phát triển phần mềm là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "System development life conditions."
+        },
+        {
+          "id": "B",
+          "text": "Software development life cycle."
+        },
+        {
+          "id": "C",
+          "text": "System development life cycle."
+        },
+        {
+          "id": "D",
+          "text": "Software development litigation cycle."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Quiz 0201",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-039",
+      "chapterId": "chuong-2",
+      "prompt": "Trong bước thiết kế phần mềm, chúng ta thường làm gì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện các thay đổi khi tạo phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Viết mã chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo các yêu cầu về phần mềm được hiểu rõ"
+        },
+        {
+          "id": "D",
+          "text": "Lập kế hoạch giải pháp, giao diện phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Quiz 0201",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-040",
+      "chapterId": "chuong-2",
+      "prompt": "Điều gì xảy ra trong giai đoạn phân tích?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quyết định hệ thống mới hoạt động tốt như thế nào"
+        },
+        {
+          "id": "B",
+          "text": "Nhìn vào hệ thống hiện có và tìm các vấn đề cần cải thiện"
+        },
+        {
+          "id": "C",
+          "text": "Đưa hệ thống mới vào công ty để sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Tạo hệ thống mới và kiểm tra nó"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          19
+        ],
+        "section": "Quiz 0201",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-041",
+      "chapterId": "chuong-2",
+      "prompt": "Một dự án phần mềm có độ phức tạp cao, đòi hỏi độ tin cậy tuyệt đối cùng với khung thời gian phát triển rộng có thể sẽ được phát triển bằng cách sử dụng phương pháp nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách tiếp cận theo người dùng cuối (end-user approach)"
+        },
+        {
+          "id": "B",
+          "text": "Theo cách tiếp cận RAD (phát triển nhanh)"
+        },
+        {
+          "id": "C",
+          "text": "Theo cách tiếp cận của Waterfall."
+        },
+        {
+          "id": "D",
+          "text": "Theo cách tiếp cận kiểu mẫu thử (prototyping)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Quiz 0202",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-042",
+      "chapterId": "chuong-2",
+      "prompt": "Khi áp dụng quy trình phát triển phần mềm trong thực tế, cần lưu ý",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào tính ưu tiên và quan trọng"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Nên có nhiều lập trình viên"
+        },
+        {
+          "id": "D",
+          "text": "Viết phần mềm nhanh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          21
+        ],
+        "section": "Quiz 0202",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-043",
+      "chapterId": "chuong-2",
+      "prompt": "Liên quan đến cách tiếp cận có cấu trúc, thời gian tương đối được phân bổ cho từng bước của dự án sẽ là một phần của giai đoạn phát triển nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch và thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Phát triển/lập trình."
+        },
+        {
+          "id": "C",
+          "text": "Xác định, định nghĩa yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra và đánh giá."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Quiz 0202",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-044",
+      "chapterId": "chuong-2",
+      "prompt": "Cách tiếp cận nào thường được coi là tốn chi phí nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách tiếp cận nguyên mẫu."
+        },
+        {
+          "id": "B",
+          "text": "Cách tiếp cận linh hoạt."
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận thác nước."
+        },
+        {
+          "id": "D",
+          "text": "Cách tiếp cận của người dùng cuối."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Quiz 0202",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-045",
+      "chapterId": "chuong-2",
+      "prompt": "Việc thiết kế các cấu trúc chứa dữ liệu thường diễn ra ở giai đoạn phát triển nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định vấn đề ."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra giải pháp."
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch giải pháp."
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng giải pháp."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          22
+        ],
+        "section": "Quiz 0202",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-046",
+      "chapterId": "chuong-2",
+      "prompt": "Cách tiếp cận nào mang lại phiên bản hoạt động của phần mềm sau mỗi lần lặp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agile."
+        },
+        {
+          "id": "B",
+          "text": "Nguyên mẫu."
+        },
+        {
+          "id": "C",
+          "text": "RAD"
+        },
+        {
+          "id": "D",
+          "text": "Thác nước"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Quiz 0203",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-047",
+      "chapterId": "chuong-2",
+      "prompt": "Mô hình phát triển phần mềm nào dưới đây sẽ phù hợp cho một doanh nghiệp nhỏ khi phát triển sản phẩm phần mềm với thời hạn cụ thể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Tăng trưởng"
+        },
+        {
+          "id": "C",
+          "text": "Xoắn ốc"
+        },
+        {
+          "id": "D",
+          "text": "RAD"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          24
+        ],
+        "section": "Quiz 0203",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-048",
+      "chapterId": "chuong-2",
+      "prompt": "Tên gọi khác của bản phác thảo thô hoặc phiên bản khung của chương trình là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phiên bản (Version)"
+        },
+        {
+          "id": "B",
+          "text": "Mẫu thử (prototype)"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu (Archetype)"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình (model)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Quiz 0203",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-049",
+      "chapterId": "chuong-2",
+      "prompt": "Một nguyên mẫu được phát triển để hỗ trợ việc xác định các yêu cầu và sau đó bị loại bỏ được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu vứt/loại bỏ."
+        },
+        {
+          "id": "B",
+          "text": "Nguyên mẫu tiến triển."
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu lý thuyết."
+        },
+        {
+          "id": "D",
+          "text": "Nguyên mẫu tiến hóa."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Quiz 0203",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-050",
+      "chapterId": "chuong-2",
+      "prompt": "Phương pháp RAD nhằm mục đích:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản xuất các sản phẩm phần mềm có quy mô lớn, phức tạp."
+        },
+        {
+          "id": "B",
+          "text": "Tất cả ý kiến trên đều sai."
+        },
+        {
+          "id": "C",
+          "text": "Giảm cả thời gian phát triển và chi phí phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Dạy các lập trình viên cách làm việc hiệu quả hơn."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          25
+        ],
+        "section": "Quiz 0203",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-051",
+      "chapterId": "chuong-2",
+      "prompt": "Ai nên xem xét thiết kế chi tiết trước khi nó được phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Những người dùng."
+        },
+        {
+          "id": "B",
+          "text": "Càng nhiều bên liên quan càng tốt."
+        },
+        {
+          "id": "C",
+          "text": "Nhóm hỗ trợ CNTT."
+        },
+        {
+          "id": "D",
+          "text": "Người sản xuất."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Quiz 0204",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-052",
+      "chapterId": "chuong-2",
+      "prompt": "Đối với một hệ thống lớn, nhiều người dùng xử lý dữ liệu, nhìn chung mô hình phát triển phần mềm tốt nhất sẽ là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agile"
+        },
+        {
+          "id": "B",
+          "text": "Truyền thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          27
+        ],
+        "section": "Quiz 0204",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-053",
+      "chapterId": "chuong-2",
+      "prompt": "Khi áp dụng mô hình thác nước, một nguyên mẫu có thể được phát triển..",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong giai đoạn Triển khai."
+        },
+        {
+          "id": "B",
+          "text": "Trong giai đoạn Thiết kế."
+        },
+        {
+          "id": "C",
+          "text": "Trong giai đoạn Phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Trong giai đoạn Phân tích."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Quiz 0204",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-054",
+      "chapterId": "chuong-2",
+      "prompt": "Sẽ hữu ích khi tuyển dụng một lập trình viên sẽ trong giai đoạn nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế."
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện."
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Quiz 0204",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-055",
+      "chapterId": "chuong-2",
+      "prompt": "Bảng Kanban là một công cụ quản lý dự án theo mô hình:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agile"
+        },
+        {
+          "id": "B",
+          "text": "Thác nước"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình V"
+        },
+        {
+          "id": "D",
+          "text": "Lặp đi lặp lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          28
+        ],
+        "section": "Quiz 0204",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-056",
+      "chapterId": "chuong-2",
+      "prompt": "Pha thứ 2 trong vòng đời phát triển phần mềm là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch (planning)."
+        },
+        {
+          "id": "B",
+          "text": "Phân tích (analysis)."
+        },
+        {
+          "id": "C",
+          "text": "Phát triển (implemention."
+        },
+        {
+          "id": "D",
+          "text": "Triển khai (deployment)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-057",
+      "chapterId": "chuong-2",
+      "prompt": "Pha thứ 4 trong vòng đời phát triển phần mềm là gì ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế (design)."
+        },
+        {
+          "id": "B",
+          "text": "Triển khai (deployment)."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử và tích hợp (Testing and integration)."
+        },
+        {
+          "id": "D",
+          "text": "Phát triển (implemention."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          30
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-058",
+      "chapterId": "chuong-2",
+      "prompt": "Bước thứ sáu trong Vòng đời phát triển phần mềm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm tra và tích hợp"
+        },
+        {
+          "id": "B",
+          "text": "Vận hành và bảo trì"
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện/Phát triển"
+        },
+        {
+          "id": "D",
+          "text": "Triển khai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          31
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-059",
+      "chapterId": "chuong-2",
+      "prompt": "Trong bước thiết kế phần mềm, chúng ta thường làm gì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo các yêu cầu về phần mềm được hiểu rõ"
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện các thay đổi khi tạo phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Lập kế hoạch giải pháp, giao diện phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Viết mã chương trình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          31
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-060",
+      "chapterId": "chuong-2",
+      "prompt": "Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? ”Trong giai đoạn này của SDLC, người đứng đầu dự án đánh giá các vấn đề của dự án. Điều này bao gồm việc tính toán chi phí nhân công và vật chất, lập thời gian biểu với các mục tiêu cụ thể cũng như tạo ra các nhóm và cơ cấu quản lý của nhóm tỏng dự án”.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển (implemention."
+        },
+        {
+          "id": "B",
+          "text": "Phân tích (analysis)."
+        },
+        {
+          "id": "C",
+          "text": "Triển khai (deployment)."
+        },
+        {
+          "id": "D",
+          "text": "Lập kế hoạch (planning)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          31
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-061",
+      "chapterId": "chuong-2",
+      "prompt": "Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? ”Trong giai đoạn này của SDLC, nhóm bắt đầu kiểm tra các lỗi và thiếu sót. Họ sẽ tiếp tục khắc phục mọi vấn đề được phát hiện cho đến khi sản phẩm đáp ứng được các thông số kỹ thuật ban đầu.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Triển khai (deployment)."
+        },
+        {
+          "id": "B",
+          "text": "Lập kế hoạch (planning)."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử và tích hợp (Testing and integration)."
+        },
+        {
+          "id": "D",
+          "text": "Phân tích (analysis)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-062",
+      "chapterId": "chuong-2",
+      "prompt": "Bước nào trong Vòng đời phát triển phần mềm (SDLC) phù hợp với mô tả sau đây? “Trong giai đoạn này của SDLC, chu trình phát triển gần như đã kết thúc. Ứng dụng đã được thực hiện và đang được sử dụng trong thực tế. Trong giai đoạn này, nếu người dùng phát hiện ra các lỗi không được tìm thấy trong quá trình thử nghiệm/phát triển. Những lỗi này cần được lên kế hoạch giải quyết bằng cách có thể tạo ra các chu kỳ phát triển mới.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phân tích (analysis)."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử và tích hợp (Testing and integration)."
+        },
+        {
+          "id": "C",
+          "text": "Vận hành và bảo trì (Operation and Maintenance)."
+        },
+        {
+          "id": "D",
+          "text": "Triển khai (deployment)."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          32
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-063",
+      "chapterId": "chuong-2",
+      "prompt": "Khi áp dụng quy trình phát triển phần mềm trong thực tế, cần lưu ý",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào tính ưu tiên và quan trọng"
+        },
+        {
+          "id": "C",
+          "text": "Nên có nhiều lập trình viên"
+        },
+        {
+          "id": "D",
+          "text": "Viết phần mềm nhanh"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-064",
+      "chapterId": "chuong-2",
+      "prompt": "Liên quan đến cách tiếp cận có cấu trúc, thời gian tương đối được phân bổ cho từng bước của dự án sẽ là một phần của giai đoạn phát triển nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định, định nghĩa yêu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Lập kế hoạch và thiết kế."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm tra và đánh giá."
+        },
+        {
+          "id": "D",
+          "text": "Phát triển/lập trình."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-065",
+      "chapterId": "chuong-2",
+      "prompt": "Cách tiếp cận nào thường được coi là tốn chi phí nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách tiếp cận linh hoạt."
+        },
+        {
+          "id": "B",
+          "text": "Cách tiếp cận nguyên mẫu."
+        },
+        {
+          "id": "C",
+          "text": "Cách tiếp cận thác nước."
+        },
+        {
+          "id": "D",
+          "text": "Cách tiếp cận của người dùng cuối."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          33
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-066",
+      "chapterId": "chuong-2",
+      "prompt": "Mô hình phát triển phần mềm giả định rằng mọi thứ được thực hiện và diễn ra một cách hoàn hảo theo kế hoạch ở giai đoạn trước và không cần phải suy nghĩ về những vấn đề trong quá khứ có thể phát sinh trong giai đoạn tiếp theo.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình thác nước"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình xoắn ốc"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình lặp"
+        },
+        {
+          "id": "D",
+          "text": "V-Model"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "11"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-067",
+      "chapterId": "chuong-2",
+      "prompt": "Yêu cầu chức năng của phần mềm bao gồm những điều sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên miền, Hosting, Lưu trữ"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm vận hành, Thông số kỹ thuật của thiết bị, Trình duyệt sử dụng."
+        },
+        {
+          "id": "C",
+          "text": "Phân tích hệ thống, Người phát triển Front End, Người phát triển Back End, tài liệu"
+        },
+        {
+          "id": "D",
+          "text": "Quản trị viên, Người dùng cụ thể"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-068",
+      "chapterId": "chuong-2",
+      "prompt": "Mô hình phát triển phần mềm nào dưới đây sẽ phù hợp cho một doanh nghiệp nhỏ khi phát triển sản phẩm phần mềm với thời hạn cụ thể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xoắn ốc"
+        },
+        {
+          "id": "B",
+          "text": "RAD"
+        },
+        {
+          "id": "C",
+          "text": "Tăng trưởng"
+        },
+        {
+          "id": "D",
+          "text": "Thác nước"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          34
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "13"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-069",
+      "chapterId": "chuong-2",
+      "prompt": "Tên gọi khác của bản phác thảo thô hoặc phiên bản khung của chương trình là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu (Archetype)"
+        },
+        {
+          "id": "B",
+          "text": "Phiên bản (Version)"
+        },
+        {
+          "id": "C",
+          "text": "Mô hình (model)"
+        },
+        {
+          "id": "D",
+          "text": "Mẫu thử (prototype)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-070",
+      "chapterId": "chuong-2",
+      "prompt": "Một nguyên mẫu được phát triển để hỗ trợ việc xác định các yêu cầu và sau đó bị loại bỏ được gọi là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên mẫu lý thuyết."
+        },
+        {
+          "id": "B",
+          "text": "Nguyên mẫu tiến triển."
+        },
+        {
+          "id": "C",
+          "text": "Nguyên mẫu vứt/loại bỏ."
+        },
+        {
+          "id": "D",
+          "text": "Nguyên mẫu tiến hóa."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-071",
+      "chapterId": "chuong-2",
+      "prompt": "Phương pháp RAD nhằm mục đích:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản xuất các sản phẩm phần mềm có quy mô lớn, phức tạp."
+        },
+        {
+          "id": "B",
+          "text": "Tất cả ý kiến trên đều sai."
+        },
+        {
+          "id": "C",
+          "text": "Dạy các lập trình viên cách làm việc hiệu quả hơn."
+        },
+        {
+          "id": "D",
+          "text": "Giảm cả thời gian phát triển và chi phí phát triển."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          35
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-072",
+      "chapterId": "chuong-2",
+      "prompt": "Ai nên xem xét thiết kế chi tiết trước khi nó được phát triển?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhóm hỗ trợ CNTT."
+        },
+        {
+          "id": "B",
+          "text": "Người sản xuất."
+        },
+        {
+          "id": "C",
+          "text": "Những người dùng."
+        },
+        {
+          "id": "D",
+          "text": "Càng nhiều bên liên quan càng tốt."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-073",
+      "chapterId": "chuong-2",
+      "prompt": "Đối với một hệ thống lớn, nhiều người dùng xử lý dữ liệu, nhìn chung mô hình phát triển phần mềm tốt nhất sẽ là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Truyền thống"
+        },
+        {
+          "id": "B",
+          "text": "Agile"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-074",
+      "chapterId": "chuong-2",
+      "prompt": "Khi áp dụng mô hình thác nước, một nguyên mẫu có thể được phát triển..",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong giai đoạn Phân tích."
+        },
+        {
+          "id": "B",
+          "text": "Trong giai đoạn Triển khai."
+        },
+        {
+          "id": "C",
+          "text": "Trong giai đoạn Phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Trong giai đoạn Thiết kế."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          36
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "19"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-075",
+      "chapterId": "chuong-2",
+      "prompt": "Sẽ hữu ích khi tuyển dụng một lập trình viên sẽ trong giai đoạn nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch"
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện."
+        },
+        {
+          "id": "C",
+          "text": "Phân tích."
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          37
+        ],
+        "section": "Quiz Kết thúc chương 2",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-036": [
+      "C"
+    ],
+    "tn-09-037": [
+      "B"
+    ],
+    "tn-09-038": [
+      "B"
+    ],
+    "tn-09-039": [
+      "D"
+    ],
+    "tn-09-040": [
+      "B"
+    ],
+    "tn-09-041": [
+      "C"
+    ],
+    "tn-09-042": [
+      "A"
+    ],
+    "tn-09-043": [
+      "A"
+    ],
+    "tn-09-044": [
+      "C"
+    ],
+    "tn-09-045": [
+      "C"
+    ],
+    "tn-09-046": [
+      "A"
+    ],
+    "tn-09-047": [
+      "A"
+    ],
+    "tn-09-048": [
+      "B"
+    ],
+    "tn-09-049": [
+      "A"
+    ],
+    "tn-09-050": [
+      "C"
+    ],
+    "tn-09-051": [
+      "B"
+    ],
+    "tn-09-052": [
+      "B"
+    ],
+    "tn-09-053": [
+      "B"
+    ],
+    "tn-09-054": [
+      "B"
+    ],
+    "tn-09-055": [
+      "A"
+    ],
+    "tn-09-056": [
+      "B"
+    ],
+    "tn-09-057": [
+      "C"
+    ],
+    "tn-09-058": [
+      "D"
+    ],
+    "tn-09-059": [
+      "C"
+    ],
+    "tn-09-060": [
+      "D"
+    ],
+    "tn-09-061": [
+      "C"
+    ],
+    "tn-09-062": [
+      "C"
+    ],
+    "tn-09-063": [
+      "B"
+    ],
+    "tn-09-064": [
+      "B"
+    ],
+    "tn-09-065": [
+      "C"
+    ],
+    "tn-09-066": [
+      "A"
+    ],
+    "tn-09-067": [
+      "B"
+    ],
+    "tn-09-068": [
+      "D"
+    ],
+    "tn-09-069": [
+      "D"
+    ],
+    "tn-09-070": [
+      "C"
+    ],
+    "tn-09-071": [
+      "D"
+    ],
+    "tn-09-072": [
+      "D"
+    ],
+    "tn-09-073": [
+      "A"
+    ],
+    "tn-09-074": [
+      "D"
+    ],
+    "tn-09-075": [
+      "B"
+    ]
+  }
+}

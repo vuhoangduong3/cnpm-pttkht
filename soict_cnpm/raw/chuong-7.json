@@ -1,0 +1,2328 @@
+{
+  "id": "53e45878844888abf3caf9eab4e52d98",
+  "subjectId": "CNPM",
+  "chapterId": "chuong-7",
+  "mode": "chapter",
+  "updatedAt": 1796701312,
+  "submittedAt": 1796701312,
+  "total": 60,
+  "answered": 0,
+  "score": 0,
+  "gradable": 60,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-09-261",
+      "chapterId": "chuong-7",
+      "prompt": "Thiết kế nên cung cấp một bức tranh hoàn chỉnh của phần mềm. Các mô hình thiết kế thể hiện các nội dung nào của phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các phương án còn lại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          144
+        ],
+        "section": "Quiz 0701",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-262",
+      "chapterId": "chuong-7",
+      "prompt": "Một đặc trưng của thiết kế tốt là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện tất cả các yêu cầu rõ ràng chứa trong mô hình phân tích"
+        },
+        {
+          "id": "B",
+          "text": "Bao gồm đầy đủ các testcase cho tất cả thành phần phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Cho thấy sự liên kết mạnh giữa các mô-đun"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế được biểu diễn bằng mã nguồn nhằm mục đích mô tả"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          144
+        ],
+        "section": "Quiz 0701",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-263",
+      "chapterId": "chuong-7",
+      "prompt": "Lựa chọn nào không phải là một nguyên tắc của thiết kế phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế chính là lập trình, kết quả thiết kế được biểu diễn bằng mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế nên được cấu trúc để thích ứng với thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế nên có thể truy ngược về mô hình phân tích"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế không nên ”phát minh lại bánh xe”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          145
+        ],
+        "section": "Quiz 0701",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-264",
+      "chapterId": "chuong-7",
+      "prompt": "Sự quan trọng của thiết kế phần mềm được thể hiển qua sự ảnh hưởng của thiết kế đối với?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chất lượng (Quality) của phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Độ phức tạp (Complexity) của phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Hiệu quả (Efficiency) của phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Sự chính xác (Accuracy) của phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          145
+        ],
+        "section": "Quiz 0701",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-265",
+      "chapterId": "chuong-7",
+      "prompt": "Lựa chọn nào không phải là đặc trưng của một thiết kế tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế phải thực hiện tất cả các yêu cầu rõ ràng chứa trong mô hình phân tích"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế phải là một hướng dẫn dễ hiểu, dễ đọc cho lập trình viên, người kiểm thử và người triển khai, vận hành phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế không nên mô-đun hóa, phần mềm nên được xem xét như một khối tổng thể để đảm bảo nhất quán"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế nên cung cấp một bức tranh hoàn chỉnh của phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          145
+        ],
+        "section": "Quiz 0701",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-266",
+      "chapterId": "chuong-7",
+      "prompt": "Phát biểu sau phù hợp với lựa chọn nào: ”Cấu trúc hoặc tổ chức của các thành phần phần mềm (mô-đun), cách thức mà các thành phần này tương tác và cấu trúc dữ liệu được các thành phần sử dụng”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc (Architecture)"
+        },
+        {
+          "id": "B",
+          "text": "Che giấu thông tin (Information hiding)"
+        },
+        {
+          "id": "C",
+          "text": "Mẫu thiết kế (Design patterns)"
+        },
+        {
+          "id": "D",
+          "text": "Tái cấu trúc (Refactoring)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          147
+        ],
+        "section": "Quiz 0702",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-267",
+      "chapterId": "chuong-7",
+      "prompt": "Nhận xét nào là không phù hợp liên quan đến việc phân hoạch mô-đun trong giai đoạn thiết kế chương trình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Số các mô-đun thành phần mà một mô-đun có thể gọi đến phải giới hạn"
+        },
+        {
+          "id": "B",
+          "text": "Số lượng mô-đun không giới hạn, kích thước một mô-đun càng nhỏ càng tốt"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện giữa các mô-đun phải được đơn giản hóa"
+        },
+        {
+          "id": "D",
+          "text": "Trong thiết kế cấu trúc phân tầng, một mô-đun gọi đến mô-đun khác, cần chú ý tới độ sâu ở một giới hạn xác định"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          147
+        ],
+        "section": "Quiz 0702",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-268",
+      "chapterId": "chuong-7",
+      "prompt": "Thuật ngữ nào mô tả một vấn đề xảy ra hết lần này đến lần khác trong môi trường của chúng ta và sau đó mô tả cốt lõi của giải pháp cho vấn đề đó theo một cách mà bạn có thể sử dụng nó hàng triệu lần mà không bao giờ phải làm lại một việc lần thứ hai?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mẫu thiết kế (Design patterns)"
+        },
+        {
+          "id": "B",
+          "text": "Mô đun hoá (Modularity)"
+        },
+        {
+          "id": "C",
+          "text": "Phân tách mối quan tâm (Separation of concerns)"
+        },
+        {
+          "id": "D",
+          "text": "Trừu tượng hóa (Abstraction)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          148
+        ],
+        "section": "Quiz 0702",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-269",
+      "chapterId": "chuong-7",
+      "prompt": "Lựa chọn nào không phải là một phần của các yếu tố thiết kế giao diện (Interface design elements)",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông tin về miền ứng dụng của phần mềm được xây dựng"
+        },
+        {
+          "id": "B",
+          "text": "Đặc tả tương tác nội bộ giữa các thành phần"
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả giao thức bên ngoài đến các hệ thống khác"
+        },
+        {
+          "id": "D",
+          "text": "Các màn hình tương tác của người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          148
+        ],
+        "section": "Quiz 0702",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-270",
+      "chapterId": "chuong-7",
+      "prompt": "Thiết kế hướng đối tượng dẫn đến sự liên kết lỏng (low coupling) giữa các đối tượng vì một đối tượng không cần thiết phải biết bất cứ điều gì về cách thức mà một đối tượng khác sẽ cung cấp dịch vụ.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          148
+        ],
+        "section": "Quiz 0702",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-271",
+      "chapterId": "chuong-7",
+      "prompt": "Phát biểu ”Phụ thuộc vào trừu tượng hóa, không phụ thuộc vào thực thi” phù hợp với nguyên lý thiết kế cơ bản nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên lý thay thế Liskov (LSP)"
+        },
+        {
+          "id": "B",
+          "text": "Nguyên lý tách biệt giao diện (ISP)"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên lý mở-đóng (OCP)"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên lý tráo đổi phụ thuộc (DIP)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          150
+        ],
+        "section": "Quiz 0703",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-272",
+      "chapterId": "chuong-7",
+      "prompt": "Mỗi kiểu kiến trúc hay phong cách kiến trúc bao gồm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một tập hợp các thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Các ràng buộc và các mô hình ngữ nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các phương án còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Một tập hợp các kết nối"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          150
+        ],
+        "section": "Quiz 0703",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-273",
+      "chapterId": "chuong-7",
+      "prompt": "Hình sau minh họa các thành phần của một hệ thống phần mềm được phát triển và triển khai trên nền tảng điện toán đám mây (cloud computing). Hãy xác định kiểu kiến trúc phù hợp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Layered Architecture"
+        },
+        {
+          "id": "B",
+          "text": "Data-Flow Architecture"
+        },
+        {
+          "id": "C",
+          "text": "Data-Centered Architecture"
+        },
+        {
+          "id": "D",
+          "text": "Call and Return Architecture"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          151
+        ],
+        "section": "Quiz 0703",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/8895fe0624f321189de3a691e8daacb1fb4464e425df89603058d3caea9bca4e.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 151
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-274",
+      "chapterId": "chuong-7",
+      "prompt": "Mô tả về việc chỉ ra chi tiết và đầy đủ về thành phần, tạo điều kiện xây dựng phần mềm trong pha sau, được gọi là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế kiến trúc"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế mức thành phần"
+        },
+        {
+          "id": "D",
+          "text": "Thiết kế hướng đối tượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          151
+        ],
+        "section": "Quiz 0703",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-275",
+      "chapterId": "chuong-7",
+      "prompt": "Kiểu kiến trúc nào hỗ trợ tốt nhất cho sự thay đổi trong thuật toán (cách thực hiện tính toán)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data store or repository"
+        },
+        {
+          "id": "B",
+          "text": "Pipes & filters"
+        },
+        {
+          "id": "C",
+          "text": "Call and return"
+        },
+        {
+          "id": "D",
+          "text": "Data abstraction"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          152
+        ],
+        "section": "Quiz 0703",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-276",
+      "chapterId": "chuong-7",
+      "prompt": "Lựa chọn nào không được ngụ ý bởi sơ đồ lớp minh họa dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên"
+        },
+        {
+          "id": "B",
+          "text": "Một số giáo viên có thể dạy ba khóa học"
+        },
+        {
+          "id": "C",
+          "text": "Một giáo viên chỉ dạy hai khóa học"
+        },
+        {
+          "id": "D",
+          "text": "Một số giáo viên có thể không dạy bất kỳ khóa học nào"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          153
+        ],
+        "section": "Quiz 0704",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/fe8f41beacd54d7b2be1f35850d2b330cc7d240f3a01af38d5313b0003991222.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 153
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-277",
+      "chapterId": "chuong-7",
+      "prompt": "Hai lớp B và C có quan hệ như trong hình minh họa. Phát biểu nào là đúng về mối quan hệ giữa hai lớp này?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi lớp B bị hủy, lớp C được tham chiếu cũng bị hủy"
+        },
+        {
+          "id": "B",
+          "text": "Khi một đối tượng của lớp B bị hủy, các đối tượng được tham chiếu của lớp C cũng bị hủy"
+        },
+        {
+          "id": "C",
+          "text": "Một đối tượng của lớp B chứa các tham chiếu đến hai đối tượng của lớp C"
+        },
+        {
+          "id": "D",
+          "text": "Lớp B chứa một tham chiếu đến hai lớp kiểu C"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          154
+        ],
+        "section": "Quiz 0704",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/95f71f20af6240619519e8297c28c1c5ba77b43994aff54e50ebd38740df110d.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 154
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-278",
+      "chapterId": "chuong-7",
+      "prompt": "Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một mô-đun ...?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung vào một nhiệm vụ duy nhất"
+        },
+        {
+          "id": "B",
+          "text": "Kết nối với mô-đun khác và môi trường bên ngoài"
+        },
+        {
+          "id": "C",
+          "text": "Có thể được xây dựng một cách vững chắc"
+        },
+        {
+          "id": "D",
+          "text": "Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          154
+        ],
+        "section": "Quiz 0704",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-279",
+      "chapterId": "chuong-7",
+      "prompt": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dụng sơ đồ nào của UML?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ hoạt động (Activity Diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ trạng thái (State Diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ triển khai (Deployment Diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ lớp (Class Diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          155
+        ],
+        "section": "Quiz 0704",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-280",
+      "chapterId": "chuong-7",
+      "prompt": "Trong thiết kế dữ liệu theo mô hình dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữ nguyên không cần thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Tách thành hai quan hệ một - nhiều và nhiều - một"
+        },
+        {
+          "id": "C",
+          "text": "Gộp hai tập thực thể thành một tập thực thể"
+        },
+        {
+          "id": "D",
+          "text": "Xoá đi một quan hệ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          155
+        ],
+        "section": "Quiz 0704",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-281",
+      "chapterId": "chuong-7",
+      "prompt": "Tìm cụm từ điền vào chỗ trống: ”..... có thể có nhiều dạng nhưng luôn hoàn thành hai nhiệm vụ cơ bản : truyền đạt thông tin từ hệ tương tác tới người dùng, và truyền đạt thông tin từ người dùng đến hệ tương tác.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Công cụ hỗ trợ thiết kế giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên tắc thiết kế giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Quy trình thiết kế giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          156
+        ],
+        "section": "Quiz 0705",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-282",
+      "chapterId": "chuong-7",
+      "prompt": "Mệnh đề nào sau đây không đúng với quy trình thiết kế giao diện ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo mẫu thử là một bước của quy trình thiết kế giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Hệ tương tác là trung tâm trong các hoạt động của quy trình thiết kế giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Quy trình thiết kế giao diện là quy trình lặp"
+        },
+        {
+          "id": "D",
+          "text": "Xác định bối cảnh và yêu cầu sử dụng là một bước của quy trình thiết kế giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          156
+        ],
+        "section": "Quiz 0705",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/831cbcf7eb6d2a39b09cf3689bdabbb365f6598d3d755954229cf1a57fcf2589.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 156
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-283",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là một đặc tính mong muốn của giao diện ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính bí mật"
+        },
+        {
+          "id": "B",
+          "text": "Tính dùng được"
+        },
+        {
+          "id": "C",
+          "text": "Tính dễ truy cập"
+        },
+        {
+          "id": "D",
+          "text": "Trải nghiệm người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          157
+        ],
+        "section": "Quiz 0705",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-284",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là một thành phần của đặc tả giao diện người dùng ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tính, hành vi, mối quan hệ giữa các nhiệm vụ và hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Phần tử giao diện biểu diễn nhiệm vụ và hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Phương thức biểu diễn các phần tử giao diện"
+        },
+        {
+          "id": "D",
+          "text": "Mục tiêu khả năng sử dụng chi tiết theo nhiệm vụ cụ thể"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          157
+        ],
+        "section": "Quiz 0705",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/3aa2721b1d2c69ad8e898539d24c4ec94de65b8a6f7871e295c6ea6f721b3f38.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 157
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-285",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là một thành phần của đặc tả tương tác người dùng ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phần tử giao diện biểu diễn nhiệm vụ và hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Mục tiêu khả năng sử dụng chi tiết theo nhiệm vụ cụ thể"
+        },
+        {
+          "id": "C",
+          "text": "Thiết kế quy trình làm việc của người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc thông tin"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          157
+        ],
+        "section": "Quiz 0705",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-286",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là một thành phần của bản mô tả bối cảnh sử dụng ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiêu chuẩn, hướng dẫn, kiến thức về công thái học và giao diện người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Môi trường kỹ thuật (phần cứng, phần mềm và thiết bị)"
+        },
+        {
+          "id": "C",
+          "text": "Mục tiêu và đặc điểm của nhiệm vụ"
+        },
+        {
+          "id": "D",
+          "text": "Đặc điểm của người dùng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          159
+        ],
+        "section": "Quiz 0706",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-287",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là yêu cầu người dùng về giao diện?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu của tổ chức / cộng đồng, có ảnh hưởng trực tiếp đến người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu và mục tiêu về tính dùng được"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu về an toàn thông tin"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          159
+        ],
+        "section": "Quiz 0706",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-288",
+      "chapterId": "chuong-7",
+      "prompt": "Yêu cầu sau đây thuộc loại nào: Nhân viên quản lý có thể xuất báo cáo thống kê theo tháng một cách nhanh chóng theo các tiêu chí sau: Về thời gian: Trung bình, thời gian cần thiết để xuất báo cáo không được vượt quá 1 phút. Về số hành động tương tác cần thực hiện: Quá trình xuất báo cáo sẽ được hoàn thành trong vòng 3 lần nhấp chuột.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu phát sinh từ các tiêu chuẩn, hướng dẫn, kiến thức về công thái học và giao diện người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu của tổ chức / cộng đồng, có ảnh hưởng trực tiếp đến người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu và mục tiêu về tính dùng được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          160
+        ],
+        "section": "Quiz 0706",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-289",
+      "chapterId": "chuong-7",
+      "prompt": "Báo cáo về nhu cầu của từng nhóm người dùng liên quan đến các khía cạnh nhận thức, sinh lý, xã hội là một thành phần của:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản mô tả bối cảnh sử dụng"
+        },
+        {
+          "id": "B",
+          "text": "Hồ sơ người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Báo cáo về nhu cầu người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Bản mô tả yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          160
+        ],
+        "section": "Quiz 0706",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/1765cb388b55dea5d03af7d40846a1ec60578f828869de9d76a573c9cdbb0042.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 160
+        },
+        {
+          "src": "/api/subjects/CNPM/media/a181b6c2266d8c3cfd0f023a0b91ea9a16003f4a797187cc1007cae909a06942.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 160
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-290",
+      "chapterId": "chuong-7",
+      "prompt": "Mô tả sau đây thuộc loại nào: Sinh viên: Thông tin chung: - Độ tuổi: 18-22 - Trình độ văn hóa: tốt nghiệp trung học phổ thông - Hiện đang theo học tại các trường đại học tại Hà Nội, và có làm thêm (bán thời gian). Vai trò: - Người thực hiện công việc Mục đích / mục tiêu tương tác:\n- Được nhắc nhở thời hạn hoàn thành các bài tập, bài kiểm tra - Theo dõi lịch học - Tìm kiếm giải pháp hỗ trợ cân bằng trách nhiệm học tập với các hoạt động xã hội và lợi ích cá nhân.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hồ sơ người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Báo cáo về nhu cầu người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Bản mô tả yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng"
+        },
+        {
+          "id": "D",
+          "text": "Bản mô tả bối cảnh sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          161
+        ],
+        "section": "Quiz 0706",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-291",
+      "chapterId": "chuong-7",
+      "prompt": "Quan sát màn hình giao diện trang web dantri.com.vn dưới đây. Các nội dung được khoanh đỏ trong hình thuộc loại nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc thông tin"
+        },
+        {
+          "id": "B",
+          "text": "Nội dung tương tác"
+        },
+        {
+          "id": "C",
+          "text": "Nội dung một chiều"
+        },
+        {
+          "id": "D",
+          "text": "Lưới thông tin"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          162
+        ],
+        "section": "Quiz 0707",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b4f4146eed8ddae03a343f8d0df4565af047d2759a6db01af6a1c80c43f6cdf3.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 162
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-292",
+      "chapterId": "chuong-7",
+      "prompt": "Quan sát màn hình giao diện đăng ký tài khoản Google dưới đây. Các phần tử giao diện được khoanh đỏ trong hình thuộc loại nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiêu đề"
+        },
+        {
+          "id": "B",
+          "text": "Nút bấm"
+        },
+        {
+          "id": "C",
+          "text": "Nhãn văn bản"
+        },
+        {
+          "id": "D",
+          "text": "Ô nhập liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          163
+        ],
+        "section": "Quiz 0707",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2f3307403b2947454fe46344081895956e12fe7e55cda4975f92cca53d203b89.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 163
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-293",
+      "chapterId": "chuong-7",
+      "prompt": "Cô A. cần thiết kế một cửa sổ thông báo có kích thước tuân thủ tỉ lệ vàng. Tỉ lệ kích thước của cửa số đó là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1:1)"
+        },
+        {
+          "id": "B",
+          "text": "(1:2)"
+        },
+        {
+          "id": "C",
+          "text": "(1:1.732)"
+        },
+        {
+          "id": "D",
+          "text": "(1:1.618)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          164
+        ],
+        "section": "Quiz 0707",
+        "number": "3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-294",
+      "chapterId": "chuong-7",
+      "prompt": "Loại mẫu thử nào sau đây được tạo lập với mục đích định hình bố cục màn hình giao diện?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản phác thảo"
+        },
+        {
+          "id": "B",
+          "text": "Bản đơn sắc"
+        },
+        {
+          "id": "C",
+          "text": "Bản phối máu"
+        },
+        {
+          "id": "D",
+          "text": "Lưới thông tin"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          164
+        ],
+        "section": "Quiz 0707",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/e1a33e03a106c2843444fa4f3c52c98b7ef62acd3e6e1b275d500bad94cf3b84.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 164
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-295",
+      "chapterId": "chuong-7",
+      "prompt": "Loại mẫu thử nào sau đây được tạo lập với mục đích phối màu cho các thành phần đơn sắc?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản phác thảo"
+        },
+        {
+          "id": "B",
+          "text": "Bản phối máu"
+        },
+        {
+          "id": "C",
+          "text": "Lưới thông tin"
+        },
+        {
+          "id": "D",
+          "text": "Bản đơn sắc"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          164
+        ],
+        "section": "Quiz 0707",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-296",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu là mô tả đúng nhất cho luồng người dùng (user flows)?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu diễn trình tự tương tác người dùng cần thực hiện để hoàn thành một nhiệm vụ hoặc mục tiêu cụ thể trong hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Biểu diễn một nhóm các thông tin bị hiện thị trên vài màn hình khác nhau"
+        },
+        {
+          "id": "C",
+          "text": "Biểu diễn tất cả các điều hướng được phép thực hiện giữa các màn hình của ứng dụng"
+        },
+        {
+          "id": "D",
+          "text": "Biểu diễn lộ trình của một cá nhân cụ thể thông qua thiết kế hiện có."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          166
+        ],
+        "section": "Quiz 0708",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-297",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu là mô tả đúng nhất cho cơ chế hỗ trợ định vị khi người dùng tương tác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có dịch vụ tìm kiếm nội dung"
+        },
+        {
+          "id": "B",
+          "text": "Có cơ chế để có thể thay đổi, hủy bỏ thao tác điều hướng trước đó"
+        },
+        {
+          "id": "C",
+          "text": "Có cơ chế giúp người dùng xác định được vị trí màn hình hiện tại và quan hệ với các màn hình khác"
+        },
+        {
+          "id": "D",
+          "text": "Có cơ chế liên kết đến các màn hình có liên quan theo quy trình nghiệp vụ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          166
+        ],
+        "section": "Quiz 0708",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/831cbcf7eb6d2a39b09cf3689bdabbb365f6598d3d755954229cf1a57fcf2589.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 166
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-298",
+      "chapterId": "chuong-7",
+      "prompt": "Phần bôi đỏ trong hình dưới đây tương ứng với hình thức hỗ trợ tương tác nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Liên kết thông tin"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ dẫn"
+        },
+        {
+          "id": "C",
+          "text": "Trợ giúp"
+        },
+        {
+          "id": "D",
+          "text": "Định vị"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          167
+        ],
+        "section": "Quiz 0708",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b87d2e12d5c8cbd658c88f56456a93646e5f8b6df078373b35701713f0b2e8bf.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 167
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-299",
+      "chapterId": "chuong-7",
+      "prompt": "Cho bố cục màn hình như sau. Vùng nào trên màn hình dễ tìm thấy thông tin nhất và dễ truy cập nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2, 5, 8"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3"
+        },
+        {
+          "id": "D",
+          "text": "4, 5, 6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          168
+        ],
+        "section": "Quiz 0708",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/ac5cffa0e2981800bec4fcbf437f1cab0c29f6da40398a121ede5a2a5be3b169.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 168
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-300",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu là mô tả đúng nhất cho thứ tự duyệt tin bằng mắt của con người ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái - phải, trên - dưới, ngược chiều kim đồng hồ"
+        },
+        {
+          "id": "B",
+          "text": "Trên - dưới, trái - phải, ngược chiều kim đồng hồ"
+        },
+        {
+          "id": "C",
+          "text": "Trái - phải, trên - dưới, theo chiều kim đồng hồ"
+        },
+        {
+          "id": "D",
+          "text": "Trên - dưới, trái - phải, theo chiều kim đồng hồ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          168
+        ],
+        "section": "Quiz 0708",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-301",
+      "chapterId": "chuong-7",
+      "prompt": "Khảo sát một hệ thống thương mại điện tử, trong đó chức năng đặt hàng mới được gửi đến xử lý dưới dạng một thông điệp. Các đơn hàng được mã hóa để ngăn chặn những kẻ nghe trộm theo dõi đơn đặt hàng của khách hàng. Đơn hàng cũng chứa thông tin xác thực dưới dạng chứng chỉ số để đảm bảo rằng các đơn hàng chỉ được đặt bởi những khách hàng đáng tin cậy. Ngoài ra các đơn hàng trùng lặp (có thể do khách hàng vô tình nhấp vào nút ’Đặt hàng ngay’ nhiều lần) cũng cần xử lý loại bỏ. Chức năng này được thiết kế như hình minh họa dưới đây. Hãy xác định kiểu kiến trúc phù hợp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Layered systems"
+        },
+        {
+          "id": "B",
+          "text": "Call and Return"
+        },
+        {
+          "id": "C",
+          "text": "Data-Centered Architecture"
+        },
+        {
+          "id": "D",
+          "text": "Pipes and filters"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          170
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2c4be5221883a893bdd67a4c762ce05923e5d18b1f01b98275644636203fc742.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 170
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-302",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là yêu cầu người dùng về giao diện?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yêu cầu và mục tiêu về tính dùng được"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu của tổ chức / cộng đồng, có ảnh hưởng trực tiếp đến người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Yêu cầu về an toàn thông tin"
+        },
+        {
+          "id": "D",
+          "text": "Yêu cầu xuất phát từ nhu cầu của người dùng và bối cảnh sử dụng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          171
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-303",
+      "chapterId": "chuong-7",
+      "prompt": "Đây là một đoạn giả mã thiết kế thuật toán xử lý cấu hình hiển thị trên một trang web thương mại điện tử. Hãy lựa chọn phương án cải thiện thiết kế thuật toán mà không làm thay đổi hành vi của nó.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các giá trị hằng chuyển thành các giá trị tham số được truyền vào khi gọi phương thức"
+        },
+        {
+          "id": "B",
+          "text": "Thay thế các chuỗi được mã hóa cứng ’compact’ và ’detailed’ bằng các hằng chuỗi hoặc dưới dạng enum"
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng cấu trúc switch thay cho if else"
+        },
+        {
+          "id": "D",
+          "text": "Đóng gói 3 giá trị được truyền cho các thuộc tính maxDescriptionLength, numSimilarProductsToShow và numReviewsToShow thành lớp ProductDisplayType"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          171
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/3ce4ed59107369be71e12fc1bee37ec873eb997b1a0214f2ff5a3b486b5604e8.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 171
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-304",
+      "chapterId": "chuong-7",
+      "prompt": "Phương án mô tả phù hợp cho một thành phần phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một phần có tính mô-đun, có thể triển khai và thay thế của một hệ thống. Nó đóng gói việc thực thi và đưa ra một tập các giao diện."
+        },
+        {
+          "id": "B",
+          "text": "Theo góc nhìn quy ước, một thành phần bao gồm một tập các lớp cộng tác."
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều đúng."
+        },
+        {
+          "id": "D",
+          "text": "Theo góc nhìn hướng đối tượng, một thành phần bao gồm logic xử lý, cấu trúc dữ liệu bên trong cần thiết để triển khai logic đó và một giao diện cho phép thành phần được gọi và dữ liệu được truyền đến nó."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          172
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "4"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-305",
+      "chapterId": "chuong-7",
+      "prompt": "Phát biểu ”Một mô đun (thành phần) nên được mở cho sự mở rộng nhưng nên đóng cho các thay đổi” phù hợp với nguyên lý thiết kế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyên lý tráo đổi phụ thuộc (DIP)"
+        },
+        {
+          "id": "B",
+          "text": "Nguyên lý đóng chung (CCP)"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên lý tái sử dụng chung (CRP)"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên lý mở-đóng (OCP)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          172
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-306",
+      "chapterId": "chuong-7",
+      "prompt": "Trong thiết kế dữ liệu, kết quả thiết kế có thể được biểu diễn ở mức trừu tượng nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô hình dữ liệu logic"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình dữ liệu vật lý"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Mô hình dữ liệu quan niệm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          173
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "6"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-307",
+      "chapterId": "chuong-7",
+      "prompt": "Giả sử bạn cần thiết kế một hệ thống quản lý tệp tin đơn giản. Hai thành phần chính cần quản lý trong thiết kế là các tập tin và thư mục. Thư mục có thể chứa 0 hoặc nhiều tập tin hoặc thư mục con khác. Các thư mục và tệp tin cần được xử lý một cách thống nhất, ví dụ: cả hai đều có tên và cung cấp các thao tác để truyền nội dung vào (streamIn) và ra (streamOut) cũng như liệt kê các phần tử con (listChildren). Lựa chọn nào là thiết kế phù hơp với mô tả trên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ A",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/45062fa611c5d97b840cd9c4c8a810b48a2b4663b32c50b5cb31114039ec4bb3.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 174
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ B",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/67ca73cd7a17097701bef3ce17d21a3c0246dd81280bad729f7c78363a9b68e4.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 174
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ C",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/bfb80f1d112232a820f6f60fc56b5143df1c57570e4d1565b75aaff6b5224ef0.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 174
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ D",
+          "media": [
+            {
+              "src": "/api/subjects/CNPM/media/8fd07e4df71395f26ba5c611b200aabaddce74b2f28a23e9343f2bf459f923c5.webp",
+              "file": "Công nghệ phần mềm - quiz LMS.pdf",
+              "page": 174
+            }
+          ]
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          174
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "7"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-308",
+      "chapterId": "chuong-7",
+      "prompt": "Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "B",
+          "text": "Thiết lập những trường hợp mặc định có ý nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Biểu lộ thông tin theo cách diễn tiến (tăng dần)"
+        },
+        {
+          "id": "D",
+          "text": "Xác định những lối tắt trực quan"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          175
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-309",
+      "chapterId": "chuong-7",
+      "prompt": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiếu nhất quán"
+        },
+        {
+          "id": "B",
+          "text": "Đáp ứng kém"
+        },
+        {
+          "id": "C",
+          "text": "Quá nhiều ghi nhớ"
+        },
+        {
+          "id": "D",
+          "text": "Không có hướng dẫn / giúp đỡ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          175
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "9"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f9d9ff87e192e272ad5f3dcb52f68b77cb3a94dcc8f12bdc78cb29c82ad63875.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 175
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-310",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu là mô tả đúng nhất cho thứ tự duyệt tin bằng mắt của con người ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trên - dưới, trái - phải, theo chiều kim đồng hồ"
+        },
+        {
+          "id": "B",
+          "text": "Trên - dưới, trái - phải, ngược chiều kim đồng hồ"
+        },
+        {
+          "id": "C",
+          "text": "Trái - phải, trên - dưới, ngược chiều kim đồng hồ"
+        },
+        {
+          "id": "D",
+          "text": "Trái - phải, trên - dưới, theo chiều kim đồng hồ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          176
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "10"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-311",
+      "chapterId": "chuong-7",
+      "prompt": "Quan sát màn hình giao diện đăng ký tài khoản Google dưới đây. Các phần tử giao diện được khoanh đỏ trong hình thuộc loại nào ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nút bấm"
+        },
+        {
+          "id": "B",
+          "text": "Nhãn văn bản"
+        },
+        {
+          "id": "C",
+          "text": "Tiêu đề"
+        },
+        {
+          "id": "D",
+          "text": "Ô nhập liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          177
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "11"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/2f3307403b2947454fe46344081895956e12fe7e55cda4975f92cca53d203b89.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 177
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-312",
+      "chapterId": "chuong-7",
+      "prompt": "Một số lớp được phát hiện trong giai đoạn phân tích có thể được lược bỏ trong giai đoạn thiết kế.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          178
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "12"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-313",
+      "chapterId": "chuong-7",
+      "prompt": "Trong phân tích và thiết kế hướng đối tượng, các lớp đối tượng được xác định bằng cách ...?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xem xét các đối tượng trong miền ứng dụng"
+        },
+        {
+          "id": "B",
+          "text": "Phân tích theo khía cạnh ngữ pháp mô tả hệ thống (lớp đối tượng và thuộc tính thường là các danh từ)"
+        },
+        {
+          "id": "C",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích các trường hợp sử dụng để xác định các lớp đối tượng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          178
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "13"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/75b05b683074190fc5097484820ade601de6b8a5a46e2edfe706c8991e6233be.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 178
+        },
+        {
+          "src": "/api/subjects/CNPM/media/21a462a1ccb783ddae38c04a18f7f8182b0466db265d2dcb1a3ace8c408ee09c.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 178
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-314",
+      "chapterId": "chuong-7",
+      "prompt": "Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggregation (kết tập)"
+        },
+        {
+          "id": "B",
+          "text": "Inheritance (kế thừa)"
+        },
+        {
+          "id": "C",
+          "text": "Coupling (liên kết)"
+        },
+        {
+          "id": "D",
+          "text": "Cohesion (gắn kết)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          178
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "14"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-315",
+      "chapterId": "chuong-7",
+      "prompt": "Tính gắn kết (cohension) là một chỉ số chất lượng để đánh giá thiết kế một mô-đun ...?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hoàn thành chức năng của nó một cách kịp thời"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung vào một nhiệm vụ đơn nhất"
+        },
+        {
+          "id": "C",
+          "text": "Có thể được viết gọn hơn"
+        },
+        {
+          "id": "D",
+          "text": "Được kết nối với các mô-đun khác và thế giới bên ngoài"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          179
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "15"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-316",
+      "chapterId": "chuong-7",
+      "prompt": "Các yếu tố thiết kế mức thành phần?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giao diện cho phép truy cập vào tất cả các hoạt động (hành vi) của thành phần"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn còn lại"
+        },
+        {
+          "id": "C",
+          "text": "Chi tiết thuật toán xử lý"
+        },
+        {
+          "id": "D",
+          "text": "Cấu trúc dữ liệu"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          179
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "16"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-317",
+      "chapterId": "chuong-7",
+      "prompt": "Những phần tử mô hình thiết kế nào được sử dụng để mô tả mô hình thông tin được trình bày từ góc nhìn của người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interface design elements"
+        },
+        {
+          "id": "B",
+          "text": "Architectural design elements"
+        },
+        {
+          "id": "C",
+          "text": "Data design elements"
+        },
+        {
+          "id": "D",
+          "text": "Component-level design elements"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          179
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-318",
+      "chapterId": "chuong-7",
+      "prompt": "Mệnh đề nào sau đây không đúng với quy trình thiết kế giao diện ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xác định bối cảnh và yêu cầu sử dụng là một bước của quy trình thiết kế giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Hệ tương tác là trung tâm trong các hoạt động của quy trình thiết kế giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Quy trình thiết kế giao diện là quy trình lặp"
+        },
+        {
+          "id": "D",
+          "text": "Tạo mẫu thử là một bước của quy trình thiết kế giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          180
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "18"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-09-319",
+      "chapterId": "chuong-7",
+      "prompt": "Đâu không phải là một đặc tính mong muốn của giao diện ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tính dễ truy cập"
+        },
+        {
+          "id": "B",
+          "text": "Trải nghiệm người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Tính bí mật"
+        },
+        {
+          "id": "D",
+          "text": "Tính dùng được"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          180
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "19"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b1e8d3df3e96ac9bbafe03816dff5ab6c6368d39e5fa4470c0d7157934e6850b.webp",
+          "file": "Công nghệ phần mềm - quiz LMS.pdf",
+          "page": 180
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-09-320",
+      "chapterId": "chuong-7",
+      "prompt": "Hoàn chỉnh phát biểu sau: ”... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biểu đồ giao tiếp (communication diagram)"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ trình tự (sequence diagram)"
+        },
+        {
+          "id": "C",
+          "text": "Biểu đồ trạng thái (state diagram)"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ hoạt động (activity diagram)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - quiz LMS.pdf",
+        "pages": [
+          180
+        ],
+        "section": "Quiz Kết thúc chương 7",
+        "number": "20"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-09-261": [
+      "D"
+    ],
+    "tn-09-262": [
+      "A"
+    ],
+    "tn-09-263": [
+      "A"
+    ],
+    "tn-09-264": [
+      "A"
+    ],
+    "tn-09-265": [
+      "C"
+    ],
+    "tn-09-266": [
+      "A"
+    ],
+    "tn-09-267": [
+      "B"
+    ],
+    "tn-09-268": [
+      "A"
+    ],
+    "tn-09-269": [
+      "A"
+    ],
+    "tn-09-270": [
+      "A"
+    ],
+    "tn-09-271": [
+      "D"
+    ],
+    "tn-09-272": [
+      "C"
+    ],
+    "tn-09-273": [
+      "A"
+    ],
+    "tn-09-274": [
+      "C"
+    ],
+    "tn-09-275": [
+      "B"
+    ],
+    "tn-09-276": [
+      "C"
+    ],
+    "tn-09-277": [
+      "C"
+    ],
+    "tn-09-278": [
+      "B"
+    ],
+    "tn-09-279": [
+      "C"
+    ],
+    "tn-09-280": [
+      "B"
+    ],
+    "tn-09-281": [
+      "A"
+    ],
+    "tn-09-282": [
+      "B"
+    ],
+    "tn-09-283": [
+      "A"
+    ],
+    "tn-09-284": [
+      "D"
+    ],
+    "tn-09-285": [
+      "A"
+    ],
+    "tn-09-286": [
+      "A"
+    ],
+    "tn-09-287": [
+      "D"
+    ],
+    "tn-09-288": [
+      "D"
+    ],
+    "tn-09-289": [
+      "C"
+    ],
+    "tn-09-290": [
+      "A"
+    ],
+    "tn-09-291": [
+      "C"
+    ],
+    "tn-09-292": [
+      "D"
+    ],
+    "tn-09-293": [
+      "D"
+    ],
+    "tn-09-294": [
+      "A"
+    ],
+    "tn-09-295": [
+      "B"
+    ],
+    "tn-09-296": [
+      "D"
+    ],
+    "tn-09-297": [
+      "C"
+    ],
+    "tn-09-298": [
+      "B"
+    ],
+    "tn-09-299": [
+      "A"
+    ],
+    "tn-09-300": [
+      "C"
+    ],
+    "tn-09-301": [
+      "D"
+    ],
+    "tn-09-302": [
+      "C"
+    ],
+    "tn-09-303": [
+      "D"
+    ],
+    "tn-09-304": [
+      "A"
+    ],
+    "tn-09-305": [
+      "D"
+    ],
+    "tn-09-306": [
+      "C"
+    ],
+    "tn-09-307": [
+      "A"
+    ],
+    "tn-09-308": [
+      "A"
+    ],
+    "tn-09-309": [
+      "A"
+    ],
+    "tn-09-310": [
+      "D"
+    ],
+    "tn-09-311": [
+      "D"
+    ],
+    "tn-09-312": [
+      "A"
+    ],
+    "tn-09-313": [
+      "C"
+    ],
+    "tn-09-314": [
+      "C"
+    ],
+    "tn-09-315": [
+      "B"
+    ],
+    "tn-09-316": [
+      "B"
+    ],
+    "tn-09-317": [
+      "C"
+    ],
+    "tn-09-318": [
+      "B"
+    ],
+    "tn-09-319": [
+      "C"
+    ],
+    "tn-09-320": [
+      "A"
+    ]
+  }
+}

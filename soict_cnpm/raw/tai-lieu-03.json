@@ -1,0 +1,1635 @@
+{
+  "id": "104c75be3a71164f92c3f43b714296f5",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-03",
+  "mode": "chapter",
+  "updatedAt": 1796701403,
+  "submittedAt": 1796701403,
+  "total": 44,
+  "answered": 0,
+  "score": 0,
+  "gradable": 42,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-03-001",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khả năng bảo trì được"
+        },
+        {
+          "id": "B",
+          "text": "Tính khả chuyển của hệ thống"
+        },
+        {
+          "id": "C",
+          "text": "Không lựa chọn nào đúng"
+        },
+        {
+          "id": "D",
+          "text": "Tính đúng đắn của hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lý thuyết",
+        "number": "3ee9a9"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-002",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Là 1 trong 5 thành phần của mô hình DFD"
+        },
+        {
+          "id": "C",
+          "text": "Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Là nơi lưu trữ dữ liệu cho Hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Lý thuyết",
+        "number": "756462"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-003",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình"
+        },
+        {
+          "id": "B",
+          "text": "Trực quan hóa các module chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm tra độ chính xác của chương trình so với yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lý thuyết",
+        "number": "f2b8f5"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-004",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây đúng cho mô hình thác nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi"
+        },
+        {
+          "id": "B",
+          "text": "Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính , trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)"
+        },
+        {
+          "id": "C",
+          "text": "Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước"
+        },
+        {
+          "id": "D",
+          "text": "Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được taọ ra bởi sự tích hợp dần dần của các bộ phận này"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Lý thuyết",
+        "number": "d75b98"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-005",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Chọn phát biểu đúng nhất về dự án:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất."
+        },
+        {
+          "id": "B",
+          "text": "Dự án là quá trình làm ra sản phẩm là phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất và luôn thành công."
+        },
+        {
+          "id": "D",
+          "text": "Một dự án là một tập công việc nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất thỏa mãn các ràng buộc về chất lượng, thời hạn và kinh phí"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Lý thuyết",
+        "number": "a9b44d"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-006",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau"
+        },
+        {
+          "id": "B",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract"
+        },
+        {
+          "id": "C",
+          "text": "Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        },
+        {
+          "id": "D",
+          "text": "Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo"
+        },
+        {
+          "id": "E",
+          "text": "Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lý thuyết",
+        "number": "74e4e2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/757e902d6183bdaf1fe08bb7bded0f909fbae6e079b2343def818a9dd7a286a0.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "Cùng sơ đồ với câu tn-02-001. Nhiều phương án phù hợp với các bội số trong hình."
+    },
+    {
+      "id": "tn-03-007",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Nhiệm vụ của thiết kế chi tiết:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là thiết kế đi sau thiết kế tổng thể chuẩn bị cho bước cài đặt"
+        },
+        {
+          "id": "B",
+          "text": "Là thiết các lớp/mô đun cùng với giải thuật và cấu trúc dữ liệu; thiết kế giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Là thiết kế cơ sở dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các mục trên"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Lý thuyết",
+        "number": "474445"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-008",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mô hình Agile dựa trên các mô hình nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuyến tính - Linear"
+        },
+        {
+          "id": "B",
+          "text": "Incremental & Iterative"
+        },
+        {
+          "id": "C",
+          "text": "Lặp - Iterative"
+        },
+        {
+          "id": "D",
+          "text": "Tăng dần - Incremental"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Lý thuyết",
+        "number": "a37ae3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-009",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Một chu trình động (dynamic process) cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm theo các yêu cầu của khách hàng hay không.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảm bảo chất lượng"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý chất lượng"
+        },
+        {
+          "id": "C",
+          "text": "Verification - Xác minh"
+        },
+        {
+          "id": "D",
+          "text": "Validation - Kiểm chứng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Lý thuyết",
+        "number": "d98a0d"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-010",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall"
+        },
+        {
+          "id": "B",
+          "text": "RAD"
+        },
+        {
+          "id": "C",
+          "text": "Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Spiral"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Lý thuyết",
+        "number": "1aba9a"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-011",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo kịch bản kiểm thử tự động"
+        },
+        {
+          "id": "B",
+          "text": "Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)"
+        },
+        {
+          "id": "C",
+          "text": "Tìm lỗi của thành phần phát triển trong sprint hiện tại"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Lý thuyết",
+        "number": "bc259d"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-012",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Áp dụng các phương pháp luận và các kỹ thuật"
+        },
+        {
+          "id": "C",
+          "text": "Áp dụng các quy trình một cách có hệ thống"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Lý thuyết",
+        "number": "108001"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-013",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Theo định nghĩa về baseline trong quản lý cấu hình phần mềm, phát biểu nào sau đây là đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi có một thay đổi được tạo ra, có thể cập nhật trực tiếp vào baseline và thông báo cho các bên có liên quan về thay đổi này một cách chính thống"
+        },
+        {
+          "id": "B",
+          "text": "Baseline chứa tất cả các yếu tố khác nhau được biết đến với tên chúng là yếu tố cấu hình phần mềm (software configuration items)"
+        },
+        {
+          "id": "C",
+          "text": "Baseline là cơ sở để phát triển hệ thống tại các cột mốc của quá trình phát triển, khi một thay đổi được tạo ra cần phải có sự đồng thuận của tất cả các bên trong dự án mới được cập nhật vào baseline."
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Lý thuyết",
+        "number": "2062fd"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-014",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Một cấu hình PM thường gồm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chương trình (code)"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các thành phần trên"
+        },
+        {
+          "id": "C",
+          "text": "Tài liệu (Document)"
+        },
+        {
+          "id": "D",
+          "text": "Dữ liệu Data"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Lý thuyết",
+        "number": "410076"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-015",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiến độ dự án có thể ước tính được với mô hình tăng dần"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        },
+        {
+          "id": "C",
+          "text": "Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          6
+        ],
+        "section": "Lý thuyết",
+        "number": "539a74"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-016",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Nhược điểm lớn nhất của mô hình xoắn ốc là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm việc không tốt lắm với các dự án vừa và nhỏ"
+        },
+        {
+          "id": "B",
+          "text": "Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan"
+        },
+        {
+          "id": "C",
+          "text": "Các chức năng mới có thể được thêm vào dự án ở các pha muộn"
+        },
+        {
+          "id": "D",
+          "text": "Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Lý thuyết",
+        "number": "16c395"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-017",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đáp ứng sự thay đổi dựa trên tài liệu toàn diện"
+        },
+        {
+          "id": "B",
+          "text": "Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch"
+        },
+        {
+          "id": "C",
+          "text": "Cộng tác với khách hàng trong quá trình đàm phán hợp"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm làm việc dựa trên các quy trình và công cụ"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Lý thuyết",
+        "number": "8cc5d3"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-018",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lập kế hoạch dự án"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án"
+        },
+        {
+          "id": "C",
+          "text": "Đảm bảo chất lượng"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm tra phạm vi"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          7
+        ],
+        "section": "Lý thuyết",
+        "number": "d35307"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-019",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là ......",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thiết lập mức độ nghiêm trọng của bug"
+        },
+        {
+          "id": "B",
+          "text": "thiết lập mức độ ưu tiên của bug"
+        },
+        {
+          "id": "C",
+          "text": "khả năng có thể sửa chữa được của bug"
+        },
+        {
+          "id": "D",
+          "text": "khả năng theo vết bug"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Lý thuyết",
+        "number": "8b11d1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-020",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chú thích cho từng dòng lệnh trong mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng"
+        },
+        {
+          "id": "D",
+          "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          8
+        ],
+        "section": "Lý thuyết",
+        "number": "c7bb04"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-021",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "MySQL, Access, Python"
+        },
+        {
+          "id": "B",
+          "text": "Windows, Office, Unikey"
+        },
+        {
+          "id": "C",
+          "text": "Windows, Partition Magic, Antivirus, File Management"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các lựa chọn trên đều đúng"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          8,
+          9
+        ],
+        "section": "Lý thuyết",
+        "number": "116180"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-022",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đâu là phát biểu đúng về mức độ kiểm thử?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hệ thống và kiểm thử tích hợp"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử đơn vị và kiểm thử cấu trúc"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hồi quy"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử vận hành"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Lý thuyết",
+        "number": "99ee31"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-023",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Khái niệm về thiết kế phần mềm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là các thiết kế tổng thể và thiết kế chi tiết"
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế chương trình, dữ liệu và giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Là 1 trong các giai đoạn của vòng đời phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          9
+        ],
+        "section": "Lý thuyết",
+        "number": "2dff5e"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-024",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hộp trắng"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử hộp đen"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử hồi quy"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Lý thuyết",
+        "number": "a6b301"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-025",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hình vẽ sau đây mô tả loại mô hình chế thử nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Throwaway Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Evolutionary Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Requirement Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Incremental Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          10
+        ],
+        "section": "Lý thuyết",
+        "number": "7874fe"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/d0248f83cf002b97d50de9d3e2a36396ccdf0c15a47e5d85444c7ac894d8e34f.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+          "page": 10
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-026",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Thực hiện kiểm thử lại toàn bộ hệ thống phần mềm sau khi một thay đổi được tạo ra được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiểm thử hệ thống"
+        },
+        {
+          "id": "B",
+          "text": "Kiểm thử tích hợp"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm thử lại (retesting)"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm thử hồi quy"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          10,
+          11
+        ],
+        "section": "Lý thuyết",
+        "number": "d8f768"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-027",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hình ảnh sau đây mô tả kiến trúc đơn giản của một hệ điều hành, hãy cho biết hình ảnh phù hợp với kiểu kiến trúc nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến trúc lấy dữ liệu làm trung tâm"
+        },
+        {
+          "id": "B",
+          "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc phân lớp"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc gọi và trả về"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          11
+        ],
+        "section": "Lý thuyết",
+        "number": "3cb884"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/90f629921944e9905abda58e138bc41530589a17536db7e96ffbde1ab85bf219.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+          "page": 11
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-028",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mục đích của lược đồ Burndown Chart là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiển thị tiến độ của dự án"
+        },
+        {
+          "id": "B",
+          "text": "Đánh giá lượng công việc còn lại theo thời gian"
+        },
+        {
+          "id": "C",
+          "text": "Tốc độ hoàn thành công việc của các thành viên trong Sprint"
+        },
+        {
+          "id": "D",
+          "text": "Đánh giá mức độ hoàn thành công việc theo thời gian"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          11,
+          12
+        ],
+        "section": "Lý thuyết",
+        "number": "3d1748"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-029",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo kịch bản kiểm thử tự động"
+        },
+        {
+          "id": "B",
+          "text": "Tìm lỗi của thành phần phát triển trong sprint hiện tại"
+        },
+        {
+          "id": "C",
+          "text": "Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Lý thuyết",
+        "number": "d47b4b"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-030",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterfall & Spiral"
+        },
+        {
+          "id": "B",
+          "text": "Spiral & Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Incremental & Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Waterfall & RAD"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          12
+        ],
+        "section": "Lý thuyết",
+        "number": "0e7fa"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-031",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Kĩ thuật cho phép tính toán ngày bắt đầu sớm và ngày kết thúc sớm trong mạng lịch trình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Forward Pass - thực hiện từ node đầu tiên đến node cuối cùng trong mạng"
+        },
+        {
+          "id": "B",
+          "text": "Kỹ thuật phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Backward Pass - thực hiện ngược từ node cuối cùng trở về node đầu tiên trong mạng"
+        },
+        {
+          "id": "D",
+          "text": "Kỹ thuật ước lượng 3 điểm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          12,
+          13
+        ],
+        "section": "Lý thuyết",
+        "number": "182e"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-032",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dễ dàng kiểm thử và sửa lỗi"
+        },
+        {
+          "id": "B",
+          "text": "Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường"
+        },
+        {
+          "id": "C",
+          "text": "Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường"
+        },
+        {
+          "id": "D",
+          "text": "Khách hàng có thể phản hồi về từng phiên bản ”tăng dần”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Lý thuyết",
+        "number": "ea2"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-033",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào sau đây không phải là một mục tiêu của việc xây dựng phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện các tác vụ theo chỉ định của thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Làm cho mã nguồn dễ đọc, dễ hiểu hơn"
+        },
+        {
+          "id": "C",
+          "text": "Giảm chi phí của các giai đoạn kiểm thử và bảo trì"
+        },
+        {
+          "id": "D",
+          "text": "Biên soạn tài liệu đi kèm với mã nguồn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          13
+        ],
+        "section": "Lý thuyết",
+        "number": "17"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-034",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2"
+        },
+        {
+          "id": "B",
+          "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1"
+        },
+        {
+          "id": "C",
+          "text": "Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2"
+        },
+        {
+          "id": "D",
+          "text": "Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Lý thuyết",
+        "number": "1"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/296ed5c4fd54dfe30bcdeb82d49a167b2fbeff4c00ace660acd4e565c5bb3b5d.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+          "page": 14
+        }
+      ],
+      "gradable": false,
+      "gradingNote": "B và C đều có thể xảy ra theo quan hệ và bội số trong hình."
+    },
+    {
+      "id": "tn-03-035",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hình vẽ sau mô tả loại mô hình chế thử nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Incremental Prototype"
+        },
+        {
+          "id": "B",
+          "text": "Throwaway Prototype"
+        },
+        {
+          "id": "C",
+          "text": "Requirement Prototype"
+        },
+        {
+          "id": "D",
+          "text": "Evolutionary Prototype"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          14
+        ],
+        "section": "Lý thuyết",
+        "number": "ce86db"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/f48424e5e5c417a98e15eca4c8e59a8b8b0c92c60ddb60f09a5022568652b4b6.webp",
+          "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+          "page": 14
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-03-036",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tất cả các mục trên"
+        },
+        {
+          "id": "B",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z"
+        },
+        {
+          "id": "C",
+          "text": "Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc"
+        },
+        {
+          "id": "D",
+          "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          15,
+          16
+        ],
+        "section": "Lý thuyết",
+        "number": "def710"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-037",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Lựa chọn nào là quá trình cải thiện mã nguồn mà không cần viết thêm các chức năng mới, làm cho mã nguồn sạch hơn và chuyển đổi thiết kế phức tạp khó hiểu thành đơn giản.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rà soát mã nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Gỡ lỗi mã nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Biên soạn tài liệu đi kèm mã nguồn"
+        },
+        {
+          "id": "D",
+          "text": "Tái cấu trúc mã nguồn"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Lý thuyết",
+        "number": "7dbd63"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-038",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "các kỹ thuật, phương pháp luận công nghệ học"
+        },
+        {
+          "id": "B",
+          "text": "quy trình, các phương pháp, các công cụ"
+        },
+        {
+          "id": "C",
+          "text": "các nguyên tắc công nghệ"
+        },
+        {
+          "id": "D",
+          "text": "các phương pháp tiếp cận có hệ thống"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          16
+        ],
+        "section": "Lý thuyết",
+        "number": "58c8f8"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-039",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Sự cần thiết của QL cấu hình phần mềm:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu, PT Hệ thống và TK Hệ thống”"
+        },
+        {
+          "id": "B",
+          "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong tất cả các pha trong vòng đời phần mềm."
+        },
+        {
+          "id": "C",
+          "text": "SCM ngăn ngừa các lỗi có thể tránh được phát sinh từ các thay đổi xung đột"
+        },
+        {
+          "id": "D",
+          "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu và PT Hệ thống”"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Lý thuyết",
+        "number": "8acdde"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-040",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm)"
+        },
+        {
+          "id": "B",
+          "text": "User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống)"
+        },
+        {
+          "id": "C",
+          "text": "Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng)"
+        },
+        {
+          "id": "D",
+          "text": "Interface programming (Lập trình giao diện)"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Lý thuyết",
+        "number": "470016"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-041",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Đâu không là định nghĩa của công nghệ phần mềm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người"
+        },
+        {
+          "id": "C",
+          "text": "Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn"
+        },
+        {
+          "id": "D",
+          "text": "Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          17
+        ],
+        "section": "Lý thuyết",
+        "number": "79cacd"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-042",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Câu lệnh cho phép chuyển tới một nhánh tên {\\it new-email} là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "git branch new-email"
+        },
+        {
+          "id": "B",
+          "text": "git checkout branch new-email"
+        },
+        {
+          "id": "C",
+          "text": "git checkout new-email"
+        },
+        {
+          "id": "D",
+          "text": "git branch -move new-email"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Lý thuyết",
+        "number": "102482"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-043",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Nhóm phát triển phần mềm cần phải hiểu .......",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mong đợi của người dùng về phần mềm"
+        },
+        {
+          "id": "B",
+          "text": "Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm"
+        },
+        {
+          "id": "C",
+          "text": "Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm"
+        },
+        {
+          "id": "D",
+          "text": "Mong đợi của khách hàng về phần mềm"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          18
+        ],
+        "section": "Lý thuyết",
+        "number": "e62904"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-03-044",
+      "chapterId": "tai-lieu-03",
+      "prompt": "Hoạt động nhằm đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhận dạng mục cấu hình"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Quản lý phiên bản"
+        },
+        {
+          "id": "D",
+          "text": "Kiểm toán cấu hình"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
+        "pages": [
+          18,
+          19
+        ],
+        "section": "Lý thuyết",
+        "number": "4903d0"
+      },
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-03-001": [
+      "C"
+    ],
+    "tn-03-002": [
+      "C"
+    ],
+    "tn-03-003": [
+      "D"
+    ],
+    "tn-03-004": [
+      "C"
+    ],
+    "tn-03-005": [
+      "A"
+    ],
+    "tn-03-007": [
+      "D"
+    ],
+    "tn-03-008": [
+      "B"
+    ],
+    "tn-03-009": [
+      "D"
+    ],
+    "tn-03-010": [
+      "D"
+    ],
+    "tn-03-011": [
+      "B"
+    ],
+    "tn-03-012": [
+      "D"
+    ],
+    "tn-03-013": [
+      "C"
+    ],
+    "tn-03-014": [
+      "B"
+    ],
+    "tn-03-015": [
+      "A"
+    ],
+    "tn-03-016": [
+      "A"
+    ],
+    "tn-03-017": [
+      "B"
+    ],
+    "tn-03-018": [
+      "B"
+    ],
+    "tn-03-019": [
+      "B"
+    ],
+    "tn-03-020": [
+      "A"
+    ],
+    "tn-03-021": [
+      "C"
+    ],
+    "tn-03-022": [
+      "A"
+    ],
+    "tn-03-023": [
+      "D"
+    ],
+    "tn-03-024": [
+      "A"
+    ],
+    "tn-03-025": [
+      "B"
+    ],
+    "tn-03-026": [
+      "D"
+    ],
+    "tn-03-027": [
+      "C"
+    ],
+    "tn-03-028": [
+      "B"
+    ],
+    "tn-03-029": [
+      "C"
+    ],
+    "tn-03-030": [
+      "B"
+    ],
+    "tn-03-031": [
+      "A"
+    ],
+    "tn-03-032": [
+      "C"
+    ],
+    "tn-03-033": [
+      "D"
+    ],
+    "tn-03-035": [
+      "B"
+    ],
+    "tn-03-036": [
+      "D"
+    ],
+    "tn-03-037": [
+      "D"
+    ],
+    "tn-03-038": [
+      "B"
+    ],
+    "tn-03-039": [
+      "B"
+    ],
+    "tn-03-040": [
+      "D"
+    ],
+    "tn-03-041": [
+      "D"
+    ],
+    "tn-03-042": [
+      "C"
+    ],
+    "tn-03-043": [
+      "C"
+    ],
+    "tn-03-044": [
+      "B"
+    ]
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "id": "2a3d89e245dd555e54e23caf9609349d",
+  "subjectId": "CNPM",
+  "chapterId": "tai-lieu-04",
+  "mode": "chapter",
+  "updatedAt": 1796701412,
+  "submittedAt": 1796701412,
+  "total": 9,
+  "answered": 0,
+  "score": 0,
+  "gradable": 9,
+  "answerLabel": "Đáp án tham khảo",
+  "answerVersion": "cnpm-cuoi-ky-2",
+  "revision": 1,
+  "questions": [
+    {
+      "id": "tn-04-001",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Which of the following statements allow to describe exactly the UML usecase view?\n1) The use-case view describes the functionality of the system from the perspective of developers.\n2) The use-case view represents the functionality of the system which are perceived by external actors.\n3) The use-case view provides a brief description about what a user can do with the system.\n4) The desired functionality of the system is described as a number of use cases, sometimes with support from the activity diagrams.\n5) The system’s functional requirements are captured by use cases and dynamic behaviors through sequence diagrams.\n6) The designed use cases in use case view should conform to other views of the system such as logical view, deployment view.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "3 and 5"
+        },
+        {
+          "id": "D",
+          "text": "3 and 6"
+        },
+        {
+          "id": "E",
+          "text": "2 and 5"
+        },
+        {
+          "id": "F",
+          "text": "4 and 5"
+        },
+        {
+          "id": "G",
+          "text": "2 and 4"
+        },
+        {
+          "id": "H",
+          "text": "5 and 6"
+        },
+        {
+          "id": "I",
+          "text": "None of the above"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Trắc nghiệm",
+        "number": "1"
+      },
+      "gradable": true
+    },
+    {
+      "id": "tn-04-002",
+      "chapterId": "tai-lieu-04",
+      "prompt": "The following <<include>> relationship means that …\n1) … B cannot be executed without A.\n2) … the behavior of A might or might not be inserted into the behavior of B.\n3) … the behavior of B always has to be inserted into the behavior of A.\n4) … the behavior of A always has to be inserted into the behavior of B.\n5) … A cannot be executed without B.\n6) … A might or might not invoke use case B.\n7) … B can be executed instead of A.\n8) … the behavior of B might or might not be inserted into the behavior of A.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4"
+        },
+        {
+          "id": "B",
+          "text": "2 and 6"
+        },
+        {
+          "id": "C",
+          "text": "3 and 5"
+        },
+        {
+          "id": "D",
+          "text": "4 and 5"
+        },
+        {
+          "id": "E",
+          "text": "1 and 6"
+        },
+        {
+          "id": "F",
+          "text": "2 and 7"
+        },
+        {
+          "id": "G",
+          "text": "1 and 8"
+        },
+        {
+          "id": "H",
+          "text": "None of the above"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          1
+        ],
+        "section": "Trắc nghiệm",
+        "number": "2"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/1012cb523853ed2c0848c424170b05b8ed6d782585c5b6ee3d22b3c7779692bf.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 1
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-003",
+      "chapterId": "tai-lieu-04",
+      "prompt": "The following <<extend>> relationship means that …\n1) … A might or might not invoke B.\n2) … B can extend A.\n3) … A can extend B.\n4) … B always has to invoke A.\n5) … A cannot be executed without B.\n6) … B might or might not invoke A\n7) … B can be executed instead of A.\n8) … A can be executed instead of B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "2 and 6"
+        },
+        {
+          "id": "C",
+          "text": "3 and 5"
+        },
+        {
+          "id": "D",
+          "text": "4 and 7"
+        },
+        {
+          "id": "E",
+          "text": "1 and 6"
+        },
+        {
+          "id": "F",
+          "text": "3 and 6"
+        },
+        {
+          "id": "G",
+          "text": "1 and 8"
+        },
+        {
+          "id": "H",
+          "text": "None of the above"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Trắc nghiệm",
+        "number": "3"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/4d830814ff4b73038df6ce89eb2c3f19d8e6bf22df8cd6bef2467f4604074506.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 2
+        },
+        {
+          "src": "/api/subjects/CNPM/media/91064265fdee73aa38d8e076fa1160e729985b96791ef0b380a7d4d0899deaa7.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 2
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-004",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Which of the following statements about the given diagram clipping are correct?\n1) X and Y can execute B together\n2) X and Y can execute A together\n3) X and Y can execute A separately\n4) X and Y can execute B separately\n5) Y cannot communicate with B as there is no association between actor Y and use case B\n6) X cannot communicate with B as there is no association between actor X and use case B\n7) X can either execute A or B\n8) Y can either execute A or B",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "3 and 4"
+        },
+        {
+          "id": "C",
+          "text": "5 and 6"
+        },
+        {
+          "id": "D",
+          "text": "7 and 8"
+        },
+        {
+          "id": "E",
+          "text": "3, 4, 7 and 8"
+        },
+        {
+          "id": "F",
+          "text": "None of the above"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          2
+        ],
+        "section": "Trắc nghiệm",
+        "number": "4"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/b66d4213d9b35c061488278ccc722f224c985df724af3446963721c4fa35344f.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 2
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-005",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Which of the following statements about the given diagram clipping are true?\n1) Y and Z can execute A separately.\n2) Y or Z can execute B.\n3) B inherits from A, it is a specialized A and can be executed by sub actors (descendants) of X.\n4) Y and Z inherit the behavior of X, they are specialized X and can execute A.\n5) Y and Z can execute A together.\n6) Y and Z can execute B together.\n7) X can execute either A or B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "1,2,3 and 4"
+        },
+        {
+          "id": "C",
+          "text": "3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "5 and 6"
+        },
+        {
+          "id": "E",
+          "text": "3, 4 and 7"
+        },
+        {
+          "id": "F",
+          "text": "4 and 7"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          3
+        ],
+        "section": "Trắc nghiệm",
+        "number": "5"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/65da2068306eeb7606f362fd68b23f1dbee5c1879aa7bcd2f72ff9b12fa11c06.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/3e98b36ecf58f0b5c120d9be34523e293986e09c871ead5ea26ff3f687c87b43.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-006",
+      "chapterId": "tai-lieu-04",
+      "prompt": "How do you model the following situation with a UML2 use case diagram? “In an insurance company, either a seller SD or a seller MD can make contract with a customer, but nobody else. During this course, the customer needs to sign and approve the contract. The contract is finally confirmed by the director of the insurance company.”",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sơ đồ 1"
+        },
+        {
+          "id": "B",
+          "text": "Sơ đồ 2"
+        },
+        {
+          "id": "C",
+          "text": "Sơ đồ 3"
+        },
+        {
+          "id": "D",
+          "text": "Sơ đồ 4"
+        },
+        {
+          "id": "E",
+          "text": "Sơ đồ 5"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          3,
+          4
+        ],
+        "section": "Trắc nghiệm",
+        "number": "6"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/9e6ae042e18fbf7570615aaac7863bee3301c6e8918fe7852fcdee4980cb42a0.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/7b8bdd6b8511622351b8ac8226fc0002cf95515e84d3a02dcccfe19f24abed22.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/dee51187574fe4b1e7f96ed42ca69a53f9e7ea660e753bb134c5015b7c78790b.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/f535fca75387b57379ed09814ca3f055a5387c60169d0852c1ddb7a2278676ca.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 3
+        },
+        {
+          "src": "/api/subjects/CNPM/media/b90b82e9f24b75f94065357b094f6f86466c58326f0d11a4c836235a7809b67a.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 4
+        },
+        {
+          "src": "/api/subjects/CNPM/media/a6f3eab71399b426d7a232f071a030c11e894a1071fb2a1ee2f8d820fa4c5284.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-007",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Given the following use case diagram using UML2 standard. Which of the following statements are correct about the use-case Y?\n1) Only one actor of role A and one actor of role B can do Y together.\n2) Two actors of the same role A can communicate with Y, together.\n3) One actor of role B and two actors of role A can communicate with Y at the same time.\n4) Three actors of the same role A can communicate with Y at the same time.\n5) Y inherits from X the communication with A, therefore there are two actors of role A can communicate with Y at the same time.\n6) Two actors of role B and one actor of role A can communicate with Y, together.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "2 and 5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        },
+        {
+          "id": "E",
+          "text": "4"
+        },
+        {
+          "id": "F",
+          "text": "6"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Trắc nghiệm",
+        "number": "7"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/256f99544b0d5547e28033011b38ccda1f4e3fbd1ca3a813d4c38d102c906277.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-008",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Given the following use case diagram using UML2 standard. Which of the following statements are correct?\n1) Because A communicates with X, B inherits from A then B can communicate with X too.\n2) Because Y inherits from X, Y can communicate with A through communication of X. Moreover, Y includes Z therefore A or B can communicate with Z.\n3) Because Z inherits from W, Z can communicate with C through communication of W. Consequently, there are two actors of the same role C can communicate with Z at the same time.\n4) A and B can communicate with X or Y together.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3"
+        },
+        {
+          "id": "E",
+          "text": "3"
+        },
+        {
+          "id": "F",
+          "text": "4"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          4
+        ],
+        "section": "Trắc nghiệm",
+        "number": "8"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/d84fab5d2714b601e7564ba13e10c0b58af8414019768b49fe1af3f93ddd0067.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 4
+        }
+      ],
+      "gradable": true
+    },
+    {
+      "id": "tn-04-009",
+      "chapterId": "tai-lieu-04",
+      "prompt": "Given the following use case diagram using UML2 standard. Which of the following statements are correct?\n1) As Z extends X, during the course of X, Z might or might not be invoked. Since Z communicates with C, therefore C might or might not communicate with X.\n2) B communicates with Y, C inherits from B therefore C can also communicate with Y. B or C can communicate with Y, separately. Y inherits from X and X communicates with A then A can communicate with Y. A and B can communicate with Y together.\n3) C inherits from B, B communicates with Y then C can communicate with Y. A communicates with X, Y inherits from X then A can communicate with Y. A and C can communicate with Y together.\n4) C or B can communicate with Z.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1 and 4"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2"
+        },
+        {
+          "id": "E",
+          "text": "2 and 3"
+        },
+        {
+          "id": "F",
+          "text": "2"
+        },
+        {
+          "id": "G",
+          "text": "3"
+        }
+      ],
+      "source": {
+        "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+        "pages": [
+          5
+        ],
+        "section": "Trắc nghiệm",
+        "number": "9"
+      },
+      "media": [
+        {
+          "src": "/api/subjects/CNPM/media/5d63c7dba81f5f75063bd2b8ec1b36e16706f386f50aee230b9727f05363b1b2.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 5
+        },
+        {
+          "src": "/api/subjects/CNPM/media/6d93d64fc773a127a59e24aa2fc248ab1c683fd0bf703099829e3bbb84bab96e.webp",
+          "file": "Công nghệ phần mềm - giữa kì 20231.pdf",
+          "page": 5
+        }
+      ],
+      "gradable": true
+    }
+  ],
+  "answers": {},
+  "correctAnswers": {
+    "tn-04-001": [
+      "G"
+    ],
+    "tn-04-002": [
+      "C"
+    ],
+    "tn-04-003": [
+      "F"
+    ],
+    "tn-04-004": [
+      "E"
+    ],
+    "tn-04-005": [
+      "B"
+    ],
+    "tn-04-006": [
+      "A"
+    ],
+    "tn-04-007": [
+      "D"
+    ],
+    "tn-04-008": [
+      "D"
+    ],
+    "tn-04-009": [
+      "E"
+    ]
+  }
+}
